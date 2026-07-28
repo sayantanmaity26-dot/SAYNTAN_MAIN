@@ -1,0 +1,230 @@
+pipeline {
+    agent any
+    tools {
+        nodejs 'nodejs-15.4.0'
+        
+        }
+    stages {      
+
+        stage ('Build') {
+            steps {
+                sh 'node --version' 
+            }
+        }
+        /**stage ('Install SFDX') {
+            steps {
+                echo 'Installing SFDX CLI...'
+		        sh"""
+			    node --version
+                npm install -g pnpm
+                pnpm install sfdx-cli --global
+                echo "************************"
+                sfdx --version
+                """ 
+                }            
+        }**/
+
+        stage ('Install SFDX CLI')
+	    {
+            steps {
+                echo 'Installing SFDX CLI...'
+		        sh"""
+			    wget https://developer.salesforce.com/media/salesforce-cli/sfdx/channels/stable/sfdx-linux-x64.tar.xz
+			    mkdir ~/sfdx
+			    tar xJf sfdx-linux-x64.tar.xz -C ~/sfdx --strip-components 1"""
+	            }
+        }
+
+        stage('Prepare env')
+	    {
+            steps {
+                echo 'SFDX CLI environment preparation..'
+        
+                sh '''
+                    echo "PATH=~/sfdx/bin:$PATH" >> /home/jenkins/.profile
+                    . /home/jenkins/.profile
+                    echo $PATH
+                    sfdx --version            
+                '''
+                }
+        }
+        
+        stage ('Install SFDX git delta plugin & Powerkit') {
+            steps {
+                echo 'Installing SFDX plugins...'
+		        sh """#!/bin/bash -l
+			        echo 'y' | sfdx plugins:install sfdx-git-delta
+                    echo SGD Installation done...
+                    echo 'y' | sfdx plugins:install sfpowerkit              
+                    echo Sfpowerkit Installation done...
+                    sfdx --version
+                """ 
+                }            
+        }
+
+        stage ('check for sfdx') {
+            steps {
+                sh """#!/bin/bash -l
+                      sfdx --version """
+            }
+        }
+
+        /**stage ('Check for Rollback branch') {
+            steps {
+                sh """
+			    echo Check for Rollback branch...
+                rollback_exists= \$(git ls-remote --heads origin $ROLLBACK_BRANCH_NAME | wc -l)
+                if [ rollback_exists == 0 ]; then
+                    echo "*************  No $ROLLBACK_BRANCH_NAME branch exists  *************"
+                    exit 1
+                else
+                    echo "************* $ROLLBACK_BRANCH_NAME branch exists *******************"
+                fi
+                 """ 
+            }
+        }
+
+        stage ('Incremental Package creation') {
+            environment {
+                BIT_CREDS = credentials('BitbucketRepo')
+            }
+            
+            steps {
+                sh """
+			    echo Incremental Package Starting...
+                git clone https://$BIT_CREDS_USR:$BIT_CREDS_PSW@dsu-bitbucket.nestle.biz/scm/ncpsl/devops.git
+			    cd devops              
+                git fetch origin
+			    git fetch --all          
+                echo git checkout $ROLLBACK_BRANCH_NAME
+                git checkout $ROLLBACK_BRANCH_NAME
+                OLD_COMMIT_ID= \$(env -i git rev-parse HEAD)
+                echo "The Last commit ID of rollback branch is ${OLD_COMMIT_ID}" 
+                """  
+            }
+        } **/
+
+
+        stage ('Incremental Package creation') {
+            environment {
+                BIT_CREDS = credentials('BitbucketRepo')
+            }            
+            steps {
+                script {
+                sh "chmod u+x ${env.WORKSPACE}/scripts/oldcommitROLLBACK.sh"		
+			    OLD_COMMIT_ID = sh (script: "${env.WORKSPACE}/scripts/oldcommitROLLBACK.sh",returnStdout: true).trim()
+                echo "********************************"
+                echo "$OLD_COMMIT_ID"
+
+                sh """#!/bin/bash -l		      
+			    ls
+			    if [ -d "devops" ]; then
+  			    rm -rf devops || true
+  			    echo "Deleted Cloned repo"
+			    fi
+		        """
+
+                sh "chmod u+x ${env.WORKSPACE}/scripts/newCommitRELEASE.sh"		
+			    NEW_COMMIT_ID = sh (script: "${env.WORKSPACE}/scripts/newCommitRELEASE.sh",returnStdout: true).trim()
+                echo "********************************"
+                echo "$NEW_COMMIT_ID"
+
+                sh """#!/bin/bash -l		      
+			    ls
+			    if [ -d "devops" ]; then
+  			    rm -rf devops || true
+  			    echo "Deleted Cloned repo"
+			    fi
+		        """
+
+                sh """#!/bin/bash -l
+                git clone https://$BIT_CREDS_USR:$BIT_CREDS_PSW@dsu-bitbucket.nestle.biz/scm/ncpsl/devops.git
+                cd devops
+                git checkout $UNSTABLE_RELEASE_BRANCH_NAME
+                echo "git revert --no-edit $OLD_COMMIT_ID..$NEW_COMMIT_ID"
+                git revert --no-edit -m 1 $OLD_COMMIT_ID..$NEW_COMMIT_ID
+                git push origin $UNSTABLE_RELEASE_BRANCH_NAME              
+                
+                echo "**************************************"
+                if [ -d "devops" ]; then
+  			    rm -rf devops || true
+  			    echo "Deleted Cloned repo"
+			    fi
+                """
+                sh "chmod u+x ${env.WORKSPACE}/scripts/lastCommit.sh"		
+			    LAST_COMMIT_ID = sh (script: "${env.WORKSPACE}/scripts/lastCommit.sh",returnStdout: true).trim()
+                echo "********************************"
+                echo "$LAST_COMMIT_ID"
+
+                sh """#!/bin/bash -l	      
+			        if [ -d "devops" ]; then
+  			        rm -rf devops || true
+  			        echo "Deleted Cloned repo"
+			        fi
+		        """
+
+                sh """#!/bin/bash -l
+                    git clone https://$BIT_CREDS_USR:$BIT_CREDS_PSW@dsu-bitbucket.nestle.biz/scm/ncpsl/devops.git
+                    cd devops            
+                    git checkout $UNSTABLE_RELEASE_BRANCH_NAME
+                    mkdir Delta_pkg_Prod
+                    echo "sfdx sgd:source:delta --to "HEAD" --from $NEW_COMMIT_ID --output Delta_pkg_Prod/ --generate-delta"
+                    sfdx sgd:source:delta --to "HEAD" --from $NEW_COMMIT_ID --output Delta_pkg_Prod/ --generate-delta
+                    cat Delta_pkg_Prod/package/package.xml
+                    echo "--------------------------------------------------"
+                    cat Delta_pkg_Prod/destructiveChanges/destructiveChanges.xml
+                 """
+                
+                } 
+            }
+        }
+
+        stage ('Authorize to Sandbox')
+	    {
+            environment {
+                PROD_CREDS = credentials('salesforce-prod-password')
+            }
+		    steps {
+			    echo "Authorize to Sandbox"
+
+        	    sh """#!/bin/bash -l
+                sfdx sfpowerkit:auth:login -u $PROD_CREDS_USR -p $PROD_CREDS_PSW -r $SF_URL -a PRODorg"""
+
+                echo "Successfully Authorized"
+		    }
+	    }
+
+        stage ('Rollback Deployment') {
+            environment {
+                PROD_CREDS = credentials('salesforce-prod-password')
+            }
+            steps {
+                echo "Rollback Deployment started..."
+                sh """#!/bin/bash -l
+                      sfdx --version
+                      echo "ROllback type is $ROLLBACK_TYPE"
+                      if [ $ROLLBACK_TYPE == "Only_Package_Update" ]; then
+                        echo "sfdx force:source:deploy -x devops/Delta_pkg_Prod/package/package.xml -u $PROD_CREDS_USR "
+                        sfdx force:source:deploy -x devops/Delta_pkg_Prod/package/package.xml -u $PROD_CREDS_USR                      
+                      elif [ $ROLLBACK_TYPE == "Only_Destructive" ]; then
+                        echo "sfdx sfpowerkit:org:destruct -u $PROD_CREDS_USR -m devops/Delta_pkg_Prod/destructiveChanges/destructiveChanges.xml"
+                        sfdx sfpowerkit:org:destruct -u $PROD_CREDS_USR -m devops/Delta_pkg_Prod/destructiveChanges/destructiveChanges.xml
+                      elif [ $ROLLBACK_TYPE == "Both_Package_and_Destructive" ]; then
+                        echo "sfdx force:source:deploy -x devops/Delta_pkg_Prod/package/package.xml -u $PROD_CREDS_USR "
+                        sfdx force:source:deploy -x devops/Delta_pkg_Prod/package/package.xml -u $PROD_CREDS_USR
+                        echo "sfdx sfpowerkit:org:destruct -u $PROD_CREDS_USR -m devops/Delta_pkg_Prod/destructiveChanges/destructiveChanges.xml"
+                        sfdx sfpowerkit:org:destruct -u $PROD_CREDS_USR -m devops/Delta_pkg_Prod/destructiveChanges/destructiveChanges.xml
+                      else
+                        echo "Please provide the appropiate Rollback actions..."
+                        exit 1
+                      fi                    
+                      
+                   """
+            }
+        }
+
+        
+
+
+    }
+}

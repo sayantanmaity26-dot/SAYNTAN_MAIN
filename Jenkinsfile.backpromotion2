@@ -1,0 +1,293 @@
+#!groovy
+@Library("dsudevops@master") _
+import groovy.json.JsonSlurperClassic
+
+node 
+{
+	try {
+	
+	def scmVars = null    
+    def MANUAL_COMMIT_ID= env.MANUAL_COMMIT_ID
+    def SF_INSTANCE_URL = env.SF_URL ?: "https://test.salesforce.com"
+    def USER_NAME= env.USER
+    def PASS_ID= env.PASS
+	def CURRENT_BRANCH_NAME = env.HIGHER_ENV_BRANCH_NAME
+	def DESTINATION_BRANCH_NAME = env.LOWER_ENV_BRANCH_NAME
+	def RECI = env.RECIPIENTS
+    	
+	
+	stage('checkout')
+	{
+        echo 'Checking out..'
+		scmVars = checkout scm
+	}
+
+	stage('Notification')
+	{
+		echo 'Notification is enabled...'
+		mail to: "$RECIPIENTS",              
+        subject: "Job $JOB_NAME Started" ,
+        body: """Job $JOB_NAME and build number $BUILD_NUMBER just got Started."""
+	}
+
+	stage('Install SFDX CLI')
+	{
+        echo 'Installing SFDX CLI...'
+		sh"""
+			wget https://developer.salesforce.com/media/salesforce-cli/sfdx/channels/stable/sfdx-linux-x64.tar.xz
+			mkdir ~/sfdx
+			tar xJf sfdx-linux-x64.tar.xz -C ~/sfdx --strip-components 1"""
+	}
+	
+	stage('Promotional Branch Creation')
+	{
+		withCredentials([usernamePassword(credentialsId: 'BitbucketRepo', usernameVariable: 'USERNAME', passwordVariable: 'PASSWORD')]) {
+		
+        	echo 'Promotional Branch Creation and merging...'
+			sh "echo $PASSWORD"
+        	sh "chmod u+x ${env.WORKSPACE}/scripts/create-promo-branch-BP.sh"
+			sh "${env.WORKSPACE}/scripts/create-promo-branch-BP.sh"
+		}
+    	
+	}
+
+
+    stage('Prepare env')
+	{
+        
+        echo 'SFDX CLI environment preparation..'
+        
+        sh '''
+            echo "PATH=~/sfdx/bin:$PATH" >> /home/jenkins/.profile
+            . /home/jenkins/.profile
+            echo $PATH
+            sfdx --version            
+        '''
+    }
+
+    stage('Adding sfpowerscript to SFDX')
+	{
+        echo 'Sfpowerscript plugin adding to SFDX...'
+        sh '''#!/bin/bash -l
+              echo 'y' | sfdx plugins:install sfpowerkit              
+              sfdx --version'''
+    }
+
+	stage('Delta Analysis Promotional')
+	{
+        echo 'Delta Analysis Promotional'
+		GIT_COMMIT = scmVars.GIT_COMMIT
+		jobname = env.JOB_NAME
+		echo "commitId"     	 
+		echo jobname
+		echo "$MANUAL_COMMIT_ID"		
+		echo "$GIT_COMMIT"
+		
+		withCredentials([usernamePassword(credentialsId: 'BitbucketRepo', usernameVariable: 'USERNAME', passwordVariable: 'PASSWORD')]) {
+        	//Block for Commit ID
+		    sh "chmod u+x ${env.WORKSPACE}/scripts/oldcommitBP.sh"
+		
+			COMMIT_ID = sh (script: "${env.WORKSPACE}/scripts/oldcommitBP.sh",returnStdout: true).trim()
+
+		
+                      
+			echo "Commit ID for Promotional Branch is: $COMMIT_ID"
+
+			sh """
+			 if [ -d "devops" ]; then
+  			 rm -rf devops || true
+  			 echo "Deleted Cloned repo"
+			 fi
+		   """
+
+            //Block for new commit ID
+            sh "chmod u+x ${env.WORKSPACE}/scripts/newcommitBP.sh"
+		
+			NEW_COMMIT_ID = sh (script: "${env.WORKSPACE}/scripts/newcommitBP.sh",returnStdout: true).trim()
+
+		
+                      
+			echo "New commit ID for Promotional Branch is: $NEW_COMMIT_ID"
+
+		sh """
+			 if [ -d "devops" ]; then
+  			 rm -rf devops || true
+  			 echo "Deleted Cloned repo"
+			 fi
+		   """
+
+		sh """#!/bin/bash -l
+			  git clone https://$USERNAME:$PASSWORD@dsu-bitbucket.nestle.biz/scm/ncpsl/devops.git
+			  cd devops              
+              git fetch origin
+			  git fetch --all		      
+			  echo sfdx sfpowerkit:project:diff -r $COMMIT_ID -t $NEW_COMMIT_ID -d force_delta
+              sfdx sfpowerkit:project:diff -r $COMMIT_ID -t $NEW_COMMIT_ID -d force_delta"""
+    }
+	}       
+
+	/*stage('Authorize to Sandbox')
+	{
+		
+			echo "Authorize to Sandbox"
+
+        	sh """#!/bin/bash -l
+              sfdx sfpowerkit:auth:login -u $USER_SANDBOX -p $PASS_SANDBOX -r $SF_INSTANCE_URL -a $ALIAS"""
+	
+	}*/
+
+	stage('Authorize to Sandbox')
+	{
+		withCredentials([usernamePassword(credentialsId: "$CRED_ID", usernameVariable: 'USERNAME', passwordVariable: 'PASSWORD')]) {
+			echo "Authorize to Sandbox"
+
+        	sh """#!/bin/bash -l
+              sfdx sfpowerkit:auth:login -u $USERNAME -p $PASSWORD -r $SF_INSTANCE_URL -a $ALIAS"""
+		}
+	}
+
+	stage('Code Coverage Result')
+	{
+        echo 'Checking code coverage result..'
+        sh """#!/bin/bash -l
+              sfdx force:apex:test:run -c -r json -l RunLocalTests -w 30 -d . -u $ALIAS             
+              sfdx --version"""
+    }
+
+	stage('SonarQube analysis') 
+	{
+    	scannerHome = tool 'sonar-4.5' //sonar scanner configured in custom tool
+    	withSonarQubeEnv('mse-toolchain')  //sonarqube server configured 
+		{
+      		sh "${scannerHome}/bin/sonar-scanner -Dsonar.projectKey=ncpsl-devops -Dsonar.sources=force-app -Dsonar.apex.coverage.reportPath=test-result-codecoverage.json -Dsonar.exclusions=.abc/**"
+    	}   // submitted SonarQube taskId is automatically attached to the pipeline context
+  	}
+
+	stage('Check-only Validation to Org')
+	{
+		echo "Check-only Validation to Org"
+		if ( "$TEST_LEVEL" == 'NoTestRun' || "$TEST_LEVEL" == 'RunLocalTests' || "$TEST_LEVEL" == 'RunAllTestsInOrg' )
+		{
+
+        	sh """#!/bin/bash -l
+              	sfdx force:source:deploy -c -p devops/force_delta/force-app -u $ALIAS -l $TEST_LEVEL -w 500"""
+		}
+
+		
+
+		if ( "$TEST_LEVEL" == 'RunSpecifiedTests')
+		{
+			if ( "$TEST_CLASS" == '' || "$TEST_CLASS" == null )
+			{
+				echo "***************** Please Enter Test classes for RunSpecifiedTests*************"
+				sh "exit 1"
+				currentBuild.result = 'FAILURE'
+			}
+			else
+			{
+				
+        		sh """#!/bin/bash -l
+              		sfdx force:source:deploy -c -p devops/force_delta/force-app -u $ALIAS -l $TEST_LEVEL -r $TEST_CLASS -w 500"""
+			}
+		}		
+
+	}
+
+	stage('Deploy to Org')
+	{
+		echo "Deploy to Org"
+		if ( "$TEST_LEVEL" == 'NoTestRun' || "$TEST_LEVEL" == 'RunLocalTests' || "$TEST_LEVEL" == 'RunAllTestsInOrg' )
+		{
+
+        	sh """#!/bin/bash -l
+              	sfdx force:source:deploy -p devops/force_delta/force-app -u $ALIAS -l $TEST_LEVEL -w 500"""
+		}
+
+		
+
+		if ( "$TEST_LEVEL" == 'RunSpecifiedTests')
+		{
+			if ( "$TEST_CLASS" == '' || "$TEST_CLASS" == null )
+			{
+				echo "***************** Please Enter Test classes for RunSpecifiedTests*************"
+				sh "exit 1"
+				currentBuild.result = 'FAILURE'
+			}
+			else
+			{
+				
+        		sh """#!/bin/bash -l
+              		sfdx force:source:deploy -p devops/force_delta/force-app -u $ALIAS -l $TEST_LEVEL -r $TEST_CLASS -w 500"""
+			}
+		}		
+
+	}
+
+	stage('Removing Cloned repo')
+	{
+		sh """#!/bin/bash -l		      
+			  ls
+			  if [ -d "devops" ]; then
+  			  rm -rf devops || true
+  			  echo "Deleted Cloned repo"
+			  fi
+		   """
+	}
+
+	stage('Promotional Branch Merging to main branch')
+	{
+		withCredentials([usernamePassword(credentialsId: 'BitbucketRepo', usernameVariable: 'USERNAME', passwordVariable: 'PASSWORD')]) {
+		
+        	echo 'Promotional Branch merging to main branch...'
+			sh "echo $PASSWORD"
+        	sh "chmod u+x ${env.WORKSPACE}/scripts/mergeBP.sh"
+			sh "${env.WORKSPACE}/scripts/mergeBP.sh"
+		}
+    	
+	}
+
+	stage('Promotional Branch deletion')
+	{
+		withCredentials([usernamePassword(credentialsId: 'BitbucketRepo', usernameVariable: 'USERNAME', passwordVariable: 'PASSWORD')]) {
+		
+        	echo 'Promotional Branch deletion...'
+			sh "echo $PASSWORD"
+        	sh "chmod u+x ${env.WORKSPACE}/scripts/delete_promotionalBP.sh"
+			sh "${env.WORKSPACE}/scripts/delete_promotionalBP.sh"
+			currentBuild.result = 'SUCCESS'
+		}
+    	
+	}
+
+	} catch (e) {
+        echo 'This will run only if failed'
+        currentBuild.result = 'FAILURE'
+        mail to: "$RECIPIENTS",              
+        subject: "Job $JOB_NAME Failed" ,
+        body: """Build $BUILD_NUMBER failed."""
+
+        // Since we're catching the exception in order to report on it,
+        // we need to re-throw it, to ensure that the build is marked as failed
+        throw e
+        
+    } finally {
+        def currentResult = currentBuild.result
+        if (currentResult == 'UNSTABLE') {
+            echo 'This will run only if the run was marked as unstable'
+
+        }      
+
+        if (currentResult  == 'SUCCESS') {
+            echo 'This will run only if the run was marked as success'
+            
+            mail to: "$RECIPIENTS",              
+            subject: "Job $JOB_NAME success" ,
+            body: """Build $BUILD_NUMBER success."""    
+
+        }       
+
+    }   
+
+    
+}
+

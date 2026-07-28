@@ -1,0 +1,257 @@
+@Library("dsudevops@master") _
+import groovy.json.JsonSlurperClassic
+
+externalFlow {
+    // Run on Kubernetes
+    withKubernetes = true
+
+    // Containers (pod template containers)
+    containers = {[
+        builder.buildContainerTemplate([
+            containerName: 'sonarscanner',
+            image: 'sonarsource/sonar-scanner-cli:latest',
+            requestMemory: '2Gi',
+            limitMemory: '4Gi',
+            requestCpu: '1000m',
+            limitCpu: '2000m',
+            ttyEnabled: true,
+            command: 'cat',
+            workingDir: '/home/jenkins/agent'
+        ])
+    ]}
+
+    stages = {
+	
+	def scmVars = null    
+    def MANUAL_COMMIT_ID= env.MANUAL_COMMIT_ID    
+    def SF_INSTANCE_URL = env.SF_URL ?: "https://login.salesforce.com"
+    def SF_USERNAME = env.SF_USERNAME ?: "jenkins.integration@email.com.ncp"
+    def USER_NAME= env.USER
+    def PASS_ID= env.PASS
+    	
+	
+	stage('checkout')
+	{
+        echo 'Checking out..'
+		scmVars = checkout scm
+	}
+	stage('Notification')
+	{
+		echo 'Notification is enabled...'
+		mail to: "$RECIPIENTS",              
+        subject: "Job $JOB_NAME Started" ,
+        body: """Job $JOB_NAME and build number $BUILD_NUMBER just got Started."""
+	}
+
+	stage('Install SFDX CLI')
+	{
+        echo 'Installing SFDX CLI...'
+		sh"""
+			wget https://developer.salesforce.com/media/salesforce-cli/sfdx/channels/stable/sfdx-linux-x64.tar.xz
+			mkdir ~/sfdx
+			tar xJf sfdx-linux-x64.tar.xz -C ~/sfdx --strip-components 1"""
+	}
+	
+	stage('Promotional Branch Creation')
+	{
+		withCredentials([usernamePassword(credentialsId: 'bitbucket-https', usernameVariable: 'USERNAME', passwordVariable: 'PASSWORD')]) {
+		
+        	echo 'Promotional Branch Creation and merging...'
+			sh "echo $PASSWORD"
+        	sh "chmod u+x ${env.WORKSPACE}/scripts/create-promotional-branch.sh"
+			sh "${env.WORKSPACE}/scripts/create-promotional-branch.sh"
+		}
+    	
+	}
+
+
+    stage('Prepare env')
+	{
+        
+        echo 'SFDX CLI environment preparation..'
+        
+        sh '''
+            echo "PATH=~/sfdx/bin:$PATH" >> /home/jenkins/.profile
+            . /home/jenkins/.profile
+            echo $PATH
+            sfdx --version            
+        '''
+    }
+
+    stage('Adding sfpowerscript to SFDX')
+	{
+        echo 'Sfpowerscript plugin adding to SFDX...'
+        sh '''#!/bin/bash -l
+              echo 'y' | sfdx plugins:install sfpowerkit              
+              sfdx --version'''
+    }
+
+	stage('Delta Analysis Promotional')
+	{
+        echo 'Delta Analysis Promotional'
+		GIT_COMMIT = scmVars.GIT_COMMIT
+		jobname = env.JOB_NAME
+		echo "commitId"     	 
+		echo jobname
+		echo "$MANUAL_COMMIT_ID"		
+		echo "$GIT_COMMIT"
+
+		if ( "$MANUAL_COMMIT_ID" == '' || "$MANUAL_COMMIT_ID" == null )
+		{    
+			echo "manual commit id not provided"
+			COMMIT_ID="$GIT_COMMIT"
+			echo "$COMMIT_ID"
+		}
+		else
+		{
+			echo "Manual commit id provided"
+			COMMIT_ID="$MANUAL_COMMIT_ID"
+			echo "$COMMIT_ID"
+		}
+		echo "COMMIT_ID is=$COMMIT_ID"
+
+		withCredentials([usernamePassword(credentialsId: 'bitbucket-https', usernameVariable: 'USERNAME', passwordVariable: 'PASSWORD')]) {
+        	sh "chmod u+x ${env.WORKSPACE}/scripts/newcommit.sh"
+		
+			NEW_COMMIT_ID = sh (script: "${env.WORKSPACE}/scripts/newcommit.sh",returnStdout: true).trim()
+
+		
+                      
+		echo "New commit ID for Promotional Branch is: $NEW_COMMIT_ID"
+
+		sh """
+			 if [ -d "devops" ]; then
+  			 rm -rf devops || true
+  			 echo "Deleted Cloned repo"
+			 fi
+		   """
+
+		sh """#!/bin/bash -l
+			  git clone https://$USERNAME:$PASSWORD@dsu-bitbucket.nestle.biz/scm/ncpsl/devops.git
+			  cd devops              
+              git fetch origin
+			  git fetch --all		      
+			  echo sfdx sfpowerkit:project:diff -r $COMMIT_ID -t $NEW_COMMIT_ID -d force_delta
+              sfdx sfpowerkit:project:diff -r $COMMIT_ID -t $NEW_COMMIT_ID -d force_delta"""
+    }
+	}       
+
+	stage('Authorize to Sandbox via JWT')
+    {
+        withCredentials([
+            string(credentialsId: 'salesforce-prod-clientID', variable: 'SF_CONSUMER_KEY'),
+            file(credentialsId: 'jwt-private-key-prod', variable: 'JWT_KEY_FILE')
+        ]) {
+            echo "Authorizing to Sandbox using OAuth JWT Bearer Flow..."
+
+            sh """#!/bin/bash -l
+                sfdx auth:jwt:grant \
+                    --client-id \$SF_CONSUMER_KEY \
+                    --jwt-key-file \$JWT_KEY_FILE \
+                    --username $SF_USERNAME \
+                    --instance-url $SF_INSTANCE_URL \
+                    --alias PRODorg
+            """
+        }
+    }
+
+	stage('Code Coverage Result')
+	{
+        echo 'Checking code coverage result..'
+        sh '''#!/bin/bash -l
+              sfdx force:apex:test:run -c -r json -l RunLocalTests -w 30 -d . -u PRODorg             
+              sfdx --version'''
+    }
+
+	builder.inContainer('sonarscanner')
+	{
+    	    stage('SonarQube analysis'){
+                scannerHome = tool 'sonar-4.5'
+                withSonarQubeEnv('mse-toolchain')
+				{
+                    sh "${scannerHome}/bin/sonar-scanner -Dsonar.projectKey=ncpsl-devops -Dsonar.sources=force-app -Dsonar.apex.coverage.reportPath=test-result-codecoverage.json -Dsonar.exclusions=.abc/**"
+                }
+            }
+    }
+
+	stage('Check-only Validation to Org')
+	{
+		echo "Check-only Validation to Org"
+		if ( "$TEST_LEVEL" == 'NoTestRun' || "$TEST_LEVEL" == 'RunLocalTests' || "$TEST_LEVEL" == 'RunAllTestsInOrg' )
+		{
+
+        	sh """#!/bin/bash -l
+              	sfdx force:source:deploy -c -p devops/force_delta/force-app -u PRODorg -l $TEST_LEVEL -w 500"""
+		}
+
+		
+
+		if ( "$TEST_LEVEL" == 'RunSpecifiedTests')
+		{
+			if ( "$TEST_CLASS" == '' || "$TEST_CLASS" == null )
+			{
+				echo "***************** Please Enter Test classes for RunSpecifiedTests*************"
+				sh "exit 1"
+				currentBuild.result = 'FAILURE'
+			}
+			else
+			{
+				
+        		sh """#!/bin/bash -l
+              		sfdx force:source:deploy -c -p devops/force_delta/force-app -u PRODorg -l $TEST_LEVEL -r $TEST_CLASS -w 500"""
+			}
+		}		
+
+	}
+
+	stage('Removing Cloned repo')
+	{
+		sh """#!/bin/bash -l		      
+			  ls
+			  if [ -d "devops" ]; then
+  			  rm -rf devops || true
+  			  echo "Deleted Cloned repo"
+			  fi
+		   """
+	}
+
+	stage('Promotional Branch deletion')
+	{
+		withCredentials([usernamePassword(credentialsId: 'bitbucket-https', usernameVariable: 'USERNAME', passwordVariable: 'PASSWORD')]) {
+		
+        	echo 'Promotional Branch deletion...'
+			sh "echo $PASSWORD"
+        	sh "chmod u+x ${env.WORKSPACE}/scripts/delete_promotional.sh"
+			sh "${env.WORKSPACE}/scripts/delete_promotional.sh"
+			currentBuild.result = 'SUCCESS'
+		}
+    	
+	}
+	
+
+  } 
+  agentPostAlways = {
+      if (currentBuild.result == 'SUCCESS') {
+            stage("Sending success notification") {
+              
+                    emailext(
+                    subject: "Job $JOB_NAME success" ,
+                    body: """Build $BUILD_NUMBER success.""" , 
+                    to: "$RECIPIENTS"
+                )
+            }
+        }
+	  else {
+			if (currentBuild.result == 'FAILURE') {
+				stage("Sending Failure notification") {
+              
+                    emailext(
+                    subject: "Job $JOB_NAME failed" ,
+                    body: """Build $BUILD_NUMBER failed.""" , 
+                    to: "$RECIPIENTS"
+                )
+            }
+			}
+	  }
+  } 
+}
