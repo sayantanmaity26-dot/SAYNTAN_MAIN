@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Order_Submitted_field_check</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(AND((ISPICKVAL(Type,&apos;Pre-Scheduled_Shipment_Order&apos;)), ISPICKVAL(PRIORVALUE(Status),&apos;Draft&apos;), (ISPICKVAL(Status,&apos;Submit_Order&apos;))),False,
+            IF( OR(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ),$Permission.NCP_Order_Resubmission_Custom_Permission = TRUE),false,
+AND(OR(($RecordType.DeveloperName = &quot;NCP_Order_Submitted&quot;),($RecordType.DeveloperName = &quot;NCP_Submitted_TAP_Order&quot;),($RecordType.DeveloperName = &quot;NCP_Submitted_TAR_Order&quot;),($RecordType.DeveloperName = &quot;NCP_SUBMIT_FG_SAMPLE&quot;),($RecordType.DeveloperName = &quot;NCP_SUBMIT_TAP_EVENT&quot;),($RecordType.DeveloperName = &quot;NCP_SUBMIT_TAR_EVENT&quot;)) ,OR(ISCHANGED(Account_Name__c),ISCHANGED( Notes__c ),ISCHANGED( EffectiveDate ),ISCHANGED( Status ) ) )))</errorConditionFormula>
+    <errorMessage>Order cannot be updated once the Order has been submitted to SAP.</errorMessage>
+</ValidationRule>

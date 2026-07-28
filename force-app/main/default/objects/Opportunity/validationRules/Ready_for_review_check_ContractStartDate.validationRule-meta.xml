@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Ready_for_review_check_ContractStartDate</fullName>
+    <active>true</active>
+    <description>Created for NCPSL-17327</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name)
+,false,
+
+IF((RecordType.DeveloperName = &apos;Contract_Opportunity&apos;), (AND((ISPICKVAL( StageName ,&quot;Ready for Review&quot;)) ,(ISBLANK(  Contract_Start_Date__c )))), false))</errorConditionFormula>
+    <errorDisplayField>Contract_Start_Date__c</errorDisplayField>
+    <errorMessage>Contract Start Date is required to change the Stage to Ready for Review.</errorMessage>
+</ValidationRule>

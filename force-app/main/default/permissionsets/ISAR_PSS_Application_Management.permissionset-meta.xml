@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <applicationVisibilities>
+        
+        <application>NCP_PSS</application>
+        
+        <visible>true</visible>
+        
+    </applicationVisibilities>
+    
+    <description>Allow a subset of ISARs to access the NCP PSS app. NCPSL-15687.</description>
+    
+    <hasActivationRequired>false</hasActivationRequired>
+    
+    <label>ISAR PSS Application Management</label>
+    
+</PermissionSet>

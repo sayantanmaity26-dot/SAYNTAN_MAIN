@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CustomPermission xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <description>NCP - used in validation rule logic to conditiionally grant access to edit the Brands_c and Approved_For_Frapp_c fields</description>
+    
+    <label>NCP Update Pricing Fields</label>
+    
+</CustomPermission>

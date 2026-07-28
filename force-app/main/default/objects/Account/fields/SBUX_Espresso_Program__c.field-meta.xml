@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SBUX_Espresso_Program__c</fullName>
+    <externalId>false</externalId>
+    <label>Espresso Programs</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>EP0004</fullName>
+                <default>false</default>
+                <label>SBUX</label>
+            </value>
+            <value>
+                <fullName>EP0003</fullName>
+                <default>false</default>
+                <label>SBC</label>
+            </value>
+            <value>
+                <fullName>EP0005</fullName>
+                <default>false</default>
+                <label>TI</label>
+            </value>
+            <value>
+                <fullName>EP0001</fullName>
+                <default>false</default>
+                <label>Blue Bottle</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

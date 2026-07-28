@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Duplicate_Calculator</fullName>
+    <active>true</active>
+    <description>If Opportunity is in Won-Open Stage, users should no longer be able to edit the associated Revenue Calculator record</description>
+    <errorConditionFormula>AND(
+NOT( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ) ),
+CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Opportunity.RecordType_Name__c , Opportunity_Name__r.RecordType.DeveloperName ),
+Opportunity_Name__r.RecordType.DeveloperName = &apos;NCP_Standard_Opportunity&apos;
+,RecordType.DeveloperName = &apos;Standard_Revenue_Calculator&apos;,
+
+  Opportunity_Name__r.Total_Number_of_Revenue_Calculators__c =1   &amp;&amp; 
+  ISNEW()
+)</errorConditionFormula>
+    <errorMessage>You may only create one Revenue Calculator Record on any Opportunity</errorMessage>
+</ValidationRule>

@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Current_Provider__c</fullName>
+    <externalId>false</externalId>
+    <label>Current Provider</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>false</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>SBUX</fullName>
+                <default>false</default>
+                <label>SBUX</label>
+            </value>
+            <value>
+                <fullName>Frappuccino</fullName>
+                <default>false</default>
+                <label>Frappuccino</label>
+            </value>
+            <value>
+                <fullName>Refreshers</fullName>
+                <default>false</default>
+                <label>Refreshers</label>
+            </value>
+            <value>
+                <fullName>SBC</fullName>
+                <default>false</default>
+                <label>SBC</label>
+            </value>
+            <value>
+                <fullName>Blue Bottle</fullName>
+                <default>false</default>
+                <label>Blue Bottle</label>
+            </value>
+            <value>
+                <fullName>NESCAFE</fullName>
+                <default>false</default>
+                <label>NESCAFE</label>
+            </value>
+            <value>
+                <fullName>Teavana</fullName>
+                <default>false</default>
+                <label>Teavana</label>
+            </value>
+            <value>
+                <fullName>Aspretto</fullName>
+                <default>false</default>
+                <label>Aspretto</label>
+            </value>
+            <value>
+                <fullName>AsprettoSodexo</fullName>
+                <default>false</default>
+                <label>Aspretto-Sodexo</label>
+            </value>
+            <value>
+                <fullName>Bigelow</fullName>
+                <default>false</default>
+                <label>Bigelow</label>
+            </value>
+            <value>
+                <fullName>Café Bustelo</fullName>
+                <default>false</default>
+                <label>Café Bustelo</label>
+            </value>
+            <value>
+                <fullName>C&amp;U Private Label</fullName>
+                <default>false</default>
+                <label>C&amp;U Private Label</label>
+            </value>
+            <value>
+                <fullName>Caribou</fullName>
+                <default>false</default>
+                <label>Caribou</label>
+            </value>
+            <value>
+                <fullName>China Mist</fullName>
+                <default>false</default>
+                <label>China Mist</label>
+            </value>
+            <value>
+                <fullName>Community Coffee</fullName>
+                <default>false</default>
+                <label>Community Coffee</label>
+            </value>
+            <value>
+                <fullName>Don Francisco</fullName>
+                <default>false</default>
+                <label>Don Francisco</label>
+            </value>
+            <value>
+                <fullName>Douwe Egberts</fullName>
+                <default>false</default>
+                <label>Douwe Egberts</label>
+            </value>
+            <value>
+                <fullName>Farmer Brothers</fullName>
+                <default>false</default>
+                <label>Farmer Brothers</label>
+            </value>
+            <value>
+                <fullName>Folgers</fullName>
+                <default>false</default>
+                <label>Folgers</label>
+            </value>
+            <value>
+                <fullName>Grady’s</fullName>
+                <default>false</default>
+                <label>Grady’s</label>
+            </value>
+            <value>
+                <fullName>Green Mountain</fullName>
+                <default>false</default>
+                <label>Green Mountain</label>
+            </value>
+            <value>
+                <fullName>Harney and Sons</fullName>
+                <default>false</default>
+                <label>Harney and Sons</label>
+            </value>
+            <value>
+                <fullName>HC Valentine</fullName>
+                <default>false</default>
+                <label>HC Valentine</label>
+            </value>
+            <value>
+                <fullName>Illy</fullName>
+                <default>false</default>
+                <label>Illy</label>
+            </value>
+            <value>
+                <fullName>Intelligentsia</fullName>
+                <default>false</default>
+                <label>Intelligentsia</label>
+            </value>
+            <value>
+                <fullName>Island Oasis</fullName>
+                <default>false</default>
+                <label>Island Oasis</label>
+            </value>
+            <value>
+                <fullName>Java City</fullName>
+                <default>false</default>
+                <label>Java City</label>
+            </value>
+            <value>
+                <fullName>Javo</fullName>
+                <default>false</default>
+                <label>Javo</label>
+            </value>
+            <value>
+                <fullName>Jazzman’s</fullName>
+                <default>false</default>
+                <label>Jazzman’s</label>
+            </value>
+            <value>
+                <fullName>LaColombe</fullName>
+                <default>false</default>
+                <label>LaColombe</label>
+            </value>
+            <value>
+                <fullName>Lavazza</fullName>
+                <default>false</default>
+                <label>Lavazza</label>
+            </value>
+            <value>
+                <fullName>Lipton</fullName>
+                <default>false</default>
+                <label>Lipton</label>
+            </value>
+            <value>
+                <fullName>Maxwell House/Gevalia</fullName>
+                <default>false</default>
+                <label>Maxwell House/Gevalia</label>
+            </value>
+            <value>
+                <fullName>Mighty Leaf</fullName>
+                <default>false</default>
+                <label>Mighty Leaf</label>
+            </value>
+            <value>
+                <fullName>Nestlé Professionals/Nespresso</fullName>
+                <default>false</default>
+                <label>Nestlé Professionals/Nespresso</label>
+            </value>
+            <value>
+                <fullName>Numi</fullName>
+                <default>false</default>
+                <label>Numi</label>
+            </value>
+            <value>
+                <fullName>Peet&apos;s Coffee</fullName>
+                <default>false</default>
+                <label>Peet&apos;s Coffee</label>
+            </value>
+            <value>
+                <fullName>Rise</fullName>
+                <default>false</default>
+                <label>Rise</label>
+            </value>
+            <value>
+                <fullName>Ronnoco</fullName>
+                <default>false</default>
+                <label>Ronnoco</label>
+            </value>
+            <value>
+                <fullName>Royal Cup</fullName>
+                <default>false</default>
+                <label>Royal Cup</label>
+            </value>
+            <value>
+                <fullName>Saxby&apos;s</fullName>
+                <default>false</default>
+                <label>Saxby&apos;s</label>
+            </value>
+            <value>
+                <fullName>Shamrock</fullName>
+                <default>false</default>
+                <label>Shamrock</label>
+            </value>
+            <value>
+                <fullName>Smoothie King</fullName>
+                <default>false</default>
+                <label>Smoothie King</label>
+            </value>
+            <value>
+                <fullName>Stash Tea</fullName>
+                <default>false</default>
+                <label>Stash Tea</label>
+            </value>
+            <value>
+                <fullName>Stumptown</fullName>
+                <default>false</default>
+                <label>Stumptown</label>
+            </value>
+            <value>
+                <fullName>Sysco Citavo</fullName>
+                <default>false</default>
+                <label>Sysco Citavo</label>
+            </value>
+            <value>
+                <fullName>Tazo</fullName>
+                <default>false</default>
+                <label>Tazo</label>
+            </value>
+            <value>
+                <fullName>Tea Forte</fullName>
+                <default>false</default>
+                <label>Tea Forte</label>
+            </value>
+            <value>
+                <fullName>Tetley</fullName>
+                <default>false</default>
+                <label>Tetley</label>
+            </value>
+            <value>
+                <fullName>The Republic of Tea</fullName>
+                <default>false</default>
+                <label>The Republic of Tea</label>
+            </value>
+            <value>
+                <fullName>Tradecraft Outfitters</fullName>
+                <default>false</default>
+                <label>Tradecraft Outfitters</label>
+            </value>
+            <value>
+                <fullName>Twining’s</fullName>
+                <default>false</default>
+                <label>Twining’s</label>
+            </value>
+            <value>
+                <fullName>US Foods Rituals</fullName>
+                <default>false</default>
+                <label>US Foods Rituals</label>
+            </value>
+            <value>
+                <fullName>Other (RTD)</fullName>
+                <default>false</default>
+                <label>Other (RTD)</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>No Current Program</fullName>
+                <default>false</default>
+                <label>No Current Program</label>
+            </value>
+            <value>
+                <fullName>Unavailable</fullName>
+                <default>false</default>
+                <label>Unavailable</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html style="overflow-y: hidden;">
+<head>
+	<title></title>
+	<style type="text/css">table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+	</style>
+</head>
+<body style="height: auto; min-height: auto;">
+<p><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;">Dear Valued Distributor,</span></span></p>
+
+<p><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;">Please ensure the customer is linked to the below price list.</span></span></p>
+
+<p><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;">Distributor:&nbsp;[RelatedAccount.Name]</span></span></p>
+
+<table class="ql-table-blob" style="margin: 5px 0px 5px 2px;font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Oxygen, Ubuntu, &quot;Fira Sans&quot;, &quot;Droid Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255);">
+	<tbody>
+		<tr>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;"><b>Account Name</b></span></span></td>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;"><b>Account Owner</b></span></span></td>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;"><b>Nestle ID</b></span></span></td>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;"><b>Broadliner Number</b></span></span></td>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;"><b>Distributor</b></span></span></td>
+		</tr>
+		<tr>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;">[RelatedAccount.Primary_Account__r.Name]</span></span></td>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;">[RelatedAccount.Primary_Account__r.Owner.Name]</span></span></td>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;">[RelatedAccount.Primary_Account__r.SAP_Ext_ID__c]</span></span></td>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;">[RelatedAccount.Broadliner_Customer_Number__c]</span></span></td>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;">[RelatedAccount.SAP_Ext_ID__c]</span></span></td>
+		</tr>
+		<tr>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;"><b>Address</b></span></span></td>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;">&nbsp;&nbsp;</span></span></td>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;"><b>City</b></span></span></td>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;"><b>State</b></span></span></td>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;"><b>Zip</b></span></span></td>
+		</tr>
+		<tr>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;">[RelatedAccount.Primary_Account__r.ShippingStreet]</span></span></td>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;">&nbsp;</td>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;">[RelatedAccount.Primary_Account__r.ShippingCity]</span></span></td>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;">[RelatedAccount.Primary_Account__r.ShippingState]</span></span></td>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;">[RelatedAccount.Primary_Account__r.ShippingPostalCode]</span></span></td>
+		</tr>
+		<tr>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;"><b>NPS Price List</b></span></span></td>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;"><b>Brands</b></span></span></td>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;">&nbsp;</td>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;">&nbsp;</td>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;">&nbsp;</td>
+		</tr>
+		<tr>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;">PricingNoteValidation</span></span></td>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;">BrandValue</span></span></td>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;">&nbsp;</td>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;">&nbsp;</td>
+			<td class="confluenceTd" style="border: 1px solid rgb(193, 199, 208); padding: 3px 4px;">&nbsp;</td>
+		</tr>
+	</tbody>
+</table>
+
+<p><span style="font-family:Arial,Helvetica,sans-serif;"><span style="font-size:14px;">Thank you,</span></span><br />
+[SenderSignature]
+</body>
+</html>

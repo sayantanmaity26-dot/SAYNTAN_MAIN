@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Related_Account__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <externalId>false</externalId>
+    <label>Related Account</label>
+    <lookupFilter>
+        <active>true</active>
+        <booleanFilter>(((1 AND 2 AND 5) OR (3 AND 4)) AND ( NOT (6 AND 7))) OR 8</booleanFilter>
+        <errorMessage>Distributor and Onboarding Bill To Accounts can only be associated to Ship To Accounts.</errorMessage>
+        <filterItems>
+            <field>Account.SAP_Ext_ID__c</field>
+            <operation>notEqual</operation>
+            <value></value>
+        </filterItems>
+        <filterItems>
+            <field>Account.RecordTypeId</field>
+            <operation>notEqual</operation>
+            <value>National Account, Regional Account</value>
+        </filterItems>
+        <filterItems>
+            <field>Account.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>National Account</value>
+        </filterItems>
+        <filterItems>
+            <field>$Source.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Related National Account</value>
+        </filterItems>
+        <filterItems>
+            <field>$Source.RecordTypeId</field>
+            <operation>notEqual</operation>
+            <value>Related National Account</value>
+        </filterItems>
+        <filterItems>
+            <field>Account.NCP_Account_Status__c</field>
+            <operation>equals</operation>
+            <value>Terminated</value>
+        </filterItems>
+        <filterItems>
+            <field>$Source.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>NCP Distributor</value>
+        </filterItems>
+        <filterItems>
+            <field>$User.CommunityNickname</field>
+            <operation>equals</operation>
+            <value>CPIIntegration</value>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>Related Primary Accounts</relationshipLabel>
+    <relationshipName>Related_Accounts1</relationshipName>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

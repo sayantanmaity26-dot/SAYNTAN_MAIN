@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Update_Banner_Subtypes</fullName>
+    <active>true</active>
+    <description>NCPSL-4108</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF( RecordType.DeveloperName = &apos;Update_Attribute&apos;,
+IF( ISPICKVAL(Task_Subtype__c ,&quot;Update Banner&quot;) ,
+OR (
+NOT(ISBLANK(Updated_Network__c)),
+Not(ISBLANK( Updated_Customer_Tier__c  ))), false) , false)
+)</errorConditionFormula>
+    <errorMessage>When creating a Task to update a Banner, Updated Network and/or Updated Customer Tier should not be completed.</errorMessage>
+</ValidationRule>

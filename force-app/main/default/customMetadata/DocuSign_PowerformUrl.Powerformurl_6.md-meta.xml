@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Powerformurl 6</label>
+    <protected>false</protected>
+    <values>
+        <field>Content_Version_Id__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>File_Name__c</field>
+        <value xsi:type="xsd:string">90075612_BUNN Axiom Dual Voltage Single Airport Pre-Installation Checklist.pdf</value>
+    </values>
+    <values>
+        <field>File_Number__c</field>
+        <value xsi:type="xsd:string">6</value>
+    </values>
+    <values>
+        <field>Powerform_URL__c</field>
+        <value xsi:type="xsd:string">https://demo.docusign.net/Member/PowerFormSigning.aspx?PowerFormId=fd5fc3b1-d242-4dfe-b3a3-5b88078e8d83&amp;env=demo&amp;acct=9f8e4fb2-f438-4262-94c0-35bef3ead257&amp;v=2</value>
+    </values>
+    <values>
+        <field>SKU__c</field>
+        <value xsi:type="xsd:string">90075612</value>
+    </values>
+</CustomMetadata>

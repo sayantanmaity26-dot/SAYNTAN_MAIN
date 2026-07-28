@@ -1,0 +1,199 @@
+<aura:component controller="UploadAccountfromLEX" implements="lightning:availableForFlowScreens,force:appHostable,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId" access="global">
+    <aura:attribute name="fileName" type="String" />
+    <aura:attribute name="jsonFileText"  type="String"  /> 
+    <aura:attribute name="proceedButtonVisibility" type="Boolean"/>
+    <aura:attribute name="tableVisibility" type="Boolean"/>
+    <aura:attribute name="acc" type="Account[]"/>
+    <aura:attribute name="objUploadAccountfromLEX" type="UploadAccountfromLEX"/>
+    <aura:attribute name="ListOfAcc" type="String" access="global"/>
+    <aura:attribute name="poIdentifier" type="String" access = "global"/>
+    <!-- NCPSL-18096 starts -->
+    <aura:attribute name="listSapIdvsPo" type="string" access="global"/>
+    <aura:attribute name="orderDescription" type="string" access="global" />
+    <!-- NCPSL-18096 ends -->
+    <!-- Footer part -->
+    <aura:attribute name="nextLabel" type="String"/>
+    <aura:attribute name="pauseLabel" type="String"/>
+    <aura:attribute name="backLabel" type="String"/>
+    <aura:attribute name="finishLabel" type="String"/>
+    <aura:attribute name="canPause" type="Boolean" />
+    <aura:attribute name="canBack" type="Boolean" />
+    <aura:attribute name="canNext" type="Boolean" />
+    <aura:attribute name="canFinish" type="Boolean" />
+    <aura:handler name="init" value="{!this}" action="{!c.init}" />
+    <!-- End Of Footer Part -->
+    
+     <!--loading spinner start-->
+    <aura:handler event="aura:waiting" action="{!c.showSpinner}"/>
+    <aura:handler event="aura:doneWaiting" action="{!c.hideSpinner}"/>
+    <div class="exampleHolder">
+        <lightning:spinner aura:id="mySpinner" alternativeText="Loading..." title="Loading..." variant="brand" size="medium" class="slds-hide"/>
+    </div>
+    <!-- Loading spinner end-->
+    <!-- Header part -->
+    <div aura:id="actionButtonBar" class="slds-clearfix slds-p-top_medium">
+        
+        <!-- If Previous is available, display to the left -->
+        <div class="slds-float_left">
+            <aura:if isTrue="{!v.canPause}">
+                <lightning:button aura:id="PAUSE" label="{!v.pauseLabel}"
+                                  variant="neutral" onclick="{!c.onButtonPressed}" />
+            </aura:if>
+        </div>
+        <div class="slds-float_right slds-m-top_none">
+            <!-- If Pause, Next, or Finish are available, display to the right --> 
+            <aura:if isTrue="{!v.canBack}">
+                <lightning:button aura:id="BACK" label="{!v.backLabel}"
+                                  variant="neutral" onclick="{!c.onButtonPressed}" />
+            </aura:if>
+            <aura:if isTrue="{!v.tableVisibility}">
+                <aura:if isTrue="{!greaterthan(v.objUploadAccountfromLEX.validAccList.length,0)}">
+                    <aura:if isTrue="{!v.canNext}">
+                        <lightning:button aura:id="NEXT" label="{!v.nextLabel}" 
+                                          variant="brand" onclick="{!c.onButtonPressed}" />
+                    </aura:if>
+                </aura:if>
+            </aura:if>
+            <aura:if isTrue="{!v.canFinish}">
+                <lightning:button aura:id="FINISH" label="{!v.finishLabel}"
+                                  variant="brand" onclick="{!c.onButtonPressed}" />
+            </aura:if>
+        </div>
+        <div class="slds-p-top_medium">
+            <hr class="slds-m-bottom_small"/> 
+        </div>        
+    </div>
+    <!-- End Of Header Part -->
+    
+    <div class="slds-m-around_medium">
+        <!-- <div class="slds-card" >  -->
+        <div class="slds-p-around_medium">
+            <h4 class="title slds-text-heading--small"><b>Upload SAP IDs</b> </h4>
+            <lightning:input aura:id="file" onchange="{!c.handleFilesChange}" type="file" name="file"
+                           multiple="false"/> 
+            <br/>
+            <div aura:id="dynamicClass" class="slds-text-color_error"> {!v.fileName} </div>
+            <!--  <lightning:button class="buttonlink" label="Click to Proceed" onclick="{!c.createRecords}"/> -->
+        </div>
+        <div class="slds-p-around_medium">
+            <aura:if isTrue="{!v.proceedButtonVisibility}">
+                <!--<a aura:id="buttonid" class="slds-button"  role="button" onclick="{!c.createRecords}">Click here to Proceed</a>-->
+                <lightning:button aura:id="buttonid" variant="brand" label="Validate Accounts" onclick="{!c.createRecords}"/>
+            </aura:if>
+        </div>
+        <!-- </div> -->
+    </div>
+    
+    <div class="slds-m-around_medium">
+        <aura:if isTrue="{!v.tableVisibility}">
+            <!-- Invalid Account details -->
+            <div class="slds-m-around_medium" >                
+                <div class="slds-clearfix">
+                    <lightning:button class="slds-float_right" variant="brand" iconName="utility:download" label="Export" onclick="{!c.downloadCsv}"/>
+                </div>
+                <aura:if isTrue="{!greaterthan(v.objUploadAccountfromLEX.invalidAccList.length,0)}">
+                    <h4 class="title slds-text-heading--medium"><b>Ineligible Accounts : {!v.objUploadAccountfromLEX.invalidAccList.length}</b></h4> <br/>               
+                    <!-- Added the {!v.objUploadAccountfromLEX.invalidAccList.length} to show the count of accounts. For NCPSL-16039 -->               
+                    <table class="slds-table slds-table_bordered slds-table_col-bordered slds-table_cell-buffer slds-table_fixed-layout">
+                        <thead>
+                            <tr class="slds-line-height_reset">                     
+                                <th scope="col"><div class="slds-truncate" title="SAP">Customer SAP ID</div></th>
+                                <th scope="col"><div class="slds-truncate" title="Name">Customer Name</div></th>         
+                                <th scope="col"><div class="slds-truncate" title="FSM">FSM</div></th> 
+                                <th scope="col"><div class="slds-truncate" title="Banner">Banner</div></th>  
+                                <th scope="col"><div class="slds-truncate" title="Segment">Segment</div></th>  
+                                <th scope="col"><div class="slds-truncate" title="AccStatus">NCP Account Status</div></th> 
+                                <th scope="col"><div class="slds-truncate" title="SAPAccStatus">SAP Account Status</div></th>
+                                <th scope="col"><div class="slds-truncate" title="OrderBlock">Order Block</div></th>
+                                <th scope="col"><div class="slds-truncate" title="UploadStatus">Upload Status</div></th>  
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <aura:iteration items="{!v.objUploadAccountfromLEX.invalidAccList}" var="invalidAcc">
+                                <tr>  
+                                    <td><div class="slds-truncate" title="{!invalidAcc.SAPID}">{!invalidAcc.SAPID}</div></td>
+                                    <td><div class="slds-truncate" title="{!invalidAcc.accName}">{!invalidAcc.accName}</div></td>                   
+                                    <td><div class="slds-truncate" title="{!invalidAcc.accFSM}">{!invalidAcc.accFSM}</div></td>  
+                                    <td><div class="slds-truncate" title="{!invalidAcc.accBanner}">{!invalidAcc.accBanner}</div></td> 
+                                    <td><div class="slds-truncate" title="{!invalidAcc.accSegment}">{!invalidAcc.accSegment}</div></td> 
+                                    <td><div class="slds-truncate" title="{!invalidAcc.accNCPStatus}">{!invalidAcc.accNCPStatus}</div></td> 
+                                    <td><div class="slds-truncate" title="{!invalidAcc.SAPaccStatus}">{!invalidAcc.SAPaccStatus}</div></td> 
+                                    <td><div class="slds-truncate" title="{!invalidAcc.orderBlock}">{!invalidAcc.orderBlock}</div></td> 
+                                    <td><div class="slds-truncate" title="{!invalidAcc.accUpdateStatus}">{!invalidAcc.accUpdateStatus}</div></td> 
+                                </tr>
+                            </aura:iteration>
+                        </tbody>
+                    </table>
+                </aura:if>
+            </div>
+            <!-- Valid Accoount Details -->
+            <div class="slds-m-around_medium">
+                <aura:if isTrue="{!greaterthan(v.objUploadAccountfromLEX.validAccList.length,0)}">
+                    <h4 class="title slds-text-heading--medium"><b>Eligible Accounts : {!v.objUploadAccountfromLEX.validAccList.length}</b></h4> <br/>
+                    <!-- Added the {!v.objUploadAccountfromLEX.validAccList.length} to show the count of accounts. For NCPSL-16039 -->
+                    <table class="slds-table slds-table_bordered slds-table_col-bordered slds-table_cell-buffer slds-table_fixed-layout">
+                        <thead>
+                            <tr class="slds-line-height_reset">                     
+                                <th scope="col"><div class="slds-truncate" title="SAP">Customer SAP ID</div></th>
+                                <th scope="col"><div class="slds-truncate" title="Name">Customer Name</div></th>         
+                                <th scope="col"><div class="slds-truncate" title="FSM">FSM</div></th> 
+                                <th scope="col"><div class="slds-truncate" title="Banner">Banner</div></th>  
+                                <th scope="col"><div class="slds-truncate" title="Segment">Segment</div></th>  
+                                <th scope="col"><div class="slds-truncate" title="AccStatus">NCP Account Status</div></th> 
+                                <th scope="col"><div class="slds-truncate" title="SAPAccStatus">SAP Account Status</div></th>
+                                <th scope="col"><div class="slds-truncate" title="OrderBlock">Order Block</div></th>  
+                                <th scope="col"><div class="slds-truncate" title="UploadStatus">Upload Status</div></th>  
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <aura:iteration items="{!v.objUploadAccountfromLEX.validAccList}" var="validAcc">
+                                <tr>                        
+                                    <td><div class="slds-truncate" title="{!validAcc.Name}">{!validAcc.SAPID}</div></td>
+                                    <td><div class="slds-truncate" title="{!validAcc.Type}">{!validAcc.accName}</div></td>                   
+                                    <td><div class="slds-truncate" title="{!validAcc.Phone}">{!validAcc.accFSM}</div></td>  
+                                    <td><div class="slds-truncate" title="{!validAcc.Phone}">{!validAcc.accBanner}</div></td> 
+                                    <td><div class="slds-truncate" title="{!validAcc.Phone}">{!validAcc.accSegment}</div></td> 
+                                    <td><div class="slds-truncate" title="{!validAcc.Phone}">{!validAcc.accNCPStatus}</div></td> 
+                                    <td><div class="slds-truncate" title="{!validAcc.SAPaccStatus}">{!validAcc.SAPaccStatus}</div></td> 
+                                    <td><div class="slds-truncate" title="{!validAcc.orderBlock}">{!validAcc.orderBlock}</div></td>  
+                                    <td><div class="slds-truncate" title="{!validAcc.Phone}">{!validAcc.accUpdateStatus}</div></td> 
+                                </tr>
+                            </aura:iteration>
+                        </tbody>
+                    </table>
+                </aura:if>
+            </div>
+        </aura:if>
+    </div>
+    <!-- Footer part -->
+    <div aura:id="actionButtonBar" class="slds-clearfix slds-p-top_medium">
+        <hr class="slds-m-bottom_small"/> 
+        <!-- If Previous is available, display to the left -->
+        <div class="slds-float_left">
+            <aura:if isTrue="{!v.canPause}">
+                <lightning:button aura:id="PAUSE" label="{!v.pauseLabel}"
+                                  variant="neutral" onclick="{!c.onButtonPressed}" />
+            </aura:if>
+        </div>
+        <div class="slds-float_right slds-m-top_none">
+            <!-- If Pause, Next, or Finish are available, display to the right --> 
+            <aura:if isTrue="{!v.canBack}">
+                <lightning:button aura:id="BACK" label="{!v.backLabel}"
+                                  variant="neutral" onclick="{!c.onButtonPressed}" />
+            </aura:if>
+            <aura:if isTrue="{!v.tableVisibility}">
+                <aura:if isTrue="{!greaterthan(v.objUploadAccountfromLEX.validAccList.length,0)}">
+                    <aura:if isTrue="{!v.canNext}">
+                        <lightning:button aura:id="NEXT" label="{!v.nextLabel}" 
+                                          variant="brand" onclick="{!c.onButtonPressed}" />
+                    </aura:if>
+                </aura:if>
+            </aura:if>
+            <aura:if isTrue="{!v.canFinish}">
+                <lightning:button aura:id="FINISH" label="{!v.finishLabel}"
+                                  variant="brand" onclick="{!c.onButtonPressed}" />
+            </aura:if>
+        </div>
+    </div>
+    <!-- End Of Footer Part -->
+</aura:component>

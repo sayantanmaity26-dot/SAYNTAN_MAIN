@@ -1,0 +1,266 @@
+<apex:page standardController="QA_Survey__c" extensions="ExportPdfQASurvey" renderAs="pdf" applyHtmlTag="false" showHeader="false" sidebar="false" standardStylesheets="false">
+    <html>
+        <head>  
+            <style type="text/css">
+                <!-- added as part of NCPSL-24705 -->
+                * {
+                    font-family: Calibri, sans-serif !important;
+                    font-size: 14px !important;
+                }
+                @page { size: letter;}
+                .noborders {border:0px;border-left:none;border-bottom:none;border-top:none;border-right:none;}
+                td {border: 1px solid black;border-collapse: collapse !important; }
+                .question {height:50px;text-align: left;border-left:none;border-bottom:none;border-top:none;border-right:none;}
+                .title {text-align: left;border-left:none;border-bottom:none;border-top:none;border-right:none;}
+                <!--.desc {text-align: left;border-left:none;border-bottom:none;border-top:none;border-right:none;}-->
+                .desc {text-align: left;border: 1px solid black;} 
+                .imgtd{text-align:center;align:center;width:100%;border:0px;border-left:none;border-bottom:none;border-top:none;border-right:none;}
+                .img {width:250px;height:200px;border:0px;padding:5px;} <!-- Updated As part of NCPSL-24705 -->
+                .leftpane {left:1px;width: 45%;height: 100%;float: left;font-size:14px;background-color: white;border:0px solid;nowrap;}
+                .headerLeft {width: 40%;float: left;font-size:12px;background-color: white;border:0px solid;nowrap;}
+                .insideTable {max-width: 240px;word-wrap: break-word;width:100%}
+                .insideTableBig {max-width: 240px;word-wrap: break-word;}
+                .outerTd {width:240px;word-wrap: break-word;border-left:none;border-bottom:none;border-top:none;border-right:none;}
+                .outerTdBig {width:240px;word-wrap: break-word;border-left:none;border-bottom:none;border-top:none;border-right:none;padding-bottom:20px}
+                .noborder {border-left:none;border-bottom:none;border-top:none;border-right:none;padding-bottom:20px}
+                .noborderBig {border-left:none;border-bottom:none;border-top:none;border-right:none;padding-bottom:20px}
+                <!--Added as a part of NCPSL-24252 -->
+                .imgClass{width:700px;height:920px;}
+                .rightpane {left:360px; padding-top:2px;position:relative;background-color:white;border-collapse: collapse;}
+                .addresspane {position:relative;left:114px;width: 70%;height: 100%;font-size:14px;background-color: white;border:0px solid;nowrap;}
+
+            </style>
+        </head>
+    </html>
+    <!-- added -->
+    <apex:form >
+        
+        <div style='font-family:Calibri,sans-serif;font-size:14px;'>
+            <div class="leftpane">
+                <p align="left">Account Representative:&nbsp;
+                    <apex:outputText style="left:30px;" value="{!qa.Survey_Performer__c}"/>              
+                </p>
+                <hr style='width: 48%;margin-left:160px;margin-top:-1em'/>
+                <p align="left" >
+                    Date of Visit:&nbsp;
+                    <apex:outputField value="{!qa.Date_of_Visit__c}"/>              
+                </p>
+                <hr style='width: 72%;margin-left:87px;margin-top:-1em'/>
+                
+                <p align="left" >
+                    Account Number:&nbsp;
+                    <apex:outputText value="{!qa.Account_Number__c}"/>              
+                </p>
+                <hr style='width:63%;margin-left:115px;margin-top:-1em'/>      
+                
+                <p align="left" >
+                    Account Name:&nbsp;
+                    <apex:outputText value="{!qa.Account_Name__r.Name}"/>              
+                </p>
+                <hr style='width: 69%;margin-left:97px;margin-top:-1em'/>         
+                
+                <p align="left" style="position:relative;top:70px;"> 
+                    Account Address:&nbsp;
+                </p>
+                <div class="addresspane">
+                    <apex:outputField value="{!qa.Account_Address__c}"/>                    
+                </div>
+                <!--<apex:outputField style="float:left;width:45px;border:1px;"  value=""/>  -->
+                
+                
+                <hr style='width: 64%;margin-left:110px;margin-bottom:-1em'/>     
+                <br/>
+                <p align="left" >
+                    Venue Name:&nbsp;
+                    <apex:outputText value="{!qa.Venue_Name__c}"/>              
+                </p>
+                <hr style='width: 71%;margin-left:89px;margin-top:-1em'/>   
+            </div>
+            
+            <div class="rightpane"  >
+                <apex:image url="{!$Resource.NPS_Logo}" height="50" width="100" />
+            </div>
+            
+            <div class="rightpane">
+                <p style='margin-left:170px;margin-bottom:0px;margin-top:216px;padding-bottom:0px'>
+                    <apex:outputField value="{!qa.Total_Quality_Assurance_Score__c}"/>    
+                </p>                      
+                <hr style='margin-left:40px;width:45%;margin-bottom:0px;padding-bottom:0px'/>
+                <p style="margin-left:120px;font-size:12px;margin-bottom:0px;padding-bottom:0px">
+                    Total Quality Assurance Score             
+                </p>               
+            </div>
+         <div style="clear: both; height: 10px;"></div> <!-- added as part of NCPSL-24705 -->
+        </div> 
+        <br />
+        <br /><br /><br /><br />
+        <apex:outputPanel >
+            <!--Added as a part of NCPSL-24252 -->
+             <apex:variable var="k" value="{!0}" />
+            <apex:repeat value="{!sections}" var="section">
+                <apex:variable var="i" value="{!0}" />
+                <!--Added as a part of NCPSL-24252 -->
+                <apex:variable var="k" value="{!k + 1}" />
+                <!-- Added a pageblock renedered condition as part of NCPSL 11295 -->
+                <!--<apex:pageBlock rendered="{! OR(qa[section.apiApplicable] == 'Yes',section.label == 'General')}">-->
+                <!-- Added a pageblock renedered condition as part of NCPSL 18247 -->
+                <!--Updated as a part of NCPSL-24252 -->
+                <apex:pageBlock rendered="{! OR(qa[section.apiApplicable] == 'Yes',section.label == 'Brand Marketing',section.label == 'Menu Board',section.label == 'Beverage Ingredients',section.label = 'Beverage Quality',section.label == 'Beverage Preparation',section.label == 'Coffee Freshness',section.label == 'Branded Paper',section.label == 'Water Filters',section.label == 'Trade Asset')}">
+                    <table style="font-family:Calibri, sans-serif;page-break-inside:auto"  width="100%"> <!-- updated as part of NCPSL- 24705 -->
+                        <tr style="background-color: #A9A9A9">
+                            <th >{!section.label}</th>
+                            <th align='center'>Response</th> 
+                            <th align='center'>Image</th>
+                            <!--Added as a part of NCPSL-24252 -->
+                            <th >{!section.apiApplicable}</th>
+                        </tr>
+                        <tr style="{! IF( section.apiApplicable != null, '', 'display:none;' ) }">
+                            <!--Added as a part of NCPSL-24252 -->
+                            <td value="section.apiApplicable"></td>
+                            <apex:variable var="i" value="{! IF( section.apiApplicable != null, i+1, i ) }" />
+                            <td style='border-left:none;border-bottom:none;border-top:none;padding-bottom:20px;border-right:none;border-right:none;border-right:none' width="80%">
+                                {!i}. <apex:outputLabel value="{!$ObjectType.QA_Survey__c.fields[section.apiApplicable].Label}" />
+                            </td>
+                            <td width="10%" align='center'>
+                                <apex:outputText value="Y" rendered="{! qa[section.apiApplicable] == 'Yes' }" />
+                                <apex:outputText value="N" rendered="{! qa[section.apiApplicable] == 'No' }" />
+                                
+                            </td>
+                            <td width="10%"></td>
+                        </tr>
+
+                        <!-- Change by Anjila -->
+                        <apex:repeat value="{!section.fields}" var="field">
+                            <apex:variable var="i" value="{!i + 1}" />
+                            <!--Added as a part of NCPSL-24252 -->
+                            <!-- Commenting below line as per the demo feedback --> 
+                            <!--   <apex:variable var="k" value="{! IF( section.apiApplicable != null, k+1, k ) }" /> -->
+
+                               <apex:outputText rendered="{! OR(
+                                section.label == 'Beverage Quality',
+                                OR(i==1, qa[section.fields[0].apiQuestion] == 'No')
+                            )}">
+                                   
+                          <tr style="page-break-inside: avoid;"> <!-- updated as part of NCPSL - 24705 -->
+                                <td style='border-left:none;border-bottom:none;border-top:none;padding-bottom:20px;border-right:none;border-right:none;border-right:none' width="80%">
+                                    <!--Added as a part of NCPSL-24252 -->
+                                    <!-- Commenting below line as per the demo feedback -->
+                                <!--   <apex:outputText rendered="{!i == 1}" value="{!k}. " /> -->
+                                        <apex:outputText rendered="{!i > 1}" value="&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;" escape="false" />
+                                    <apex:outputLabel value="{!$ObjectType.QA_Survey__c.fields[field.apiQuestion].Label}" />
+                                </td>
+                                <td width="10%" align='center'>
+                                    <apex:outputText value="Y" rendered="{! qa[field.apiQuestion] == 'Yes' }" />
+                                    <apex:outputText value="N" rendered="{! qa[field.apiQuestion] == 'No' }" />
+                                    <apex:outputText value="N/A" rendered="{! qa[field.apiQuestion] == 'N/A' }" />                                    
+                                </td>
+                                <td width="10%" align='center'>
+                                    <apex:outputText value="Y" rendered="{!qa[field.apiImage]}" />
+                                </td>
+                            </tr>
+                            </apex:outputText>                          
+                        </apex:repeat>
+                        <!-- End Change by Anjila -->
+                     <!--Updated as a part of NCPSL-24252 -->
+                     <apex:outputPanel rendered="{!section.label == 'Beverage Quality'}">
+       <table style="font-family:Calibri, sans-serif;page-break-inside:always"  width="100%">            
+       <tr style="width:100%">
+       <td colspan="3" style='border-left:none;border-bottom:none;border-top:none;border-right:none;padding-bottom:20px; width:100%'>
+        <div style="font-family:Calibri, sans-serif; width:100%; margin-bottom: 20px;page-break-inside: avoid;"> <!--updated As part of NCPSL-24705 -->                   
+        <h4 style="margin:0">Espresso Shots Comments:</h4>
+                                <div style="width:99%;min-height:40px; height:auto; border:1px solid #000; padding:5px;"> <!--updated As part of NCPSL-24705 -->
+                                    <apex:outputField value="{!qa.Comments_Are_espresso_shots_to_quality__c}"/>
+                                </div>
+            </div>             
+
+            <div style="font-family:Calibri, sans-serif; width:100%; margin-bottom: 20px;page-break-inside: avoid;"> <!--updated As part of NCPSL-24705 -->
+                <h4 style="margin:0">Caramel Macchiato Comments:</h4>
+                <!-- Added as part of NCPSL-24705 -->
+                <div style="width:99%;min-height:40px; height:auto; border:1px solid #000; padding:5px;">
+                    <apex:outputField value="{!qa.Comments_Tall_Caramel_Macchiato__c}"/>
+                </div>
+            </div>
+
+            <div style="font-family:Calibri, sans-serif; width:100%;page-break-inside: avoid; ">
+                <h4 style="margin:0">Caffe Latte Comments:</h4>
+                <!-- Updated as part of NCPSL-24705 -->
+                <div style="width:99%;min-height:40px; height:auto; border:1px solid #000; padding:5px;">
+                    <apex:outputField value="{!qa.Comments_Tall_Caffe_Latte__c}"/>
+                </div>
+            </div>
+            
+        </td>
+    </tr>
+           </table>
+</apex:outputPanel>
+                        <!--updated As part of NCPSL-24705 -->
+                    <tr>
+                       <td colspan="3" style="border:none; padding-bottom:20px;">                               
+                       <apex:pageBlock rendered="{! (section.images != null) && (section.images.size > 0) }">
+                         <h2 style="margin:0; font-family: Calibri, sans-serif;">Image Gallery:</h2> <!--updated As part of NCPSL-24705 -->
+                           <br/>
+                             <table width="100%" border="0" style="border-collapse: collapse; table-layout: fixed; font-family: sans-serif;"> <!--updated As part of NCPSL-24705 -->
+                                  <apex:variable var="j" value="{!0}" />
+                                      <apex:repeat value="{!section.images}" var="img">
+    										<apex:variable var="j" value="{!j + 1}" />
+    										<!--NCPSL19330 Start Changes-->
+    												<tr style="page-break-inside: auto;"> <!--updated As part of NCPSL-24705 -->
+       												 <td class="noborder" colspan="3"> <!--updated As part of NCPSL-24705 -->
+            											<!--Updated as a part of NCPSL-24252 -->
+            											<div class="title" style="font-weight: normal;"> <!--updated As part of NCPSL-24705 -->
+               												 {!$ObjectType.QA_Survey__c.fields[img.QA_Survey_Question__c].Label}
+           											    </div>
+                                                     </td>
+                                                   </tr>             
+                                                  <tr style="page-break-inside: avoid;"><!--added As part of NCPSL-24705 -->
+                                                      <td class="noborder" colspan="3" style="text-align: center;"><!--updated As part of NCPSL-24705 -->
+            										      <div class="img"> <!--updated As part of NCPSL-24705 -->
+                											<apex:image url="/sfc/servlet.shepherd/version/download/{!img.Id}" styleClass="img"/>
+            										      </div>
+                                                      </td>
+                                                   </tr>
+                                             
+                                                    <tr style="page-break-inside: avoid;"><!--added As part of NCPSL-24705 -->
+                                                       <td class="noborder" colspan="3" style="width: 100%; border: none;"> <!--added As part of NCPSL-24705 -->
+            											   <div class="desc" style="width: 100%; min-height: 35px; display: block; font-family: Calibri, sans-serif; box-sizing: border-box; padding: 3px;"><!--updated As part of NCPSL-24705 -->
+                											Description:
+                										   <br/>
+                										   {!img.Description}
+            											</div>
+        											</td>
+    											</tr>
+                                             <!--NCPSL19330 End Changes-->
+                                            <apex:outputText value="</tr>
+                                            <tr>" rendered="{! (MOD(j, 1) == 0) && (img != section.images[section.images.size - 1]) }" escape="false"/>
+											</apex:repeat>
+                                  		</table>
+                               		</apex:pageBlock>
+                               	</td>
+                            </tr>
+                        <!--tr><td colspan="1" style='border-left:none;border-bottom:none;border-top:none;border-right:none;padding-bottom:20px'>&nbsp;<hr style="color:Black"/></td></tr-->
+                    </table>
+                </apex:pageBlock>
+             <!--Updated as a part of NCPSL-24252 -->   
+            </apex:repeat>
+              <!-- comment section by Anjila--> 
+                   <table style="font-family:Calibri, sans-serif;page-break-inside:always"  width="100%">
+                       <tr style="width:100%; page-break-inside:avoid;"> <!-- updated as part of NCPSL-24705 -->
+                            <td colspan="3" style='border:none; padding-bottom:20px; width:100%'> <!-- updated as part of NCPSL-24705 -->
+                                <h4 style="margin:0">Comments:</h4>
+                                <div style="width:99%; min-height:60px; height:auto; border:1px solid #000; padding:5px;"> <!-- updated as part of NCPSL-24705 -->
+                                    <apex:outputText value="{!qa.Comments__c}" />
+                                </div>
+                            </td>
+                        </tr> 
+            </table>
+<!-- End comment Section -->
+            <!-- Added this as part of NCPSL-24081 -->
+             <apex:pageBlock >
+                <div style="page-break-before:always;">
+                        <apex:image url="{!URLFOR($Resource.QA_Survey_Standard_Page)}" styleClass="imgClass"/>
+                    </div>
+                </apex:pageBlock>
+            <!-- NCPSL-24081 End Changes -->
+        </apex:outputPanel>
+    </apex:form>
+</apex:page>

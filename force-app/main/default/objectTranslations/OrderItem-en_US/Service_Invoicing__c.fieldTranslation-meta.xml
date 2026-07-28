@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Service Invoicing --></label>
+    <name>Service_Invoicing__c</name>
+    <picklistValues>
+        
+            <masterLabel>Customer Pays for All</masterLabel>
+        
+            <translation><!-- Customer Pays for All --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Nestle Pays Install/Calibration</masterLabel>
+        
+            <translation><!-- Nestle Pays Install/Calibration --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Nestle Pays for All</masterLabel>
+        
+            <translation><!-- Nestle Pays for All --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

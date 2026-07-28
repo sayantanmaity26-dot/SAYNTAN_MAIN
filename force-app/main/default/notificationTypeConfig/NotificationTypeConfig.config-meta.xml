@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<NotificationTypeConfig xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+   <!-- <notificationTypeSettings>
+        <notificationChannels>
+            <desktopEnabled>true</desktopEnabled>
+            <mobileEnabled>false</mobileEnabled>
+        </notificationChannels>
+        <notificationType>activity_team_member</notificationType>
+    </notificationTypeSettings> --> 
+    <notificationTypeSettings>
+        
+        <appSettings>
+            
+            <connectedAppName>sf_chttr_apps__Chatter_for_Android</connectedAppName>
+            
+            <enabled>true</enabled>
+            
+        </appSettings>
+        
+        <appSettings>
+            
+            <connectedAppName>sf_chttr_apps__Chatter_for_iOS</connectedAppName>
+            
+            <enabled>true</enabled>
+            
+        </appSettings>
+        
+        <appSettings>
+            
+            <connectedAppName>sf_chttr_apps__Salesforce1_for_Windows</connectedAppName>
+            
+            <enabled>true</enabled>
+            
+        </appSettings>
+        
+        <notificationChannels>
+            
+            <desktopEnabled>true</desktopEnabled>
+            
+            <mobileEnabled>true</mobileEnabled>
+            
+        </notificationChannels>
+        
+        <notificationType>approval_request</notificationType>
+        
+    </notificationTypeSettings>
+    
+    <!--
+    <notificationTypeSettings>
+        <notificationChannels>
+            <desktopEnabled>true</desktopEnabled>
+            <mobileEnabled>false</mobileEnabled>
+        </notificationChannels>
+        <notificationType>ase_inbox_conflict_resolution</notificationType>
+    </notificationTypeSettings>
+    -->
+    <notificationTypeSettings>
+        
+        <notificationChannels>
+            
+            <desktopEnabled>true</desktopEnabled>
+            
+            <mobileEnabled>false</mobileEnabled>
+            
+        </notificationChannels>
+        
+        <notificationType>event_reminder</notificationType>
+        
+    </notificationTypeSettings>
+    
+    <notificationTypeSettings>
+        
+        <notificationChannels>
+            
+            <desktopEnabled>true</desktopEnabled>
+            
+            <mobileEnabled>false</mobileEnabled>
+            
+        </notificationChannels>
+        
+        <notificationType>forecasting_jump_to</notificationType>
+        
+    </notificationTypeSettings>
+    
+    <notificationTypeSettings>
+        
+        <appSettings>
+            
+            <connectedAppName>sf_chttr_apps__Chatter_for_Android</connectedAppName>
+            
+            <enabled>true</enabled>
+            
+        </appSettings>
+        
+        <appSettings>
+            
+            <connectedAppName>sf_chttr_apps__Chatter_for_iOS</connectedAppName>
+            
+            <enabled>true</enabled>
+            
+        </appSettings>
+        
+        <appSettings>
+            
+            <connectedAppName>sf_chttr_apps__Salesforce1_for_Windows</connectedAppName>
+            
+            <enabled>true</enabled>
+            
+        </appSettings>
+        
+        <notificationChannels>
+            
+            <desktopEnabled>true</desktopEnabled>
+            
+            <mobileEnabled>true</mobileEnabled>
+            
+        </notificationChannels>
+        
+        <notificationType>group_announce</notificationType>
+        
+    </notificationTypeSettings>
+    
+    <notificationTypeSettings>
+        
+        <notificationChannels>
+            
+            <desktopEnabled>true</desktopEnabled>
+            
+            <mobileEnabled>false</mobileEnabled>
+            
+        </notificationChannels>
+        
+        <notificationType>mailapp_alert</notificationType>
+        
+    </notificationTypeSettings>
+    
+    <notificationTypeSettings>
+        
+        <notificationChannels>
+            
+            <desktopEnabled>true</desktopEnabled>
+            
+            <mobileEnabled>false</mobileEnabled>
+            
+        </notificationChannels>
+        
+        <notificationType>optimizer_scan_results</notificationType>
+        
+    </notificationTypeSettings>
+    
+    <notificationTypeSettings>
+        
+        <appSettings>
+            
+            <connectedAppName>sf_chttr_apps__Chatter_for_Android</connectedAppName>
+            
+            <enabled>true</enabled>
+            
+        </appSettings>
+        
+        <appSettings>
+            
+            <connectedAppName>sf_chttr_apps__Chatter_for_iOS</connectedAppName>
+            
+            <enabled>true</enabled>
+            
+        </appSettings>
+        
+        <appSettings>
+            
+            <connectedAppName>sf_chttr_apps__Salesforce1_for_Windows</connectedAppName>
+            
+            <enabled>true</enabled>
+            
+        </appSettings>
+        
+        <notificationChannels>
+            
+            <desktopEnabled>true</desktopEnabled>
+            
+            <mobileEnabled>true</mobileEnabled>
+            
+        </notificationChannels>
+        
+        <notificationType>personal_analytic</notificationType>
+        
+    </notificationTypeSettings>
+    
+    <!--
+    <notificationTypeSettings>
+        <notificationChannels>
+            <desktopEnabled>true</desktopEnabled>
+            <mobileEnabled>false</mobileEnabled>
+        </notificationChannels>
+        <notificationType>siq_connect_exchange</notificationType>
+    </notificationTypeSettings>
+    -->
+    <notificationTypeSettings>
+        
+        <appSettings>
+            
+            <connectedAppName>sf_chttr_apps__Chatter_for_Android</connectedAppName>
+            
+            <enabled>true</enabled>
+            
+        </appSettings>
+        
+        <appSettings>
+            
+            <connectedAppName>sf_chttr_apps__Chatter_for_iOS</connectedAppName>
+            
+            <enabled>true</enabled>
+            
+        </appSettings>
+        
+        <appSettings>
+            
+            <connectedAppName>sf_chttr_apps__Salesforce1_for_Windows</connectedAppName>
+            
+            <enabled>true</enabled>
+            
+        </appSettings>
+        
+        <notificationChannels>
+            
+            <desktopEnabled>true</desktopEnabled>
+            
+            <mobileEnabled>true</mobileEnabled>
+            
+        </notificationChannels>
+        
+        <notificationType>task_delegated_to</notificationType>
+        
+    </notificationTypeSettings>
+    
+    <notificationTypeSettings>
+        
+        <notificationChannels>
+            
+            <desktopEnabled>true</desktopEnabled>
+            
+            <mobileEnabled>false</mobileEnabled>
+            
+        </notificationChannels>
+        
+        <notificationType>task_reminder</notificationType>
+        
+    </notificationTypeSettings>
+    
+     <!--
+    <notificationTypeSettings>
+        <notificationChannels>
+            <desktopEnabled>true</desktopEnabled>
+            <mobileEnabled>false</mobileEnabled>
+        </notificationChannels>
+        <notificationType>view_all_emails</notificationType>
+    </notificationTypeSettings>
+    <notificationTypeSettings>
+        <notificationChannels>
+            <desktopEnabled>true</desktopEnabled>
+            <mobileEnabled>false</mobileEnabled>
+        </notificationChannels>
+        <notificationType>view_siq_object</notificationType>
+    </notificationTypeSettings>
+    -->
+    <notificationTypeSettings>
+        
+        <notificationChannels>
+            
+            <desktopEnabled>true</desktopEnabled>
+            
+            <mobileEnabled>false</mobileEnabled>
+            
+        </notificationChannels>
+        
+        <notificationType>voice_call_share</notificationType>
+        
+    </notificationTypeSettings>
+    
+    <!--
+    <notificationTypeSettings>
+        <notificationChannels>
+            <desktopEnabled>true</desktopEnabled>
+            <mobileEnabled>true</mobileEnabled>
+        </notificationChannels>
+        <notificationType>wave_condition</notificationType>
+    </notificationTypeSettings>
+    -->
+    <notificationTypeSettings>
+        
+        <appSettings>
+            
+            <connectedAppName>sf_chttr_apps__Chatter_for_Android</connectedAppName>
+            
+            <enabled>true</enabled>
+            
+        </appSettings>
+        
+        <appSettings>
+            
+            <connectedAppName>sf_chttr_apps__Chatter_for_iOS</connectedAppName>
+            
+            <enabled>true</enabled>
+            
+        </appSettings>
+        
+        <notificationChannels>
+            
+            <desktopEnabled>true</desktopEnabled>
+            
+            <mobileEnabled>true</mobileEnabled>
+            
+        </notificationChannels>
+        
+        <notificationType>FlowNotifyLeadOwner</notificationType>
+        
+    </notificationTypeSettings>
+    
+    <notificationTypeSettings>
+        
+        <appSettings>
+            
+            <connectedAppName>sf_chttr_apps__Chatter_for_Android</connectedAppName>
+            
+            <enabled>false</enabled>
+            
+        </appSettings>
+        
+        <appSettings>
+            
+            <connectedAppName>sf_chttr_apps__Chatter_for_iOS</connectedAppName>
+            
+            <enabled>false</enabled>
+            
+        </appSettings>
+        
+        <notificationChannels>
+            
+            <desktopEnabled>true</desktopEnabled>
+            
+            <mobileEnabled>true</mobileEnabled>
+            
+        </notificationChannels>
+
+        <notificationType>Notify_when_SAP_Account_Status_is_Inactive</notificationType>
+    </notificationTypeSettings>
+    <notificationTypeSettings>
+        <appSettings>
+            <connectedAppName>sf_chttr_apps__Chatter_for_Android</connectedAppName>
+            <enabled>false</enabled>
+        </appSettings>
+        <appSettings>
+            <connectedAppName>sf_chttr_apps__Chatter_for_iOS</connectedAppName>
+            <enabled>false</enabled>
+        </appSettings>
+        <notificationChannels>
+            <desktopEnabled>true</desktopEnabled>
+            <mobileEnabled>true</mobileEnabled>
+        </notificationChannels>
+        <notificationType>Notify_when_Task_Status_Completed</notificationType>
+        
+    </notificationTypeSettings>
+
+    <notificationTypeSettings>
+        <appSettings>
+            <connectedAppName>sf_chttr_apps__Chatter_for_Android</connectedAppName>
+            <enabled>false</enabled>
+        </appSettings>
+        <appSettings>
+            <connectedAppName>sf_chttr_apps__Chatter_for_iOS</connectedAppName>
+            <enabled>false</enabled>
+        </appSettings>
+        <notificationChannels>
+            <desktopEnabled>true</desktopEnabled>
+            <mobileEnabled>true</mobileEnabled>
+        </notificationChannels>
+        <notificationType>OrderStatusNotification</notificationType>
+    </notificationTypeSettings>
+
+    <notificationTypeSettings>
+        <appSettings>
+            <connectedAppName>sf_chttr_apps__Chatter_for_Android</connectedAppName>
+            <enabled>false</enabled>
+        </appSettings>
+        <appSettings>
+            <connectedAppName>sf_chttr_apps__Chatter_for_iOS</connectedAppName>
+            <enabled>false</enabled>
+        </appSettings>
+        <notificationChannels>
+            <desktopEnabled>true</desktopEnabled>
+            <mobileEnabled>true</mobileEnabled>
+        </notificationChannels>
+        <notificationType>Proforma_Approved_notification</notificationType>
+    </notificationTypeSettings>
+    
+    <notificationTypeSettings>
+        
+        <appSettings>
+            
+            <connectedAppName>sf_chttr_apps__Chatter_for_Android</connectedAppName>
+            
+            <enabled>true</enabled>
+            
+        </appSettings>
+        
+        <appSettings>
+            
+            <connectedAppName>sf_chttr_apps__Chatter_for_iOS</connectedAppName>
+            
+            <enabled>true</enabled>
+            
+        </appSettings>
+        
+        <notificationChannels>
+            
+            <desktopEnabled>true</desktopEnabled>
+            
+            <mobileEnabled>true</mobileEnabled>
+            
+        </notificationChannels>
+        
+        <notificationType>bulkOrderFlowNotif</notificationType>
+        
+    </notificationTypeSettings>
+    
+    <notificationTypeSettings>
+        
+        <appSettings>
+            
+            <connectedAppName>sf_chttr_apps__Chatter_for_Android</connectedAppName>
+            
+            <enabled>true</enabled>
+            
+        </appSettings>
+        
+        <appSettings>
+            
+            <connectedAppName>sf_chttr_apps__Chatter_for_iOS</connectedAppName>
+            
+            <enabled>true</enabled>
+            
+        </appSettings>
+        
+        <notificationChannels>
+            
+            <desktopEnabled>true</desktopEnabled>
+            
+            <mobileEnabled>true</mobileEnabled>
+            
+        </notificationChannels>
+        
+        <notificationType>bulkQuoteflowNotification</notificationType>
+        
+    </notificationTypeSettings>
+    
+    <notificationTypeSettings>
+        
+        <appSettings>
+            
+            <connectedAppName>sf_chttr_apps__Chatter_for_Android</connectedAppName>
+            
+            <enabled>true</enabled>
+            
+        </appSettings>
+        
+        <appSettings>
+            
+            <connectedAppName>sf_chttr_apps__Chatter_for_iOS</connectedAppName>
+            
+            <enabled>true</enabled>
+            
+        </appSettings>
+        
+        <notificationChannels>
+            
+            <desktopEnabled>true</desktopEnabled>
+            
+            <mobileEnabled>true</mobileEnabled>
+            
+        </notificationChannels>
+        
+        <notificationType>newintakecustomNoti</notificationType>
+        
+    </notificationTypeSettings>
+    
+</NotificationTypeConfig>

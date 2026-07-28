@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Evergreen_Contract_Opportunity</fullName>
+    <active>true</active>
+    <businessProcess>Evergreen Contract Opportunity</businessProcess>
+    <compactLayoutAssignment>NCP_Evergreen_Contract_Opportunity_Compact_Layout</compactLayoutAssignment>
+    <label>Evergreen Contract Opportunity</label>
+    <picklistValues>
+        <picklist>ForecastCategoryName</picklist>
+        <values>
+            <fullName>Best Case</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Closed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Omitted</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pipeline</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>LeadSource</picklist>
+        <values>
+            <fullName>Customer Inquiry</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Field Partner Generated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IBI - Digital Advertising</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IBI - PPC %28Paid Search%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IBI - Social</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IBI - Trade Show</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IBI - Webinars</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IBI- General</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Magento</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NAE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SBUX Corporate</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Strategic Initiative</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type</picklist>
+        <values>
+            <fullName>Existing Business</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Business</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

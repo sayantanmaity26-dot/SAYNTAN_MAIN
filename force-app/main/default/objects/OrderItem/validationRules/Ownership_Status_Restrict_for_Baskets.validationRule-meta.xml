@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Ownership_Status_Restrict_for_Baskets</fullName>
+    <active>false</active>
+    <description>Created as part of NCPSL-13613.Deactivated for NCPSL-13691</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ),
+false,
+AND(
+AND(
+OR(
+ISPICKVAL( Order.Type , &quot;TA_Placement_Event&quot; ),
+ISPICKVAL( Order.Type , &quot;TA_Placement&quot; )
+),
+Product2.Basket__c
+),
+NOT(
+ISBLANK(
+Text( Usage__c )
+)
+)
+)
+)</errorConditionFormula>
+    <errorMessage>You may not denote the Ownership Status for a Basket. Please click into each line item, and mark the Ownership Status as applicable.</errorMessage>
+</ValidationRule>

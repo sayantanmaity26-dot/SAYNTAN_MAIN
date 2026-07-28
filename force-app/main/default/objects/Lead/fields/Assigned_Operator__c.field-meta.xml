@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Assigned_Operator__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <externalId>false</externalId>
+    <label>Assigned Operator</label>
+    <lookupFilter>
+        
+            <active>true</active>
+        
+            <booleanFilter>1</booleanFilter>
+        
+            <filterItems>
+            
+                <field>Account.Account_Type__c</field>
+            
+                <operation>equals</operation>
+            
+                <value>SAP Account</value>
+            
+            </filterItems>
+        
+            <isOptional>false</isOptional>
+        
+        </lookupFilter>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>Leads (Assigned Operator)</relationshipLabel>
+    <relationshipName>Leads1_del</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

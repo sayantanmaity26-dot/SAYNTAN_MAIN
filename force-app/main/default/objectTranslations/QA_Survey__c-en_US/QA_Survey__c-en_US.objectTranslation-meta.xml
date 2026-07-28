@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        
+        <plural>false</plural>
+        
+        <value>QA Survey</value>
+        
+    </caseValues>
+    <caseValues>
+        
+        <plural>true</plural>
+        
+        <value>QA Surveys</value>
+        
+    </caseValues>
+    <fieldSets>
+        
+        <label><!-- Brewed Coffee --></label>
+        
+        <name>Brewed_Coffee</name>
+        
+    </fieldSets>
+    <fieldSets>
+        
+        <label><!-- Chameleon Cold Brew Kegerator --></label>
+        
+        <name>Chameleon_Cold_Brew</name>
+        
+    </fieldSets>
+    <fieldSets>
+        
+        <label><!-- Espresso --></label>
+        
+        <name>Espresso</name>
+        
+    </fieldSets>
+    <fieldSets>
+        
+        <label><!-- Fontana Sauces &amp; Syrups --></label>
+        
+        <name>Fontana_Sauces_Syrups</name>
+        
+    </fieldSets>
+    <fieldSets>
+        
+        <label><!-- Frappuccino --></label>
+        
+        <name>Frappuccino</name>
+        
+    </fieldSets>
+    <fieldSets>
+        
+        <label><!-- General (Required) --></label>
+        
+        <name>General_Required</name>
+        
+    </fieldSets>
+    <fieldSets>
+        
+        <label><!-- Hot Tea --></label>
+        
+        <name>Hot_Tea</name>
+        
+    </fieldSets>
+    <fieldSets>
+        
+        <label><!-- Iced Coffee --></label>
+        
+        <name>Iced_Coffee</name>
+        
+    </fieldSets>
+    <fieldSets>
+        
+        <label><!-- Iced Tea --></label>
+        
+        <name>Iced_Tea</name>
+        
+    </fieldSets>
+    <fieldSets>
+        
+        <label><!-- Matcha --></label>
+        
+        <name>Matcha</name>
+        
+    </fieldSets>
+    <fieldSets>
+        
+        <label><!-- QA Visit Information --></label>
+        
+        <name>QA_Visit_Information</name>
+        
+    </fieldSets>
+    <fieldSets>
+        
+        <label><!-- Refreshers --></label>
+        
+        <name>Refreshers</name>
+        
+    </fieldSets>
+    <fieldSets>
+        
+        <label><!-- Starbucks Cold Brew --></label>
+        
+        <name>Starbucks_Cold_Brew</name>
+        
+    </fieldSets>
+    <layouts>
+        
+        <layout>NCP QA</layout>
+        
+        <sections>
+            
+            <label><!-- Brewed Coffee --></label>
+            
+            <section>Brewed Coffee</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Chameleon Cold Brew Kegerator --></label>
+            
+            <section>Chameleon Cold Brew Kegerator</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Custom Links --></label>
+            
+            <section>Custom Links</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Espresso --></label>
+            
+            <section>Espresso</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Fontana Sauces &amp; Syrups --></label>
+            
+            <section>Fontana Sauces &amp; Syrups</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Frappuccino --></label>
+            
+            <section>Frappuccino</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- General (Required) --></label>
+            
+            <section>General (Required)</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Hot Tea --></label>
+            
+            <section>Hot Tea</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Iced Coffee --></label>
+            
+            <section>Iced Coffee</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Iced Tea --></label>
+            
+            <section>Iced Tea</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Matcha --></label>
+            
+            <section>Matcha</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- QA Visit Information --></label>
+            
+            <section>QA Visit Information</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Refreshers --></label>
+            
+            <section>Refreshers</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Starbucks Cold Brew --></label>
+            
+            <section>Starbucks Cold Brew</section>
+            
+        </sections>
+        
+    </layouts>
+    <layouts>
+        
+        <layout>QA Audit Layout</layout>
+        
+        <sections>
+            
+            <label><!-- Brewed Coffee --></label>
+            
+            <section>Brewed Coffee</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Chameleon Cold Brew Kegerator --></label>
+            
+            <section>Chameleon Cold Brew Kegerator</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Custom Links --></label>
+            
+            <section>Custom Links</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Espresso --></label>
+            
+            <section>Espresso</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Fontana Sauces &amp; Syrups --></label>
+            
+            <section>Fontana Sauces &amp; Syrups</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Frappuccino --></label>
+            
+            <section>Frappuccino</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- General --></label>
+            
+            <section>General</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Hot Tea --></label>
+            
+            <section>Hot Tea</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Iced Coffee --></label>
+            
+            <section>Iced Coffee</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Iced Tea --></label>
+            
+            <section>Iced Tea</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Matcha --></label>
+            
+            <section>Matcha</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- QA Visit Information --></label>
+            
+            <section>QA Visit Information</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Refreshers --></label>
+            
+            <section>Refreshers</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Starbucks Cold Brew --></label>
+            
+            <section>Starbucks Cold Brew</section>
+            
+        </sections>
+        
+    </layouts>
+    <recordTypes>
+        
+        <label><!-- NCP QA Survey Rec --></label>
+        
+        <name>NCP_QA_Survey_Rec</name>
+        
+    </recordTypes>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        
+        <errorMessage><!-- &apos;Photo attached?&apos; cannot be selected if corresponding field is selected as &apos;N/A&apos; in Brew Section. --></errorMessage>
+        
+        <name>Brew_Section_Photo_Attached_Check</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- &apos;Photo attached?&apos; cannot be selected if corresponding field is selected as &apos;N/A&apos; in &apos;Chameleon Cold Brew&apos; Section. --></errorMessage>
+        
+        <name>Chameleon_Cold_BrewSectionPhotoAttached</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- &apos;Photo attached?&apos; cannot be selected if corresponding field is selected as &apos;N/A&apos; in &apos;Starbucks Cold Brew&apos; Section. --></errorMessage>
+        
+        <name>Cold_Brew_Section_Photo_Attached_check</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- &apos;Photo attached?&apos; cannot be selected if corresponding field is selected as &apos;N/A&apos; in &apos;Espresso&apos; Section. --></errorMessage>
+        
+        <name>Espresso_Section_Photo_Attached_Check</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- &apos;Photo attached?&apos; cannot be selected if corresponding field is selected as &apos;N/A&apos; in &apos;Fontana Sauces &amp; Syrups&apos; Section. --></errorMessage>
+        
+        <name>Fontana_SaucesSyrupSection_PhotoAttached</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- &apos;Photo attached?&apos; cannot be selected if corresponding field is selected as &apos;N/A&apos; in &apos;Frappuccino&apos; Section. --></errorMessage>
+        
+        <name>Frappuccino_Section_Photo_Attached_Check</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- &apos;Photo attached?&apos; cannot be selected if corresponding field is selected as &apos;N/A&apos; in &apos;General&apos; Section. --></errorMessage>
+        
+        <name>GeneralSection_PhotoAttached</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- &apos;Photo attached?&apos; cannot be selected if corresponding field is selected as &apos;N/A&apos; in Hot Tea Section. --></errorMessage>
+        
+        <name>Hot_Tea_Section_Photo_Attached_check</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- &apos;Photo attached?&apos; cannot be selected if corresponding field is selected as &apos;N/A&apos; in &apos;Iced Coffee&apos; Section. --></errorMessage>
+        
+        <name>Iced_Coffee_Section_Photo_Attached_check</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- &apos;Photo attached?&apos; cannot be selected if corresponding field is selected as &apos;N/A&apos; in &apos;Iced Tea&apos; Section. --></errorMessage>
+        
+        <name>Iced_Tea_Section_Photo_Attached_check</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- &apos;Photo attached?&apos; cannot be selected if corresponding field is selected as &apos;N/A&apos; in &apos;Matcha&apos; Section. --></errorMessage>
+        
+        <name>Matcha_Cold_BrewSectionPhotoAttached</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- &apos;Photo attached?&apos; cannot be selected if corresponding field is selected as &apos;N/A&apos; in &apos;Refreshers&apos; Section. --></errorMessage>
+        
+        <name>Refreshers_Cold_BrewSectionPhotoAttached</name>
+        
+    </validationRules>
+    <webLinks>
+        
+        <label><!-- Export --></label>
+        
+        <name>Export</name>
+        
+    </webLinks>
+</CustomObjectTranslation>

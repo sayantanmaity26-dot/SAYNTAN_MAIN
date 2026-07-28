@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Valid_Values_for_Number</fullName>
+    <active>true</active>
+    <description>Validates the value entered is indeed a number.</description>
+    <errorConditionFormula>AND
+(
+   ISPICKVAL(Data_Type__c, &apos;Number&apos;),
+   NOT(ISBLANK(Value_Override_Optional__c)),
+   NOT(ISNUMBER(Value_Override_Optional__c))
+)</errorConditionFormula>
+    <errorMessage>Please enter a valid number if data type value is Number.</errorMessage>
+</ValidationRule>

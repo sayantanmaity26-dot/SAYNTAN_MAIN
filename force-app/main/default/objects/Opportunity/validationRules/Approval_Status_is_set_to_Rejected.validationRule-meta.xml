@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Approval_Status_is_set_to_Rejected</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(
+CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c, $Profile.Name),
+false,
+IF(AND($Permission.NCP_Contract_Opportunity,(RecordType.DeveloperName =&apos;Contract_Opportunity&apos;),ISPICKVAL((Approval_Status__c ),&apos;Rejected&apos;)),
+AND(ISCHANGED(StageName),NOT(ISPICKVAL((StageName),&apos;Opportunity-Lost&apos;))),false)
+)</errorConditionFormula>
+    <errorMessage>When the Approval Status is set to Rejected you can only change the Stage to Opportunity-Lost.</errorMessage>
+</ValidationRule>

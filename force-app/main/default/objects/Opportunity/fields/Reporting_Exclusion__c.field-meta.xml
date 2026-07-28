@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Reporting_Exclusion__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>this is created as part of NCPSL_24465</description>
+    <inlineHelpText>Select this checkbox if this opportunity’s revenue is already captured in another opportunity or if this is not the final revenue-generating opportunity. It will be excluded from pipeline reporting to avoid duplication.</inlineHelpText>
+    <label>Reporting Exclusion</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

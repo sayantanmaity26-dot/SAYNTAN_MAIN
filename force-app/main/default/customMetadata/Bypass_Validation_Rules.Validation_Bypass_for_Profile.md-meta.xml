@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    
+    <label>Validation Bypass for Profile</label>
+    
+    <protected>false</protected>
+    
+    <values>
+        
+        <field>ProfileName__c</field>
+        
+        <value xsi:type="xsd:string">CPQ Integration User,Integration, Data Migration,System Administrator</value>
+        
+    </values>
+    
+    <values>
+        
+        <field>RecordType_Name__c</field>
+        
+        <value xsi:nil="true"/>
+        
+    </values>
+    
+    <values>
+        
+        <field>RoleName__c</field>
+        
+        <value xsi:nil="true"/>
+        
+    </values>
+    
+    <values>
+        
+        <field>field_bypass__c</field>
+        
+        <value xsi:nil="true"/>
+        
+    </values>
+    
+</CustomMetadata>

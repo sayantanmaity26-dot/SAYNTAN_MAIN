@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>NCPSL-20052 - Calculate Details Pnl by button</description>
+    <flowDefinition>Calculate_Detailed_P_L_Projection</flowDefinition>
+    <label>Calculate P&amp;L</label>
+    <optionsCreateFeedItem>false</optionsCreateFeedItem>
+    <type>Flow</type>
+</QuickAction>

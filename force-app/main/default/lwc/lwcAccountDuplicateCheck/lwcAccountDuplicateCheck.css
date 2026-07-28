@@ -1,0 +1,29 @@
+.button-padding {
+    padding-right: 15px;
+}
+
+
+.table-head {
+    background: #e5e5e5 !important;
+}
+
+.header-margin {
+    margin-left: 4px;
+}
+
+.max-hight {
+    max-height: 16.5rem;
+    overflow-y: scroll;
+}
+
+.max-hight thead th {
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 1;
+}
+
+.max-hight  tbody th,
+.max-hight  tbody td {
+    white-space: nowrap; 
+}

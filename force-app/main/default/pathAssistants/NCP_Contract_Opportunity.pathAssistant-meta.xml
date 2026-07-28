@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>Opportunity</entityName>
+    <fieldName>StageName</fieldName>
+    <masterLabel>NCP Contract Opportunity</masterLabel>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;&lt;span style=&quot;font-size: 13.3333px; font-family: Calibri;&quot;&gt;This stage indicates when the client and NCP are negotiating the terms.&lt;/span&gt;&lt;/p&gt;</info>
+        <picklistValueName>Negotiating</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Opportunity_Lost_Reason__c</fieldNames>
+        <info>&lt;p&gt;&lt;span style=&quot;font-family: Calibri; font-size: 13.3333px;&quot;&gt;When closing a Contract Opportunity as Lost, evaluate if you should create an additional Opportunity to plan for follow-up with this Account in the future.&lt;/span&gt;&lt;/p&gt;</info>
+        <picklistValueName>Opportunity-Lost</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;&lt;span style=&quot;font-family: Calibri, sans-serif; font-size: 10pt;&quot;&gt;When the Stage is updated to Prepare Contract, the Legal team will draft the Contract.&lt;/span&gt;&lt;/p&gt;</info>
+        <picklistValueName>Prepare Contract</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;&lt;span style=&quot;font-family: Calibri, sans-serif; font-size: 10pt;&quot;&gt;Propose initial terms to the Customer.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: Calibri, sans-serif; font-size: 10pt;&quot;&gt;Add events or proposal files in this stage.&lt;/span&gt;&lt;/p&gt;</info>
+        <picklistValueName>Proposed</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>NNS__c</fieldNames>
+        <fieldNames>Total_Discount_Rate_PageLayout__c</fieldNames>
+        <fieldNames>Contribution__c</fieldNames>
+        <fieldNames>Duration_e_g_3_years__c</fieldNames>
+        <fieldNames>First_Year_Revenue__c</fieldNames>
+        <info>&lt;p&gt;&lt;span style=&quot;font-size: 10pt; font-family: Calibri, sans-serif;&quot;&gt;When the Stage is updated to Ready for Review, the Opportunity will be Submitted for Approval. &lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 10pt; font-family: Calibri, sans-serif;&quot;&gt; &lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 10pt; font-family: Calibri, sans-serif;&quot;&gt;Once all necessary approvals are received, the Opportunity will be sent to the legal&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 10pt; font-family: Calibri, sans-serif;&quot;&gt;team to prepare the Contract.&lt;/span&gt;&lt;/p&gt;</info>
+        <picklistValueName>Ready for Review</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>CloseDate</fieldNames>
+        <fieldNames>Contract_Start_Date__c</fieldNames>
+        <fieldNames>Contract_End_Date__c</fieldNames>
+        <info>&lt;p&gt;&lt;span style=&quot;font-family: Calibri; font-size: 13.3333px;&quot;&gt;Be sure to validate that the Effective Date has been updated to reflect the date that the contract is in effect.&lt;/span&gt;&lt;/p&gt;</info>
+        <picklistValueName>Signed</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>AccountId</fieldNames>
+        <fieldNames>Purpose_of_Request__c</fieldNames>
+        <fieldNames>CloseDate</fieldNames>
+        <info>&lt;p&gt;&lt;span style=&quot;font-family: Calibri; font-size: 13.3333px;&quot;&gt;Include renewals and new contract opportunities. Also if there is a RFP or customer contract requests.&lt;/span&gt;&lt;/p&gt;</info>
+        <picklistValueName>Target</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Proforma_Required__c</fieldNames>
+        <fieldNames>Proforma_Approved__c</fieldNames>
+        <fieldNames>CloseDate</fieldNames>
+        <info>&lt;p&gt;&lt;span style=&quot;font-family: Calibri, sans-serif; font-size: 10pt;&quot;&gt;Full address and contact information should be captured on the Account at this time.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 10pt; font-family: Calibri, sans-serif;&quot;&gt;Please follow all Proforma guidelines set by Finance, depending upon deal terms. Please upload all files and document any approvals to this Opportunity.&lt;/span&gt;&lt;/p&gt;</info>
+        <picklistValueName>Working</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>Contract_Opportunity</recordTypeName>
+</PathAssistant>

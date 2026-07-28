@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Equipment_Issue_Description__c</fullName>
+    <description>This is field created to send issue description in integration.</description>
+    <externalId>false</externalId>
+    <formula>IF( ISPICKVAL(Reason, &apos;Maintenance&apos;) , IF(ISPICKVAL(Maintenance_Issue__c,&apos;Other&apos;),TEXT( Maintenance_Issue__c) + &apos;: &apos; +  Other_Preventative_Maintenance_Issue__c,TEXT( Maintenance_Issue__c)), IF( ISPICKVAL(Reason, &apos;Equipment malfunction&apos;),TEXT(  Severity_of_Malfunction__c )+&apos; &apos;+IF(ISPICKVAL( Malfunction_Issue__c,&apos;Other&apos;),Text(Malfunction_Issue__c) + &apos;: &apos; +  Other_Malfunction_Issue__c,Text(Malfunction_Issue__c)) ,&apos;&apos;))</formula>
+    <label>Equipment Issue Description</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

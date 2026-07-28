@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>Opportunity</entityName>
+    <fieldName>StageName</fieldName>
+    <masterLabel>NPS Standard Opportunity</masterLabel>
+    <pathAssistantSteps>
+        <fieldNames>C_Customer_described_needs_and_desires__c</fieldNames>
+        <fieldNames>D_Customer_is_interested_in_proposal__c</fieldNames>
+        <fieldNames>E_Site_assessment_complete__c</fieldNames>
+        <info>&lt;p&gt;•Make sure you have completed your discovery questions. Do we know the decision maker and key influencers and what motivates them? Is another call necessary to complete this stage? Who are the other key influencers within the organization? Is there a budget and timeline involved? Do we understand their procurement process?&lt;/p&gt;&lt;p&gt;•Ensure stakeholder discussions are focused on business value, clearly articulating the flaws/risks or unmet opportunities with their current approach and their estimated costs. These discussions will increase customer urgency to proceed(Why change/Why evolve?).&lt;/p&gt;&lt;p&gt;•Align internal resources (supply chain, legal, pricing, etc.), as appropriate.&lt;/p&gt;&lt;p&gt;•Utilize proforma tool to make responsible and mutually beneficial recommendations.&lt;/p&gt;&lt;p&gt;•Leverage your successful wins to target similar prospects or companies benefiting from the same solution.&lt;/p&gt;&lt;p&gt;•Finalize solution recommendations before making a proposal.&lt;/p&gt;</info>
+        <picklistValueName>Develop</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Opportunity_Lost_Reason__c</fieldNames>
+        <info>&lt;p&gt;When closing an Opportunity as Lost, evaluate if you should create an additional Opportunity to plan for follow-up with this Account in the future.&lt;/p&gt;</info>
+        <picklistValueName>Opportunity-Lost</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>F_Decision_maker_is_aligned_on_solution__c</fieldNames>
+        <fieldNames>G_Customer_agrees_to_move_forward__c</fieldNames>
+        <info>&lt;p&gt;•Identify your customer’s &amp;#39;must-have items&amp;#39; and potential objections regarding the scope and desired business outcomes early in your discussions.&lt;/p&gt;&lt;p&gt;•For larger opportunities, define your solution proposal strategy with your Manager by aligning on areas of risk, desired options, and possible trade-offs, etc.&lt;/p&gt;&lt;p&gt;•Build and submit quotes and operational support materials. Validate that your proposed solution meets the customer&amp;#39;s business and financial needs and requirements, and then confirm that your proposed solution will deliver the expected business value.&lt;/p&gt;&lt;p&gt;•Conduct a host alignment meeting with the customer (in-person preferred), Lead &amp;amp; Specialist to validate the customer&amp;#39;s onboarding and implementation timeline and timing requirements for company resources to help manage the customer&amp;#39;s expectations.&lt;/p&gt;&lt;p&gt;•Establish a timeline for the end-to-end onboarding process.&lt;/p&gt;&lt;p&gt;•Reinforce the value proposition, &amp;quot;ask for the business.&amp;quot;&lt;/p&gt;</info>
+        <picklistValueName>Propose</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>A_Customer_confirmed_interest__c</fieldNames>
+        <fieldNames>B_Customer_agrees_to_further_engagement__c</fieldNames>
+        <info>&lt;p&gt;•Start the qualification process, ensuring you are asking the right questions to qualify the opportunity.&lt;/p&gt;&lt;p&gt;•Engage customers with thoughtful discovery questions (showing you have done your research). Focus on the customer&amp;#39;s needs and goals versus leading by talking about our solutions.&lt;/p&gt;&lt;p&gt;•Listen for business challenges, pain points, needs, or change events to drive increased urgency and support the need to change.&lt;/p&gt;&lt;p&gt;•Leverage customer success stories during your conversations to establish increased credibility and illustrate Nestle’s proven experience in creating business value.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;•Click Update Price button for discount if applicable.&lt;/span&gt;&lt;/p&gt;</info>
+        <picklistValueName>Qualify</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>AccountId</fieldNames>
+        <fieldNames>Name</fieldNames>
+        <fieldNames>CloseDate</fieldNames>
+        <info>&lt;p&gt;City and State should be captured on the Account at this time.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;</info>
+        <picklistValueName>Target</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>K_Installation_and_training_complete__c</fieldNames>
+        <fieldNames>L_Customer_ready_to_pour_coffee__c</fieldNames>
+        <info>&lt;p&gt;•ISAR two-week follow-up (email).										&lt;/p&gt;&lt;p&gt;•Specialist supports customer opening in person if possible and/or follows up accordingly to ensure that the customer is serving, and that all final questions/support has been addressed.&lt;/p&gt;</info>
+        <picklistValueName>Won-Open</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>H_Customer_awards_proposal_to_NCP__c</fieldNames>
+        <fieldNames>I_Customer_submits_all_final_documents__c</fieldNames>
+        <fieldNames>J_Implementation_team_identified__c</fieldNames>
+        <info>&lt;p&gt;•Validate/Confirm acceptance of comprehensive proposal with key customer stakeholders.&lt;/p&gt;&lt;p&gt;•Ensure the decision-maker accepts the proposal, the proposed go-live date, and that they agree to move forward. Secure a verbal commitment (minimum) and maintain a copy of the final pricing and terms. &lt;/p&gt;&lt;p&gt;•Conduct a host alignment meeting with the customer (in-person preferred). Sales Lead to validate the customer&amp;#39;s onboarding and implementation timeline and timing requirements for company resources to help manage the customer&amp;#39;s expectations&lt;/p&gt;&lt;p&gt;•Secure a commitment on a schedule for installation. &lt;/p&gt;&lt;p&gt;•Ensure Lead/Specialist/ISAR are aligned on the onboarding process.&lt;/p&gt;&lt;p&gt;•Ensure clarity of roles and next steps to the customer, including introduction and responsibility of ISAR.&lt;/p&gt;&lt;p&gt;•ISAR schedules a virtual call to review the customer portal highlighting training/order/support resources and confirm the broadliner number.&lt;/p&gt;</info>
+        <picklistValueName>Won-Pending</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>NCP_Standard_Opportunity</recordTypeName>
+</PathAssistant>

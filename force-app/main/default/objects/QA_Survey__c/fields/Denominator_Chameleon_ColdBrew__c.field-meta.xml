@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Denominator_Chameleon_ColdBrew__c</fullName>
+    <description>Created to resolve defect NCPSL-6828</description>
+    <externalId>false</externalId>
+    <formula>CASE( Cold_Brew_w_i_Shelf_Life_Standards__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Cham_Cold_Proper_Pressure__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Proper_cup_used_for_Chameleon_Cold_Brew__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Kegerator_in_Good_Condition__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Tap_Handles_Decals_in_Good_Condition__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Kegerator_Cleaned_Every_30_Days__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Cham_Cold_Cleaning_Avail__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( K_5_Cleaner_Onsite_for_Monthly_Cleaning__c, &quot;N/A&quot;, 0, 1 )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Denominator Chameleon ColdBrew</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

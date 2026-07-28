@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Project_Type__c</fullName>
+    <label>Project Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>New Build - no coffee service</fullName>
+                <default>false</default>
+                <label>New Build - no coffee service</label>
+            </value>
+            <value>
+                <fullName>Brand Conversion / Brand Flip - existing coffee service</fullName>
+                <default>false</default>
+                <label>Brand Conversion / Brand Flip - existing coffee service</label>
+            </value>
+            <value>
+                <fullName>Renovated Property / Brand Flip - no coffee service</fullName>
+                <default>false</default>
+                <label>Renovated Property / Brand Flip - no coffee service</label>
+            </value>
+            <value>
+                <fullName>Renovation</fullName>
+                <default>false</default>
+                <label>Renovation</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

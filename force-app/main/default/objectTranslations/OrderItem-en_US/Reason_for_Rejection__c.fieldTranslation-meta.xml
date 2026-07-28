@@ -1,0 +1,467 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Reason for Rejection --></label>
+    <name>Reason_for_Rejection__c</name>
+    <picklistValues>
+        
+            <masterLabel>1A  SD: Delivery - Cut to Fit</masterLabel>
+        
+            <translation><!-- 1A  SD: Delivery - Cut to Fit --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>1B  SD: Corporate - Master Data Ent Err</masterLabel>
+        
+            <translation><!-- 1B  SD: Corporate - Master Data Ent Err --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>1C  SD: Corporate - Demand Plan. Issue</masterLabel>
+        
+            <translation><!-- 1C  SD: Corporate - Demand Plan. Issue --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>1D  CD: Customer - Data Correction</masterLabel>
+        
+            <translation><!-- 1D  CD: Customer - Data Correction --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>1E  SD: Corporate - Corporate Runout</masterLabel>
+        
+            <translation><!-- 1E  SD: Corporate - Corporate Runout --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>1F  SD: Corporate - Ingredient Supplier</masterLabel>
+        
+            <translation><!-- 1F  SD: Corporate - Ingredient Supplier --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>1G  SD: Whse Other Cust Exceed Forcst</masterLabel>
+        
+            <translation><!-- 1G  SD: Whse Other Cust Exceed Forcst --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>1H  SD: Warehouse - Plant Hold</masterLabel>
+        
+            <translation><!-- 1H  SD: Warehouse - Plant Hold --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>1I  SD: Customer No Forecast Submitted</masterLabel>
+        
+            <translation><!-- 1I  SD: Customer No Forecast Submitted --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>1N  SD: Warehouse - NPPC Shelf Life Req</masterLabel>
+        
+            <translation><!-- 1N  SD: Warehouse - NPPC Shelf Life Req --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>1O  SD: Corporate - Weather Impact</masterLabel>
+        
+            <translation><!-- 1O  SD: Corporate - Weather Impact --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>1P  SD: Corporate - Marketing</masterLabel>
+        
+            <translation><!-- 1P  SD: Corporate - Marketing --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>1Q  SD: Co-manufacturer Availability</masterLabel>
+        
+            <translation><!-- 1Q  SD: Co-manufacturer Availability --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>1R  SD: WH Source Plant Prod Issue</masterLabel>
+        
+            <translation><!-- 1R  SD: WH Source Plant Prod Issue --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>2A  SD: Warehouse Administration</masterLabel>
+        
+            <translation><!-- 2A  SD: Warehouse Administration --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>2B  CD: Customer Requested Qty Chg</masterLabel>
+        
+            <translation><!-- 2B  CD: Customer Requested Qty Chg --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>2C  SD: Copacker Availability</masterLabel>
+        
+            <translation><!-- 2C  SD: Copacker Availability --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>2D  SD: Local Plant No Stock</masterLabel>
+        
+            <translation><!-- 2D  SD: Local Plant No Stock --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>2E  SD: Mechanical Issue</masterLabel>
+        
+            <translation><!-- 2E  SD: Mechanical Issue --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>2F  SD: Demand Exceeds Forecast</masterLabel>
+        
+            <translation><!-- 2F  SD: Demand Exceeds Forecast --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>2G  CD: Order Entry Error</masterLabel>
+        
+            <translation><!-- 2G  CD: Order Entry Error --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>2I  SD: Plant Packaging Availability</masterLabel>
+        
+            <translation><!-- 2I  SD: Plant Packaging Availability --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>2J  CD: Unauthorized Buyout</masterLabel>
+        
+            <translation><!-- 2J  CD: Unauthorized Buyout --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>2K  SD: Quality Hold Non PMP</masterLabel>
+        
+            <translation><!-- 2K  SD: Quality Hold Non PMP --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>2L  SD: Replenishment Issue</masterLabel>
+        
+            <translation><!-- 2L  SD: Replenishment Issue --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>2M  SD: Shuttle Error</masterLabel>
+        
+            <translation><!-- 2M  SD: Shuttle Error --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>2N  SD: Shelf Life</masterLabel>
+        
+            <translation><!-- 2N  SD: Shelf Life --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>2O  SD: Supplier Packaging Availability</masterLabel>
+        
+            <translation><!-- 2O  SD: Supplier Packaging Availability --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>2P  CD: Offset Adjustment</masterLabel>
+        
+            <translation><!-- 2P  CD: Offset Adjustment --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>BD  SD: Business decision</masterLabel>
+        
+            <translation><!-- BD  SD: Business decision --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>CB  CD: Credit/Cash</masterLabel>
+        
+            <translation><!-- CB  CD: Credit/Cash --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>CH  CD: Wrong order</masterLabel>
+        
+            <translation><!-- CH  CD: Wrong order --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>CX  SD: Capacity constraints</masterLabel>
+        
+            <translation><!-- CX  SD: Capacity constraints --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>DL  CD: Discontinued Line</masterLabel>
+        
+            <translation><!-- DL  CD: Discontinued Line --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>DM  SD: Demand Planning issues</masterLabel>
+        
+            <translation><!-- DM  SD: Demand Planning issues --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>DU  CD: Duplicate Order</masterLabel>
+        
+            <translation><!-- DU  CD: Duplicate Order --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>EI  SD:  Event Planning issues</masterLabel>
+        
+            <translation><!-- EI  SD:  Event Planning issues --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>EX  Order Mgt - Export</masterLabel>
+        
+            <translation><!-- EX  Order Mgt - Export --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>FM  SD: External factors</masterLabel>
+        
+            <translation><!-- FM  SD: External factors --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>FQ  SD: FG quality failures</masterLabel>
+        
+            <translation><!-- FQ  SD: FG quality failures --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>GP  Gift Pack (to be deleted)</masterLabel>
+        
+            <translation><!-- GP  Gift Pack (to be deleted) --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>IL  Inventory level control</masterLabel>
+        
+            <translation><!-- IL  Inventory level control --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>JP  Japan (Cache)</masterLabel>
+        
+            <translation><!-- JP  Japan (Cache) --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>MF  SD: Non FG failures</masterLabel>
+        
+            <translation><!-- MF  SD: Non FG failures --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>NP  New Prod launch (to be deleted)</masterLabel>
+        
+            <translation><!-- NP  New Prod launch (to be deleted) --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>OE  CD: Order Entry Error</masterLabel>
+        
+            <translation><!-- OE  CD: Order Entry Error --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>OP  CD: Order Optimization</masterLabel>
+        
+            <translation><!-- OP  CD: Order Optimization --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>OW  CD: Outside of Window</masterLabel>
+        
+            <translation><!-- OW  CD: Outside of Window --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>P1  Control pipeline sls (to be deleted</masterLabel>
+        
+            <translation><!-- P1  Control pipeline sls (to be deleted --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>PC  CD: Product conversion</masterLabel>
+        
+            <translation><!-- PC  CD: Product conversion --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>PG  CD: Pricing issues</masterLabel>
+        
+            <translation><!-- PG  CD: Pricing issues --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>PU  Price change (to be deleted)</masterLabel>
+        
+            <translation><!-- PU  Price change (to be deleted) --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>PX  SD: Production failures</masterLabel>
+        
+            <translation><!-- PX  SD: Production failures --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>QC  CD: Quantity change</masterLabel>
+        
+            <translation><!-- QC  CD: Quantity change --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>QP  SD: Quota promotion exceeded</masterLabel>
+        
+            <translation><!-- QP  SD: Quota promotion exceeded --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>QU  Quality issue (to be deleted)</masterLabel>
+        
+            <translation><!-- QU  Quality issue (to be deleted) --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>RD  SD: Repeat demand</masterLabel>
+        
+            <translation><!-- RD  SD: Repeat demand --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>RW  SD: FG quality recalls / withdrawal</masterLabel>
+        
+            <translation><!-- RW  SD: FG quality recalls / withdrawal --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>S9  Short supply (to be deleted)</masterLabel>
+        
+            <translation><!-- S9  Short supply (to be deleted) --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SI  CD: SOOC simulation</masterLabel>
+        
+            <translation><!-- SI  CD: SOOC simulation --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>ST  CD: Order Split          </masterLabel>
+        
+            <translation><!-- ST  CD: Order Split           --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SX  SD: Supply Planning issues</masterLabel>
+        
+            <translation><!-- SX  SD: Supply Planning issues --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>TC  CD: Transport issues</masterLabel>
+        
+            <translation><!-- TC  CD: Transport issues --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>TI  SD: Transport issues</masterLabel>
+        
+            <translation><!-- TI  SD: Transport issues --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WC  CD: Warehouse issues</masterLabel>
+        
+            <translation><!-- WC  CD: Warehouse issues --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WH  SD: Warehouse issues</masterLabel>
+        
+            <translation><!-- WH  SD: Warehouse issues --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

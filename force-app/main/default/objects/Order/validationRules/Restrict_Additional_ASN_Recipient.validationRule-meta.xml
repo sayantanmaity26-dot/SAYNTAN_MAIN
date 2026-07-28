@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Additional_ASN_Recipient</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(OR(RecordType.DeveloperName =&apos;NCP_Order_Draft&apos;,RecordType.DeveloperName =&apos;NCP_DRAFT_FG_SAMPLE&apos;,RecordType.DeveloperName =&apos;NCP_DRAFT_TAP_ORDER&apos;,RecordType.DeveloperName =&apos;NCP_DRAFT_TAP_EVENT&apos;),
+IF( Send_ASN__c ,false,NOT(AND(ISBLANK(  Additional_ASN_Recipient_1__c  ) , ISBLANK(  Additional_ASN_Recipient_2__c  ), ISBLANK(  Additional_ASN_Recipient_3__c  ), ISBLANK( Additional_ASN_Recipient_4__c )) ))
+,false))</errorConditionFormula>
+    <errorMessage>Send ASN must be selected in order to add additional ASN recipients.</errorMessage>
+</ValidationRule>

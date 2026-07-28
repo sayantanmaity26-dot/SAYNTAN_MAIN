@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <active>true</active>
+    
+    <entityName>Lead</entityName>
+    
+    <fieldName>Status</fieldName>
+    
+    <masterLabel>Default</masterLabel>
+    
+    <pathAssistantSteps>
+        
+        <fieldNames>Closed_Reason__c</fieldNames>
+        
+        <picklistValueName>Closed</picklistValueName>
+        
+    </pathAssistantSteps>
+    
+    <pathAssistantSteps>
+        
+        <fieldNames>Disqualification_Reason__c</fieldNames>
+        
+        <picklistValueName>NCP_Disqualified</picklistValueName>
+        
+    </pathAssistantSteps>
+    
+    <pathAssistantSteps>
+        
+        <fieldNames>Company</fieldNames>
+        
+        <fieldNames>Segment__c</fieldNames>
+        
+        <fieldNames>Sub_Segment__c</fieldNames>
+        
+        <fieldNames>Phone</fieldNames>
+        
+        <fieldNames>Website</fieldNames>
+        
+        <picklistValueName>New</picklistValueName>
+        
+    </pathAssistantSteps>
+    
+    <pathAssistantSteps>
+        
+        <info>&lt;p&gt;&lt;b&gt;Congratulations! &lt;/b&gt;Now it’s time to convert the lead record to an opportunity. Then, continue the qualification process with your new contact.&lt;/p&gt;</info>
+        
+        <picklistValueName>Qualified</picklistValueName>
+        
+    </pathAssistantSteps>
+    
+    <pathAssistantSteps>
+        
+        <fieldNames>Address</fieldNames>
+        
+        <fieldNames>Channel__c</fieldNames>
+        
+        <fieldNames>Segment__c</fieldNames>
+        
+        <fieldNames>Sub_Segment__c</fieldNames>
+        
+        <fieldNames>Region__c</fieldNames>
+        
+        <info>&lt;p&gt;Continue to gather key information about the Lead. The below fields will be required before Converting the Lead.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;</info>
+        
+        <picklistValueName>Working</picklistValueName>
+        
+    </pathAssistantSteps>
+    
+    <recordTypeName>__MASTER__</recordTypeName>
+    
+</PathAssistant>

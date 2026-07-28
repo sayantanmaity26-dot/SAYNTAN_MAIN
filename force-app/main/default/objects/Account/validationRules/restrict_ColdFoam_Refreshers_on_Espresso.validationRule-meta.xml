@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>restrict_ColdFoam_Refreshers_on_Espresso</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+AND(NOT(INCLUDES( SBUX_Espresso_Program__c , &quot;EP0004&quot;)), OR( Refreshers__c = true, Cold_Foam__c = true)))</errorConditionFormula>
+    <errorMessage>In Order to select Refreshers or Cold Foam, please ensure that SBUX is selected as an Espresso Program.</errorMessage>
+</ValidationRule>

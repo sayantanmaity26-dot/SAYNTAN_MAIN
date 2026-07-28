@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SAP_Invoice_FreeGood_One_UoM__c</fullName>
+    <description>SAP integration field to capture the Invoiced Free Good One UoM price.</description>
+    <externalId>false</externalId>
+    <label>SAP Invoice Comp One</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <type>Currency</type>
+</CustomField>

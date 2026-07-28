@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Opportunity_Lost_Reason__c</fullName>
+    <externalId>false</externalId>
+    <label>Opportunity Lost Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Business Closed</fullName>
+                <default>false</default>
+                <label>Business Closed</label>
+            </value>
+            <value>
+                <fullName>Competition</fullName>
+                <default>false</default>
+                <label>Competition</label>
+            </value>
+            <value>
+                <fullName>Contract expired</fullName>
+                <default>false</default>
+                <label>Contract expired</label>
+            </value>
+            <value>
+                <fullName>Insufficient Budget</fullName>
+                <default>false</default>
+                <label>Insufficient Budget</label>
+            </value>
+            <value>
+                <fullName>Lack of Resources</fullName>
+                <default>false</default>
+                <label>Lack of Resources</label>
+            </value>
+            <value>
+                <fullName>Lost Momentum</fullName>
+                <default>false</default>
+                <label>Lost Momentum</label>
+            </value>
+            <value>
+                <fullName>NCP profitability threshold not met</fullName>
+                <default>false</default>
+                <label>NCP profitability threshold not met</label>
+            </value>
+            <value>
+                <fullName>Not agreeable to contract terms</fullName>
+                <default>false</default>
+                <label>Not agreeable to contract terms</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>Poor Qualification</fullName>
+                <default>false</default>
+                <label>Poor Qualification</label>
+            </value>
+            <value>
+                <fullName>RFP competitor awarded</fullName>
+                <default>false</default>
+                <label>RFP competitor awarded</label>
+            </value>
+            <value>
+                <fullName>Wrong Decision Maker</fullName>
+                <default>false</default>
+                <label>Wrong Decision Maker</label>
+            </value>
+            <value>
+                <fullName>Wrong Timing</fullName>
+                <default>false</default>
+                <label>Wrong Timing</label>
+            </value>
+            <value>
+                <fullName>System Auto Close</fullName>
+                <default>false</default>
+                <label>System Auto Close</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

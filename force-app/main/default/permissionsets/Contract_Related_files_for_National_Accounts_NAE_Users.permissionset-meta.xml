@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customPermissions>
+        <enabled>true</enabled>
+        <name>Contract_Related_File_for_NAE_Users</name>
+    </customPermissions>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Contract Related files for National Accounts NAE Users</label>
+</PermissionSet>

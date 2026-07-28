@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Route To Market --></label>
+    <name>Route_To_Market__c</name>
+    <picklistValues>
+        
+            <masterLabel>Direct Only</masterLabel>
+        
+            <translation><!-- Direct Only --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Direct and Distributor</masterLabel>
+        
+            <translation><!-- Direct and Distributor --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Distributor Only</masterLabel>
+        
+            <translation><!-- Distributor Only --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Unknown</masterLabel>
+        
+            <translation><!-- Unknown --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

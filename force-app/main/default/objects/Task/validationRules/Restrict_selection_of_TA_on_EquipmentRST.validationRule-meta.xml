@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_selection_of_TA_on_EquipmentRST</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF( AND(RecordType.DeveloperName = &apos;Equipment_Retire_Sell_in_Place_or_Transfer&apos;,
+ISPICKVAL(Task_Subtype__c ,&quot;Sell in Place&quot;),
+   NOT(ISBLANK(Trade_Asset__c)) ),
+  UPPER(Trade_Asset__r.Position__c)=&apos;SALE&apos;,false))</errorConditionFormula>
+    <errorMessage>When creating a Task to sell in place Trade Assets, only Trade Assets that are currently loaned can be selected.</errorMessage>
+</ValidationRule>

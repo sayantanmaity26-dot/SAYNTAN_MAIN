@@ -1,0 +1,14 @@
+Hi,
+
+Please review and approve the following new Contract Opportunity,
+
+{!Opportunity.Link}
+
+Opportunity Owner : {!Opportunity.OwnerFullName}.
+Account :  {!Opportunity.Account}.
+SAP ID :  {!Opportunity.SAP_ID_Apex__c}.
+Purpose of Request : {!Opportunity.Purpose_of_Request__c}.
+
+Thank you for your consideration,
+
+NPS Sales Team

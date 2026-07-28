@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restriction_on_Task_Type_Subtype</fullName>
+    <active>true</active>
+    <description>Created this as part of NCPSL-24526</description>
+    <errorConditionFormula>AND(
+    NOT(CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c, $Profile.Name)),
+NOT($Permission.Specialists_able_to_Edit_Type_Sub_Type),
+    $Profile.Name &lt;&gt; &quot;NCP ISAR&quot;,
+  OR(
+        ISPICKVAL(Type__c, &quot;Outreach/Bookings&quot;),
+        ISPICKVAL(Type__c, &quot;Docusign&quot;),
+        ISPICKVAL(Type__c, &quot;Site Readiness&quot;),
+        ISPICKVAL(Type__c, &quot;Onboarding&quot;),
+        ISPICKVAL(Type__c, &quot;Non-Compliant&quot;),
+            ISPICKVAL(Task_Subtype__c, &quot;Outreach 1st Attempt&quot;),
+            ISPICKVAL(Task_Subtype__c, &quot;Outreach 2nd Attempt&quot;),
+            ISPICKVAL(Task_Subtype__c, &quot;Outreach 3rd Attempt&quot;),
+            ISPICKVAL(Task_Subtype__c, &quot;Outreach Booked Appointment&quot;),
+            ISPICKVAL(Task_Subtype__c, &quot;Outreach Booking Completed&quot;),
+            ISPICKVAL(Task_Subtype__c, &quot;Outreach Booking No Show&quot;),
+            ISPICKVAL(Task_Subtype__c, &quot;Outreach Non-Responsive&quot;),
+            ISPICKVAL(Task_Subtype__c, &quot;Outreach Non-Responsive Unopened&quot;),
+            ISPICKVAL(Task_Subtype__c, &quot;Docusign Sent&quot;),
+            ISPICKVAL(Task_Subtype__c, &quot;Docusign Follow Up (2nd Send)&quot;),
+            ISPICKVAL(Task_Subtype__c, &quot;Docusign Follow Up (3rd Send)&quot;),
+            ISPICKVAL(Task_Subtype__c, &quot;Docusign Validated&quot;),
+            ISPICKVAL(Task_Subtype__c, &quot;Docusign Non-Responsive&quot;),
+            ISPICKVAL(Task_Subtype__c, &quot;Site Readiness Sent – Preinstall Checklist/Photos&quot;),
+            ISPICKVAL(Task_Subtype__c, &quot;Site Readiness – Customer Onsite Modifications&quot;),
+            ISPICKVAL(Task_Subtype__c, &quot;Site Readiness – Site Ready&quot;),
+            ISPICKVAL(Task_Subtype__c, &quot;Site Readiness – Order Placed&quot;),
+            ISPICKVAL(Task_Subtype__c, &quot;Site Readiness Waived – Owned Re-calibration&quot;),
+            ISPICKVAL(Task_Subtype__c, &quot;Site Readiness – Non-Responsive&quot;),
+            ISPICKVAL(Task_Subtype__c, &quot;Onboarding – Ready to Begin&quot;),
+            ISPICKVAL(Task_Subtype__c, &quot;Onboarding – Complete&quot;),
+            ISPICKVAL(Task_Subtype__c, &quot;Non-Compliant – Not Interested&quot;),
+            ISPICKVAL(Task_Subtype__c, &quot;Non-Compliant – Not Compatible&quot;),
+            ISPICKVAL(Task_Subtype__c, &quot;Non-Compliant – Flag Change&quot;),
+            ISPICKVAL(Task_Subtype__c, &quot;Non-Compliant – Exception Request&quot;)
+        )
+    )</errorConditionFormula>
+    <errorMessage>Only ISAR users can select this Type and Sub‑Type.</errorMessage>
+</ValidationRule>

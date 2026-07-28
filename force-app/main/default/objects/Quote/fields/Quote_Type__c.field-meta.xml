@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Quote_Type__c</fullName>
+    <description>Created as part of NCPSL - 9710</description>
+    <externalId>false</externalId>
+    <formula>RecordType.Name</formula>
+    <inlineHelpText>Product, Smallwares, and Service Parts can be included on Finished Goods Quotes. Trade Assets, Service Materials, and Spare Parts can be included on Trade Assets Quotes.</inlineHelpText>
+    <label>Quote Type</label>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

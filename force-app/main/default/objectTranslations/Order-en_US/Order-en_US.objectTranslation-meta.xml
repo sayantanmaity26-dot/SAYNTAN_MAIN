@@ -1,0 +1,644 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <layouts>
+        
+        <layout>NCP DRAFT FG ORDER</layout>
+        
+        <sections>
+            
+            <label><!-- Delivery Information --></label>
+            
+            <section>Delivery Information</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Error Log --></label>
+            
+            <section>Error Log</section>
+            
+        </sections>
+        
+    </layouts>
+    <layouts>
+        
+        <layout>NCP DRAFT FG SAMPLE ORDER</layout>
+        
+        <sections>
+            
+            <label><!-- Delivery Information --></label>
+            
+            <section>Delivery Information</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Error Log --></label>
+            
+            <section>Error Log</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Requested/Completed By Information --></label>
+            
+            <section>Requested/Completed By Information</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Totals --></label>
+            
+            <section>Totals</section>
+            
+        </sections>
+        
+    </layouts>
+    <layouts>
+        
+        <layout>NCP DRAFT TAP EVENTS ORDER</layout>
+        
+        <sections>
+            
+            <label><!-- Delivery Information --></label>
+            
+            <section>Delivery Information</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Error Log --></label>
+            
+            <section>Error Log</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Requested/Completed By Information --></label>
+            
+            <section>Requested/Completed By Information</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Totals --></label>
+            
+            <section>Totals</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Trade Asset Specific Information --></label>
+            
+            <section>Trade Asset Specific Information</section>
+            
+        </sections>
+        
+    </layouts>
+    <layouts>
+        
+        <layout>NCP DRAFT TAP ORDER</layout>
+        
+        <sections>
+            
+            <label><!-- Delivery Information --></label>
+            
+            <section>Delivery Information</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Error Log --></label>
+            
+            <section>Error Log</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Totals --></label>
+            
+            <section>Totals</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Trade Asset Specific Information --></label>
+            
+            <section>Trade Asset Specific Information</section>
+            
+        </sections>
+        
+    </layouts>
+    <layouts>
+        
+        <layout>NCP DRAFT TAR EVENTS ORDER</layout>
+        
+        <sections>
+            
+            <label><!-- Error Log --></label>
+            
+            <section>Error Log</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Requested/Completed By Information --></label>
+            
+            <section>Requested/Completed By Information</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Retrieval Information --></label>
+            
+            <section>Retrieval Information</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Totals --></label>
+            
+            <section>Totals</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Trade Asset Specific Information --></label>
+            
+            <section>Trade Asset Specific Information</section>
+            
+        </sections>
+        
+    </layouts>
+    <layouts>
+        
+        <layout>NCP DRAFT TAR ORDER</layout>
+        
+        <sections>
+            
+            <label><!-- Delivery Information --></label>
+            
+            <section>Delivery Information</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Error Log --></label>
+            
+            <section>Error Log</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Totals --></label>
+            
+            <section>Totals</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Trade Asset Specific Information --></label>
+            
+            <section>Trade Asset Specific Information</section>
+            
+        </sections>
+        
+    </layouts>
+    <layouts>
+        
+        <layout>NCP Order FG Submitted</layout>
+        
+        <sections>
+            
+            <label><!-- Delivery Information --></label>
+            
+            <section>Delivery Information</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Error Log --></label>
+            
+            <section>Error Log</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Totals --></label>
+            
+            <section>Totals</section>
+            
+        </sections>
+        
+    </layouts>
+    <layouts>
+        
+        <layout>NCP SUBMITTED FG SAMPLE ORDER</layout>
+        
+        <sections>
+            
+            <label><!-- Delivery Information --></label>
+            
+            <section>Delivery Information</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Error Log --></label>
+            
+            <section>Error Log</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Requested/Completed By Information --></label>
+            
+            <section>Requested/Completed By Information</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Totals --></label>
+            
+            <section>Totals</section>
+            
+        </sections>
+        
+    </layouts>
+    <layouts>
+        
+        <layout>NCP SUBMITTED TAP EVENTS ORDER</layout>
+        
+        <sections>
+            
+            <label><!-- Delivery Information --></label>
+            
+            <section>Delivery Information</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Error Log --></label>
+            
+            <section>Error Log</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Requested/Completed By Information --></label>
+            
+            <section>Requested/Completed By Information</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Totals --></label>
+            
+            <section>Totals</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Trade Asset Specific Information --></label>
+            
+            <section>Trade Asset Specific Information</section>
+            
+        </sections>
+        
+    </layouts>
+    <layouts>
+        
+        <layout>NCP SUBMITTED TAP ORDER</layout>
+        
+        <sections>
+            
+            <label><!-- Delivery Information --></label>
+            
+            <section>Delivery Information</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Error Log --></label>
+            
+            <section>Error Log</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Totals --></label>
+            
+            <section>Totals</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Trade Asset Specific Information --></label>
+            
+            <section>Trade Asset Specific Information</section>
+            
+        </sections>
+        
+    </layouts>
+    <layouts>
+        
+        <layout>NCP SUBMITTED TAR EVENTS ORDER</layout>
+        
+        <sections>
+            
+            <label><!-- Error Log --></label>
+            
+            <section>Error Log</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Requested/Completed By Information --></label>
+            
+            <section>Requested/Completed By Information</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Retrieval Information --></label>
+            
+            <section>Retrieval Information</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Totals --></label>
+            
+            <section>Totals</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Trade Asset Specific Information --></label>
+            
+            <section>Trade Asset Specific Information</section>
+            
+        </sections>
+        
+    </layouts>
+    <layouts>
+        
+        <layout>NCP SUBMITTED TAR ORDER</layout>
+        
+        <sections>
+            
+            <label><!-- Delivery Information --></label>
+            
+            <section>Delivery Information</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Error Log --></label>
+            
+            <section>Error Log</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Totals --></label>
+            
+            <section>Totals</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Trade Asset Specific Information --></label>
+            
+            <section>Trade Asset Specific Information</section>
+            
+        </sections>
+        
+    </layouts>
+    <quickActions>
+        
+        <label><!-- Clone Order --></label>
+        
+        <name>Bulk_Clone_Order</name>
+        
+    </quickActions>
+    <quickActions>
+        
+        <label><!-- Submit --></label>
+        
+        <name>Submit</name>
+        
+    </quickActions>
+    <recordTypes>
+        
+        <label><!-- Finished Goods Sample Order --></label>
+        
+        <name>NCP_DRAFT_FG_SAMPLE</name>
+        
+    </recordTypes>
+    <recordTypes>
+        
+        <label><!-- Trade Assets Placement Order for Events --></label>
+        
+        <name>NCP_DRAFT_TAP_EVENT</name>
+        
+    </recordTypes>
+    <recordTypes>
+        
+        <label><!-- Trade Assets Placement Order --></label>
+        
+        <name>NCP_DRAFT_TAP_ORDER</name>
+        
+    </recordTypes>
+    <recordTypes>
+        
+        <label><!-- Trade Assets Retrieval for Events --></label>
+        
+        <name>NCP_DRAFT_TAR_EVENT</name>
+        
+    </recordTypes>
+    <recordTypes>
+        
+        <label><!-- Trade Assets Retrieval --></label>
+        
+        <name>NCP_DRAFT_TAR_ORDER</name>
+        
+    </recordTypes>
+    <recordTypes>
+        
+        <label><!-- Finished Goods Order --></label>
+        
+        <name>NCP_Order_Draft</name>
+        
+    </recordTypes>
+    <recordTypes>
+        
+        <label><!-- NCP Submitted FG Order --></label>
+        
+        <name>NCP_Order_Submitted</name>
+        
+    </recordTypes>
+    <recordTypes>
+        
+        <label><!-- NCP Submitted FG Sample Order --></label>
+        
+        <name>NCP_SUBMIT_FG_SAMPLE</name>
+        
+    </recordTypes>
+    <recordTypes>
+        
+        <label><!-- NCP Submitted TAP Events Order --></label>
+        
+        <name>NCP_SUBMIT_TAP_EVENT</name>
+        
+    </recordTypes>
+    <recordTypes>
+        
+        <label><!-- NCP Submitted TAR Events Order --></label>
+        
+        <name>NCP_SUBMIT_TAR_EVENT</name>
+        
+    </recordTypes>
+    <recordTypes>
+        
+        <label><!-- NCP Submitted TAP Order --></label>
+        
+        <name>NCP_Submitted_TAP_Order</name>
+        
+    </recordTypes>
+    <recordTypes>
+        
+        <label><!-- NCP Submitted TAR Order --></label>
+        
+        <name>NCP_Submitted_TAR_Order</name>
+        
+    </recordTypes>
+    <validationRules>
+        
+        <errorMessage><!-- Before submitting the Order, ensure the Order is in the Ready to Submit status. --></errorMessage>
+        
+        <name>Ensure_Order_Ready_to_Submit</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- To mark a Order as Ready to Submit, Delivery Attn To, and PO Number (if &quot;Account PO Requirements&quot; on the Account is &quot;Mandatory PO Number&quot;) must be completed. --></errorMessage>
+        
+        <name>FG_Order_Ready_To_Submit_Restriction</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- Please update the Requested Delivery Date, as it cannot be in the past. --></errorMessage>
+        
+        <name>FG_TA_Request_delivery_date</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- Order status cannot be selected beyond Sending to SAP. Status updates will come directly from SAP once it has been submitted. --></errorMessage>
+        
+        <name>Limit_Order_Status_Change</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- The fields are non editable if order is submitted --></errorMessage>
+        
+        <name>Order_Submitted_field_check</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- PO Date cannot be blank when Account PO requirement is Mandatory PO No. --></errorMessage>
+        
+        <name>PO_Date_validation_rule</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- Order once --></errorMessage>
+        
+        <name>Post_Order_Submit</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- The order type cannot be changed after an order is created. You must start with a new order to associate the correct pricebook for the order type. --></errorMessage>
+        
+        <name>Prevent_Order_Type_Change</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- Orders cannot be created for inactive accounts. Please contact your admin for any concerns --></errorMessage>
+        
+        <name>Restrict_Order_Creation_For_FSM_Account</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- You Cannot Submit Order as Either Order Block Or Credit Block in Account is Checked. --></errorMessage>
+        
+        <name>Restrict_submit_order_for_Credit_Order_V</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- Service Provider Notes ,Equipment Teams Notes,Requested Installation Date field has to be blank if order type is Finished Goods --></errorMessage>
+        
+        <name>Validation_ON_RTF_notes</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- Equipment notes cannot be blank for order type of either Trade asset placement of trade asset retrival. --></errorMessage>
+        
+        <name>Validation_on_equipment_notes</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- usage field has to be blank if order type is finished goods --></errorMessage>
+        
+        <name>Validation_trade_asset_order_type</name>
+        
+    </validationRules>
+</CustomObjectTranslation>

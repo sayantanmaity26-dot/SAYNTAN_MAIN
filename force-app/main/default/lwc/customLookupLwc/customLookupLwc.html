@@ -1,0 +1,21 @@
+<!--
+ *  @name           customLookupLWC
+ *  @author         Vinod Puvvada
+ *  @created Date   05/19/2020
+ *  @description    MR1 Sprint 1, NCPSL-6893 helper LWC Component for bulkTaskGeneratorLwc
+-->
+<template>
+    <lightning-record-edit-form object-api-name={childObjectApiName}>
+            <div  class="slds-grid ">
+                <label class="slds-form-element__label">{fieldLabel}</label>
+                <template if:true={toolRequired}>
+                <lightning-helptext content={helpTool} ></lightning-helptext> <br>
+                </template>
+            </div> 
+            <div class="slds-p-top_medium">
+                <lightning-input-field id="fieldid" required={required} variant="label-hidden" field-name={targetFieldApiName}
+                        value={lookupValue} onchange={handleChange} disabled={disabled}>
+                </lightning-input-field>
+            </div>
+    </lightning-record-edit-form>
+</template>

@@ -1,0 +1,180 @@
+<aura:component controller="UploadAndValidateProductfromLEX" implements="lightning:availableForFlowScreens,force:appHostable,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId" access="global">
+    <aura:attribute name="fileName" type="String" />
+    <aura:attribute name="jsonFileText"  type="String"  /> 
+    <aura:attribute name="proceedButtonVisibility" type="Boolean"/>
+    <aura:attribute name="products" type="String" access="global"/> 
+    <aura:attribute name="uploadProdWithQuantity" type="String" access="global"/> 
+    <aura:attribute name="productsWithQuantity" type="String" access="global"/> 
+    <aura:attribute name="tableVisibility" type="Boolean"/>
+    <aura:attribute name="prod" type="Product2[]"/>
+    <aura:attribute name="objUploadProductfromLEX" type="UploadAndValidateProductfromLEX"/>
+    <aura:attribute name="ListOfProd" type="String" access="global"/>
+    <aura:attribute name="poIdentifier" type="String" access = "global"/>
+<!-- Footer part -->
+    <aura:attribute name="nextLabel" type="String"/>
+    <aura:attribute name="pauseLabel" type="String"/>
+    <aura:attribute name="backLabel" type="String"/>
+    <aura:attribute name="finishLabel" type="String"/>
+    <aura:attribute name="canPause" type="Boolean" />
+    <aura:attribute name="canBack" type="Boolean" />
+    <aura:attribute name="canNext" type="Boolean" />
+    <aura:attribute name="canFinish" type="Boolean" />
+    <aura:handler name="init" value="{!this}" action="{!c.init}" />
+    <!-- End Of Footer Part -->
+    <!--loading spinner start-->
+    <aura:handler event="aura:waiting" action="{!c.showSpinner}"/>
+    <aura:handler event="aura:doneWaiting" action="{!c.hideSpinner}"/>
+    <div class="exampleHolder">
+        <lightning:spinner aura:id="mySpinner" alternativeText="Loading..." title="Loading..." variant="brand" size="medium" class="slds-hide"/>
+    </div>
+    <!-- Loading spinner end-->
+    <!-- Header part -->
+    <div aura:id="actionButtonBar" class="slds-clearfix slds-p-top_medium">
+        
+        <!-- If Previous is available, display to the left -->
+        <div class="slds-float_left">
+            <aura:if isTrue="{!v.canPause}">
+                <lightning:button aura:id="PAUSE" label="{!v.pauseLabel}"
+                                  variant="neutral" onclick="{!c.onButtonPressed}" />
+            </aura:if>
+        </div>
+        <div class="slds-float_right slds-m-top_none">
+            <!-- If Pause, Next, or Finish are available, display to the right --> 
+            <aura:if isTrue="{!v.canBack}">
+                <lightning:button aura:id="BACK" label="{!v.backLabel}"
+                                  variant="neutral" onclick="{!c.onButtonPressed}" />
+            </aura:if>
+            <aura:if isTrue="{!v.tableVisibility}">
+                <aura:if isTrue="{!greaterthan(v.objUploadProductfromLEX.validProdList.length,0)}">
+                    <aura:if isTrue="{!v.canNext}">
+                        <lightning:button aura:id="NEXT" label="{!v.nextLabel}" 
+                                          variant="brand" onclick="{!c.onButtonPressed}" />
+                    </aura:if>
+                </aura:if>
+            </aura:if>
+            <aura:if isTrue="{!v.canFinish}">
+                <lightning:button aura:id="FINISH" label="{!v.finishLabel}"
+                                  variant="brand" onclick="{!c.onButtonPressed}" />
+            </aura:if>
+        </div>
+        <div class="slds-p-top_medium">
+            <hr class="slds-m-bottom_small"/> 
+        </div>        
+    </div>
+    <!-- End Of Header Part -->
+    <div class="slds-m-around_medium">
+        <!-- <div class="slds-card" >  -->
+        <div class="slds-p-around_medium">
+            <h4 class="title slds-text-heading--small"><b>Upload Products</b> </h4>
+            <lightning:input aura:id="file" onchange="{!c.handleFilesChange}" type="file" name="file"
+                           multiple="false"/> 
+            <br/>
+            <div aura:id="dynamicClass" class="slds-text-color_error"> {!v.fileName} </div>
+            <!--  <lightning:button class="buttonlink" label="Click to Proceed" onclick="{!c.createRecords}"/> -->
+        </div>
+        <div class="slds-p-around_medium">
+            <aura:if isTrue="{!v.proceedButtonVisibility}">
+                <!--<a aura:id="buttonid" class="slds-button"  role="button" onclick="{!c.createRecords}">Click here to Proceed</a>-->
+                <lightning:button aura:id="buttonid" variant="brand" label="Validate Products" onclick="{!c.createRecords}"/>
+            </aura:if>
+        </div>
+        <!-- </div> -->
+    </div>
+    <div class="slds-m-around_medium">
+        <aura:if isTrue="{!v.tableVisibility}">
+            <!-- Invalid Product details -->
+            <div class="slds-m-around_medium" >                
+                <div class="slds-clearfix">
+                    <lightning:button class="slds-float_right" variant="brand" iconName="utility:download" label="Export" onclick="{!c.downloadCsv}"/>
+                </div>
+                <aura:if isTrue="{!greaterthan(v.objUploadProductfromLEX.invalidProdList.length,0)}">
+                    <h4 class="title slds-text-heading--medium"><b>Ineligible Products : {!v.objUploadProductfromLEX.invalidProdList.length}</b></h4> <br/>               
+                    <!-- Added the {!v.objUploadAccountfromLEX.invalidAccList.length} to show the count of accounts. For NCPSL-16039 -->
+                    <table class="slds-table slds-table_bordered slds-table_col-bordered slds-table_cell-buffer slds-table_fixed-layout">
+                        <thead>
+                            <tr class="slds-line-height_reset">                     
+                                <th scope="col"><div class="slds-truncate" title="Skew">Product SKU</div></th>
+                                <th scope="col"><div class="slds-truncate" title="Name">Product Name</div></th>         
+                                <th scope="col"><div class="slds-truncate" title="Active">Active</div></th> 
+                                <th scope="col"><div class="slds-truncate" title="Material Type">Material Type</div></th>  
+                                <th scope="col"><div class="slds-truncate" title="Upload Status">Upload Status</div></th>  
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <aura:iteration items="{!v.objUploadProductfromLEX.invalidProdList}" var="invalidProd">
+                                <tr>  
+                                    <td><div class="slds-truncate" title="{!invalidProd.ProductSkew}">{!invalidProd.ProductSkew}</div></td>
+                                    <td><div class="slds-truncate" title="{!invalidProd.ProductName}">{!invalidProd.ProductName}</div></td>                   
+                                    <td><div class="slds-truncate" title="{!invalidProd.active}">{!invalidProd.active}</div></td>  
+                                    <td><div class="slds-truncate" title="{!invalidProd.MaterialType}">{!invalidProd.MaterialType}</div></td> 
+                                    <td><div class="slds-truncate" title="{!invalidProd.prodUploadStatus}">{!invalidProd.prodUploadStatus}</div></td> 
+                                </tr>
+                            </aura:iteration>
+                        </tbody>
+                    </table>
+                </aura:if>
+            </div>
+            <!-- Valid Product Details -->
+            <div class="slds-m-around_medium">
+                <aura:if isTrue="{!greaterthan(v.objUploadProductfromLEX.validProdList.length,0)}">
+                    <h4 class="title slds-text-heading--medium"><b>Eligible Products : {!v.objUploadProductfromLEX.validProdList.length}</b></h4> <br/>
+                    <!-- Added the {!v.objUploadAccountfromLEX.validAccList.length} to show the count of accounts. For NCPSL-16039 -->
+                    <table class="slds-table slds-table_bordered slds-table_col-bordered slds-table_cell-buffer slds-table_fixed-layout">
+                        <thead>
+                            <tr class="slds-line-height_reset">                     
+                                <th scope="col"><div class="slds-truncate" title="Skew">Product SKU</div></th>
+                                <th scope="col"><div class="slds-truncate" title="Name">Product Name</div></th>         
+                                <th scope="col"><div class="slds-truncate" title="Active">Active</div></th> 
+                                <th scope="col"><div class="slds-truncate" title="Material Type">Material Type</div></th>  
+                                <th scope="col"><div class="slds-truncate" title="Upload Status">Upload Status</div></th>  
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <aura:iteration items="{!v.objUploadProductfromLEX.validProdList}" var="validProd">
+                                <tr>                        
+                                    <td><div class="slds-truncate" title="{!validProd.ProductSkew}">{!validProd.ProductSkew}</div></td>
+                                    <td><div class="slds-truncate" title="{!validProd.ProductName}">{!validProd.ProductName}</div></td>                   
+                                    <td><div class="slds-truncate" title="{!validProd.active}">{!validProd.active}</div></td>  
+                                    <td><div class="slds-truncate" title="{!validProd.MaterialType}">{!validProd.MaterialType}</div></td> 
+                                    <td><div class="slds-truncate" title="{!validProd.prodUploadStatus}">{!validProd.prodUploadStatus}</div></td> 
+                                    
+                                </tr>
+                            </aura:iteration>
+                        </tbody>
+                    </table>
+                </aura:if>
+            </div>
+        </aura:if>
+    </div>
+    <!-- Footer part -->
+    <div aura:id="actionButtonBar" class="slds-clearfix slds-p-top_medium">
+        <hr class="slds-m-bottom_small"/> 
+        <!-- If Previous is available, display to the left -->
+        <div class="slds-float_left">
+            <aura:if isTrue="{!v.canPause}">
+                <lightning:button aura:id="PAUSE" label="{!v.pauseLabel}"
+                                  variant="neutral" onclick="{!c.onButtonPressed}" />
+            </aura:if>
+        </div>
+        <div class="slds-float_right slds-m-top_none">
+            <!-- If Pause, Next, or Finish are available, display to the right --> 
+            <aura:if isTrue="{!v.canBack}">
+                <lightning:button aura:id="BACK" label="{!v.backLabel}"
+                                  variant="neutral" onclick="{!c.onButtonPressed}" />
+            </aura:if>
+            <aura:if isTrue="{!v.tableVisibility}">
+                <aura:if isTrue="{!greaterthan(v.objUploadProductfromLEX.validProdList.length,0)}">
+                    <aura:if isTrue="{!v.canNext}">
+                        <lightning:button aura:id="NEXT" label="{!v.nextLabel}" 
+                                          variant="brand" onclick="{!c.onButtonPressed}" />
+                    </aura:if>
+                </aura:if>
+            </aura:if>
+            <aura:if isTrue="{!v.canFinish}">
+                <lightning:button aura:id="FINISH" label="{!v.finishLabel}"
+                                  variant="brand" onclick="{!c.onButtonPressed}" />
+            </aura:if>
+        </div>
+    </div>
+    <!-- End Of Footer Part -->
+</aura:component>

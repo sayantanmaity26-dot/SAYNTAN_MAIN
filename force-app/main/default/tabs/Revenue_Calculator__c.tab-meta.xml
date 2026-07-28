@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CustomTab xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <customObject>true</customObject>
+    
+    <description>as per ncpsl-3420</description>
+    
+    <icon>SharedDocuments/New_Revenue_calculator.png</icon>
+    
+    <motif>Custom162: TV Widescreen</motif>
+    
+</CustomTab>

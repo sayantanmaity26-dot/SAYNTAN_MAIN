@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Numerator_BrewSection__c</fullName>
+    <description>Created as part of NCPSL-107</description>
+    <externalId>false</externalId>
+    <formula>CASE( Water_Filters_Installed_and_Within_Date__c, &quot;Yes&quot;, 1, 0 ) +
+CASE( Drip_Brewers_are_Brewing_Proper_Volume__c, &quot;Yes&quot;, 1, 0 ) +
+CASE( Brewers_Have_Spray_Heads_Parts_Clean__c, &quot;Yes&quot;, 1, 0 ) +
+CASE( Staff_Awareness_of_Equipment_Contacts__c, &quot;Yes&quot;, 1, 0 ) +
+CASE( Clean_Airpots_Shuttles_Servers__c, &quot;Yes&quot;, 1, 0 ) +
+CASE( Dedicated_Hot_Water_Airpot_Shuttle__c, &quot;Yes&quot;, 1, 0 ) +
+CASE( Clean_Labled_Servers_Airports_Shuttles__c, &quot;Yes&quot;, 1, 0 ) +
+CASE( Proper_Drip_Brewer_Cleaning_Supplies__c, &quot;Yes&quot;, 1, 0 ) +
+CASE( Tight_Lid_Closure_on_Shuttles_Airpots__c, &quot;Yes&quot;, 1, 0 ) +
+CASE( Filters_Covered_Protected_Proper_Size__c, &quot;Yes&quot;, 1, 0 ) +
+CASE( Portion_Packs_w_i_Date_Sealed_Unopened__c, &quot;Yes&quot;, 1, 0 ) +
+CASE( Cups_Lids_Stored_Inverted_Protected__c, &quot;Yes&quot;, 1, 0 ) +
+CASE( Coffee_Temp_w_i_Standards_Timers_Used__c, &quot;Yes&quot;, 1, 0 ) +
+CASE( Proper_ground_coffee_portion_pack_used__c, &quot;Yes&quot;, 1, 0 ) +
+CASE( Condiments_Accessible_Clean_Stocked__c, &quot;Yes&quot;, 1, 0 ) +
+CASE( Product_Dispensers_Clean_Functional__c, &quot;Yes&quot;, 1, 0 ) +
+CASE( Operator_has_Full_Roast_Spectrum__c, &quot;Yes&quot;, 1, 0 ) +
+CASE( Only_Brewing_Approved_Branded_Coffee__c, &quot;Yes&quot;, 1, 0 ) +
+CASE( Seasonal_Promo_Auto_shipments_in_Place__c ,&quot;Yes&quot;, 1, 0 )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Numerator BrewSection</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

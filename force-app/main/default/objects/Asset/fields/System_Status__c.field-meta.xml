@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>System_Status__c</fullName>
+    <externalId>false</externalId>
+    <label>System Status</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>I0099</fullName>
+                
+                    <default>false</default>
+                
+                    <label>I0099</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>I0100</fullName>
+                
+                    <default>false</default>
+                
+                    <label>I0100</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+</CustomField>

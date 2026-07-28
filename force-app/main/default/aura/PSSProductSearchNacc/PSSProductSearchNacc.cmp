@@ -1,0 +1,90 @@
+<aura:component implements="lightning:availableForFlowScreens,force:appHostable,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId,force:lightningQuickAction" access="global"
+                controller="KitController" >
+    <aura:attribute name="kits" type="Product2[]" />   
+    <aura:attribute name="issearching" type="Boolean" default="false"/>   
+    <aura:attribute name="selectedProduct" type="List"/>    
+    <aura:attribute name="mycolumns" type="List"/>
+    <aura:attribute name="selectedRows" type="Integer" default="0" />
+    <aura:attribute name="enableInfiniteLoading" type="Boolean" default="true"/>
+    <aura:attribute name="initialRows" type="Integer" default="10"/>
+    <aura:attribute name="currentCount" type="Integer" default="10"/>
+    <aura:attribute name="totalRows" type="Integer" default="0"/>
+    <aura:attribute name="loadOffset" type="Integer" default="1"/>
+    <aura:attribute name="maxRowSelection" type="Integer" default="50"/>
+    <aura:attribute name="products" type="String" access="global"/> 
+    <aura:attribute name="selectedData" type="String" access="global"/> 
+    <aura:attribute name="alldata" type="Product2[]" /> 
+    <aura:attribute name="prevSelectedProduct" type="List"/> 
+    <!-- Footer part -->
+    <aura:attribute name="nextLabel" type="String"/>
+    <aura:attribute name="pauseLabel" type="String"/>
+    <aura:attribute name="backLabel" type="String"/>
+    <aura:attribute name="finishLabel" type="String"/>
+    <aura:attribute name="canPause" type="Boolean" />
+    <aura:attribute name="canBack" type="Boolean" />
+    <aura:attribute name="canNext" type="Boolean" />
+    <aura:attribute name="canFinish" type="Boolean" />
+    <!-- End Of Footer Part -->
+    
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}" />  
+    <aura:handler event="aura:waiting" action="{!c.showSpinner}"/>
+    <aura:handler event="aura:doneWaiting" action="{!c.hideSpinner}"/>
+    <!--loading spinner start-->
+    <div class="exampleHolder">
+        <lightning:spinner aura:id="mySpinner" alternativeText="Loading..." title="Loading..." variant="brand" size="large" class="slds-hide"/>
+    </div>
+    <!-- Loading spinner end-->  
+    
+    <div class="slds-m-around_medium">
+        <div class="slds-text-align_center slds-box slds-box_small" style="padding:0.5rem;background:#16325c">
+            <h4 class="title slds-text-heading--small slds-text-color_inverse"><b>Products</b> </h4>
+        </div>
+        <lightning:layout >
+            <lightning:layoutItem size="6" padding="around-small">
+                <lightning:input type="search" name="searchKey"
+                                 aura:id="searchKey" onchange="{!c.searchKeyChange}" 
+                                 placeholder="Search Products" 
+                                 isLoading="{!v.issearching }" />
+            </lightning:layoutItem>
+        </lightning:layout>
+        
+        <div style="height:350px">
+            <lightning:datatable aura:id="dataTableID" data="{!v.kits}" 
+                                 columns="{!v.mycolumns }" 
+                                 keyField="Id"                             
+                                 hideCheckboxColumn="false"
+                                 selectedRows = "{!v.selectedProduct}"
+                                 onrowselection="{! c.updateSelectedText}" />
+        </div>       
+    </div>
+    
+    <!-- Footer part -->
+    <div aura:id="actionButtonBar" class="slds-clearfix slds-p-top_medium">
+        <hr class="slds-m-bottom_small"/> 
+        <!-- If Previous is available, display to the left -->
+        <div class="slds-float_left">
+            <aura:if isTrue="{!v.canPause}">
+                <lightning:button aura:id="PAUSE" label="{!v.pauseLabel}"
+                                  variant="neutral" onclick="{!c.onButtonPressed}" />
+            </aura:if>
+        </div>
+        <div class="slds-float_right slds-m-top_none">
+            <!-- If Pause, Next, or Finish are available, display to the right --> 
+            <aura:if isTrue="{!v.canBack}">
+                <lightning:button aura:id="BACK" label="{!v.backLabel}"
+                                  variant="neutral" onclick="{!c.onButtonPressed}" />
+            </aura:if>
+            <aura:if isTrue="{!greaterthan(v.selectedProduct.length,0)}">
+                <aura:if isTrue="{!v.canNext}">
+                    <lightning:button aura:id="NEXT" label="{!v.nextLabel}" 
+                                      variant="brand" onclick="{!c.onButtonPressed}" />
+                </aura:if>
+            </aura:if>
+            <aura:if isTrue="{!v.canFinish}">
+                <lightning:button aura:id="FINISH" label="{!v.finishLabel}"
+                                  variant="brand" onclick="{!c.onButtonPressed}" />
+            </aura:if>
+        </div>
+    </div>
+    <!-- End Of Footer Part -->
+</aura:component>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Notes_field_req_if_other_selected</fullName>
+    <active>true</active>
+    <description>as per ncpsl-9827</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,AND( ISPICKVAL( Payment_Cadence_Partnership_Dollars__c , &apos;Other&apos;)  , (ISBLANK( Notes_Other_Partnership_Dollars__c ) )))</errorConditionFormula>
+    <errorMessage>If you select Other under Payment Cadence (Partnership Dollars), please include details in the Notes/Other (Partnership Dollars) field.</errorMessage>
+</ValidationRule>

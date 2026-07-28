@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cold_Brew_Competitor__c</fullName>
+    <externalId>false</externalId>
+    <label>Cold Brew Competitor</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        
+            <controllingField>Cold_Brew_Program__c</controllingField>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>Farmer Brothers</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Farmer Brothers</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Grady’s</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Grady’s</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>HC Valentine</fullName>
+                
+                    <default>false</default>
+                
+                    <label>HC Valentine</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Intelligentsia</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Intelligentsia</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Peet&apos;s Coffee</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Peet&apos;s Coffee</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Rise</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Rise</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Royal Cup</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Royal Cup</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Stumptown</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Stumptown</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Other (RTD)</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Other (RTD)</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Other</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Other</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Farmer Brothers</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Grady’s</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>HC Valentine</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Intelligentsia</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Peet&apos;s Coffee</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Rise</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Royal Cup</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Stumptown</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Other (RTD)</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Other</valueName>
+            
+            </valueSettings>
+        
+        </valueSet>
+    <visibleLines>5</visibleLines>
+</CustomField>

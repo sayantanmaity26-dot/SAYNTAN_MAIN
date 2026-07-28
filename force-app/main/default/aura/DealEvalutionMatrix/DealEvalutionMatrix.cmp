@@ -1,0 +1,80 @@
+<aura:component implements="lightning:availableForFlowScreens,force:appHostable,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId,forceCommunity:availableForAllPageTypes,force:lightningQuickAction" access="global"
+                controller="DealEvalutionMatrixAuraController">
+    <aura:attribute name="detailsPLList" type="List" />
+    <aura:attribute name="recordId" type="String" access="global"/>
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}" />
+    
+ 
+    <div class="slds-m-around_medium" style="overflow:auto !important;">
+                <h3 style="background-color:black;text-align:center;color:white;font-size: 15px; font-weight:bold ">Financial Metrics - Deal Evaluation</h3>
+                <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered">
+                    <thead>
+                        <tr class="slds-line-height_reset"> 
+                            <th scope="col" class="slds-form-element slds-size--1-of-12 td-fixed-width">
+                                <div class="slds-cell-wrap" title=""></div>
+                            </th>
+                            <th style="text-align:center;" scope="col"><div class="slds-truncate" >Year 1</div></th>
+                            <th style="text-align:center;" scope="col"><div class="slds-truncate" >Total Term</div></th>
+                            <th style="text-align:center;" scope="col"><div class="slds-truncate" >Existing Deal</div></th>
+                            <th style="text-align:center;" scope="col"><div class="slds-truncate" >Portfolio</div></th>  
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <aura:iteration items="{!v.detailsPLList}" var="accItr" >
+                            <tr class="slds-hint-parent">
+                                <aura:if isTrue="{!(accItr.parameterName == 'MC %')}">
+                                    <td><div style="text-align:right;" class="slds-truncate" >{!accItr.parameterName}</div></td>
+                                    <aura:if isTrue="{!(accItr.portpolio > accItr.year1)}">
+                                        <td style = 'text-align:center;color:red;font-weight:bold'>{!accItr.year1}%</td>
+                                        <aura:set attribute="else">
+                                            <td style = 'text-align:center;color:green;font-weight:bold'>{!accItr.year1}%</td>
+                                        </aura:set>
+                                    </aura:if>
+                                    <aura:if isTrue="{!(accItr.portpolio > accItr.totalTerm)}">
+                                        <td style = 'text-align:center;color:red;font-weight:bold'>{!accItr.totalTerm}%</td>
+                                        <aura:set attribute="else">
+                                            <td style = 'text-align:center;color:green;font-weight:bold'>{!accItr.totalTerm}%</td>
+                                        </aura:set>
+                                    </aura:if>
+                                    <aura:if isTrue="{!(accItr.portpolio > accItr.exDeal)}">
+                                        <td style = 'text-align:center;color:red;font-weight:bold'>{!accItr.exDeal}%</td>
+                                        <aura:set attribute="else">
+                                            <td style = 'text-align:center;color:green;font-weight:bold'>{!accItr.exDeal}%</td>
+                                        </aura:set>
+                                    </aura:if>
+                                    <td style = 'text-align:center;font-weight:bold'>{!accItr.portpolio}%</td>  
+                                </aura:if>
+                                <aura:if isTrue="{!(accItr.parameterName == 'NPS')}">
+                                    <td><div style="text-align:right;" class="slds-truncate" >{!accItr.parameterName}</div></td>
+                                    <td><div style="text-align:center;"><lightning:formattedNumber value="{!accItr.year1}" style="currency" currencyCode="USD" minimumFractionDigits="2" maximumFractionDigits="2"/></div></td>
+                                    <td><div style="text-align:center;"><lightning:formattedNumber value="{!accItr.totalTerm}" style="currency" currencyCode="USD" minimumFractionDigits="2" maximumFractionDigits="2"/></div></td>
+                                    <td><div style="text-align:center;"><lightning:formattedNumber value="{!accItr.exDeal}" style="currency" currencyCode="USD" minimumFractionDigits="2" maximumFractionDigits="2"/></div></td>
+                                    <td><div style="text-align:center;"></div></td>
+                                </aura:if>
+                                <aura:if isTrue="{!(accItr.parameterName == 'Total Customer Trade')}">
+                                    <td><div style="text-align:right;" class="slds-truncate" >{!accItr.parameterName}</div></td>
+                                    <td><div style="text-align:center;">{!accItr.year1}%</div></td>
+                                    <td><div style="text-align:center;">{!accItr.totalTerm}%</div></td>
+                                    <td><div style="text-align:center;">{!accItr.exDeal}%</div></td>
+                                    <td><div style="text-align:center;"></div></td>
+                                </aura:if>
+                                <aura:if isTrue="{!(accItr.parameterName == 'Total Allowances Rate (Cust Trade + Dist Fees + Cash Discount)')}">
+                                    <td><div style="text-align:right;" class="slds-truncate" >{!accItr.parameterName}</div></td>
+                                    <td><div style="text-align:center;">{!accItr.year1}%</div></td>
+                                    <td><div style="text-align:center;">{!accItr.totalTerm}%</div></td>
+                                    <td><div style="text-align:center;">{!accItr.exDeal}%</div></td>
+                                    <td><div style="text-align:center;">{!accItr.portpolio}%</div></td>
+                                </aura:if>
+                                <aura:if isTrue="{!(accItr.parameterName == 'NNS')}">
+                                    <td><div style="text-align:right;" class="slds-truncate" >{!accItr.parameterName}</div></td>
+                                    <td><div style="text-align:center;"><lightning:formattedNumber value="{!accItr.year1}" style="currency" currencyCode="USD" minimumFractionDigits="2" maximumFractionDigits="2"/></div></td>
+                                    <td><div style="text-align:center;"><lightning:formattedNumber value="{!accItr.totalTerm}" style="currency" currencyCode="USD" minimumFractionDigits="2" maximumFractionDigits="2"/></div></td>
+                                    <td><div style="text-align:center;"><lightning:formattedNumber value="{!accItr.exDeal}" style="currency" currencyCode="USD" minimumFractionDigits="2" maximumFractionDigits="2"/></div></td>
+                                    <td><div style="text-align:center;"></div></td>                                    
+                                </aura:if>
+                            </tr>
+                        </aura:iteration>
+                    </tbody> 
+                </table>
+            </div>
+</aura:component>

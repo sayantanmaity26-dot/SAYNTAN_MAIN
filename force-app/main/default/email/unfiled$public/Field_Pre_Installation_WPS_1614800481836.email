@@ -1,0 +1,49 @@
+<html>
+ <head>
+  <title></title>
+ </head>
+ <body style="height: auto; min-height: auto;">
+  <p><img alt="email header_NPS_1342x107" src="{[devName:email_header_NPS_1342x1071]}" title="email header_NPS_1342x107" /></p>
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Hello<span style="color:#1F4E79;">&nbsp;</span>{{{Recipient.FirstName}}}<span style="color: rgb(31, 78, 121);">,&nbsp;&nbsp;</span></span></span></p> <span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span lang="EN-US">Welcome to Nestle Professional Solutions. I am the representative who will assist with coordinating your initial product and equipment orders, installation, marketing set up, and staff training. </span><br /> <br /> <span lang="EN-US">See below for important information about the next steps regarding your installation. We will work together to finalize your opening timeline.</span></span></span>
+  <p style="text-align:center;background:#D5DCE4;"><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong><u><span style="color: black;">INITIAL PRODUCT &amp; EQUIPMENT ORDER</span></u></strong></span></span></p>
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span lang="EN-US">Please review the attached equipment and product orders and <b><u>sign and return</u><i> </i></b>with your approval or recommended changes. Once approved, I will be able to submit your order to support your installation</span></span></span></p>
+  <p style="text-align:center;background:#D5DCE4;"><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong><u><span style="color: black;">EQUIPMENT INSTALLATION</span></u></strong>&nbsp;</span></span></p>
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span lang="EN-US">For a successful start, the following must be completed and returned to me five business days prior to installation:</span></span></span></p>
+  <ul style="margin-top:0in;list-style-type:circle">
+   <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><u>Close-up photos of:</u></span></span>
+    <ul style="margin-top:0in;list-style-type:disc">
+     <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Each electrical outlet</span></span></li>
+     <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Each water line</span></span></li>
+     <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Drilled hole in counter</span></span></li>
+     <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Drain</span></span></li>
+    </ul></li>
+   <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><u>Completed pre-installation checklist</u>&nbsp;- <span lang="EN-US">Site Readiness is <b><i>critical</i></b> to a smooth install. Please share the attached “Pre-installation checklist” sheets with your engineering/facilities team and let me know if there are any questions.</span></span></span></li>
+  </ul>
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp;<span lang="EN-US"><span style="color:black">If the above is not received as requested, it can impact your targeted installation date.</span></span></span></span></p>
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><em>*If the technician arrives on the scheduled day and is unable to complete installation due to the above requirements not being met, a site-not-ready fee of up to $300.00 </em><i><span lang="EN-US"><span style="color:black">per piece of </span></span></i><em>equipment may be assessed. Additionally,</em><i><span lang="EN-US"><span style="color:black"> rescheduling due to not meeting these requirements may significantly delay your installation based on availability.</span></span></i></span></span></p>
+  <p style="text-align:center;background:#D5DCE4;"><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong><u><span style="color: black;">STAFF TRAINING</span></u></strong></span></span></p>
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Prior to training, the following tasks must be completed: </span></span></p>
+  <ul style="list-style-type:circle">
+   <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span lang="EN-US">Designate a “Brand Champion” or manager to serve as your onsite program expert. They will be responsible for unpacking and setting up your space according to the </span><a href="https://www.nestlecoffeepartnerssl.com/media/downloads/opbrandexptoolkit/WPS-Espresso-Frappuccino-Requirements-and-Setup-Guide.pdf" style="color:#0563c1; text-decoration:underline">Espresso Bar Set Up Guide</a><span lang="EN-US"> prior to training and should also be familiar with our website. </span></span></span></li>
+   <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:black"><span lang="EN-US">Register managers for portal access by clicking create profile on our Customer Portal at </span><a href="https://www.nestlecoffeepartnerssl.com/" style="color:#0563c1; text-decoration:underline">https://www.nestlecoffeepartnerssl.com</a><span lang="EN-US"> using your account number {{{Account.SAP_Ext_ID__c}}} and zip code. Utilize the </span><a href="https://www.nestlecoffeepartnerssl.com/media/downloads/adapting-customer-experience/NCPSL-Website-Registration-Instructions.pdf" style="color:#0563c1; text-decoration:underline">Customer Portal Registration Guide</a><span lang="EN-US"> for help.</span></span></span></span></li>
+   <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span lang="EN-US"><span style="color:black">Register non-managers the same way as above but have them add TRN to the end of the account number during registration to disable ordering privileges. See the </span><a href="https://www.nestlecoffeepartnerssl.com/media/downloads/operator-training/Solutions-Lab-Onboarding-Training-Guide.pdf" style="color:#0563c1; text-decoration:underline">Onboarding Training Guide</a><span style="color:black"> for assistance and examples.</span></span></span></span></li>
+  </ul>
+  <ol style="list-style-type:circle">
+   <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Supplies needed for training: &nbsp;</span></span>
+    <ul style="list-style-type:disc">
+     <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Ice</span></span></li>
+     <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">2% milk (2 gallons)</span></span></li>
+     <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Whole milk (2 gallons)</span></span></li>
+     <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Heavy whipping cream (1 quart)</span></span></li>
+     <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span lang="EN-US">Clean cloth/paper bar towels and sanitizer solution</span></span></span></li>
+     <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Permanent &amp; dry eraser markers&nbsp; </span></span></li>
+    </ul></li>
+  </ol>
+  <p style="text-align:center;background:#D5DCE4;"><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong><u><span style="color: black;">ADDITIONAL ACCOUNT INFORMATION</span></u></strong></span></span></p>
+  <ul style="margin-top:0in;list-style-type:circle">
+   <li style="margin-left:8px"><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span lang="EN-US">Your representative managing your installation is&nbsp;<span style="color:red">[INSERT NAME]</span>.</span></span></span><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"> </span></span></li>
+   <li style="margin-left:8px"><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span lang="EN-US">Upon completion of your opening, you will work with your assigned account manager moving forward <span style="color:red">[INSERT NAME]</span>.</span></span></span></li>
+  </ul>
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span lang="EN-US"><span style="color:black">Thank you for your partnership.</span></span><br /> <br /> <span lang="EN-US"><span style="color:red">&lt;INSERT SIGNATURE&gt;</span></span><br /> <br /> <b><u><span lang="EN-US" style="background:yellow"><span style="color:#1f4e79">FOR REFERENCE ONLY. REMOVE BELOW BEFORE SENDING TO CUSTOMER!</span></span></u></b><br /> <br /> <b><u><span lang="EN-US"><span style="color:red">Attachments:</span></span></u></b><br /> <span lang="EN-US"><span style="color:red">Pre-installation Checklist</span></span></span></span><br /> &nbsp;</p>
+ </body>
+</html>

@@ -1,0 +1,2257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Trade_Asset_Material_Type__c</fullName>
+    <label>Trade Asset Material Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>1.5 SAT-BR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>1.5 SAT-BR</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>1.5 SHTL</fullName>
+                
+                    <default>false</default>
+                
+                    <label>1.5 SHTL</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>3.0 SAT-BR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>3.0 SAT-BR</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>3.0 SHTL</fullName>
+                
+                    <default>false</default>
+                
+                    <label>3.0 SHTL</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>3BSKTBNKR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bunker 3 Basket</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>4BSKTBNKR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bunker 4 Basket</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>5BSKTBNKR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bunker 5 Basket</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6BSKTBNKR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bunker 6 Basket</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>7BSKTBNKR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bunker 7 Basket</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>ALEG_8100</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Alegria 8100</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>ALEG_8130</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Alegria 8130</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>ALEG_840</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Alegria 840</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>AROMAT</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Aromat</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>AS22</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Astro 2 Drink</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>AS33</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Astro 3 Drink</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>AS44</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Astro 4 Drink</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>ASCOBRA</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Astro Juice Cobra</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>AUTOFILL</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Autofill Ultra</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B&amp;W3</fullName>
+                
+                    <default>false</default>
+                
+                    <label>BLACK AND WHITE</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BANQUETII</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Banquet II</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BIB</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bag in Box</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BICYCLECRT</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bicycle Cart</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BLENDER</fullName>
+                
+                    <default>false</default>
+                
+                    <label>BLENDER</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BLOOMAUTO</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bloom Auto</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BLOOMFIELD</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bloomfield</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BLOOMGRIND</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bloom Grinder</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BLOOMTEA</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bloom Tea</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BNB_GUN_RK</fullName>
+                
+                    <default>false</default>
+                
+                    <label>BNB Gun w/Racks</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BNB_TEA</fullName>
+                
+                    <default>false</default>
+                
+                    <label>BNB Tea Unit</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BOOTH</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Booth</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BRCUP</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bremer Cup Warmer</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BREMER</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bremer</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BUNKER_FS</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bunker FS</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BUNN</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bunn</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BUNNAPS</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bunn Air Pot Brewer</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BUNNAUTO</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bunn Automatic Coffe</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BUNNCAPP</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Powder Cappuccino</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BUNNGRIND</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bunn Grinder</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BUNNHVBREW</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bunn  HV Brewer</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BUNNJDF</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bunn JDF</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BUNNJDFSS</fullName>
+                
+                    <default>false</default>
+                
+                    <label>BunnJDFSilverSeries</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BUNNPOUR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bunn Pourover Coffee</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BUNNSAT</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bunn Satellite Brewe</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BUNNTEA</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bunn Tea Brewer</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BUNNTEAD</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bunn Tea Dispenser</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BUNNULTRA</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bunn Ultra</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BUNNURN</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bunn Urn Coffee</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CD 2000</fullName>
+                
+                    <default>false</default>
+                
+                    <label>CD 2000</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CD 3000</fullName>
+                
+                    <default>false</default>
+                
+                    <label>CD 3000</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CD 600</fullName>
+                
+                    <default>false</default>
+                
+                    <label>CD 600</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CECILAUTO</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Cecilware AutoCoffee</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CECILCAPP</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Cecilware Cappacino</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CECILHC</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Cecilware HC</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CECILTEA</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Cecilware Tea Brewer</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CECILURN</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Cecilware Urn Coffee</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CF-1</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Container Filler</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CHILLERS</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Chillers</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CLASSICBRW</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Classic Brew</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>COFFETEK</fullName>
+                
+                    <default>false</default>
+                
+                    <label>COFFETEK</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>COFFINLG</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Coffin Large</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>COFFINSM</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Coffin Small</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CONCEPT4</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Concept 4</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CONCEPT6</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Concept 6</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>COOLPRO</fullName>
+                
+                    <default>false</default>
+                
+                    <label>CoolPro</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>COUNTERTOP</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Countertop</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CRANE_TT</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Crane TT</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CRATHCO</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Crathco</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CREAMER</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bulk Creamer</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CS-1</fullName>
+                
+                    <default>false</default>
+                
+                    <label>CncontratStorageUnit</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CURTIS</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Curtis</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CURTISAIR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Curtis Airpot</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CURTISAUTO</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Curtis Automatic Cof</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CURTISCAPP</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Curtis Cappuccino</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CURTISGRIN</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Curtis Grinder</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CURTISPOUR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Curtis Pour-over</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CURTISSAT</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Curtis Satellite</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CURTISSATB</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Curtis Satellite Brw</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CURTISTEA</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Curtis Tea Brewer</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CURTISTEAD</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Curtis Tea Dispenser</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CURTISURN</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Curtis Urn Coffee</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CURTISWARM</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Curtis Warmer</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CUST_OWNED</fullName>
+                
+                    <default>false</default>
+                
+                    <label>CUSTOMER OWNED</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CUSTOM </fullName>
+                
+                    <default>false</default>
+                
+                    <label>CUSTOM </label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>DIPCAB8H</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Dip Cabinet 8H</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>DIPCAB9HPL</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Dip Cabinet 9HPL</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>DISP_TOWER</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Dispensing Tower</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>ENDURO</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Enduro</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>ESPRESSO</fullName>
+                
+                    <default>false</default>
+                
+                    <label>ESPRESSO</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>EXP2</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Express II</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>EXP4</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Express IV</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>EXPEXTRA</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Express Extra</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>EXPTOUCH</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Express Touch</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FETCO  </fullName>
+                
+                    <default>false</default>
+                
+                    <label>Fetco  </label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FILTRATION</fullName>
+                
+                    <default>false</default>
+                
+                    <label>FILTRATION</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>GMAPS</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Grindmaster Air Pot</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>GMAUTO</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Grindmaster Automati</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>GMPOUR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Grindmaster Pourover</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>GMSAT</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Grindmaster Satellit</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>GRINDER</fullName>
+                
+                    <default>false</default>
+                
+                    <label>GRINDER</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>GROCUP1D</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Grocery Upright 1D</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>GROCUP2D</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Grocery Upright 2D</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>GROCUP3D</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Grocery Upright 3D</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>HOTCHOC</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bremer Hot Chocolate</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>HV_BIB</fullName>
+                
+                    <default>false</default>
+                
+                    <label>High Volume BIB Disp</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>HWS</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Hot Water System</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>ICED-TBR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>ICED-TBR</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>ICED-TDISP</fullName>
+                
+                    <default>false</default>
+                
+                    <label>ICED-TDISP</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>ICEDISP</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Ice Dispenser</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>ICEMAKER</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Ice Maker</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>ICUP</fullName>
+                
+                    <default>false</default>
+                
+                    <label>ICUP</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>IMPULSE</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Impulse</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>JAVAG2QBD2</fullName>
+                
+                    <default>false</default>
+                
+                    <label>JavaGiant2QckBrw2wrm</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>JAVAG2QBD3</fullName>
+                
+                    <default>false</default>
+                
+                    <label>JavaGiant2QckBrw3wrm</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>JAVAGNT2</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Java Giant 2</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>JAVAGNT2LP</fullName>
+                
+                    <default>false</default>
+                
+                    <label>JavaGiant2LowProfile</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>JAVAGNT2QB</fullName>
+                
+                    <default>false</default>
+                
+                    <label>JavaGiant2QuickBrew</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>JAVAGNT3</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Java Giant 3</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>JAVAGNTMC5</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Java Super Filler</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>JETSPRAY</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Jet Spray</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>JUBILEE2</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Jubilee 2</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>KARMA</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Karma</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>KARMATEA</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Karma Tea Dispenser</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>KARMAWHIP</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Karma Whipper</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>KIOSK</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Kiosk</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>LANCER</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Lancer</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>LIL&apos;FELLA</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Lil&apos; Fella 4 HD Disp</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>LIQ_COFFEE</fullName>
+                
+                    <default>false</default>
+                
+                    <label>LIQUID COFFEE</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>LIQUIDCAPP</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Liquid Cappuccino</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>LQFRSHDUAL</fullName>
+                
+                    <default>false</default>
+                
+                    <label>LiquiFresh Dual</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>LQFRSHQUAD</fullName>
+                
+                    <default>false</default>
+                
+                    <label>LiquiFresh Quad</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>LQFRSHSNGL</fullName>
+                
+                    <default>false</default>
+                
+                    <label>LiquiFresh Single</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>MAGNUS</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Magnus</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>MEGA-BR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>MEGA-BR</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>MEGA-S </fullName>
+                
+                    <default>false</default>
+                
+                    <label>MEGA-S </label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>MICROFRZR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Micro Freezer</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>MILANO</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Milano</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>MILL4</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Millenium 4</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>MILL6</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Millennium 6</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>MINIUPRGHT</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Mini Upright</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>MISC  </fullName>
+                
+                    <default>false</default>
+                
+                    <label>MISC  </label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>MOBILE</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Mobile</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>MULTI-FILL</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Multi-Fill</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>NEWCO</fullName>
+                
+                    <default>false</default>
+                
+                    <label>NEWCO</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>ON THE GO</fullName>
+                
+                    <default>false</default>
+                
+                    <label>ON THE GO</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>PEDESTAL</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Pedestal</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>PHOENIX</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Phoenix</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>PINNACLE</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Pinnacle</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>PM00</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Structure</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>PM01</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Plant + Machinery</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>PM02</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Movable Machinery</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>PM03</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Intangible items</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>PM04</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Buildings</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>PM11</fullName>
+                
+                    <default>false</default>
+                
+                    <label>RTF Plant+Machinery</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>PM12</fullName>
+                
+                    <default>false</default>
+                
+                    <label>RTF MovableMachinery</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>PM21</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Critical Static</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>PM22</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Critical Moveable</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>PM31</fullName>
+                
+                    <default>false</default>
+                
+                    <label>NonCritical Static</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>PM32</fullName>
+                
+                    <default>false</default>
+                
+                    <label>NonCritical Moveable</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>PUSHCART</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Pushcart</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>QUANT2</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Quantum 2</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>QUANT3</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Quantum 3</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>QUANT4</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Quantum 4</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>QUEST2</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Quest 2</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>QUEST3</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Quest 3</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>QUEST4</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Quest 4</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>RS-3</fullName>
+                
+                    <default>false</default>
+                
+                    <label>RS-3</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>RTS</fullName>
+                
+                    <default>false</default>
+                
+                    <label>RTS Equipment</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>RTS-1</fullName>
+                
+                    <default>false</default>
+                
+                    <label>RTS Option 1</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>RTS-2</fullName>
+                
+                    <default>false</default>
+                
+                    <label>RTS Option 2</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>RTS-3</fullName>
+                
+                    <default>false</default>
+                
+                    <label>RTS Option 3</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>RTS3DRK</fullName>
+                
+                    <default>false</default>
+                
+                    <label>RTS 3 Drink</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>SAP-BR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP-BR</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>SERENADECB</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Serenade Cabinets</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>SERENADE-FS</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SERENADE-FS</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>SERENADE-OCS</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SERENADE-OCS</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>SERVEND</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Servend</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>SODA</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Soda</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>SPECCAPP</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Specialty Capp</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>SPECIALTY</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SPECIALTY</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>SPECTRAS</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Spectra</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>SPECTRUM</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Spectrum</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T_ASSET01</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Coffee Machine</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T_ASSET02</fullName>
+                
+                    <default>false</default>
+                
+                    <label>R&amp;G Coffee Machine</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T_ASSET03</fullName>
+                
+                    <default>false</default>
+                
+                    <label>LiquidCoffee Machine</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T_ASSET04</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SolubleCoffeeMachine</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T_ASSET05</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Confect. Dispenser</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T_ASSET06</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Beverage Dispenser</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T_ASSET07</fullName>
+                
+                    <default>false</default>
+                
+                    <label>MashPotato Dispenser</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T_ASSET08</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Soup Dispenser</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T_ASSET09</fullName>
+                
+                    <default>false</default>
+                
+                    <label>LiquiCreamerMachine</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T_ASSET10</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Food Warmer</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T_ASSET11</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Snack Machine</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T_ASSET12</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Frozen Food Freezer</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T_ASSET13</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Water Cooler</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T_ASSET14</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Ice Cream Freezer</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T_ASSET15</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Chilled Cooler</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T_ASSET16</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Alegria</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T_ASSET18</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Viaggi</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T_ASSET19</fullName>
+                
+                    <default>false</default>
+                
+                    <label>AVM</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T_ASSET20</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Other TTM</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T_ASSET21</fullName>
+                
+                    <default>false</default>
+                
+                    <label>KOMO</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T-JET</fullName>
+                
+                    <default>false</default>
+                
+                    <label>T-Jet</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>TAP-BR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>TAP-BR</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>TAYGRANITA</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Taylor Granita</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>TD-100</fullName>
+                
+                    <default>false</default>
+                
+                    <label>TD-100</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>TOPPER</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Topper</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>UNKNOWN</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Unknown</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>V-PRO-FS</fullName>
+                
+                    <default>false</default>
+                
+                    <label>V-PRO-FS</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>V-PRO-OCS</fullName>
+                
+                    <default>false</default>
+                
+                    <label>V-PRO-OCS</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>VCAFE</fullName>
+                
+                    <default>false</default>
+                
+                    <label>V-Cafe</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>VENDING</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Vending</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>VITA_2STEP</fullName>
+                
+                    <default>false</default>
+                
+                    <label>2 Step Timer Blender</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>VITA_DRINK</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Vita DrinkMachineAdv</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>VITA_PORT</fullName>
+                
+                    <default>false</default>
+                
+                    <label>PBS Ice Shaver</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>VITA_QUIET</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Vita Quiet One</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>VITA_TOUCH</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Touch &amp; Go Blend Sta</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>VIVA24</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bremer VIVA 24</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>WARMER</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Warmer</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>WATER_TWER</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WATER TOWER</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>WILSHIRE</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Wilshire</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>WUNDERBAR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Wunderbar Sauce</label>
+                
+                </value>
+            
+            <value>
+                <fullName>CHAMELEON</fullName>
+                <default>false</default>
+                <label>CHAMELEON</label>
+            </value>
+            <value>
+                <fullName>KRTH</fullName>
+                <default>false</default>
+                <label>Krea Touch</label>
+            </value>
+            <value>
+                <fullName>VITROX1ES</fullName>
+                <default>false</default>
+                <label>NESCAFE VITRO X1 ESP</label>
+            </value>
+            <value>
+                <fullName>VITROX1IN</fullName>
+                <default>false</default>
+                <label>NESCAFE VITRO X1 INS</label>
+            </value>
+            <value>
+                <fullName>ESP-NUOVA</fullName>
+                <default>false</default>
+                <label>ESPRESSO-NUOVA</label>
+            </value>
+            <value>
+                <fullName>ESP-SEB</fullName>
+                <default>false</default>
+                <label>ESPRESSO-SEB</label>
+            </value>
+            </valueSetDefinition>
+        
+        </valueSet>
+</CustomField>

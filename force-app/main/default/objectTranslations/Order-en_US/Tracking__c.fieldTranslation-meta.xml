@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Tracking number(s) provided --></help>
+    <label><!-- Tracking --></label>
+    <name>Tracking__c</name>
+</CustomFieldTranslation>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restriction_for_selection_of_Frappuccino</fullName>
+    <active>true</active>
+    <description>Created as part of NCPSL -1935</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false, 
+IF( ISPICKVAL( Frappuccino_Program__c , &apos;Frappuccino&apos;) ,  NOT(TEXT( Espresso_Program__c ) =&apos;SBUX&apos;) , false))</errorConditionFormula>
+    <errorMessage>Frappuccino cannot be added as a program unless SBUX Espresso program is also selected.</errorMessage>
+</ValidationRule>

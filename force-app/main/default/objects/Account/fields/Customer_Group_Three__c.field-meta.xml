@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Customer_Group_Three__c</fullName>
+    <externalId>false</externalId>
+    <label>Customer Group Three</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>T24</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Alaska Airlines</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T12</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Available for Use</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T15</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Available for Use2</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T27</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Available for Use3</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T43</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Available for Use 10</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T44</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Available for Use 11</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T45</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Available for Use 12</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T46</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Available for Use 13</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T47</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Available for Use 14</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T48</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Available for Use 15</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T37</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Available for Use 4</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T38</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Available for Use 5</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T39</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Available for Use 6</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T40</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Available for Use 7</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T41</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Available for Use 8</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T42</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Available for Use 9</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T14</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Barnes and Noble Inc</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T23</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Canada University</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T29</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Catalyst Kitchens</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T25</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Chevron</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T30</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Courtesy Products</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T17</fullName>
+                
+                    <default>false</default>
+                
+                    <label>DCE (Luxury)</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T13</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Fine Dining</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T20</fullName>
+                
+                    <default>false</default>
+                
+                    <label>FS Dist (no K-Cups)</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T21</fullName>
+                
+                    <default>false</default>
+                
+                    <label>FS Dist C Stores</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T22</fullName>
+                
+                    <default>false</default>
+                
+                    <label>FS Dist with K-Cups</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T34</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Joyride</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T31</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Lavazza Professional</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T28</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Marich Confectionery</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T35</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Mccormick</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T32</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Military</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T19</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Office Coffee</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T26</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Subway</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T33</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Sysco</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T03</fullName>
+                
+                    <default>false</default>
+                
+                    <label>TI Only</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T00</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Open Coded</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T07</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SBC + TI</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T18</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SBC Kiosk</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T02</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SBC Only</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T04</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SBUX + SBC</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T16</fullName>
+                
+                    <default>false</default>
+                
+                    <label>US FS Barnes &amp; Noble</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T09</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SBUX + SBC + Frap</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T06</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SBUX + SBC + TI</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T10</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SBUX + SBC + TI+Frap</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T05</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SBUX + TI</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T11</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SBUX + TI + Frap</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T01</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SBUX Only</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T08</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SBUX Only + Frap</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>T36</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Wyndham</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+</CustomField>

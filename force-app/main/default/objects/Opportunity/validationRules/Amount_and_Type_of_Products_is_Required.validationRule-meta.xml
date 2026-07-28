@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Amount_and_Type_of_Products_is_Required</fullName>
+    <active>true</active>
+    <description>If Yes is selected on field,Base Quantity Required?, user should provide the value in the field, Amount and Type of Products</description>
+    <errorConditionFormula>IF( CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c, $Profile.Name),
+false,
+AND(
+RecordType.DeveloperName = &apos;Contract_Opportunity&apos;,
+AND(ISPICKVAL( Base_Quantity_Required__c , &apos;Yes&apos;),ISBLANK( Amount_and_Type_of_Products__c ))
+)
+)</errorConditionFormula>
+    <errorDisplayField>Amount_and_Type_of_Products__c</errorDisplayField>
+    <errorMessage>Provide Minimum Quantity Description.</errorMessage>
+</ValidationRule>

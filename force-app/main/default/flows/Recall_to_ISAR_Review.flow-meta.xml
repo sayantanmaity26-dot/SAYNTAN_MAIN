@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>58.0</apiVersion>
+    <assignments>
+        <name>Account_Assignement</name>
+        <label>Account Assignement</label>
+        <locationX>549</locationX>
+        <locationY>472</locationY>
+        <assignmentItems>
+            <assignToReference>Fetch_Account_Details.RecordTypeId</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Fetch_Recordtype_ID.Id</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>Fetch_Account_Details.Account_Type__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Under ISAR Review</stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>Fetch_Account_Details.SAP_Account_Status__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue></stringValue>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>Fetch_Account_Details.Automation_Date_Time__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>DateTime</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Account_Update</targetReference>
+        </connector>
+    </assignments>
+    <environments>Default</environments>
+    <formulas>
+        <name>DateTime</name>
+        <dataType>DateTime</dataType>
+        <expression>NOW()</expression>
+    </formulas>
+    <formulas>
+        <name>Error_Check</name>
+        <dataType>String</dataType>
+        <expression>MID(
+{!$Flow.FaultMessage},
+FIND(&apos;FIELD_CUSTOM_VALIDATION_EXCEPTION&apos;, {!$Flow.FaultMessage} )+34,
+(
+   LEN({!$Flow.FaultMessage} ) - 
+   (FIND(&apos;FIELD_CUSTOM_VALIDATION_EXCEPTION&apos;, {!$Flow.FaultMessage} )+34)
+) - 
+(
+   LEN({!$Flow.FaultMessage} ) - 
+   FIND(&apos;. You can look up ExceptionCode&apos;, {!$Flow.FaultMessage} )
+)
+)</expression>
+    </formulas>
+    <formulas>
+        <name>FlowError</name>
+        <dataType>String</dataType>
+        <expression>MID(
+{!$Flow.FaultMessage},
+FIND(&apos;FIELD_CUSTOM_VALIDATION_EXCEPTION&apos;, {!$Flow.FaultMessage} )+34,
+(
+   LEN({!$Flow.FaultMessage} ) - 
+   (FIND(&apos;FIELD_CUSTOM_VALIDATION_EXCEPTION&apos;, {!$Flow.FaultMessage} )+34)
+) - 
+(
+   LEN({!$Flow.FaultMessage} ) - 
+   FIND(&apos;. You can look up ExceptionCode&apos;, {!$Flow.FaultMessage} )
+)
+)</expression>
+    </formulas>
+    <interviewLabel>Recall to ISAR Review {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Recall to ISAR Review</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>FREE_FORM_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>Flow</processType>
+    <recordLookups>
+        <name>Fetch_Account_Details</name>
+        <label>Fetch Account Details</label>
+        <locationX>541</locationX>
+        <locationY>215</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Fetch_Recordtype_ID</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>recordId</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Account</object>
+        <queriedFields>Id</queriedFields>
+        <queriedFields>Account_Type__c</queriedFields>
+        <queriedFields>SAP_Account_Status__c</queriedFields>
+        <queriedFields>RecordTypeId</queriedFields>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <name>Fetch_Recordtype_ID</name>
+        <label>Fetch Recordtype ID</label>
+        <locationX>544</locationX>
+        <locationY>350</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Account_Assignement</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>DeveloperName</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Prospect</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>RecordType</object>
+        <queriedFields>Id</queriedFields>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <name>Account_Update</name>
+        <label>Account Update</label>
+        <locationX>552</locationX>
+        <locationY>623</locationY>
+        <faultConnector>
+            <targetReference>Error_Screen</targetReference>
+        </faultConnector>
+        <inputReference>Fetch_Account_Details</inputReference>
+    </recordUpdates>
+    <screens>
+        <name>Error_Screen</name>
+        <label>Error Screen</label>
+        <locationX>558</locationX>
+        <locationY>821</locationY>
+        <allowBack>true</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>true</allowPause>
+        <fields>
+            <name>Error</name>
+            <fieldText>&lt;p&gt;{!FlowError}&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+        </fields>
+        <showFooter>true</showFooter>
+        <showHeader>true</showHeader>
+    </screens>
+    <start>
+        <locationX>401</locationX>
+        <locationY>40</locationY>
+        <connector>
+            <targetReference>Fetch_Account_Details</targetReference>
+        </connector>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>recordId</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Reset_Extension_Flag__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This is the field the invokes the flow for the extension complete</description>
+    <label>Reset Extension Flag</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

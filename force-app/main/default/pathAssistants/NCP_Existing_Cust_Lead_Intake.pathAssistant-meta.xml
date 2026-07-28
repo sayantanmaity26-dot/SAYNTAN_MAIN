@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <active>true</active>
+    
+    <entityName>Lead</entityName>
+    
+    <fieldName>Status</fieldName>
+    
+    <masterLabel>NCP Existing Cust Lead Intake</masterLabel>
+    
+    <pathAssistantSteps>
+        
+        <fieldNames>Closed_Reason__c</fieldNames>
+        
+        <picklistValueName>Closed</picklistValueName>
+        
+    </pathAssistantSteps>
+    
+    <pathAssistantSteps>
+        
+        <fieldNames>Disqualification_Reason__c</fieldNames>
+        
+        <picklistValueName>NCP_Disqualified</picklistValueName>
+        
+    </pathAssistantSteps>
+    
+    <pathAssistantSteps>
+        
+        <info>&lt;p&gt;Engage with the Lead on Campaign interest.&lt;/p&gt;</info>
+        
+        <picklistValueName>Working</picklistValueName>
+        
+    </pathAssistantSteps>
+    
+    <recordTypeName>Existing_Customer_Lead_Intake</recordTypeName>
+    
+</PathAssistant>

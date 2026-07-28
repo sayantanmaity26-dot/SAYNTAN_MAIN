@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sub_Type__c</fullName>
+    <externalId>false</externalId>
+    <label>Sub Type</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>SUBX Coffee</fullName>
+                <default>false</default>
+                <label>SUBX Coffee</label>
+            </value>
+            <value>
+                <fullName>SBC Coffee</fullName>
+                <default>false</default>
+                <label>SBC Coffee</label>
+            </value>
+            <value>
+                <fullName>Sales</fullName>
+                <default>false</default>
+                <label>Sales</label>
+            </value>
+            <value>
+                <fullName>Discount</fullName>
+                <default>false</default>
+                <label>Discount</label>
+            </value>
+            <value>
+                <fullName>Dist Fees FS</fullName>
+                <default>false</default>
+                <label>Dist Fees FS</label>
+            </value>
+            <value>
+                <fullName>Dist Fees OCS</fullName>
+                <default>false</default>
+                <label>Dist Fees OCS</label>
+            </value>
+            <value>
+                <fullName>Product COGS</fullName>
+                <default>false</default>
+                <label>Product COGS</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SAP_Id_created_Date_1_Businessdays__c</fullName>
+    <externalId>false</externalId>
+    <formula>DATETIMEVALUE(
+    IF(
+        WEEKDAY(DATEVALUE(SAP_ID_Created_Date__c )) = 7, 
+            SAP_ID_Created_Date__c  + 2, 
+        IF(
+            WEEKDAY(DATEVALUE(SAP_ID_Created_Date__c )) = 6, 
+            SAP_ID_Created_Date__c  + 3, 
+            SAP_ID_Created_Date__c  + 1 
+        )
+    )
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>SAP Id created Date 1 Businessdays</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>DateTime</type>
+</CustomField>

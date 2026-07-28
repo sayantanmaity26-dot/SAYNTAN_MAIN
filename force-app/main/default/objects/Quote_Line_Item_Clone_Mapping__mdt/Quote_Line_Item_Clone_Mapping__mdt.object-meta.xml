@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Quote Line Item Clone Mapping</label>
+    <pluralLabel>Quote Line Item Clone Mappings</pluralLabel>
+    <visibility>Public</visibility>
+</CustomObject>

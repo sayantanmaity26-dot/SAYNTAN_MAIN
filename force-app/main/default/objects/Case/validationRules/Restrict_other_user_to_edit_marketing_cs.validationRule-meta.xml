@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_other_user_to_edit_marketing_cs</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c, $Profile.Name),
+false,
+AND(
+RecordType.DeveloperName = &apos;Marketing_Request&apos;,
+NOT($Permission.NCP_FS_Marketing_Request_Case)
+)
+)</errorConditionFormula>
+    <errorMessage>You are not authorized to update Marketing Request Case. Please reach out to System Admin for assistance.</errorMessage>
+</ValidationRule>

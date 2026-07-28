@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>validation_to_stop_skipping_stages</fullName>
+    <active>true</active>
+    <description>Validation rule to stop users from skipping stages. NCPSL-17742</description>
+    <errorConditionFormula>AND(
+NOT( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ) ),
+$RecordType.DeveloperName = &quot;Contract_Opportunity&quot;,
+ISCHANGED(StageName),
+NOT(
+ISPICKVAL((Approval_Status__c ),&apos;Rejected&apos;)
+),
+CASE( StageName , 
+
+ &quot;Target&quot;,1, 
+
+ &quot;Working&quot;,2, 
+
+ &quot;Proposed&quot;,3, 
+
+ &quot;Ready for Review&quot;,4, 
+
+ &quot;Prepare Contract&quot;,5, 
+
+ &quot;Negotiating&quot;,6, 
+
+ &quot;Signed&quot;,7, 
+
+ &quot;Opportunity-Lost&quot;,7,0) 
+
+ &gt; 
+
+ (CASE(PRIORVALUE(StageName) , 
+
+ &quot;Target&quot;,1, 
+
+ &quot;Working&quot;,2, 
+
+ &quot;Proposed&quot;,3, 
+
+ &quot;Ready for Review&quot;,4, 
+
+ &quot;Prepare Contract&quot;,5, 
+
+ &quot;Negotiating&quot;,6, 
+
+ &quot;Signed&quot;,7, 
+
+ &quot;Opportunity-Lost&quot;,7,0) + 1)
+ )</errorConditionFormula>
+    <errorMessage>Please do not skip any Stage on the Contract Opportunity.</errorMessage>
+</ValidationRule>

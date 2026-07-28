@@ -1,0 +1,77 @@
+node
+{
+  
+  
+  stage('checkout')
+	{
+        echo 'Checking out..'
+		scmVars = checkout scm
+	}
+
+  stage('Install SFDX CLI')
+	{
+        echo 'Installing SFDX CLI...'
+		sh"""
+			wget https://developer.salesforce.com/media/salesforce-cli/sfdx/channels/stable/sfdx-linux-x64.tar.xz
+			mkdir ~/sfdx
+			tar xJf sfdx-linux-x64.tar.xz -C ~/sfdx --strip-components 1"""
+	}
+
+  stage('Prepare env')
+	{
+        
+        echo 'SFDX CLI environment preparation..'
+        
+        sh '''
+            echo "PATH=~/sfdx/bin:$PATH" >> /home/jenkins/.profile
+            . /home/jenkins/.profile
+            echo $PATH
+            sfdx --version            
+        '''
+    }
+
+    stage('Adding sfpowerscript to SFDX')
+	{
+        echo 'Sfpowerscript plugin adding to SFDX...'
+        sh '''#!/bin/bash -l
+              echo 'y' | sfdx plugins:install sfpowerkit              
+              sfdx --version'''
+    }
+
+    stage('Authorize to Sandbox')
+	{
+		withCredentials([usernamePassword(credentialsId: "$CRED_ID", usernameVariable: 'USERNAME', passwordVariable: 'PASSWORD')]) {
+			echo "Authorize to Sandbox"
+
+        	sh """#!/bin/bash -l
+              sfdx sfpowerkit:auth:login -u $USERNAME -p $PASSWORD -r https://test.salesforce.com -a CIRorg"""
+		}
+
+
+
+  stage('Testing Clone')
+	{
+    withCredentials([usernamePassword(credentialsId: 'BitbucketRepo', usernameVariable: 'USERNAME', passwordVariable: 'PASSWORD')]) {
+        
+        echo 'Testing Clone..'
+        sh """
+			    git clone https://$USERNAME:$PASSWORD@dsu-bitbucket.nestle.biz/scm/ncpsl/devops.git
+			    ls
+          cd devops              
+          git fetch origin
+          git branch
+          ls """
+    }
+		
+	}
+
+  stage ('Build') 
+  {       
+    withMaven(maven: '3.6.3') 
+    {
+      sh "mvn --version"
+      
+    } // withMaven will discover the generated Maven artifacts, JUnit Surefire & FailSafe reports and FindBugs reports
+  }
+}
+}

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Should prevent exposure to air, light, moisture, and room temp --></help>
+    <label><!-- Tight Lid Closure on Shuttles/Airpots --></label>
+    <name>Tight_Lid_Closure_on_Shuttles_Airpots__c</name>
+    <picklistValues>
+        
+            <masterLabel>N/A</masterLabel>
+        
+            <translation><!-- N/A --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>No</masterLabel>
+        
+            <translation><!-- No --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Yes</masterLabel>
+        
+            <translation><!-- Yes --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

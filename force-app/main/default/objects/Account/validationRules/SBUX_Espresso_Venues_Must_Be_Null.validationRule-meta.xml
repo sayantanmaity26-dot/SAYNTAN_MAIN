@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SBUX_Espresso_Venues_Must_Be_Null</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Account.RecordType_Name__c , RecordType.DeveloperName ) ,
+IF(OR(RecordType.DeveloperName = &apos;Prospect&apos; , RecordType.DeveloperName = &apos;Customer_SAP&apos;),
+
+AND(Auto_SBUX_Espresso_Venues__c &gt;0,
+
+AND(
+Auto_SBUX_Espresso_Winter__c=false,
+Auto_SBUX_Espresso_Spring__c =false,
+Auto_SBUX_Espresso_Summer__c =false,
+Auto_SBUX_Espresso_Fall__c =false,
+Auto_SBUX_Espresso_Holiday__c =false)),false),false))</errorConditionFormula>
+    <errorMessage>SBUX Espresso Pre-scheduled Venues must be left blank or as 0 if none of SBUX Espresso Pre-scheduled seasons are selected.</errorMessage>
+</ValidationRule>

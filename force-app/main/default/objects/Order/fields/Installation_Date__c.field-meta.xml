@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Installation_Date__c</fullName>
+    <description>Changed the Data Type from Date to Text as part of NCPSL-123
+Updated label for bug 3303</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Enter in MM/DD/YYYY, and note that the standard SLAs are 9 business days for Brew TAP Orders, and 15 business days for Espresso TAP Orders, at minimum.</inlineHelpText>
+    <label>Requested Installation/Retrieval Date</label>
+    <length>255</length>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

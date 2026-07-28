@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Workplace_Marketplace_Pricing_Off_check</fullName>
+    <active>true</active>
+    <description>Updated as a part of AZDO:1456695</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Corporate_Summary.RecordType_Name__c , RecordType.DeveloperName ) ,
+OR(
+
+    AND(
+        (ISPICKVAL( Non_Coffee_Pricing_WPMP__c ,&apos;% Off List&apos;)),
+        (ISPICKVAL( Off_Pricing_Non_Coffee_WMPIC__c ,&apos;&apos;))),
+        
+        AND(
+        (ISPICKVAL( Coffee_Pricing__c ,&apos;% Off List&apos;)),
+        (ISPICKVAL( Off_Pricing_Coffee_WMPIC__c ,&apos;&apos;)) )
+        
+
+),false 
+))</errorConditionFormula>
+    <errorMessage>Please include a % Off Pricing value for the Workplace Marketplace Coffee and/or Non-Coffee if you have denoted either will receive a discount off list price.</errorMessage>
+</ValidationRule>

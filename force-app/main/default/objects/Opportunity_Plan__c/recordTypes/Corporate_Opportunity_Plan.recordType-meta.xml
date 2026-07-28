@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Corporate_Opportunity_Plan</fullName>
+    <active>true</active>
+    <compactLayoutAssignment>Opporunity_Plan</compactLayoutAssignment>
+    <label>Corporate Opportunity Plan</label>
+    <picklistValues>
+        <picklist>Contract_Potential__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Opportunity_Approach__c</picklist>
+        <values>
+            <fullName>Why Change%3F</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Why Evolve%3F</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Why Stay%3F</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

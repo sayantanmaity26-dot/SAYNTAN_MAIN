@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_User_To_Change_the_Status</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,AND(Synced_with_Portal__c,ISCHANGED(Status),NOT(ISCHANGED( Validation_Bypass__c)) ))</errorConditionFormula>
+    <errorDisplayField>Status</errorDisplayField>
+    <errorMessage>You are unable to edit Quote Status since status updates will come from Portal based on customer selection.</errorMessage>
+</ValidationRule>

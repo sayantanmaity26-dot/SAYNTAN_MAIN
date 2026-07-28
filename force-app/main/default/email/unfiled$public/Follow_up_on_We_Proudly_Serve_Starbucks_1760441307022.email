@@ -1,0 +1,51 @@
+<html>
+<head>
+	<title></title>
+</head>
+<body style="height: auto; min-height: auto;">
+<p>Dear {{{Account.Name}}},</p>
+
+<p>Thank you for participating in the recent Quality Assurance Visits conducted by Solenis, a third-party contractor engaged by Nestlé Professional Solutions. During these visits, the team assessed our We Proudly Serve (WPS) Starbucks program standards, focusing on Beverage Quality, Branding, and Equipment and Smallwares (noted as Food Safety in QA) at your We Proudly Serve Starbucks Café.</p>
+
+<p>Attached, you will find the results from the QA visit, along with follow-up actions based on the findings.</p>
+
+<p>Audit Results Overview:</p>
+
+<table border="1" cellpadding="5" cellspacing="0" style="border-collapse; width: 100%;">
+	
+		<tr style="background-color: #000000; color: #ffffff;">
+			<th>Category</th>
+			<th>Findings and Action</th>
+		</tr>
+		<tr>
+			<td><strong>Beverage Quality</strong></td>
+			<td>[Insert specific findings and actions here]</td>
+		</tr>
+		<tr>
+			<td><strong>Branding</strong></td>
+			<td>[Insert specific findings and actions here]</td>
+		</tr>
+		<tr>
+			<td><strong>Food Safety (Equipment &amp; Smallwares)</strong></td>
+			<td>[Insert specific findings and actions here]</td>
+		</tr>
+	
+</table>
+
+<p>Once the areas of opportunity have been addressed, please email me photos or confirmation of all required resolutions. Our goal is to resolve all opportunities related to our We Proudly Serve Starbucks program standards within the next 60 days.</p>
+
+<p>I’ve included a quick reference resource (<a href="https://www.nestlecoffeepartnerssl.com/media/downloads/opbrandexptoolkit/WPS-Starbucks-3rd-Party-QA-Operator-Resource.pdf">Link</a>) that outlines the supporting We Proudly Serve Starbucks Standard for each question, along with links to key resources on our Customer Portal for you to leverage and support retraining as needed for you team.</p>
+
+<p>If you have any questions regarding the Quality Assurance results, please do not hesitate to reach out.</p>
+
+<p>Thank you for your partnership.</p>
+
+<p>Best regards,<br />
+<br />
+{{{Sender.Name}}}</p>
+
+<p>[Your Job Title]</p>
+
+<p>[Your Contact Information]</p>
+</body>
+</html>

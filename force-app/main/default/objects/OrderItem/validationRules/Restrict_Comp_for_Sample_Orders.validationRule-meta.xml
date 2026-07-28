@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Comp_for_Sample_Orders</fullName>
+    <active>true</active>
+    <description>Cretaed as part of NCPSL-8828</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ),
+false,
+AND(OR(ISPICKVAL( Order.Type , &quot;Finished_Goods_Sample&quot; ),ISPICKVAL( Order.Type , &quot;TA_Placement_Event&quot; ),ISPICKVAL( Order.Type , &quot;TA_Retrieval_Event&quot; )), Comped__c))</errorConditionFormula>
+    <errorMessage>Sample Orders are billed internally, so you may not comp items on them. Customers will not be charged for the Sample Orders.</errorMessage>
+</ValidationRule>

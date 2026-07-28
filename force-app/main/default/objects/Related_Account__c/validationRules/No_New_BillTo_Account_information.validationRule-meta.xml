@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>No_New_BillTo_Account_information</fullName>
+    <active>true</active>
+    <description>NCPSL-9031</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,AND( ISPICKVAL(Partner_Function__c, &apos;RE&apos;),NOT( ISBLANK(Related_Account__c )),OR(NOT(ISBLANK( Bill_To_Name__c )), NOT(ISPICKVAL( Bill_To_Country__c , &apos;&apos;)), NOT(ISPICKVAL( Bill_To_State_Code__c,&apos;&apos; )), NOT(ISBLANK(  Bill_To_Address__c )) , NOT(ISBLANK( Bill_To_City__c )), NOT(ISBLANK( Bill_To_Zip__c )))))</errorConditionFormula>
+    <errorMessage>The New Bill To Account Information section should only be completed for Accounts that do not yet exist. If you have added an existing Account to the Related Account field, you may not complete the fields in the New Bill To Account Information section.</errorMessage>
+</ValidationRule>

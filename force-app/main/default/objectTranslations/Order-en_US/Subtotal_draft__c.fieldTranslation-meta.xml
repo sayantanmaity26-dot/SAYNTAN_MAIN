@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Subtotal accounts for cost of all items less comp and loan values. --></help>
+    <label><!-- Subtotal --></label>
+    <name>Subtotal_draft__c</name>
+</CustomFieldTranslation>

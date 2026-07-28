@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Frappuccino --></label>
+    <name>Frappuccino_Program__c</name>
+    <picklistValues>
+        
+            <masterLabel>Competitor</masterLabel>
+        
+            <translation><!-- Competitor --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Frappuccino</masterLabel>
+        
+            <translation><!-- Frappuccino --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>No Current Program</masterLabel>
+        
+            <translation><!-- No Current Program --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Unavailable</masterLabel>
+        
+            <translation><!-- Unavailable --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

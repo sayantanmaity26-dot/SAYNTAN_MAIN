@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RestrictUnitPriceEditNCPProfiles</fullName>
+    <active>true</active>
+    <description>NCPSL-23013: his rule prevents users with the NCP ISAR, NCP Quality, NCP Read-Only, NCP Sales, and NCP Sales - No Order profiles from editing the Unit Price field, unless their profile is listed in the Bypass Validation Rules custom metadata.</description>
+    <errorConditionFormula>IF(
+    OR(
+        CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c, $Profile.Name),
+        $Profile.Name = &apos;Integration&apos;
+    ),
+    false,
+    AND(
+        OR(
+            
+            AND(ISNEW(), PricebookEntry.UnitPrice  &lt;&gt;  UnitPrice  ),
+            
+        
+            AND(NOT(ISNEW()), ISCHANGED(UnitPrice))
+        ),
+        OR(
+            $Profile.Name = &quot;NCP ISAR&quot;,
+            $Profile.Name = &quot;NCP Quality&quot;,
+            $Profile.Name = &quot;NCP Read-Only&quot;,
+            $Profile.Name = &quot;NCP Sales&quot;,
+            $Profile.Name = &quot;NCP Sales - No Order&quot;
+        )
+    )
+)</errorConditionFormula>
+    <errorMessage>Sales Price field cannot be edited.</errorMessage>
+</ValidationRule>

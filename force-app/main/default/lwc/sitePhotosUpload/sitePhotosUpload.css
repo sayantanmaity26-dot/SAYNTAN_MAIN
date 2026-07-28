@@ -1,0 +1,37 @@
+/*
+   IMPORTANT: This CSS uses internal selectors and is an advanced technique.
+   It may break with future Salesforce releases, but it's currently the most 
+   effective way to strip padding from quick action modals.
+*/
+
+/* Target the wrapper around the body content and remove its padding */
+.minimal-modal-body {
+    padding: 0;
+    margin: 0 auto; /* Center the content if max-width is set */
+}
+
+/* Target the header wrapper to reduce its vertical padding/height */
+:host lightning-quick-action-panel > div > header {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+/* Target the modal body section (where your content lives) and remove default padding */
+:host lightning-quick-action-panel > div > section {
+    padding: 0.5rem 0.5rem; /* Apply a small amount of padding, or use 0 to remove all */
+}
+
+/* Target the footer wrapper to reduce its vertical padding/height */
+:host lightning-quick-action-panel > div > footer {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+/* Reduce padding within the individual boxes to make content smaller */
+.slds-box {
+    padding: 0.5rem !important;
+}
+:host {
+    /* Required to contain the slds-spinner_container correctly */
+    position: relative; 
+}

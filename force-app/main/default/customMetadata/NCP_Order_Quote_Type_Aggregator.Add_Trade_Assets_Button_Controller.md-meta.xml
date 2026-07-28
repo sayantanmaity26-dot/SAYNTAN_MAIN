@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    
+    <label>Add Trade Assets Button Controller</label>
+    
+    <protected>false</protected>
+    
+    <values>
+        
+        <field>FG_Type__c</field>
+        
+        <value xsi:type="xsd:string">Finished_Goods</value>
+        
+    </values>
+    
+    <values>
+        
+        <field>TA_Type__c</field>
+        
+        <value xsi:type="xsd:string">TA_Retrieval,TA_Retrieval_Event</value>
+        
+    </values>
+    
+</CustomMetadata>

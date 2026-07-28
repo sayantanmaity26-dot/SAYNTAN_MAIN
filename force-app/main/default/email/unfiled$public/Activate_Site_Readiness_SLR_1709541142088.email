@@ -1,0 +1,16 @@
+<html>
+ <head>
+  <title></title>
+ </head>
+ <body style="height: auto; min-height: auto;">
+  <p><img alt="email header_NPS_1342x107" src="{[devName:email_header_NPS_1342x107]}" title="email header_NPS_1342x107" /><br /> <br /> Hi [Recipient.FirstName],<br /> <br /> Welcome to Nestlé Professional Solutions we are excited to be working with you. Ensuring you are set up for success and ready to serve your first cup of coffee is our goal. Our <strong>Site Readiness </strong>process will help ensure successful account set up.<br /> <br /> This is the first step in the process:&nbsp;<strong>Registering for our Customer Portal:</strong> <a aria-label="Link www.nestlecoffeepartnerssl.com" href="http://www.nestlecoffeepartnerssl.com/" rel="noreferrer noopener" target="_blank" title="http://www.nestlecoffeepartnerssl.com/"><strong>www.nestlecoffeepartnerssl.com</strong></a>. Register managers and other account owners for portal access by clicking create a profile on our Customer Portal and using your account number [Opportunity.SAP_ID_Apex__c] and zip code. Reference the <a aria-label="Link Customer Portal Registration Guide" href="https://www.nestlecoffeepartnerssl.com/media/downloads/adapting-customer-experience/NCPSL-Website-Registration-Instructions.pdf" rel="noreferrer noopener" target="_blank" title="https://www.nestlecoffeepartnerssl.com/media/downloads/adapting-customer-experience/ncpsl-website-registration-instructions.pdf">Customer Portal Registration Guide</a> for help on creating a portal account.<br /> <br /> Once you have registered for the Portal, you’re ready to move onto the next step: <strong>Approving Opening Order Quote</strong>. Your site readiness dashboard is visible on the customer portal.<br /> <br /> Please visit <a aria-label="Link https://nestlecoffeepartnerssl.com" href="https://nestlecoffeepartnerssl.com/" rel="noreferrer noopener" target="_blank" title="https://nestlecoffeepartnerssl.com/">https://nestlecoffeepartnerssl.com</a> - Home Page to track progress and provide approval in the “My Quotes” section.</p>
+  <p>Other steps in the site readiness process include (if applicable):</p>
+  <ul>
+   <li>Sign Equipment Checklist</li>
+   <li>Upload pictures of your site</li>
+   <li>Confirm order delivery</li>
+   <li>Review installation date and training date/resources</li>
+  </ul>
+  <p>Please contact your Nestlé Professional Solutions representative with any questions.<br /> <br /> Thank you,<br /> <strong>Nestlé Professional Solutions</strong><br /> Nestlé Professional Solutions I 450 Alaskan Way S. Suite 400 I Seattle, WA 98104</p>
+ </body>
+</html>

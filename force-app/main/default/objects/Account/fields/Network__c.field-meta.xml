@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Network__c</fullName>
+    <externalId>false</externalId>
+    <label>Network</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>Net0001</fullName>
+                
+                    <default>false</default>
+                
+                    <label>HCA Healthcare</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Net0004</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Healthtrust</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Net0005</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Medassets</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Net0002</fullName>
+                
+                    <default>false</default>
+                
+                    <label>National Association of C&amp;U Foodservices (NACUFS)</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Net0014</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Aimbridge Hospitality</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Net0006</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Concord Hospitality Enterprises Company</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Net0007</fullName>
+                
+                    <default>false</default>
+                
+                    <label>InterMountain Management, L.L.C.</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Net0009</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Island Hospitality Management</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Net0016</fullName>
+                
+                    <default>false</default>
+                
+                    <label>McKibbon Hotel Management, Inc.</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Net0017</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Merritt Hospitality</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Net0010</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Pillar Hotels and Resorts</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Net0011</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Sage Hospitality</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Net0012</fullName>
+                
+                    <default>false</default>
+                
+                    <label>TMI Hospitality</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Net0013</fullName>
+                
+                    <default>false</default>
+                
+                    <label>White Lodging Services</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Net0018</fullName>
+                
+                    <default>false</default>
+                
+                    <label>White Lodging Services Corp.</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+</CustomField>

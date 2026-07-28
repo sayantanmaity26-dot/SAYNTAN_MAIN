@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <alerts>
+        <fullName>Alt_CL6_Assignment</fullName>
+        <description>Alt CL6 Assignment</description>
+        <protected>false</protected>
+        <recipients>
+            <type>accountOwner</type>
+        </recipients>
+        <senderAddress>ncpsalesforceadmin@us.nestle.com</senderAddress>
+        <senderType>OrgWideEmailAddress</senderType>
+        <template>unfiled$public/Alt_CL6_Assignment_1711360972328</template>
+    </alerts>
+    <alerts>
+        <fullName>Pricebook_Assignment_Email_Alert</fullName>
+        <description>Pricebook Assignment Email Alert</description>
+        <protected>false</protected>
+        <recipients>
+            <type>accountOwner</type>
+        </recipients>
+        <senderAddress>ncpsalesforceadmin@us.nestle.com</senderAddress>
+        <senderType>OrgWideEmailAddress</senderType>
+        <template>unfiled$public/Pricebook_Assignment_1711356962616</template>
+    </alerts>
+    <alerts>
+        <fullName>Send_Email_to_Account_Owner_on_CPI_Error</fullName>
+        <description>Send Email to Account Owner on CPI Error</description>
+        <protected>false</protected>
+        <recipients>
+            <type>accountOwner</type>
+        </recipients>
+        <senderType>DefaultWorkflowUser</senderType>
+        <template>unfiled$public/SUPPORTSelfServiceNewCommentNotificationSAMPLE</template>
+    </alerts>
+    <fieldUpdates>
+        <fullName>Change_NCP_Account_Status</fullName>
+        <field>NCP_Account_Status__c</field>
+        <literalValue>Terminated</literalValue>
+        <name>Change NCP Account Status</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>NCP_Account_Update_Shipping_Country</fullName>
+        <field>ShippingCountry</field>
+        <formula>BillingCountry</formula>
+        <name>NCP Account Update Shipping Country</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>SAP_Account_Status</fullName>
+        <field>Account_Status__c</field>
+        <literalValue>Inactive</literalValue>
+        <name>SAP Account Status</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_CSF_Submitted_Email</fullName>
+        <field>CSF_Submitted_Email__c</field>
+        <formula>$User.Email</formula>
+        <name>Update CSF Submitted Email</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_SFDC_To_CPI_Send_Date</fullName>
+        <field>SFDC_To_CPI_Send_Date__c</field>
+        <formula>NOW()-(58/1440)</formula>
+        <name>Update SFDC To CPI Send Date</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Shipping_City</fullName>
+        <field>ShippingCity</field>
+        <formula>BillingCity</formula>
+        <name>Update Shipping City</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Shipping_State</fullName>
+        <field>ShippingState</field>
+        <formula>BillingState</formula>
+        <name>Update Shipping State</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Shipping_Street</fullName>
+        <field>ShippingStreet</field>
+        <formula>BillingStreet</formula>
+        <name>Update Shipping Street</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Shipping_Zip</fullName>
+        <field>ShippingPostalCode</field>
+        <formula>BillingPostalCode</formula>
+        <name>Update Shipping Zip</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <!-- <outboundMessages>
+        <fullName>Send_Customer_to_CPI</fullName>
+        <apiVersion>47.0</apiVersion>
+        <description>Used to send the Salesforce customer data to SAP</description>
+        <endpointUrl>https://change.me.please</endpointUrl>
+        <fields>Id</fields>
+        <includeSessionId>true</includeSessionId>
+        <integrationUser>cpiintegration@nestle.com.ncp</integrationUser>
+        <name>Send Customer to CPI</name>
+        <protected>false</protected>
+        <useDeadLetterQueue>true</useDeadLetterQueue>
+    </outboundMessages> -->
+    <rules>
+        <fullName>Automated Task for Account after Onboarding</fullName>
+        <active>false</active>
+        <description>Created as part of NCPSL-3411</description>
+        <formula>IF( AND(NOT( ISBLANK(Open_Date__c)), TEXT(Account_Type__c) =&apos;SAP Account&apos;), true, false)</formula>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+        <workflowTimeTriggers>
+            <actions>
+                <name>New_Account_Follow_up</name>
+                <type>Task</type>
+            </actions>
+            <offsetFromField>Account.Open_Date__c</offsetFromField>
+            <timeLength>14</timeLength>
+            <workflowTimeTriggerUnit>Days</workflowTimeTriggerUnit>
+        </workflowTimeTriggers>
+    </rules>
+    <rules>
+        <fullName>CPI Customer Notification</fullName>
+        <actions>
+            <name>Update_CSF_Submitted_Email</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <actions>
+            <name>Update_SFDC_To_CPI_Send_Date</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <!-- <actions>
+            <name>Send_Customer_to_CPI</name>
+            <type>OutboundMessage</type>
+        </actions> -->
+        <active>false</active>
+        <description>When the SAP Account Status changes to &apos;Send to SAP&apos; , then Salesforce will sends the Customer data to CPI</description>
+        <formula>AND( 				ISPICKVAL(SAP_Account_Status__c, &quot;Send to SAP&quot;),                 ISBLANK(PRIORVALUE(SAP_Account_Status__c)) )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Change NCP Account Status From Valid To Field</fullName>
+        <actions>
+            <name>Change_NCP_Account_Status</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>Account.FSM_End_Date__c</field>
+            <operation>lessThan</operation>
+            <value>TODAY</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Account.FSM_End_Date__c</field>
+            <operation>notEqual</operation>
+        </criteriaItems>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Complete Open Date</fullName>
+        <actions>
+            <name>Complete_Open_Date_BDM</name>
+            <type>Task</type>
+        </actions>
+        <actions>
+            <name>Complete_Open_Date_ROS</name>
+            <type>Task</type>
+        </actions>
+        <active>false</active>
+        <description>Created as part of NCPSL 3696</description>
+        <formula>If(AND(ISBLANK( PRIORVALUE( SAP_Ext_ID__c ) ), ISCHANGED( SAP_Ext_ID__c ) ),IF( ISBLANK( Open_Date__c ),true,false),false)</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>NCP Account Populate Shipping Address</fullName>
+        <actions>
+            <name>NCP_Account_Update_Shipping_Country</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <actions>
+            <name>Update_Shipping_City</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <actions>
+            <name>Update_Shipping_State</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <actions>
+            <name>Update_Shipping_Street</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <actions>
+            <name>Update_Shipping_Zip</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>Account.BillingCountry</field>
+            <operation>notEqual</operation>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Account.Is_Converted_From_Lead__c</field>
+            <operation>equals</operation>
+            <value>True</value>
+        </criteriaItems>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+    <rules>
+        <fullName>Trade Asset Transfer on FSM Change</fullName>
+        <actions>
+            <name>FSM_Change_Equipment_Update</name>
+            <type>Task</type>
+        </actions>
+        <active>false</active>
+        <description>Created as a part of NCPSL-14828</description>
+        <formula>AND( ISBLANK(PRIORVALUE(SAP_Ext_ID__c)),   ISCHANGED(SAP_Ext_ID__c),   NOT(ISBLANK( Previous_FSM_Account__c)) )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <tasks>
+        <fullName>Complete_Open_Date_BDM</fullName>
+        <assignedTo>BDM</assignedTo>
+        <assignedToType>accountTeam</assignedToType>
+        <description>Add Open Date to Account once location is open and brewing coffee.</description>
+        <dueDateOffset>14</dueDateOffset>
+        <notifyAssignee>false</notifyAssignee>
+        <priority>High</priority>
+        <protected>false</protected>
+        <status>Open</status>
+        <subject>Complete Open Date</subject>
+    </tasks>
+    <tasks>
+        <fullName>Complete_Open_Date_ROS</fullName>
+        <assignedTo>ROS</assignedTo>
+        <assignedToType>accountTeam</assignedToType>
+        <description>Add Open Date to Account once location is open and brewing coffee.</description>
+        <dueDateOffset>14</dueDateOffset>
+        <notifyAssignee>false</notifyAssignee>
+        <priority>High</priority>
+        <protected>false</protected>
+        <status>Open</status>
+        <subject>Complete Open Date</subject>
+    </tasks>
+    <tasks>
+        <fullName>FSM_Change_Equipment_Update</fullName>
+        <assignedTo>ISAR</assignedTo>
+        <assignedToType>accountTeam</assignedToType>
+        <dueDateOffset>3</dueDateOffset>
+        <notifyAssignee>false</notifyAssignee>
+        <priority>High</priority>
+        <protected>false</protected>
+        <status>Open</status>
+        <subject>FSM Change - Equipment Update</subject>
+    </tasks>
+    <tasks>
+        <fullName>New_Account_Follow_up</fullName>
+        <assignedTo>ISAR</assignedTo>
+        <assignedToType>accountTeam</assignedToType>
+        <dueDateOffset>2</dueDateOffset>
+        <notifyAssignee>false</notifyAssignee>
+        <priority>High</priority>
+        <protected>false</protected>
+        <status>Open</status>
+        <subject>New Account Follow-up</subject>
+    </tasks>
+</Workflow>

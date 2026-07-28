@@ -1,0 +1,345 @@
+<template>
+    <div class="slds-scrollable" style="overflow:auto !important;">
+        <lightning-card flexibility="auto" variant="narrow">
+            <div class="slds-box bgcl" style="width: 50%;">
+                <div style="color:white;padding:2px;font-size:15px;text-align:center"><b>{name} | {installSite}</b>
+                </div>
+            </div>
+            <br />
+            <div class="slds-box">
+                <lightning-card class="slds-scrollable slds-m-around_medium" flexibility="auto" padding="around-small">
+                    <div style="max-width:fit-content;display:inline;vertical-align:top;">
+                        <img style="max-width:fit-content;max-height:fit-content; padding-left: 15px;" src={quoteLogo}>
+                    </div>
+                    <div style="display:inline-table;color:cornflowerblue;padding:15px;font-size:25px;">Quotes</div>
+                    <div style="color:black;padding-left:15px;font-size:15px;">Follow procedure after quotes are
+                        submitted.</div>
+                    <template if:true={hasQuoteRecords}>
+                        <div class="slds-scrollable slds-m-around_medium"
+                            style="overflow-y: scroll;max-height: 16.5rem;">
+                            <table style="border: 1px solid black;"
+                                class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_striped slds-scrollable">
+                                <!--Rest of your table code -->
+                                <thead>
+                                    <tr class="slds-line-height_reset">
+                                        <th class="table-col" scope="col">
+                                            <div class="slds-truncate" title="Salesforce Order Number">
+                                                Quote Number
+                                            </div>
+                                        </th>
+                                        <th class="table-col" scope="col">
+                                            <div class="slds-truncate" title="SAP Order Number">
+                                                Quote Name
+                                            </div>
+                                        </th>
+                                        <th class="table-col" scope="col">
+                                            <div class="slds-truncate" title="Requested Delivery Date">
+                                                Quote Type
+                                            </div>
+                                        </th>
+                                        <th class="table-col" scope="col">
+                                            <div class="slds-truncate" title="Status">
+                                                Status
+                                            </div>
+                                        </th>
+                                        <th class="table-col" scope="col">
+                                            <div class="slds-truncate" title="Confirm Delivery">
+                                                Synced with Portal
+                                            </div>
+                                        </th>
+                                        <th class="table-col" scope="col">
+                                            <div class="slds-truncate" title="Confirm Delivery">
+                                                Quoted Total
+                                            </div>
+                                        </th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <template for:each={quoteLstResult} for:item="opp">
+                                        <tr key={opp.Id}>
+                                            <th scope="row" data-label="Quote Number" class="table-row">
+                                                <div class="slds-truncate" title={opp.QuoteNumber}>{opp.QuoteNumber}
+                                                </div>
+                                            </th>
+                                            <th scope="row" data-label="Quote Name" class="table-row">
+                                                <div class="slds-truncate" title={opp.Name}>{opp.Name}</div>
+                                            </th>
+                                            <th scope="row" data-label="Quote Type" class="table-row">
+                                                <div class="slds-truncate" title={opp.Quote_Type__c}>
+                                                    {opp.Quote_Type__c}</div>
+                                            </th>
+                                            <th scope="row" data-label="Status" class="table-row">
+                                                <div class="slds-truncate" title={opp.Status}>{opp.Status}</div>
+                                            </th>
+                                            <th scope="row" data-label="Synced with Portal" class="table-row">
+
+                                                <div class="slds-truncate" title={opp.Synced_with_Portal__c}>
+                                                    <div class="slds-form-element">
+                                                        <div class="slds-form-element__control">
+                                                            <div class="slds-checkbox">
+                                                                <input type="checkbox" name="options"
+                                                                    id="checkbox-unique-id-84"
+                                                                    value="checkbox-unique-id-83" disabled=""
+                                                                    checked={opp.Synced_with_Portal__c} />
+                                                                <label class="slds-checkbox__label"
+                                                                    for="checkbox-unique-id-84">
+                                                                    <span class="slds-checkbox_faux"></span>
+                                                                </label>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </th>
+                                            <th scope="row" data-label="Total Price" class="table-row">
+                                                <div class="slds-truncate" title={opp.Grand_Total__c}>
+                                                    <lightning-formatted-number value={opp.Grand_Total__c}
+                                                        format-style="currency" currency-code="USD">
+                                                    </lightning-formatted-number>
+                                                </div>
+                                            </th>
+                                        </tr>
+                                    </template>
+                                </tbody>
+                            </table>
+                        </div>
+                    </template>
+                    <template if:false={hasQuoteRecords}>
+                        <div class="slds-scrollable slds-m-around_medium"
+                            style="overflow-y: scroll;max-height: 16.5rem;">
+                            <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_striped">
+                                <!--Rest of your table code -->
+                                <thead>
+                                    <tr class="slds-line-height_reset">
+                                        <th class="table-col" scope="col">
+                                            <div class="slds-truncate" title="Salesforce Order Number">
+                                                Quote Number
+                                            </div>
+                                        </th>
+                                        <th class="table-col" scope="col">
+                                            <div class="slds-truncate" title="SAP Order Number">
+                                                Quote Name
+                                            </div>
+                                        </th>
+                                        <th class="table-col" scope="col">
+                                            <div class="slds-truncate" title="Requested Delivery Date">
+                                                Quote Type
+                                            </div>
+                                        </th>
+                                        <th class="table-col" scope="col">
+                                            <div class="slds-truncate" title="Status">
+                                                Status
+                                            </div>
+                                        </th>
+                                        <th class="table-col" scope="col">
+                                            <div class="slds-truncate" title="Confirm Delivery">
+                                                Synced with Portal
+                                            </div>
+                                        </th>
+                                        <th class="table-col" scope="col">
+                                            <div class="slds-truncate" title="Confirm Delivery">
+                                                Quoted Total
+                                            </div>
+                                        </th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="table-row">
+                                        <th colspan="6">
+                                            <div style="text-align: center;">
+                                                <h1><b>No Quote Present at this Moment.</b></h1>
+                                            </div>
+                                        </th>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </template>
+                    <br />
+                </lightning-card>
+            </div>
+            <br />
+            <div class="slds-box">
+                <lightning-card class="slds-scrollable slds-m-around_medium" flexibility="auto" padding="around-small">
+                    <div style="max-width:fit-content;display:inline;vertical-align:top;">
+                        <img style="max-width:fit-content;max-height:fit-content; padding-left: 15px;" src={orderLogo}>
+                    </div>
+                    <div style="display:inline-table;color:cornflowerblue;padding:15px;font-size:25px;">Orders</div>
+                    <div style="color:black;padding-left:15px;font-size:15px;">Here are the statuses of orders for trade
+                        assets and finished goods.</div>
+                    <template if:true={hasRecords}>
+                        <div class="slds-scrollable slds-m-around_medium  "
+                            style="overflow-y: scroll;max-height: 16.5rem;">
+                            <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_striped">
+                                <!--Rest of your table code -->
+                                <thead>
+                                    <tr class="slds-line-height_reset">
+                                        <th class="table-col" scope="col">
+                                            <div class="slds-truncate" title="Salesforce Order Number">
+                                                Salesforce Order Number
+                                            </div>
+                                        </th>
+                                        <th class="table-col" scope="col">
+                                            <div class="slds-truncate" title="SAP Order Number">
+                                                SAP Order Number
+                                            </div>
+                                        </th>
+                                        <th class="table-col" scope="col">
+                                            <div class="slds-truncate" title="Requested Delivery Date">
+                                                Requested Delivery Date
+                                            </div>
+                                        </th>
+                                        <th class="table-col" scope="col">
+                                            <div class="slds-truncate" title="Status">
+                                                Status
+                                            </div>
+                                        </th>
+                                        <th class="table-col" scope="col">
+                                            <div class="slds-truncate" title="Confirm Delivery">
+                                                Confirm Delivery
+                                            </div>
+                                        </th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <template for:each={lstResult} for:item="opp">
+                                        <tr key={opp.Id}>
+                                            <th scope="row" data-label="Salesforce Order Number" class="table-row">
+                                                <div class="slds-truncate" title={opp.Order_Number__c}>
+                                                    {opp.Order_Number__c}
+                                                </div>
+                                            </th>
+                                            <th scope="row" data-label="SAP Order Number" class="table-row">
+                                                <div class="slds-truncate" title={opp.SAP_Ext_Id__c}>{opp.SAP_Ext_Id__c}
+                                                </div>
+                                            </th>
+                                            <th scope="row" data-label="Requested Delivery Date" class="table-row">
+                                                <div class="slds-truncate" title={opp.Requested_Delivery_Date__c}>
+                                                    {opp.Requested_Delivery_Date__c}</div>
+                                            </th>
+                                            <th scope="row" data-label="Status" class="table-row">
+                                                <div class="slds-truncate" title={opp.Status}>{opp.Status}</div>
+                                            </th>
+                                            <th scope="row" data-label="Confirm Delivery" class="table-row">
+
+                                                <div class="slds-truncate" title={opp.Confirm_Delivery__c}>
+                                                    <div class="slds-form-element">
+                                                        <div class="slds-form-element__control">
+                                                            <div class="slds-checkbox">
+                                                                <input type="checkbox" name="options"
+                                                                    id="checkbox-unique-id-83"
+                                                                    value="checkbox-unique-id-83" disabled=""
+                                                                    checked={opp.Confirm_Delivery__c} />
+                                                                <label class="slds-checkbox__label"
+                                                                    for="checkbox-unique-id-83">
+                                                                    <span class="slds-checkbox_faux"></span>
+                                                                </label>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </th>
+                                        </tr>
+                                    </template>
+                                </tbody>
+                            </table>
+                        </div>
+                    </template>
+                    <template if:false={hasRecords}>
+                        <div class="slds-scrollable slds-m-around_medium"
+                            style="overflow-y: scroll;max-height: 16.5rem;">
+                            <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_striped">
+                                <!--Rest of your table code -->
+                                <thead>
+                                    <tr class="slds-line-height_reset">
+                                        <th class="table-col" scope="col">
+                                            <div class="slds-truncate" title="Salesforce Order Number">
+                                                Salesforce Order Number
+                                            </div>
+                                        </th>
+                                        <th class="table-col" scope="col">
+                                            <div class="slds-truncate" title="SAP Order Number">
+                                                SAP Order Number
+                                            </div>
+                                        </th>
+                                        <th class="table-col" scope="col">
+                                            <div class="slds-truncate" title="Requested Delivery Date">
+                                                Requested Delivery Date
+                                            </div>
+                                        </th>
+                                        <th class="table-col" scope="col">
+                                            <div class="slds-truncate" title="Status">
+                                                Status
+                                            </div>
+                                        </th>
+                                        <th class="table-col" scope="col">
+                                            <div class="slds-truncate" title="Confirm Delivery">
+                                                Confirm Delivery
+                                            </div>
+                                        </th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="table-row">
+                                        <th colspan="5" class="table-row">
+                                            <div style="text-align: center;">
+                                                <h1><b>No Order Present at this Moment.</b></h1>
+                                            </div>
+                                        </th>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </template>
+                    <br />
+                </lightning-card>
+            </div>
+            <br/>
+            <c-is-Site-Readiness-Section record-id = {recordId}></c-is-Site-Readiness-Section>
+            <br/>
+            <div class="slds-box">
+                <lightning-card class="slds-scrollable slds-m-around_medium" flexibility="auto" padding="around-small">
+                    <div style="max-width:fit-content;display:inline;vertical-align:top;">
+                        <img style="max-width:fit-content;max-height:fit-content; padding-left: 15px;" src={dateLogo}>
+                    </div>
+                    <div style="display:inline-table;color:cornflowerblue;padding:15px;font-size:25px;">Schedule
+                        Installation and Training</div>
+                    <!--TODO-->
+                    <lightning-layout multiple-rows>
+                        <lightning-layout-item size="12" small-device-size="12" medium-device-size="6" large-device-size="6" padding="around-small">
+                            <lightning-card>
+                                <div style="color:black;padding-left:15px;font-size:15px;"><b>Suggest Installation
+                                        Date</b></div><br />
+                                <lightning-input type="date" name="input1" label="Installation Date" value={installDate}
+                                    data-id="input1" onchange={onChangeInstallDate}></lightning-input>
+                                <br/>
+                                <lightning-button variant="brand" label="Share Date" value={recordId}
+                                    onclick={submitInstalltionDate} class="slds-m-left_x-small"></lightning-button>
+                                <br/>
+                                <lightning-textarea name="input2" label="Installation Notes" value={installNotes} onchange={onChangeInstallNote}></lightning-textarea>
+                                <br />
+                                <lightning-button variant="brand" label="Submit" value={recordId}
+                                    onclick={submitInstalltionNote} class="slds-m-left_x-small"></lightning-button>
+                            </lightning-card>
+                        </lightning-layout-item>
+                        <lightning-layout-item size="12" small-device-size="12" medium-device-size="6" large-device-size="6" padding="around-small">
+                            <lightning-card>
+                                <div style="color:black;padding-left:15px;font-size:15px;"><b>Suggest Training Date
+                                        and/or online Training</b></div><br />
+                                <lightning-input type="date" name="input1" label="Training Date" value={trainingDate}
+                                    data-id="input2" onchange={onChangeTrainingDate}></lightning-input>
+                                <br />
+                                <lightning-button variant="brand" label="Share Date" title="Primary action"
+                                    onclick={submitTrainingDate} class="slds-m-left_x-small"></lightning-button> <br />
+                                <lightning-checkbox-group name="Checkbox Group" label="Online Training"
+                                    options={options} value={value} onchange={handleChange}></lightning-checkbox-group>
+                                <br />
+                                <lightning-button variant="brand" label="Share Online Training" onclick={UpdateVThandleClick}
+                                    class="slds-m-left_x-small"></lightning-button> <br />
+                            </lightning-card>
+                        </lightning-layout-item>
+                    </lightning-layout>
+                </lightning-card>
+            </div>
+        </lightning-card>
+    </div>
+</template>

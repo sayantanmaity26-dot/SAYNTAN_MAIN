@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>FS Marketing - Approved Email</name>
+    <relatedEntityType>Case</relatedEntityType>
+    <style>none</style>
+    <subject>Marketing Submission Approved | Nestlé Professional Solutions x {{{Case.Account_Name__c}}} {{{Case.SAP_ID__c}}}</subject>
+    <type>custom</type>
+    <uiType>SFX</uiType>
+</EmailTemplate>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SAP_Sales_Price_Change_Check</fullName>
+    <active>false</active>
+    <description>The Sales Price shouldn&apos;t be changed by any user while placing the orders. Created for NCPSL-15697</description>
+    <errorConditionFormula>IF(OR(CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ),$Profile.Name = &apos;Integration&apos;)
+,false,
+IF(CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.validation_rule_for_NCP_Order.RecordType_Name__c , Order.RecordType.DeveloperName ),
+IF( AND ( !BypassFieldValidation__c , UnitPrice &lt;&gt; PricebookEntry.UnitPrice,ISNEW()),true, false)
+,false) 
+   )</errorConditionFormula>
+    <errorMessage>Product prices cannot be edited.</errorMessage>
+</ValidationRule>

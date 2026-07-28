@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Ready_for_review_check_VolumeAllowance</fullName>
+    <active>true</active>
+    <description>Created for NCPSL-17330</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name)
+,false,
+
+IF((RecordType.DeveloperName = &apos;Contract_Opportunity&apos;), (AND((ISPICKVAL( StageName ,&quot;Ready for Review&quot;)) ,(ISBLANK( TEXT( Volume_Allowance__c ))))), false))</errorConditionFormula>
+    <errorDisplayField>Volume_Allowance__c</errorDisplayField>
+    <errorMessage>Volume Allowance? is required to change the Stage to Ready for Review.</errorMessage>
+</ValidationRule>

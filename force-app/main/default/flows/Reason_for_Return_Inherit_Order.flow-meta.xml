@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>55.0</apiVersion>
+    <assignments>
+        <name>Assignment_of_reason_of_return</name>
+        <label>Assignment of reason of return</label>
+        <locationX>270</locationX>
+        <locationY>575</locationY>
+        <assignmentItems>
+            <assignToReference>Order_Product.Reason_for_Return__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>$Record.Reason_for_Return__c</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>UpdatedOrderproduct</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <elementReference>Order_Product</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Order_Product</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <name>checking_related_orders</name>
+        <label>checking related orders</label>
+        <locationX>182</locationX>
+        <locationY>791</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>if_related_list_is_not_null</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>get_Order_Product</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_list</targetReference>
+            </connector>
+            <label>if related list is not null</label>
+        </rules>
+    </decisions>
+    <description>Created as a part of NCPSL-17306</description>
+    <interviewLabel>Reason for Return Inherit(Order) {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Reason for Return Inherit(Order)</label>
+    <loops>
+        <name>Order_Product</name>
+        <label>Order Product loop</label>
+        <locationX>182</locationX>
+        <locationY>455</locationY>
+        <collectionReference>get_Order_Product</collectionReference>
+        <iterationOrder>Asc</iterationOrder>
+        <nextValueConnector>
+            <targetReference>Assignment_of_reason_of_return</targetReference>
+        </nextValueConnector>
+        <noMoreValuesConnector>
+            <targetReference>checking_related_orders</targetReference>
+        </noMoreValuesConnector>
+    </loops>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>get_Order_Product</name>
+        <label>get Order Product</label>
+        <locationX>182</locationX>
+        <locationY>335</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Order_Product</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>OrderId</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>false</getFirstRecordOnly>
+        <object>OrderItem</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <name>Update_list</name>
+        <label>Update list</label>
+        <locationX>50</locationX>
+        <locationY>911</locationY>
+        <inputReference>UpdatedOrderproduct</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>56</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>get_Order_Product</targetReference>
+        </connector>
+        <filterLogic>1 AND (2 OR 3)</filterLogic>
+        <filters>
+            <field>Reason_for_Return__c</field>
+            <operator>IsChanged</operator>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </filters>
+        <filters>
+            <field>RecordType_Name__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Trade Assets Retrieval</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>RecordType_Name__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Trade Assets Retrieval for Events</stringValue>
+            </value>
+        </filters>
+        <object>Order</object>
+        <recordTriggerType>Update</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>UpdatedOrderproduct</name>
+        <dataType>SObject</dataType>
+        <isCollection>true</isCollection>
+        <isInput>true</isInput>
+        <isOutput>true</isOutput>
+        <objectType>OrderItem</objectType>
+    </variables>
+</Flow>

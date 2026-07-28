@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Billing_Escalation</fullName>
+    <fields>CaseNumber</fields>
+    <fields>OwnerId</fields>
+    <fields>Status</fields>
+    <fields>AccountId</fields>
+    <fields>SAP_ID__c</fields>
+    <fields>AssetId</fields>
+    <label>Billing Escalation</label>
+</CompactLayout>

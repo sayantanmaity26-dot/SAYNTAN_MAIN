@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Site_Level_Forms_Required__c</fullName>
+    <externalId>false</externalId>
+    <label>Site Level Forms Required</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Customer Agreement</fullName>
+                <default>false</default>
+                <label>Customer Agreement</label>
+            </value>
+            <value>
+                <fullName>Credit</fullName>
+                <default>false</default>
+                <label>Credit</label>
+            </value>
+            <value>
+                <fullName>Tax</fullName>
+                <default>false</default>
+                <label>Tax</label>
+            </value>
+            <value>
+                <fullName>Frappuccino Addendum</fullName>
+                <default>false</default>
+                <label>Frappuccino Addendum</label>
+            </value>
+            <value>
+                <fullName>Equipment Order Confirmation Form</fullName>
+                <default>false</default>
+                <label>Equipment Order Confirmation Form</label>
+            </value>
+            <value>
+                <fullName>Premier Provider Equipment Agreement</fullName>
+                <default>false</default>
+                <label>Premier Provider Equipment Agreement</label>
+            </value>
+            <value>
+                <fullName>Letter Agreements</fullName>
+                <default>false</default>
+                <label>Letter Agreements</label>
+            </value>
+            <value>
+                <fullName>Supply Agreements</fullName>
+                <default>false</default>
+                <label>Supply Agreements</label>
+            </value>
+            <value>
+                <fullName>No forms needed</fullName>
+                <default>false</default>
+                <label>No forms needed</label>
+            </value>
+            <value>
+                <fullName>Equipment Agreement</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Equipment Agreement</label>
+            </value>
+            <value>
+                <fullName>Equipment Purchase</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Equipment Purchase</label>
+            </value>
+            <value>
+                <fullName>Hospitality Agreement</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Hospitality Agreement</label>
+            </value>
+            <value>
+                <fullName>Loaned Equipment Addendum</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Loaned Equipment Addendum</label>
+            </value>
+            <value>
+                <fullName>Marketing License Agreements</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Marketing License Agreements</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

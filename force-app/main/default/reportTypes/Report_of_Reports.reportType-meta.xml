@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ReportType xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <baseObject>Report</baseObject>
+    
+    <category>other</category>
+    
+    <deployed>true</deployed>
+    
+    <description>Report of reports in the system</description>
+    
+    <label>Report of Reports</label>
+    
+    <sections>
+        
+        <columns>
+            
+            <checkedByDefault>true</checkedByDefault>
+            
+            <field>BooleanFilter</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>true</checkedByDefault>
+            
+            <field>ChildEntity</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>true</checkedByDefault>
+            
+            <field>CreatedBy</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>true</checkedByDefault>
+            
+            <field>CreatedDate</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>true</checkedByDefault>
+            
+            <field>CustomEntity</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>true</checkedByDefault>
+            
+            <field>Description</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>true</checkedByDefault>
+            
+            <field>Owner</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>true</checkedByDefault>
+            
+            <field>LastModifiedBy</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>true</checkedByDefault>
+            
+            <field>LastModifiedDate</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>true</checkedByDefault>
+            
+            <field>LastRunDate</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>true</checkedByDefault>
+            
+            <field>LookupField</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>true</checkedByDefault>
+            
+            <field>NamespacePrefix</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>true</checkedByDefault>
+            
+            <field>Id</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>true</checkedByDefault>
+            
+            <field>Name</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>true</checkedByDefault>
+            
+            <field>ReportTypeEnumOrId</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>true</checkedByDefault>
+            
+            <field>DeveloperName</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <masterLabel>Reports</masterLabel>
+        
+    </sections>
+    
+    <sections>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Owner.AccessType</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Owner.CreatedBy</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Owner.CreatedDate</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Owner.Id</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Owner.DeveloperName</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Owner.Parent</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Owner.LastModifiedDate</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Owner.LastModifiedBy</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Owner.Name</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Owner.NamespacePrefix</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Owner.IsReadonly</field>
+            
+            <table>Report</table>
+            
+        </columns>
+        
+        <masterLabel>Fodlers</masterLabel>
+        
+    </sections>
+    
+</ReportType>

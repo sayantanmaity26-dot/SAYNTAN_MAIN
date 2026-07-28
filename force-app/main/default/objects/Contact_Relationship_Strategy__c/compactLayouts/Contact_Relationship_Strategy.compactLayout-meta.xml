@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Contact_Relationship_Strategy</fullName>
+    <fields>Name</fields>
+    <fields>Contact_Name__c</fields>
+    <fields>Account_Plan__c</fields>
+    <fields>Opportunity_Plan__c</fields>
+    <fields>Buying_Role__c</fields>
+    <label>Contact Relationship Strategy</label>
+</CompactLayout>

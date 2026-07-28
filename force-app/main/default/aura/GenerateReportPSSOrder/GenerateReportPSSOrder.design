@@ -1,0 +1,6 @@
+<design:component>
+	<design:attribute name="junctionRecId" Label="Junction Id"/>
+	<!-- ***********NCPSL-18553 starts -->
+    <design:attribute name="orderDesc" Label="Order Description" />
+    <!-- ***********NCPSL-18553 ends -->
+</design:component>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Mandatory_Fields_check_if_Role_Bill_To</fullName>
+    <active>true</active>
+    <description>NCPSL-9031</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,AND(ISPICKVAL(Partner_Function__c, &apos;RE&apos;),OR(ISBLANK( Related_Account__c )), OR(ISBLANK(  Bill_To_Name__c ), ISPICKVAL( Bill_To_Country__c , &apos;&apos;), ISPICKVAL( Bill_To_State_Code__c,&apos;&apos; ), ISBLANK(  Bill_To_Address__c ) ,  ISBLANK( Bill_To_City__c ), ISBLANK( Bill_To_Zip__c ))))</errorConditionFormula>
+    <errorMessage>To create a new Bill To Related Account, please add a Bill To Account to the Related Account field or complete the New Bill To Account Information section to create and associate a new Bill To Account with this Account.</errorMessage>
+</ValidationRule>

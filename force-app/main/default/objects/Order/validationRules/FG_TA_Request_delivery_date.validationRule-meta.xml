@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FG_TA_Request_delivery_date</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name)
+,false,
+AND( ISPICKVAL( Status ,&quot;Ready to Submit&quot;),OR(ISPICKVAL( Type,&quot;Finished_Goods&quot; ),ISPICKVAL(Type,&quot;TA_Placement&quot;),ISPICKVAL(Type,&quot;Finished_Goods_Sample&quot;),ISPICKVAL(Type,&quot;TA_Retrieval_Event&quot;),ISPICKVAL(Type,&quot;TA_Placement_Event&quot;)),NOT(ISBLANK(Requested_Delivery_Date__c) ),Requested_Delivery_Date__c &lt; Today()))</errorConditionFormula>
+    <errorMessage>Please update the Requested Delivery Date, as it cannot be in the past.</errorMessage>
+</ValidationRule>

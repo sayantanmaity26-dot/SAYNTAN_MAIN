@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prospect_And_SAP_Brand_Required</fullName>
+    <active>false</active>
+    <description>NCPSL-22926: Require Brand on the Prospect and SAP Account</description>
+    <errorConditionFormula>AND(
+    NOT(CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c, $Profile.Name)),
+    OR(
+        AND(
+            RecordType.DeveloperName = &apos;Prospect&apos;,
+            NOT(Is_Converted_From_Lead__c),
+            ISBLANK(Brands__c)
+        ),
+        AND(
+            RecordType.DeveloperName = &apos;Customer_SAP&apos;,
+            ISBLANK(Brands__c)
+        )
+    )
+)</errorConditionFormula>
+    <errorMessage>Provide value(s) for Brands.</errorMessage>
+</ValidationRule>

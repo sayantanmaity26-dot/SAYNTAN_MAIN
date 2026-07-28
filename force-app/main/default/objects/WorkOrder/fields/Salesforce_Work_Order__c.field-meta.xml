@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Salesforce_Work_Order__c</fullName>
+    <description>Captures the work order number</description>
+    <displayFormat>WO-{0000}1</displayFormat>
+    <externalId>false</externalId>
+    <label>Salesforce Work Order</label>
+    <trackHistory>false</trackHistory>
+    <type>AutoNumber</type>
+</CustomField>

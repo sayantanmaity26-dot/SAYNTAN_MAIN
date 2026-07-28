@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Refurbished_Notes__c</fullName>
+    <description>ncpsl-8820, This value will be copied to General_Text__c field on Order when a Quote is get Converted.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Note that loaned Trade Assets will be default fulfilled with refurbished items. Request new TAs for loaned Quote Line Items, or refurbished TAs for sold Quote Line Items, if applicable, within this field. EOS will determine if quantities are available.</inlineHelpText>
+    <label>Refurbished Notes</label>
+    <required>false</required>
+    <type>TextArea</type>
+</CustomField>

@@ -1,0 +1,4 @@
+<aura:component implements="lightning:isUrlAddressable" access="global">
+    <lightning:navigation aura:id="navService" />
+    <c:manageAccountTeamLwc acctId="{!v.pageReference.state.c__recordId}" onquit="{!c.quit}" />
+</aura:component>

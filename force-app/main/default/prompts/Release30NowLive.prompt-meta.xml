@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Prompt xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <masterLabel>Release 3.0 Now Live!</masterLabel>
+    
+    <promptVersions>
+        
+        <actionButtonLabel>Release 3.0 Guide</actionButtonLabel>
+        
+        <actionButtonLink>https://nestle.sharepoint.com/teams/SBUXUSFSHub/Hub%20Documents/Training%20Library/SF/Release%20Guides/Release%203.0%20Guide.pdf</actionButtonLink>
+        
+        <body>&lt;p&gt;Thanks for everyone&apos;s participation last week in the Release 3.0 trainings. New features and functionality are now live for you to explore! Some key highlights...&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b style=&quot;color: rgb(0, 0, 0);&quot;&gt;Map View of Opportunities &amp;amp; Accounts&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;b style=&quot;color: rgb(0, 0, 0);&quot;&gt;&lt;span class=&quot;ql-cursor&quot;&gt;﻿&lt;/span&gt;&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b style=&quot;color: rgb(0, 0, 0);&quot;&gt;Existing Customer Leads from the Customer Portal&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b style=&quot;color: rgb(0, 0, 0);&quot;&gt;Mobile App Functionality&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Check out the full Release 3.0 Guide on the HUB for more details!&lt;/p&gt;</body>
+        
+        <customApplication>NCP_Sales</customApplication>
+        
+        <delayDays>2</delayDays>
+        
+        <displayType>DockedComposer</displayType>
+        
+        <endDate>2020-12-11</endDate>
+        
+        <header>Salesforce Release 3.0 NOW LIVE!</header>
+        
+        <isPublished>true</isPublished>
+        
+        <masterLabel>Release 3.0 Now Live!</masterLabel>
+        
+        <publishedDate>2020-11-18</publishedDate>
+        
+        <shouldDisplayActionButton>true</shouldDisplayActionButton>
+        
+        <shouldIgnoreGlobalDelay>true</shouldIgnoreGlobalDelay>
+        
+        <startDate>2020-12-07</startDate>
+        
+        <targetPageKey1>home</targetPageKey1>
+        
+        <targetPageType>standard__namedPage</targetPageType>
+        
+        <timesToDisplay>3</timesToDisplay>
+        
+        <title>Check out the new features!</title>
+        
+        <userAccess>Everyone</userAccess>
+        
+        <userProfileAccess>Everyone</userProfileAccess>
+        
+        <versionNumber>1</versionNumber>
+        
+    </promptVersions>
+    
+</Prompt>

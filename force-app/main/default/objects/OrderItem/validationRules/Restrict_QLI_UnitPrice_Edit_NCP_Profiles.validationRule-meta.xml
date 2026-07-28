@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_QLI_UnitPrice_Edit_NCP_Profiles</fullName>
+    <active>true</active>
+    <description>NCPSL-23013: This rule prevents NPS Sales users including NCP ISAR, NCP Quality, NCP Read-Only, NCP Sales, and NCP Sales - No Order) from directly editing the Sales Price (UnitPrice) on Order Product to ensure accurate pricing integrity.</description>
+    <errorConditionFormula>IF(
+    OR(
+        CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c, $Profile.Name),
+        $Profile.Name = &apos;Integration&apos;
+    ),
+    false,
+    AND(
+        OR(
+            $Profile.Name = &quot;NCP ISAR&quot;,
+            $Profile.Name = &quot;NCP Quality&quot;,
+            $Profile.Name = &quot;NCP Read-Only&quot;,
+            $Profile.Name = &quot;NCP Sales&quot;,
+            $Profile.Name = &quot;NCP Sales - No Order&quot;
+        ),
+        OR(
+            AND(
+                ISNEW(),
+                PricebookEntry.UnitPrice &lt;&gt; UnitPrice
+            ),
+            AND(
+                NOT(ISNEW()),
+                ISCHANGED(UnitPrice)
+            )
+        )
+    )
+)</errorConditionFormula>
+    <errorMessage>Sales Price field cannot be edited.</errorMessage>
+</ValidationRule>

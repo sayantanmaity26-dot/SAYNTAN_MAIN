@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Purpose_of_Request__c</fullName>
+    <externalId>false</externalId>
+    <label>Purpose of Request</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Exclusivity Agreement</fullName>
+                <default>false</default>
+                <label>Exclusivity Agreement</label>
+            </value>
+            <value>
+                <fullName>Extension/Amendment of Existing Agreement</fullName>
+                <default>false</default>
+                <label>Extension/Amendment of Existing Agreement</label>
+            </value>
+            <value>
+                <fullName>New Foodservice Agreement (Term) (NCP Template)</fullName>
+                <default>false</default>
+                <label>New Foodservice Agreement</label>
+            </value>
+            <value>
+                <fullName>Preferred Term</fullName>
+                <default>false</default>
+                <label>Preferred Term</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

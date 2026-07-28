@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NCP_LEADS_View_Lead_Source_NAE</fullName>
+    <columns>Hyperlink_Company_Name__c</columns>
+    <columns>FULL_NAME</columns>
+    <columns>LEAD.TITLE</columns>
+    <columns>LEAD.PHONE</columns>
+    <columns>LEAD.MOBILE_PHONE</columns>
+    <columns>LEAD.EMAIL</columns>
+    <columns>Lead_Type__c</columns>
+    <columns>LEAD.STATUS</columns>
+    <columns>Lead_Source_Description__c</columns>
+    <columns>CORE.USERS.FIRST_NAME</columns>
+    <columns>CORE.USERS.LAST_NAME</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        
+            <field>LEAD.LEAD_SOURCE</field>
+        
+            <operation>equals</operation>
+        
+            <value>NAE</value>
+        
+        </filters>
+    <label>NAE-Generated Leads</label>
+</ListView>

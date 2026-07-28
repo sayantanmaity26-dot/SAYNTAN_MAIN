@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FSM_End_Date__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>To be populated when the date of an FSM change is confirmed. Ensure to create a task to notify Master Data teams of the change.</inlineHelpText>
+    <label>FSM Valid To</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Date</type>
+</CustomField>

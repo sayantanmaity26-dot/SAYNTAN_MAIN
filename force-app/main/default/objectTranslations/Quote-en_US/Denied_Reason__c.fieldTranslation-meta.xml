@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Denied Reason --></label>
+    <name>Denied_Reason__c</name>
+    <picklistValues>
+        
+            <masterLabel>Budgetary Reason</masterLabel>
+        
+            <translation><!-- Budgetary Reason --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Client Decision</masterLabel>
+        
+            <translation><!-- Client Decision --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Construction Delay</masterLabel>
+        
+            <translation><!-- Construction Delay --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Lost to Competition</masterLabel>
+        
+            <translation><!-- Lost to Competition --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Other</masterLabel>
+        
+            <translation><!-- Other --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

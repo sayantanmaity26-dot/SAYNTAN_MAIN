@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Cold Brew --></label>
+    <name>Cold_Brew_Program__c</name>
+    <picklistValues>
+        
+            <masterLabel>Chameleon</masterLabel>
+        
+            <translation><!-- Chameleon --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Competitor</masterLabel>
+        
+            <translation><!-- Competitor --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>No Current Program</masterLabel>
+        
+            <translation><!-- No Current Program --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SBUX</masterLabel>
+        
+            <translation><!-- SBUX --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Unavailable</masterLabel>
+        
+            <translation><!-- Unavailable --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

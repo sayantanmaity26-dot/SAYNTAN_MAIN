@@ -1,0 +1,348 @@
+<!--
+ *  @name           bulkTaskGeneratorLwc
+ *  @author         Vinod Puvvada 
+ *  @sprint         MR1 Sprint 1, NCPSL-6893
+ *  @created Date   05/19/2020
+ *  @description    Used for to Adding Tasks for Trade Assets Under Account Object based on the Ownership Status to 'Loan'
+-->
+<template>
+    <div class="slds-spinner">
+        <template if:true={isLoading}>
+             <lightning-spinner alternative-text="Loading" variant="brand" size="medium">
+             </lightning-spinner>
+        </template>
+    </div>
+    <template if:true={showTable}>
+            <!-- modal start -->        
+        <template if:true={fetchedData}>
+            <section role="dialog" tabindex="-1" aria-labelledby="modal-heading-01" aria-modal="true" aria-describedby="modal-content-id-1" class="slds-modal slds-fade-in-open slds-modal_medium">
+            <div class="slds-modal__container">
+                <!-- modal header start -->
+                <header class="slds-modal__header">
+                    <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-inverse" title="Close" onclick={closeModal}>
+                        <lightning-icon icon-name="utility:close"
+                        alternative-text="close"
+                        variant="inverse"
+                        size="small" ></lightning-icon>
+                        <span class="slds-assistive-text">Close</span>
+                    </button>
+                    <h2 id="modal-heading-01" class="slds-text-heading_medium slds-hyphenate">{modalHeader}</h2>
+                </header>
+                <!-- modal body start -->
+                <div class="slds-modal__content slds-p-around_x-small" id="modal-content-id-1">
+                    <div class="slds-m-around_small">                    
+                        <template if:true={berror}>
+                            <div class="slds-p-bottom_x-small">
+                                <div class="slds-notify slds-notify_alert slds-theme_error"
+                                    role="alert">
+                                    <span class="slds-assistive-text">Error</span>
+                                    <span class="slds-icon_container slds-icon-utility-error slds-m-right_x-small ">
+                                        <lightning-icon icon-name="utility:warning"
+                                                        size="small"                                                 
+                                                        variant="inverse">
+                                        </lightning-icon>
+                                    </span>
+                                    <h2 style="color:floralwhite;font-weight: bold;">{berrorMsg}</h2>
+                                </div>
+                            </div>
+                        </template>
+                        
+                        <template if:true={toggleWindow.data}>
+                                <span class="slds-p-around_small slds-m-horizontal_small notice_info">
+                                    <lightning-icon icon-name="utility:info" alternative-text="Information" size="small"></lightning-icon>&nbsp;&nbsp;
+                                    There are no {childObjectLabel.data} records available to add.
+                                </span>
+                        </template>
+                        
+                    </div>
+                    <template if:false={toggleWindow.data}>
+                            <div class="slds-clearfix">
+                                <div class="slds-float_left">
+                                    <p class="slds-m-around_small">{selectedRowsCount} records selected</p>
+                                </div>
+                                <div class="slds-float_left">
+                                    <button class="slds-button slds-button_icon slds-button_icon-border" title="Refresh" onclick={refreshTable}>
+                                    <svg class="slds-button__icon" aria-hidden="true">
+                                    <use xlink:href="/_slds/icons/utility-sprite/svg/symbols.svg?cache=9.28.0#refresh"></use>
+                                    </svg>
+                                    </button>
+                                </div>    
+                             </div>
+                        <div class="slds-m-around_small dataGrid">
+                        <lightning-datatable data={fetchedData} 
+                            columns={columns.data} 
+                            key-field="Id" 
+                            enable-infinite-loading={bEnableInfiniteLoading} 
+                            onloadmore={loadMoreData} 
+                            show-row-number-column 
+                            load-more-offset={loadMoreOffset} 
+                            onrowselection={setSelectedRows}
+                            is-loading={bShowLoadingSpinner}
+                            selected-rows={previousSelctedRows}></lightning-datatable>
+                        </div>
+                    <div class="slds-m-horizontal_small slds-modal__menu">{loadMoreStatus}</div> 
+                        </template>
+                    </div>
+                <!-- modal footer start-->
+                <footer class="slds-modal__footer">
+                    <lightning-button label="Cancel" onclick={closeModal} class="slds-m-left_x-small"></lightning-button>            
+                    <lightning-button label="Next" variant="Brand"  class="slds-m-left_x-small" onclick={nextScreen} disabled={noRowsSelected} hidden={toggleWindow.data}></lightning-button>
+                    
+                </footer>
+            </div>
+            </section>
+            <div class="slds-backdrop slds-backdrop_open"></div>
+        </template>
+        <!-- modal end -->
+    </template>
+    <template if:true={showTask}>
+        <!-- modal start -->       
+        
+        <section role="dialog" tabindex="-1" aria-labelledby="modal-heading-02" aria-modal="true" aria-describedby="modal-content-id-1" class="slds-modal slds-fade-in-open slds-modal_medium">
+        <div class="slds-modal__container">
+            <!-- modal header start -->
+            <header class="slds-modal__header">
+                <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-inverse" title="Close" onclick={closeModal}>
+                    <lightning-icon icon-name="utility:close"
+                    alternative-text="close"
+                    variant="inverse"
+                    size="small" ></lightning-icon>
+                    <span class="slds-assistive-text">Close</span>
+                </button>
+                <h2 id="modal-heading-02" class="slds-text-heading_medium slds-hyphenate">New Task: Equipment - Lost, Sell in Place, or Transfer</h2>
+            </header>
+            <!-- modal body start -->
+            <div class="slds-modal__content slds-p-around_x-small" id="modal-content-id-2">
+                
+                <div class="slds-m-around_small">                    
+                    <template if:true={berror}>
+                        <div class="slds-p-bottom_x-small ">
+                            <div class="slds-notify slds-notify_alert slds-theme_error"
+                                role="alert">
+                                <span class="slds-assistive-text">Error</span>
+                                <span class="slds-icon_container slds-icon-utility-error slds-m-right_x-small ">
+                                    <h1 class="slds-section__title slds-clearfix">
+                                        <span class="slds-float_left slds-truncate slds-p-horizontal_small" title="Section Title">Review the errors on this page.</span>
+                                    </h1>
+                                </span>
+                            </div>
+                        </div>
+                        <h3 style="color:darkred;">{berrorMsg}</h3>
+                    </template>
+                </div>
+                
+                <template if:false={toggleWindow.data}>
+                   <div class="slds-p-around_x-small">
+                        <div class="slds-section slds-is-open">
+                            <h3 class="slds-section__title slds-theme_shade">
+                                <span class="slds-truncate slds-p-horizontal_small" title="Section Title">Task Information</span>
+                            </h3>
+                        </div>
+                        <div class="slds-form slds-grid slds-wrap">
+                        <div class="slds-col slds-size_1-of-2 slds-p-around_x-small">
+                            <lightning-input label="Type" data-api="dType" onchange={handleNameChange} class="slds-m-bottom_x-small" value="Equipment - Lost, Sell in Place, or Transfer"></lightning-input>
+                        </div>
+                            <div class="slds-col slds-size_1-of-2 slds-p-around_x-small">
+                            </div>
+                                <div class="slds-col slds-size_1-of-2 slds-p-around_x-small">
+                                    <lightning-combobox data-api="dSubType"
+                                        label="Task Subtype"
+                                        value={subType}
+                                        options={options}
+                                        onchange={subTypeValue}
+                                        required></lightning-combobox>
+                                </div>
+                                <div class="slds-col slds-size_1-of-2 slds-p-around_x-small">
+                                   <lightning-combobox 
+                                        label="Status"
+                                        value={status}
+                                        onchange={statusValue}
+                                        data-api="dStatus"
+                                        options={statusOpts}
+                                        required ></lightning-combobox>
+                                </div>
+                                <div class="slds-col slds-size_1-of-2 slds-p-around_x-small">
+                                    <lightning-input  data-api="dSubj" label="Subject" value={subject} onchange={subjectValue} class="slds-m-bottom_x-small" required ></lightning-input>
+                                </div>
+                                <div class="slds-col slds-size_1-of-2 slds-p-around_x-small">
+                                    <lightning-input type="date"  data-api="dDate" name="Due Date" value={dueDate} onchange={dueDateValue} label="Due Date" required  ></lightning-input>
+                                </div>
+
+                                <div class="slds-col slds-size_1-of-2 slds-p-around_x-small">
+                                    <lightning-input label="Related To" data-api="dWhatId" read-only class="slds-m-bottom_x-small" value={accountName}></lightning-input>
+                                </div>
+                                <div class="slds-col slds-size_1-of-2 slds-p-around_x-small" >
+                                    <c-custom-lookup-lwc field-label="Name" child-object-api-name='Quote' lookup-value ={bWhoId}
+                                    target-field-api-name='ContactId'   onvalueselected={handleContactSelcted}  ></c-custom-lookup-lwc>
+                                </div>
+                            </div>
+                            <div class="slds-section slds-is-open">
+                                <h3 class="slds-section__title slds-theme_shade">
+                                    <span class="slds-truncate slds-p-horizontal_small" title="Section Title">Transfer</span>
+                                </h3>
+                            </div>
+                                <div class="slds-form slds-grid slds-wrap">
+                                    <div class="slds-col slds-size_1-of-2 slds-p-around_x-small">
+                                                    
+                                        <c-custom-lookup-lwc field-label="Account" child-object-api-name='Order' lookup-value ={bRelAcc}
+                                        target-field-api-name='AccountId'  onvalueselected={handleAccSelcted} help-tool="Add the Account where the Trade Asset will live" tool-required></c-custom-lookup-lwc>
+                                    </div>
+                                    <div class="slds-col slds-size_1-of-2 slds-p-around_x-small" >
+                                        <div  style="width: 99.1%;height:50%" >
+                                            <div class="slds-form-element">
+                                                <div class="slds-form-element__control">
+                                                    <div class="slds-combobox_container">
+                                                        <div class={txtclassname} data-id="resultBox" aria-expanded="false" aria-haspopup="listbox" role="combobox">
+                                                           <div class="slds-form-element__control slds-input-has-icon slds-input-has-icon slds-input-has-icon_right slds-m-left_xx-small" role="none">
+                                                            <div  class="slds-grid ">
+                                                                <label class="slds-form-element__label">Venue</label>
+                                                                <lightning-helptext content="Add the Venue where the Trade Asset will live"></lightning-helptext>
+                                                                    </div>   
+                                                                        <lightning-input read-only={inputReadOnly} data-id="userinput" data-my-id="in3"  name="searchText" onchange={searchField} value={selectRecordName} placeholder="Search Venues..."  ></lightning-input>
+                                                                        <div if:true={iconFlag} style="padding:0.2rem">
+                                                                        <div class="slds-input__icon slds-input__icon_right slds-button slds-button_icon iconheight ">
+                                                                            <lightning-icon class="slds-icon slds-input__icon_right slds-icon-text-default" icon-name="utility:search" size="x-small" alternative-text="icon" style="padding-top:1.15rem;padding-left:0.6rem"></lightning-icon>
+                                                                            <span class="slds-assistive-text">Clear</span></div>
+                                                                            </div>
+                                                                        <div if:true={clearIconFlag} style="padding:0.2rem">
+                                                                            <button class="slds-input__icon slds-input__icon_right slds-button slds-button_icon iconheight" onclick={resetData}>
+                                                                            <lightning-icon class="slds-icon slds-icon slds-icon-text-default" icon-name="utility:close" size="x-small" alternative-text="icon" style="padding-top:1.15rem;padding-left:0.6rem" ></lightning-icon>
+                                                                            <span class="slds-assistive-text">Clear</span></button>
+                                                                        </div>
+                                                                    </div>
+                                                        
+                                                            <!-- Second part display result -->
+                                                            <div class="slds-dropdown slds-dropdown_length-with-icon-7 slds-dropdown_fluid" role="listbox">
+                                                               <ul class="slds-listbox slds-listbox_vertical" role="presentation">
+                                                                    <template for:each={searchRecords} for:item="serecord">
+                                                                        <li role="presentation" class="slds-listbox__item" key={serecord.recIdTemp}>
+                                                                            <div data-id={serecord.recIdTemp} data-name={serecord.recName} onclick={setSelectedRecord} class="slds-media slds-listbox__option slds-listbox__option_entity slds-listbox__option_has-meta" role="option">
+                                                                                <span class="slds-media__figure">
+                                                                                    <span class="slds-icon_container slds-icon-custom-custom65">
+                                                                                        <lightning-icon icon-name="custom:custom65" size="small"></lightning-icon>
+                                                                                    </span>
+                                                                                </span>
+                                                                                <span class="slds-media__body">
+                                                                                    <span class="slds-listbox__option-text slds-listbox__option-text_entity">{serecord.recName}</span>
+                                                                                    <span class="slds-listbox__option-meta slds-listbox__option-meta_entity">{serecord.recTemp}</span>
+                                                                                </span>
+                                                                            </div>
+                                                                        </li>
+                                                                    </template>
+                                                               </ul>
+                                                            </br> 
+                                                            </div> 
+                                                            <div if:true={messageFlag}>
+                                                                No result found.
+                                                            </div>
+                                                            <div if:true={LoadingText}>
+                                                                Loading...
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div> 
+                                        </div>
+                                     </div>
+                                </div>
+                                <div class="slds-section slds-is-open">
+                                    <h3 class="slds-section__title slds-theme_shade">
+                                        <span class="slds-truncate slds-p-horizontal_small" title="Section Title">Sell in Place</span>
+                                    </h3>
+                                </div>
+                                <div class="slds-form slds-grid slds-wrap">
+                                    <div class="slds-col slds-size_1-of-2 slds-p-around_x-small">
+                                        <div class="slds-grid">
+                                            <label class="slds-form-element__label">Quoted Price</label>
+                                            <lightning-helptext content="If selling this Trade Asset to the customer for a discounted price, include the price that was quoted to the customer" ></lightning-helptext>
+                                        </div>
+                                            <lightning-input help data-api="dQuote" value={quotePrice} onchange = {quotePriceValue}  class="slds-m-bottom_x-small" ></lightning-input>
+                                        </div>
+                                        <div class="slds-col slds-size_1-of-2 slds-p-around_x-small">
+                                    </div>
+                                </div>
+                                    <div class="slds-section slds-is-open">
+                                        <h3 class="slds-section__title slds-theme_shade">
+                                            <span class="slds-truncate slds-p-horizontal_small" title="Section Title">Additional Information</span>
+                                        </h3>
+                                    </div>
+                                        <div class="slds-form slds-grid slds-wrap">
+                                            <div class="slds-col slds-size_1-of-2 slds-p-around_x-small">
+                                                <lightning-combobox 
+                                                label="Priority"
+                                                data-api="dPriorities"
+                                                value={priority}
+                                                onchange={priorityValue}
+                                                options={priorities} 
+                                                required></lightning-combobox>
+                                            </div>
+                                            <div class="slds-col slds-size_1-of-2 slds-p-around_x-small">
+                                               
+                                                <lightning-combobox 
+                                                     label="Work Order Required?"
+                                                     value={workOrder}
+                                                     onchange={workOrderValue}
+                                                     data-api="dWorkOrder"
+                                                     options={workOrderOpts}
+                                                     field-level-help="Yes - Send Work Order to Service Provider to uninstall/re-install the Equipment; No - System Transfer only." 
+                                                     required></lightning-combobox>
+                                             </div>
+                                            
+                                            
+                                            <div class="slds-col slds-size_1-of-2 slds-p-around_x-small">
+                                                <lightning-textarea name="Comments" label="Comments"  value={comments}
+                                                onchange={commentsValue} data-api="dComments">
+                                            </lightning-textarea> 
+                                            </div>
+                                        </div>
+                                    </div>
+                                </template>
+            </div>
+            <!-- modal footer start-->
+            <footer class="slds-modal__footer slds-clearfix">
+                <lightning-button  label="Back" class="slds-m-left_x-small slds-float_left" onclick={previousScreen} hidden={toggleWindow.data}></lightning-button>
+                <template if:true={berror}>
+                    <span class="ErrorPop">
+                        <lightning-icon variant="error" icon-name="utility:warning" alternative-text="Connected" size="x-small" title="" class="hazard"></lightning-icon>
+                        <div class="slds-popover slds-popover_tooltip slds-nubbin_bottom-left" role="tooltip" id="help" style="position:absolute;bottom:148px;right:-126px">
+                            <div class="slds-popover__body">{berrorMsg}</div>
+                        </div>
+                    </span>
+                </template>
+                <lightning-button  label="Save" onclick={saveFinal} class="slds-m-left_x-small slds-float_right" variant="Brand"></lightning-button>   
+                <lightning-button  label="Cancel" onclick={closeModal} class="slds-m-left_x-small slds-float_right" ></lightning-button>     
+            </footer>
+            </div>
+            </section>
+            <div class="slds-backdrop slds-backdrop_open"></div>
+    <!-- modal end -->
+    </template>
+    <!--Show Mobile App Error Message instead of showing Table-->
+    <template if:true={showMobileAppError}>
+        <article class="slds-card">
+            <div class="slds-card__body slds-card__body_inner">
+                <div class="slds-m-around_small">                    
+                    <template if:true={berror}>
+                        <div class="slds-p-bottom_x-small ">
+                            <div class="slds-notify slds-notify_alert slds-theme_error"
+                                role="alert">
+                                <span class="slds-assistive-text">Error</span>
+                                <span class="slds-icon_container slds-icon-utility-error slds-m-right_x-small ">
+                                    <h1 class="slds-section__title slds-clearfix">
+                                        <span class="slds-float_left slds-truncate slds-p-horizontal_small" title="Section Title">Review the errors on this page.</span>
+                                    </h1>
+                                </span>
+                            </div>
+                        </div>
+                        <h3 style="color:darkred;">{berrorMsg}</h3>
+                    </template>
+                </div>
+            </div>
+            <footer class="slds-card__footer">
+              <a class="slds-card__footer-action" href="javascript:void(0);" onclick={closeModal}>Close
+                <span class="slds-assistive-text">Go Back To Account Record Page</span>
+              </a>
+            </footer>
+          </article>
+    </template>
+</template>

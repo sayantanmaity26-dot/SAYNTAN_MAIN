@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>No_Editing_GPO_on_Onboarding_SAP_Account</fullName>
+    <active>true</active>
+    <errorConditionFormula>NOT(
+    OR(
+        CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ),
+        Account__r.RecordType.DeveloperName = &apos;Prospect&apos;,
+         $Permission.NCP_Update_Pricing_Fields
+        ))</errorConditionFormula>
+    <errorMessage>Group Purchasing Organizations cannot be edited once onboarding/onboarded to SAP.</errorMessage>
+</ValidationRule>

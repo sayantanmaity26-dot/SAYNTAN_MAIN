@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Task_Type__c</fullName>
+    <externalId>false</externalId>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Task Type</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <restricted>true</restricted>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>Standard Task</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Standard Task</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Update Attribute</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Update Attribute</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Update Pricing or Authorizations</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Update Pricing or Authorizations</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Update GPO</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Update GPO</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Update/Remove Broadliner Relationships</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Update/Remove Broadliner Relationships</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Equipment - Retire, Sell in Place, or Transfer</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Equipment - Lost, Sell in Place, or Transfer</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Equipment - Customer Owned or Found</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Equipment - Customer Owned or Found</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Broadliner Relation</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Broadliner Relation</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Broadliner_Relationships</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Broadliner Relationships</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Credit Profile</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Credit Profile</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Cust owned Equip</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Cust owned Equip</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Customer Owned Equipment</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Customer Owned Equipment</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Customer sales Tax</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Customer sales Tax</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Equipment</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Equipment</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Equipment Transfer</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Equipment Transfer</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Frappuccino Approval</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Frappuccino Approval</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>NAFReview</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>NAFReview</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>New Account Review</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>New Account Review</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>New Account Set up</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>New Account Set up</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Oracle Account Updates</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Oracle Account Updates</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>PRS Visit update</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>PRS Visit update</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Pricing</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Pricing</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Removal Request</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Removal Request</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Termination Request</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Termination Request</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Transfer Request</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Transfer Request</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Update Program and Authorization Info</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Update Program and Authorization Info</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+</CustomField>

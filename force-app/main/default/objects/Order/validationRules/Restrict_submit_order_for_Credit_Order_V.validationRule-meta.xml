@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_submit_order_for_Credit_Order_V</fullName>
+    <active>true</active>
+    <description>Created as part of NCPSL- 1935</description>
+    <errorConditionFormula>IF( AND(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.validation_rule_for_NCP_Order.RecordType_Name__c , RecordType.DeveloperName ) )
+,false,
+ IF(OR( Account.Credit_Block_Status__c , Account.Order_Block__c ) ,AND(ISCHANGED (Status),ISPICKVAL( Status , &quot;Submit_Order&quot;)), False))</errorConditionFormula>
+    <errorMessage>Orders cannot be submitted on Accounts with an Order Block or Credit Block.</errorMessage>
+</ValidationRule>

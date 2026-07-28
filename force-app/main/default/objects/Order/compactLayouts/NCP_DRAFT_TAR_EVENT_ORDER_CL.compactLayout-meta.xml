@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NCP_DRAFT_TAR_EVENT_ORDER_CL</fullName>
+    <fields>Order_Number__c</fields>
+    <fields>AccountId</fields>
+    <fields>Type</fields>
+    <fields>Status</fields>
+    <fields>Total_Items__c</fields>
+    <label>NCP DRAFT TAR EVENT ORDER CL</label>
+</CompactLayout>

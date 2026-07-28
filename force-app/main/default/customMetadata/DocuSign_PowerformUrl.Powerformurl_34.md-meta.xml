@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Powerformurl 34</label>
+    <protected>false</protected>
+    <values>
+        <field>Content_Version_Id__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>File_Name__c</field>
+        <value xsi:type="xsd:string">90075512_Fetco GR2.3 Grinder Pre-Installation Checklist.pdf</value>
+    </values>
+    <values>
+        <field>File_Number__c</field>
+        <value xsi:type="xsd:string">34</value>
+    </values>
+    <values>
+        <field>Powerform_URL__c</field>
+        <value xsi:type="xsd:string">https://demo.docusign.net/Member/PowerFormSigning.aspx?PowerFormId=b9c67342-a0f7-4605-abbd-6614ccd5c101&amp;env=demo&amp;acct=9f8e4fb2-f438-4262-94c0-35bef3ead257&amp;v=2</value>
+    </values>
+    <values>
+        <field>SKU__c</field>
+        <value xsi:type="xsd:string">90075512</value>
+    </values>
+</CustomMetadata>

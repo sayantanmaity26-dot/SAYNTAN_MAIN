@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>Upload Site Photo(s) | Nestlé Professional Solutions</name>
+    <relatedEntityType>Opportunity</relatedEntityType>
+    <style>none</style>
+    <subject>Upload Site Photo(s) | Nestlé Professional Solutions x [Opportunity.Account_Name_Apex__c] [Opportunity.SAP_ID_Apex__c]</subject>
+    <type>custom</type>
+    <uiType>SFX</uiType>
+</EmailTemplate>

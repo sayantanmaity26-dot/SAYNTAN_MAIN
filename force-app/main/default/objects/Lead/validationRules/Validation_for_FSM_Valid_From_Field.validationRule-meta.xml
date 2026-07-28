@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Validation_for_FSM_Valid_From_Field</fullName>
+    <active>true</active>
+    <description>Created as part of NCPSL-3661</description>
+    <errorConditionFormula>IF( AND(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ),CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Lead.RecordType_Name__c , RecordType.DeveloperName ))
+,false,
+IF(AND(NOT(OR(Text(FSM__c) =&apos;FSM9999&apos;,ISBLANK(Text(FSM__c) ))),ISBLANK( FSM_Valid_From__c )),TRUE,False)
+)</errorConditionFormula>
+    <errorMessage>FSM Valid From field is required if the Lead has an FSM selected.</errorMessage>
+</ValidationRule>

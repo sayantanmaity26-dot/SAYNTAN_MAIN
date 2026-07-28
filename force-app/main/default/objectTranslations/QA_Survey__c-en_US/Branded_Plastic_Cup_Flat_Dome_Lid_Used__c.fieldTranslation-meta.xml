@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- To be used for all iced beverages with Starbucks straws or straw-less lid where applicable --></help>
+    <label><!-- Branded Plastic Cup &amp; Flat/Dome Lid Used --></label>
+    <name>Branded_Plastic_Cup_Flat_Dome_Lid_Used__c</name>
+    <picklistValues>
+        
+            <masterLabel>N/A</masterLabel>
+        
+            <translation><!-- N/A --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>No</masterLabel>
+        
+            <translation><!-- No --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Yes</masterLabel>
+        
+            <translation><!-- Yes --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

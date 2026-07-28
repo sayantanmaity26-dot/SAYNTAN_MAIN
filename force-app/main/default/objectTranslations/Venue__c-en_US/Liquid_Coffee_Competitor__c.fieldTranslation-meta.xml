@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Liquid Coffee Competitor --></label>
+    <name>Liquid_Coffee_Competitor__c</name>
+    <picklistValues>
+        
+            <masterLabel>Café Bustelo</masterLabel>
+        
+            <translation><!-- Café Bustelo --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Douwe Egberts</masterLabel>
+        
+            <translation><!-- Douwe Egberts --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Farmer Brothers</masterLabel>
+        
+            <translation><!-- Farmer Brothers --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Folgers</masterLabel>
+        
+            <translation><!-- Folgers --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Javo</masterLabel>
+        
+            <translation><!-- Javo --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Maxwell House</masterLabel>
+        
+            <translation><!-- Maxwell House --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Other</masterLabel>
+        
+            <translation><!-- Other --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Royal Cup</masterLabel>
+        
+            <translation><!-- Royal Cup --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Shamrock</masterLabel>
+        
+            <translation><!-- Shamrock --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

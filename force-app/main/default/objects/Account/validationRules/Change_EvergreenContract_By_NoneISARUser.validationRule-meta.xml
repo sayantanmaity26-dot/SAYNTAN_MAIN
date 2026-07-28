@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Change_EvergreenContract_By_NoneISARUser</fullName>
+    <active>true</active>
+    <description>Created as part of evergreen opportunity story. NCPSL- 18554</description>
+    <errorConditionFormula>IF(OR(CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c, $Profile.Name),$Profile.Name = &apos;Technical Support&apos;)
+                ,false,
+                  AND(ISCHANGED( Evergreen_Contract_Required__c ),
+                 OR( RecordType.DeveloperName = &apos;Customer_SAP&apos;, RecordType.DeveloperName = &apos;Prospect&apos;),
+                 ( $Profile.Name &lt;&gt; &apos;NCP ISAR&apos;),NOT( ISPICKVAL( Account_Type__c ,&apos;Prospect Account&apos;) )))</errorConditionFormula>
+    <errorMessage>Only ISARs can change this field after an Account is sent to ISAR</errorMessage>
+</ValidationRule>

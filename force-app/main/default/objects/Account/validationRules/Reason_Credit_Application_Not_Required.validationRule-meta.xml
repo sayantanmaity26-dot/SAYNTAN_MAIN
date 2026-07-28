@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Reason_Credit_Application_Not_Required</fullName>
+    <active>true</active>
+    <description>Created as part of NCPSL 6748</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Account.RecordType_Name__c , RecordType.DeveloperName ),
+IF(AND(ISPICKVAL(Credit_Application_Required__c , &apos;No&apos;),ISBLANK(Reason_Credit_Application_Not_Required__c)),true,false),false))</errorConditionFormula>
+    <errorMessage>You must complete the Reason Credit Application Not Required field if indicating that a Credit Application is not required.</errorMessage>
+</ValidationRule>

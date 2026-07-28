@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>OwnerShip_Status_Not_For_Other_Orders</fullName>
+    <active>true</active>
+    <description>Created as part of NCPSL-12414. Ownership Status can be completed only for TAP and TAP Events Orders.For other orders you cannot denote ownership status.</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ),
+false,
+AND(
+AND(
+NOT(ISPICKVAL( Order.Type , &quot;TA_Placement_Event&quot; )),
+NOT(ISPICKVAL( Order.Type , &quot;TA_Placement&quot; ))
+),  
+NOT(
+ISBLANK(
+Text( Usage__c )
+)
+)
+)
+)</errorConditionFormula>
+    <errorMessage>You may only complete the Ownership Status field for Trade Assets Placement and Trade Assets Placement for Events Orders.</errorMessage>
+</ValidationRule>

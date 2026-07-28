@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CustomTab xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <customObject>true</customObject>
+    
+    <description>NCPSL-7852 - Update Icon</description>
+    
+    <icon>SharedDocuments/GPO_Icon.png</icon>
+    
+    <motif>Custom133: TV Widescreen</motif>
+    
+</CustomTab>

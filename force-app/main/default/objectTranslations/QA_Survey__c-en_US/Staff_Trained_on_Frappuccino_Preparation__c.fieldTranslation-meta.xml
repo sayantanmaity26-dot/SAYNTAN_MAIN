@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- To be adequately trained on how to prepare all Frappuccino blended beverages and sizes and can describe all Frappuccino® blended beverages available including seasonal offering (if available) --></help>
+    <label><!-- Staff Trained on Frappuccino Preparation --></label>
+    <name>Staff_Trained_on_Frappuccino_Preparation__c</name>
+    <picklistValues>
+        
+            <masterLabel>N/A</masterLabel>
+        
+            <translation><!-- N/A --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>No</masterLabel>
+        
+            <translation><!-- No --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Yes</masterLabel>
+        
+            <translation><!-- Yes --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

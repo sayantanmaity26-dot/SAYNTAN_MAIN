@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RFP_Release_Date_cannot_before_create</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c, $Profile.Name),
+false,
+OR(AND( DATEVALUE(CreatedDate) &gt;  Expected_RFP_Release_Date__c  ),AND( ISNEW() ,Expected_RFP_Release_Date__c &lt;Today()) )
+)</errorConditionFormula>
+    <errorDisplayField>Expected_RFP_Release_Date__c</errorDisplayField>
+    <errorMessage>Expected RFP Release Date cannot be before the RFP creation date.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FinishedGoodsForOrderProductFields</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ),
+false,
+AND( OR(ISPICKVAL( Order.Type , &quot;Finished_Goods&quot; ),ISPICKVAL( Order.Type , &quot;Finished_Goods_Sample&quot; )) ,
+OR(
+
+ISCHANGED(Venue__c),
+ISCHANGED( Callibration_Brand__c ),
+ISCHANGED( Service_Authorization__c ),
+ISCHANGED( Service_Invoicing__c ),
+ISCHANGED( Usage__c ),
+ISCHANGED( Trade_Asset_Name__c ),
+ISCHANGED( Reason_for_Return__c ),
+NOT( ISBLANK(Nestle_Serial_Number__c))
+)))</errorConditionFormula>
+    <errorMessage>Fields under the Trade Asset Information sections should not be completed for Finished Goods Orders or Finished Goods Sample Orders.</errorMessage>
+</ValidationRule>

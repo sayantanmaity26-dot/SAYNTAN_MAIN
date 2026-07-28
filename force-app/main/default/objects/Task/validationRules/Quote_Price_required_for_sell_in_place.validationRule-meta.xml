@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Quote_Price_required_for_sell_in_place</fullName>
+    <active>true</active>
+    <description>NCPSL-3456</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF( RecordType.DeveloperName = &apos;Equipment_Retire_Sell_in_Place_or_Transfer&apos;,
+AND(ISPICKVAL(Task_Subtype__c ,&quot;Sell in Place&quot;),
+OR(
+ ISBLANK(Trade_Asset__c), 
+ISBLANK(  Quoted_Price__c  ))
+),false))</errorConditionFormula>
+    <errorMessage>To create a Task to sell in place Trade Assets, Trade Asset Name and Quoted Price must be completed.</errorMessage>
+</ValidationRule>

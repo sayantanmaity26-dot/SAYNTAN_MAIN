@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Valid_Values_for_Date</fullName>
+    <active>true</active>
+    <description>Validates the Date to be used is in format MM/DD/YYYY which is the format apex Date.Parse() expects.</description>
+    <errorConditionFormula>AND
+(
+   ISPICKVAL(Data_Type__c, &apos;Date&apos;),
+   NOT(ISBLANK(Value_Override_Optional__c)),
+   NOT(REGEX(Value_Override_Optional__c, &quot;^(0[1-9]|1[012])[- /.](0[1-9]|[12][0-9]|3[01])[- /.](19|20)\\d\\d$&quot;))
+)</errorConditionFormula>
+    <errorMessage>Please enter a valid date in the format of MM/DD/YYYY if data type value is Date.</errorMessage>
+</ValidationRule>

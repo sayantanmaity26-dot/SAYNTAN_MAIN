@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Validate_Contact_Account</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(AND( OR(RecordType.DeveloperName = &apos;Install_Escalation&apos;, RecordType.DeveloperName = &apos;Billing_Escalation&apos;, RecordType.DeveloperName = &apos;Service_Escalation&apos;,RecordType.DeveloperName = &apos;NCP_Case&apos;),
+AccountId &lt;&gt; Contact.AccountId), true, false)</errorConditionFormula>
+    <errorDisplayField>ContactId</errorDisplayField>
+    <errorMessage>Contact does not exist or is not associated to the Case Account.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,72 @@
+<aura:component implements="force:appHostable,flexipage:availableForAllPageTypes" 
+                access="global" controller="AccountUpdateCC" >
+    <aura:attribute name="showConfirmDialog" type="boolean" default="false"/>
+    <aura:attribute name="modalBody" type="String"/>
+    <aura:attribute name="numRecords" type="Integer" default="0"/>
+    <aura:attribute name="Update" type="Integer" default="0"/>
+    <aura:attribute name="reset" type="Boolean" default="false"/>
+    <aura:attribute name="publish" type="Boolean" default="false"/>
+    
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}"/>
+    
+    <lightning:layout>
+        <lightning:card title="Lead Account Alignment Activation">
+            <lightning:layoutItem size="12" padding="around-small">
+                <ul class="slds-list_dotted">
+                    <li>{!$Label.c.Territory_Planning_Cmp_body}&nbsp;{!v.numRecords}</li>
+                </ul>
+            </lightning:layoutItem>
+            <lightning:layoutItem size="12" padding="around-small">
+                {!$Label.c.Territory_Planning_Cmp_body1}
+            </lightning:layoutItem>
+            <aura:set attribute="footer" >
+                <lightning:layoutItem size="12" class="slds-p-around_xx-small">
+                    <div class="slds-float_left slds-p-bottom_small">
+                        <lightning:button label="{!$Label.c.Territory_Planning_Cmp_button}"
+                                          disabled ="{!equals(v.numRecords,0)}"
+                                          onclick="{!c.handleReset}"
+                                          variant="neutral"
+                                          />
+                    </div>
+                    <div class="slds-float_right slds-p-bottom_small">
+                        <lightning:button label="{!$Label.c.Territory_Planning_Cmp_button1}"
+                                          disabled ="{!equals(v.numRecords,0)}"
+                                          onclick="{!c.handlePublish}"
+                                          variant="brand"
+                                          />
+                    </div>
+                </lightning:layoutItem>
+            </aura:set>
+            
+        </lightning:card>
+    </lightning:layout>
+    <aura:if isTrue="{!v.showConfirmDialog}">
+        <div class="slds-m-around_xx-large"> 
+            <!--Modal Box Start-->
+            <div role="dialog" class="slds-modal slds-fade-in-open ">
+                <div class="slds-modal__container">
+                    <!--Modal Box Header Start-->
+                    <header class="slds-modal__header">
+                        <h1 class="slds-text-heading--medium">Confirmation</h1>
+                    </header>
+                    <!--Modal Box Header End-->
+                    
+                    <!--Modal Box Content Start-->
+                    <div class="slds-modal__content slds-p-around--medium">
+                        <center><b>{!v.modalBody}</b></center>
+                        <center><b>Would you like to proceed?</b></center>
+                    </div>
+                    <!--Modal Box Content End-->
+                    
+                    <!--Modal Box Button Start-->
+                    <footer class="slds-modal__footer">
+                        <lightning:button name='No' label='No' onclick='{!c.handleConfirmDialogNo}'/>
+                        <lightning:button variant="brand" name='Yes' label='Yes' onclick='{!c.handleConfirmDialogYes}'/>
+                    </footer>
+                    <!--Modal Box Button End-->
+                </div>
+            </div>
+            <div class="slds-backdrop slds-backdrop--open"></div>
+        </div>    
+    </aura:if>
+</aura:component>

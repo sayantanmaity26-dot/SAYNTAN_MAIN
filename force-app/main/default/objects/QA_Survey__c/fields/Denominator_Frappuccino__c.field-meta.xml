@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Denominator_Frappuccino__c</fullName>
+    <description>Created to resolve defect NCPSL-6828</description>
+    <externalId>false</externalId>
+    <formula>CASE( Using_SBUX_Whipped_Cream_Dispenser__c ,&quot;N/A&quot;, 0, 1)+
+CASE( Frappuccino_Supplies_in_Good_Condition__c ,&quot;N/A&quot;, 0, 1)+
+CASE( Blender_Pitchers_Lids_Rinsed_After_Use__c ,&quot;N/A&quot;, 0, 1)+
+CASE( Proper_Pumps_are_Being_Used__c ,&quot;N/A&quot;, 0, 1)+
+CASE( FRSC_Prepared_Labeled_Appropriately__c ,&quot;N/A&quot;, 0, 1)+
+CASE( Only_Approved_Products_in_Use__c ,&quot;N/A&quot;, 0, 1)+
+CASE( Open_Products_Marked_w_Date__c ,&quot;N/A&quot;, 0, 1)+
+CASE( Using_Approved_Ice_for_Frappuccino__c ,&quot;N/A&quot;, 0, 1)+
+CASE( Proper_Adequate_Ice_Storage_Available__c ,&quot;N/A&quot;, 0, 1)+
+CASE( Ice_Scoops_Properly_Stored_In_Good_Cond__c ,&quot;N/A&quot;, 0, 1)+
+CASE( Frappuccinos_Have_Acceptable_Texture__c ,&quot;N/A&quot;, 0, 1)+
+CASE( Staff_Trained_on_Frappuccino_Preparation__c ,&quot;N/A&quot;, 0, 1)+
+CASE( Required_Dairy_Substitutes_in_Use__c ,&quot;N/A&quot;, 0, 1)+
+CASE( DID_Have_Proper_Scoop_Spoon_Label_Date__c ,&quot;N/A&quot;, 0, 1)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Denominator Frappuccino</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

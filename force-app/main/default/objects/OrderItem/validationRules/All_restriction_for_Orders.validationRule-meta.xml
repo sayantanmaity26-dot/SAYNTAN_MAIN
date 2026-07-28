@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All_restriction_for_Orders</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+AND(OR(ISCHANGED(  Venue__c  ),ISCHANGED( Usage__c ),ISCHANGED( Comped__c ),ISCHANGED( Callibration_Brand__c ),ISCHANGED( Service_Authorization__c ),ISCHANGED( Service_Invoicing__c ),
+ISCHANGED( Nestle_Serial_Number__c ),ISCHANGED( Reason_for_Return__c ),ISCHANGED( Quantity ),ISCHANGED( UnitPrice)),
+
+OR(ISPICKVAL( Order.Status ,&quot;Submit_Order&quot;),ISPICKVAL(Order.Status ,&quot;Submitted&quot;),ISPICKVAL(Order.Status ,&quot;CRIP&quot;),
+ISPICKVAL(Order.Status ,&quot;INPE&quot;),ISPICKVAL(Order.Status ,&quot;ORSH&quot;),ISPICKVAL(Order.Status ,&quot;ORIV&quot;) ,ISPICKVAL(Order.Status ,&quot;CANC&quot;) )))</errorConditionFormula>
+    <errorMessage>Order cannot be updated once the Order has been submitted to SAP.</errorMessage>
+</ValidationRule>

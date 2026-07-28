@@ -1,0 +1,142 @@
+<aura:component implements="lightning:availableForFlowScreens,lightning:availableForFlowActions,force:appHostable,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId,force:lightningQuickAction" access="global"
+                controller="GenerateReportPSSOrder" >  
+    <aura:attribute name="orderDetailsPSS" type="GenerateReportPSSOrder.wrapperPss[]" />
+    <aura:attribute name="pssAccKitSum" type="List" />
+    <aura:attribute name="junctionRecId" type="String" access = "global"/>
+    
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}" /> 
+    <aura:handler event="aura:waiting" action="{!c.showSpinner}"/>
+    <aura:handler event="aura:doneWaiting" action="{!c.hideSpinner}"/>
+    <!-- ***********NCPSL-18553 starts -->
+    <aura:attribute name="orderDesc" type="string" />
+     <!-- ***********NCPSL-18553 ends -->
+     
+    <!--loading spinner start-->
+    <div class="exampleHolder">
+        <lightning:spinner aura:id="myLoadingSpinner" alternativeText="Processing..." title="Processing..." variant="brand" size="medium" class="slds-hide"/>
+    </div>
+    <!-- Loading spinner end-->     
+    <div class="slds-clearfix slds-p-top_medium">
+        <div class="slds-float_right slds-m-top_none">      
+            <lightning:button variant="brand-outline" iconName="utility:download" label="Export" onclick="{!c.downLoadReport}"/>
+            <lightning:button  variant="brand" label="Create Order" onclick="{!c.handleCreateOrder}"/> 
+        </div>
+    </div>    
+    <lightning:layout >
+        <lightning:layoutItem padding="around-small">
+            <div class="slds-m-around_medium">
+                <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered slds-table_striped">
+                    <thead>
+                        <tr class="slds-line-height_reset"> 
+                            <th scope="col" class="slds-form-element slds-size--1-of-12 td-fixed-width">
+                                <div class="slds-cell-wrap" title="TotAcc">Total Number of Customers</div></th>
+                            <aura:iteration items="{!v.orderDetailsPSS}" var="itrOrder" end="1">
+                                <aura:iteration items="{!itrOrder.kitCountTotal}" var="indKit">
+                                    <th scope="col" class="slds-form-element slds-size--1-of-12 td-fixed-width">
+                                        <div class="slds-cell-wrap" title="Kit">Total {!indKit.kitName}</div></th>
+                                </aura:iteration>  
+                            </aura:iteration>  
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="slds-hint-parent">  
+                            <td><div class="slds-truncate" title="TotAcc">{!v.orderDetailsPSS.length}</div></td>
+                            <aura:iteration items="{!v.orderDetailsPSS}" var="itrOrder" end="1">
+                                <aura:iteration items="{!itrOrder.kitCountTotal}" var="indKit">
+                                    <td class="slds-form-element slds-size--1-of-12 td-fixed-width">
+                                        <div class="slds-cell-wrap" title="Kit">{!indKit.kitQuantity}</div></td>
+                                </aura:iteration>  
+                            </aura:iteration>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </lightning:layoutItem>
+    </lightning:layout> 
+    
+    <div class="slds-m-around_medium">
+        <!-- Order details -->
+        <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered ">
+            <thead>
+                <tr class="slds-line-height_reset"> 
+                    <th scope="col" class="slds-form-element slds-size--1-of-12 td-fixed-width">
+                        <div class="slds-cell-wrap" title="SAPId">Customer Number</div>
+                    </th>
+                    <th scope="col"><div class="slds-truncate" title="AccName">Customer Name</div></th>
+                    <!-- *********** NCPSL-18824 starts************ -->
+                  <th scope="col"><div class="slds-truncate" title="PoNumber">PO Number</div></th>
+                  <th scope="col"><div class="slds-truncate" title="Ordedesc">Order Description</div></th>
+                    <!-- *********** NCPSL-18824 Ends************ -->         
+                    <th scope="col" class="slds-form-element slds-size--1-of-12 td-fixed-width">
+                        <div class="slds-cell-wrap" title="Segment">Segment</div></th> 
+                    <th scope="col" class="slds-form-element slds-size--1-of-12 td-fixed-width">
+                        <div class="slds-cell-wrap" title="Banner">Banner</div></th>  
+                    <th scope="col" class="slds-form-element slds-size--1-of-12 td-fixed-width">
+                        <div class="slds-cell-wrap" title="FSM">FSM</div></th> 
+                    <th scope="col" class="slds-form-element slds-size--1-of-12 td-fixed-width">
+                        <div class="slds-cell-wrap" title="Season">Promo Season</div></th>  
+                    <th scope="col"><div class="slds-truncate" title="Year">Year</div></th> 
+                    <th scope="col"><div class="slds-truncate" title="ShipDate">Ship Date</div></th>  
+                    <th scope="col" class="slds-form-element slds-size--1-of-12 td-fixed-width"><div class="slds-cell-wrap" title="Charge">Shipping Charge</div></th> 
+                    <th scope="col"><div class="slds-truncate" title="Kit">Kit</div></th>
+                    <th scope="col" class="slds-form-element slds-size--1-of-12 td-fixed-width"><div class="slds-cell-wrap" title="KitPerAccount">Kit Quantity</div></th> 
+                </tr>
+            </thead>
+            <tbody>
+                <aura:iteration items="{!v.orderDetailsPSS}" var="ordrItr">
+                    <tr class="slds-hint-parent">  
+                        <td><div class="slds-truncate" title="SAPId">{!ordrItr.SAPId}</div></td>
+                        <td class="slds-form-element slds-size--1-of-12 td-fixed-width">
+                            <div class="slds-cell-wrap" title="AccName">{!ordrItr.AccName}</div></td>
+                            <!-- *********** NCPSL-18824 starts************ -->
+                         <td><div class="slds-truncate" title="PO Number">{!ordrItr.UniquePO}</div></td>
+                        <td><div class="slds-truncate" title="Order Description">{!v.orderDesc}</div></td>
+                            <!-- *********** NCPSL-18824 Ends************ -->                   
+                        <td class="slds-form-element slds-size--1-of-12 td-fixed-width">
+                            <div class="slds-cell-wrap" title="Segment">{!ordrItr.AccSegment}</div></td>  
+                        <td class="slds-form-element slds-size--1-of-12 td-fixed-width">
+                            <div class="slds-cell-wrap" title="Banner">{!ordrItr.AccBanner}</div></td> 
+                        <td class="slds-form-element slds-size--1-of-12 td-fixed-width">
+                            <div class="slds-cell-wrap" title="FSM">{!ordrItr.AccFSM}</div></td> 
+                        <td><div class="slds-truncate" title="Season">{!ordrItr.PromoSeason}</div></td> 
+                        <td><div class="slds-truncate" title="Year">{!ordrItr.Year}</div></td> 
+                        <td><div class="slds-truncate" title="ShipDate">{!ordrItr.Shipdate}</div></td> 
+                        <td><div class="slds-truncate" title="Charge">{!ordrItr.ShippingCharge}</div></td>                         
+                        <td> 
+                            <table class="noborders">
+                                <!-- Part of NCPSL-15696-->
+                                <aura:iteration items="{!ordrItr.Kit}" var="kitVal" >
+                                    <aura:if isTrue="{!greaterthan(kitVal.kitQuantity,0)}">
+                                        <tr>
+                                            <td class="slds-form-element slds-size--1-of-12 td-fixed-width"><div class="slds-cell-wrap" title="Kit">{!kitVal.kitName}</div></td> 
+                                            
+                                        </tr>
+                                    </aura:if>
+                                </aura:iteration>
+                            </table>
+                        </td>
+                        <td>
+                            <table class="noborders">
+                                <!-- Part of NCPSL-15696-->
+                                <aura:iteration items="{!ordrItr.Kit}" var="kitVal" >
+                                    <aura:if isTrue="{!greaterthan(kitVal.kitQuantity,0)}">
+                                        <tr>
+                                            <td><div class="slds-truncate" title="Kit">{!kitVal.kitQuantity}</div></td> 
+                                        </tr>
+                                    </aura:if>
+                                </aura:iteration>
+                            </table>
+                        </td>
+                    </tr>
+                </aura:iteration>
+            </tbody> 
+        </table> 
+    </div>
+    <div class="slds-clearfix slds-p-top_medium">
+        <div class="slds-float_right slds-m-top_none">
+          <lightning:button variant="brand-outline" label="Cancel" onclick="{!c.handleCancel}" /> <!-- Added for NCPSL-15689 -->
+         <lightning:button  variant="brand" label="Create Order" onclick="{!c.handleCreateOrder}"/>
+        </div>
+        
+    </div>
+</aura:component>

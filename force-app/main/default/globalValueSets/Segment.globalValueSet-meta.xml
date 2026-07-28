@@ -1,0 +1,1388 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>0605</fullName>
+        <default>false</default>
+        <label>Business/Industry</label>
+    </customValue>
+    <customValue>
+        <fullName>0201</fullName>
+        <default>false</default>
+        <label>Convenience</label>
+    </customValue>
+    <customValue>
+        <fullName>0901</fullName>
+        <default>false</default>
+        <label>Distribution Center</label>
+    </customValue>
+    <customValue>
+        <fullName>0612</fullName>
+        <default>false</default>
+        <label>Education</label>
+    </customValue>
+    <customValue>
+        <fullName>0601</fullName>
+        <default>false</default>
+        <label>Full Service Rest&apos;s</label>
+    </customValue>
+    <customValue>
+        <fullName>0611</fullName>
+        <default>false</default>
+        <label>Government</label>
+    </customValue>
+    <customValue>
+        <fullName>0610</fullName>
+        <default>false</default>
+        <label>Health/Wellbeing</label>
+    </customValue>
+    <customValue>
+        <fullName>0606</fullName>
+        <default>false</default>
+        <label>Hotel/Accommodation</label>
+    </customValue>
+    <customValue>
+        <fullName>0607</fullName>
+        <default>false</default>
+        <label>Leisure/Sports/Enter</label>
+    </customValue>
+    <customValue>
+        <fullName>0702</fullName>
+        <default>false</default>
+        <label>Manufacturers</label>
+    </customValue>
+    <customValue>
+        <fullName>0905</fullName>
+        <default>false</default>
+        <label>Retail</label>
+    </customValue>
+    <customValue>
+        <fullName>0103</fullName>
+        <default>false</default>
+        <label>Supermarket</label>
+    </customValue>
+    <customValue>
+        <fullName>0609</fullName>
+        <default>false</default>
+        <label>Travel &amp; Transport</label>
+    </customValue>
+    <customValue>
+        <fullName>0101</fullName>
+        <default>false</default>
+        <label>Cash &amp; Carry</label>
+    </customValue>
+    <customValue>
+        <fullName>0102</fullName>
+        <default>false</default>
+        <label>Hypermarket</label>
+    </customValue>
+    <customValue>
+        <fullName>0104</fullName>
+        <default>false</default>
+        <label>Counter Store</label>
+    </customValue>
+    <customValue>
+        <fullName>0105</fullName>
+        <default>false</default>
+        <label>Mass Account</label>
+    </customValue>
+    <customValue>
+        <fullName>0106</fullName>
+        <default>false</default>
+        <label>Hard Discount</label>
+    </customValue>
+    <customValue>
+        <fullName>0107</fullName>
+        <default>false</default>
+        <label>Frozen Food Store</label>
+    </customValue>
+    <customValue>
+        <fullName>0108</fullName>
+        <default>false</default>
+        <label>Foreign Foods Store</label>
+    </customValue>
+    <customValue>
+        <fullName>0109</fullName>
+        <default>false</default>
+        <label>All Outlets</label>
+    </customValue>
+    <customValue>
+        <fullName>0110</fullName>
+        <default>false</default>
+        <label>Address Program</label>
+    </customValue>
+    <customValue>
+        <fullName>0111</fullName>
+        <default>false</default>
+        <label>Government-0111</label>
+    </customValue>
+    <customValue>
+        <fullName>0202</fullName>
+        <default>false</default>
+        <label>Small Store</label>
+    </customValue>
+    <customValue>
+        <fullName>0203</fullName>
+        <default>false</default>
+        <label>Petrol Station</label>
+    </customValue>
+    <customValue>
+        <fullName>0204</fullName>
+        <default>false</default>
+        <label>Kiosk</label>
+    </customValue>
+    <customValue>
+        <fullName>0205</fullName>
+        <default>false</default>
+        <label>Mobile Vendor</label>
+    </customValue>
+    <customValue>
+        <fullName>0206</fullName>
+        <default>false</default>
+        <label>Fixed Street Vendor</label>
+    </customValue>
+    <customValue>
+        <fullName>0207</fullName>
+        <default>false</default>
+        <label>Car and Truck-0207</label>
+    </customValue>
+    <customValue>
+        <fullName>0208</fullName>
+        <default>false</default>
+        <label>Audio/Electr/Music-0208</label>
+    </customValue>
+    <customValue>
+        <fullName>0209</fullName>
+        <default>false</default>
+        <label>Hardware Related-0209</label>
+    </customValue>
+    <customValue>
+        <fullName>0210</fullName>
+        <default>false</default>
+        <label>Paper and Gift-0210</label>
+    </customValue>
+    <customValue>
+        <fullName>0211</fullName>
+        <default>false</default>
+        <label>Government-0211</label>
+    </customValue>
+    <customValue>
+        <fullName>0212</fullName>
+        <default>false</default>
+        <label>Pet Food Dominant-0212</label>
+    </customValue>
+    <customValue>
+        <fullName>0301</fullName>
+        <default>false</default>
+        <label>Bakery</label>
+    </customValue>
+    <customValue>
+        <fullName>0302</fullName>
+        <default>false</default>
+        <label>Health/Nutrition</label>
+    </customValue>
+    <customValue>
+        <fullName>0303</fullName>
+        <default>false</default>
+        <label>Fruit/Vegetable</label>
+    </customValue>
+    <customValue>
+        <fullName>0304</fullName>
+        <default>false</default>
+        <label>Pharmacy</label>
+    </customValue>
+    <customValue>
+        <fullName>0305</fullName>
+        <default>false</default>
+        <label>Deli/Prepared Meals</label>
+    </customValue>
+    <customValue>
+        <fullName>0306</fullName>
+        <default>false</default>
+        <label>Pet Food Dominant-0306</label>
+    </customValue>
+    <customValue>
+        <fullName>0307</fullName>
+        <default>false</default>
+        <label>Baby Food Store</label>
+    </customValue>
+    <customValue>
+        <fullName>0308</fullName>
+        <default>false</default>
+        <label>Spices/Ingredients</label>
+    </customValue>
+    <customValue>
+        <fullName>0309</fullName>
+        <default>false</default>
+        <label>Meat &amp; Fish</label>
+    </customValue>
+    <customValue>
+        <fullName>0310</fullName>
+        <default>false</default>
+        <label>Water Shop</label>
+    </customValue>
+    <customValue>
+        <fullName>0311</fullName>
+        <default>false</default>
+        <label>Beer/Wine/Alcohol</label>
+    </customValue>
+    <customValue>
+        <fullName>0312</fullName>
+        <default>false</default>
+        <label>Confectionery</label>
+    </customValue>
+    <customValue>
+        <fullName>0313</fullName>
+        <default>false</default>
+        <label>Tea-Coffee Retailing</label>
+    </customValue>
+    <customValue>
+        <fullName>0314</fullName>
+        <default>false</default>
+        <label>Dairy Store</label>
+    </customValue>
+    <customValue>
+        <fullName>0315</fullName>
+        <default>false</default>
+        <label>Dietetic Foods</label>
+    </customValue>
+    <customValue>
+        <fullName>0401</fullName>
+        <default>false</default>
+        <label>Hardware Related-0401</label>
+    </customValue>
+    <customValue>
+        <fullName>0402</fullName>
+        <default>false</default>
+        <label>Multiple Category</label>
+    </customValue>
+    <customValue>
+        <fullName>0403</fullName>
+        <default>false</default>
+        <label>Paper and Gift-0403</label>
+    </customValue>
+    <customValue>
+        <fullName>0404</fullName>
+        <default>false</default>
+        <label>Baby to Teen</label>
+    </customValue>
+    <customValue>
+        <fullName>0405</fullName>
+        <default>false</default>
+        <label>Housewares/Specialty</label>
+    </customValue>
+    <customValue>
+        <fullName>0406</fullName>
+        <default>false</default>
+        <label>Audio/Electr/Music-0406</label>
+    </customValue>
+    <customValue>
+        <fullName>0407</fullName>
+        <default>false</default>
+        <label>Clothing &amp; Jewelry</label>
+    </customValue>
+    <customValue>
+        <fullName>0408</fullName>
+        <default>false</default>
+        <label>Sporting Goods</label>
+    </customValue>
+    <customValue>
+        <fullName>0409</fullName>
+        <default>false</default>
+        <label>Travel Retail</label>
+    </customValue>
+    <customValue>
+        <fullName>0501</fullName>
+        <default>false</default>
+        <label>Clothing/Home Care</label>
+    </customValue>
+    <customValue>
+        <fullName>0502</fullName>
+        <default>false</default>
+        <label>Business Services</label>
+    </customValue>
+    <customValue>
+        <fullName>0503</fullName>
+        <default>false</default>
+        <label>Personal Attention</label>
+    </customValue>
+    <customValue>
+        <fullName>0504</fullName>
+        <default>false</default>
+        <label>Medical/Nutrition</label>
+    </customValue>
+    <customValue>
+        <fullName>0505</fullName>
+        <default>false</default>
+        <label>Travel Related</label>
+    </customValue>
+    <customValue>
+        <fullName>0506</fullName>
+        <default>false</default>
+        <label>Car and Truck-0506</label>
+    </customValue>
+    <customValue>
+        <fullName>0507</fullName>
+        <default>false</default>
+        <label>Banking/Transaction</label>
+    </customValue>
+    <customValue>
+        <fullName>0508</fullName>
+        <default>false</default>
+        <label>Rental Services</label>
+    </customValue>
+    <customValue>
+        <fullName>0602</fullName>
+        <default>false</default>
+        <label>Quick Service Rest&apos;s</label>
+    </customValue>
+    <customValue>
+        <fullName>0603</fullName>
+        <default>false</default>
+        <label>On The Street</label>
+    </customValue>
+    <customValue>
+        <fullName>0604</fullName>
+        <default>false</default>
+        <label>Cafe/Bakery Cafe/Bar</label>
+    </customValue>
+    <customValue>
+        <fullName>0608</fullName>
+        <default>false</default>
+        <label>Community</label>
+    </customValue>
+    <customValue>
+        <fullName>0613</fullName>
+        <default>false</default>
+        <label>Vending</label>
+    </customValue>
+    <customValue>
+        <fullName>0614</fullName>
+        <default>false</default>
+        <label>InStore Food Service</label>
+    </customValue>
+    <customValue>
+        <fullName>0616</fullName>
+        <default>false</default>
+        <label>Coffee to go</label>
+    </customValue>
+    <customValue>
+        <fullName>0617</fullName>
+        <default>false</default>
+        <label>Mini Model</label>
+    </customValue>
+    <customValue>
+        <fullName>0615</fullName>
+        <default>false</default>
+        <label>Contract Catering</label>
+    </customValue>
+    <customValue>
+        <fullName>0618</fullName>
+        <default>false</default>
+        <label>Distributors OOH</label>
+    </customValue>
+    <customValue>
+        <fullName>0619</fullName>
+        <default>false</default>
+        <label>Wholesalers OOH</label>
+    </customValue>
+    <customValue>
+        <fullName>0620</fullName>
+        <default>false</default>
+        <label>Cash &amp; Carry OOH</label>
+    </customValue>
+    <customValue>
+        <fullName>0621</fullName>
+        <default>false</default>
+        <label>eCommerce OOH</label>
+    </customValue>
+    <customValue>
+        <fullName>0622</fullName>
+        <default>false</default>
+        <label>eCommerce Nestlé OOH</label>
+    </customValue>
+    <customValue>
+        <fullName>0623</fullName>
+        <default>false</default>
+        <label>3rd P. Manufacturer</label>
+    </customValue>
+    <customValue>
+        <fullName>0624</fullName>
+        <default>false</default>
+        <label>Delivery&amp;DarkKitchen</label>
+    </customValue>
+    <customValue>
+        <fullName>0701</fullName>
+        <default>false</default>
+        <label>Delivery to Consumer</label>
+    </customValue>
+    <customValue>
+        <fullName>0703</fullName>
+        <default>false</default>
+        <label>Media</label>
+    </customValue>
+    <customValue>
+        <fullName>0704</fullName>
+        <default>false</default>
+        <label>Sports Teams &amp; Orgs</label>
+    </customValue>
+    <customValue>
+        <fullName>0705</fullName>
+        <default>false</default>
+        <label>Industrial Sales-0705</label>
+    </customValue>
+    <customValue>
+        <fullName>0706</fullName>
+        <default>false</default>
+        <label>Group Purch Organiz</label>
+    </customValue>
+    <customValue>
+        <fullName>0707</fullName>
+        <default>false</default>
+        <label>Third Party Biller</label>
+    </customValue>
+    <customValue>
+        <fullName>0720</fullName>
+        <default>false</default>
+        <label>Industrial Sales-0720</label>
+    </customValue>
+    <customValue>
+        <fullName>0801</fullName>
+        <default>false</default>
+        <label>Nestle Companies</label>
+    </customValue>
+    <customValue>
+        <fullName>0802</fullName>
+        <default>false</default>
+        <label>Outside Companies</label>
+    </customValue>
+    <customValue>
+        <fullName>0902</fullName>
+        <default>false</default>
+        <label>Head Office</label>
+    </customValue>
+    <customValue>
+        <fullName>0903</fullName>
+        <default>false</default>
+        <label>C-Out of Home</label>
+    </customValue>
+    <customValue>
+        <fullName>0904</fullName>
+        <default>false</default>
+        <label>C-Combo of Any Above</label>
+    </customValue>
+    <customValue>
+        <fullName>1001</fullName>
+        <default>false</default>
+        <label>With Sales Forces</label>
+    </customValue>
+    <customValue>
+        <fullName>1002</fullName>
+        <default>false</default>
+        <label>Without Sales Forces</label>
+    </customValue>
+    <customValue>
+        <fullName>1101</fullName>
+        <default>false</default>
+        <label>Exclusive</label>
+    </customValue>
+    <customValue>
+        <fullName>1102</fullName>
+        <default>false</default>
+        <label>Non-Exclusive</label>
+    </customValue>
+    <customValue>
+        <fullName>1103</fullName>
+        <default>false</default>
+        <label>Dist-Kiosks/Vendors</label>
+    </customValue>
+    <customValue>
+        <fullName>1201</fullName>
+        <default>false</default>
+        <label>General Practitioner</label>
+    </customValue>
+    <customValue>
+        <fullName>1202</fullName>
+        <default>false</default>
+        <label>Specialists</label>
+    </customValue>
+    <customValue>
+        <fullName>1203</fullName>
+        <default>false</default>
+        <label>Maternity/Inst&apos;n</label>
+    </customValue>
+    <customValue>
+        <fullName>1204</fullName>
+        <default>false</default>
+        <label>Dist-Drug/Pharma/HBC</label>
+    </customValue>
+    <customValue>
+        <fullName>1205</fullName>
+        <default>false</default>
+        <label>Dist-Pet Food/Vet</label>
+    </customValue>
+    <customValue>
+        <fullName>1206</fullName>
+        <default>false</default>
+        <label>Dist-Farm Supply</label>
+    </customValue>
+    <customValue>
+        <fullName>1207</fullName>
+        <default>false</default>
+        <label>Dist-Spices/Ingreds</label>
+    </customValue>
+    <customValue>
+        <fullName>1208</fullName>
+        <default>false</default>
+        <label>Dist-Meat &amp; Poultry</label>
+    </customValue>
+    <customValue>
+        <fullName>1209</fullName>
+        <default>false</default>
+        <label>Dist-Fish &amp; Seafood</label>
+    </customValue>
+    <customValue>
+        <fullName>1210</fullName>
+        <default>false</default>
+        <label>Dist-Water-All Types</label>
+    </customValue>
+    <customValue>
+        <fullName>1211</fullName>
+        <default>false</default>
+        <label>Dist-Beer/Wine/Alcoh</label>
+    </customValue>
+    <customValue>
+        <fullName>1212</fullName>
+        <default>false</default>
+        <label>Dist-Confectionery</label>
+    </customValue>
+    <customValue>
+        <fullName>1213</fullName>
+        <default>false</default>
+        <label>Dist-Packaged Frozen</label>
+    </customValue>
+    <customValue>
+        <fullName>1214</fullName>
+        <default>false</default>
+        <label>Dist-Foreign Foods</label>
+    </customValue>
+    <customValue>
+        <fullName>1215</fullName>
+        <default>false</default>
+        <label>Dist-Dairy/Ice Cream</label>
+    </customValue>
+    <customValue>
+        <fullName>1216</fullName>
+        <default>false</default>
+        <label>Dist-Deli Needs</label>
+    </customValue>
+    <customValue>
+        <fullName>1301</fullName>
+        <default>false</default>
+        <label>Veterinarian</label>
+    </customValue>
+    <customValue>
+        <fullName>1302</fullName>
+        <default>false</default>
+        <label>Breeders</label>
+    </customValue>
+    <customValue>
+        <fullName>1303</fullName>
+        <default>false</default>
+        <label>Dist-Religion Supply</label>
+    </customValue>
+    <customValue>
+        <fullName>1304</fullName>
+        <default>false</default>
+        <label>Dist-Office Supply</label>
+    </customValue>
+    <customValue>
+        <fullName>1305</fullName>
+        <default>false</default>
+        <label>Dist-Education Suply</label>
+    </customValue>
+    <customValue>
+        <fullName>1306</fullName>
+        <default>false</default>
+        <label>Dist-Notions/Crafts</label>
+    </customValue>
+    <customValue>
+        <fullName>1307</fullName>
+        <default>false</default>
+        <label>Dist-Party Supply</label>
+    </customValue>
+    <customValue>
+        <fullName>1308</fullName>
+        <default>false</default>
+        <label>Dist-Toys/Hobby</label>
+    </customValue>
+    <customValue>
+        <fullName>1309</fullName>
+        <default>false</default>
+        <label>Dist-Housewares</label>
+    </customValue>
+    <customValue>
+        <fullName>1310</fullName>
+        <default>false</default>
+        <label>Dist-Floral Supply</label>
+    </customValue>
+    <customValue>
+        <fullName>1311</fullName>
+        <default>false</default>
+        <label>Dist-Tobacco</label>
+    </customValue>
+    <customValue>
+        <fullName>1312</fullName>
+        <default>false</default>
+        <label>Dist-Gift Basket Spl</label>
+    </customValue>
+    <customValue>
+        <fullName>1313</fullName>
+        <default>false</default>
+        <label>Dist-Music/Video</label>
+    </customValue>
+    <customValue>
+        <fullName>1314</fullName>
+        <default>false</default>
+        <label>Dist-Apparel/Clothin</label>
+    </customValue>
+    <customValue>
+        <fullName>1315</fullName>
+        <default>false</default>
+        <label>Dist-Lumber</label>
+    </customValue>
+    <customValue>
+        <fullName>1316</fullName>
+        <default>false</default>
+        <label>Dist-Hardware/Garden</label>
+    </customValue>
+    <customValue>
+        <fullName>1317</fullName>
+        <default>false</default>
+        <label>Dist-Car Parts</label>
+    </customValue>
+    <customValue>
+        <fullName>1318</fullName>
+        <default>false</default>
+        <label>Dist-Sporting Goods</label>
+    </customValue>
+    <customValue>
+        <fullName>1319</fullName>
+        <default>false</default>
+        <label>Dist-Boating Supply</label>
+    </customValue>
+    <customValue>
+        <fullName>1320</fullName>
+        <default>false</default>
+        <label>Dist-Closout/Variety</label>
+    </customValue>
+    <customValue>
+        <fullName>1321</fullName>
+        <default>false</default>
+        <label>Dist-Department Stor</label>
+    </customValue>
+    <customValue>
+        <fullName>1322</fullName>
+        <default>false</default>
+        <label>Dist-General Merch</label>
+    </customValue>
+    <customValue>
+        <fullName>1323</fullName>
+        <default>false</default>
+        <label>Dist-Duty Free</label>
+    </customValue>
+    <customValue>
+        <fullName>1401</fullName>
+        <default>false</default>
+        <label>Private Household</label>
+    </customValue>
+    <customValue>
+        <fullName>1402</fullName>
+        <default>false</default>
+        <label>Dist-Car Wash Supply</label>
+    </customValue>
+    <customValue>
+        <fullName>1403</fullName>
+        <default>false</default>
+        <label>Dist-Janitorial Sply</label>
+    </customValue>
+    <customValue>
+        <fullName>1501</fullName>
+        <default>false</default>
+        <label>Medical Delegates</label>
+    </customValue>
+    <customValue>
+        <fullName>1502</fullName>
+        <default>false</default>
+        <label>Dist-Specialty</label>
+    </customValue>
+    <customValue>
+        <fullName>1503</fullName>
+        <default>false</default>
+        <label>Dist-Direct</label>
+    </customValue>
+    <customValue>
+        <fullName>1504</fullName>
+        <default>false</default>
+        <label>Dist-Vending</label>
+    </customValue>
+    <customValue>
+        <fullName>1505</fullName>
+        <default>false</default>
+        <label>Dist-Institutional</label>
+    </customValue>
+    <customValue>
+        <fullName>1506</fullName>
+        <default>false</default>
+        <label>Dist-Medical/Hosptal</label>
+    </customValue>
+    <customValue>
+        <fullName>1507</fullName>
+        <default>false</default>
+        <label>Dist-Optical/Eyecare</label>
+    </customValue>
+    <customValue>
+        <fullName>1508</fullName>
+        <default>false</default>
+        <label>Dist-Ship Supplies</label>
+    </customValue>
+    <customValue>
+        <fullName>1509</fullName>
+        <default>false</default>
+        <label>Dist-Redemption</label>
+    </customValue>
+    <customValue>
+        <fullName>1510</fullName>
+        <default>false</default>
+        <label>Dist-Concession</label>
+    </customValue>
+    <customValue>
+        <fullName>1511</fullName>
+        <default>false</default>
+        <label>Dist-Gov&apos;t/Military</label>
+    </customValue>
+    <customValue>
+        <fullName>1512</fullName>
+        <default>false</default>
+        <label>Dist-Hotel/Motel</label>
+    </customValue>
+    <customValue>
+        <fullName>1601</fullName>
+        <default>false</default>
+        <label>Dist-Fundraising</label>
+    </customValue>
+    <customValue>
+        <fullName>1602</fullName>
+        <default>false</default>
+        <label>Dist-Promotional</label>
+    </customValue>
+    <customValue>
+        <fullName>1603</fullName>
+        <default>false</default>
+        <label>Dist-Home Care</label>
+    </customValue>
+    <customValue>
+        <fullName>1604</fullName>
+        <default>false</default>
+        <label>Dist-Coffee Service</label>
+    </customValue>
+    <customValue>
+        <fullName>1605</fullName>
+        <default>false</default>
+        <label>Dist-Charity/Welfare</label>
+    </customValue>
+    <customValue>
+        <fullName>1606</fullName>
+        <default>false</default>
+        <label>Dist-Industrial</label>
+    </customValue>
+    <customValue>
+        <fullName>1701</fullName>
+        <default>false</default>
+        <label>Dist-Nestle Owned</label>
+    </customValue>
+    <customValue>
+        <fullName>1702</fullName>
+        <default>false</default>
+        <label>Dist-Outside Co&apos;s</label>
+    </customValue>
+    <customValue>
+        <fullName>1801</fullName>
+        <default>false</default>
+        <label>Dist-Food Related</label>
+    </customValue>
+    <customValue>
+        <fullName>1802</fullName>
+        <default>false</default>
+        <label>Dist-NonFood Related</label>
+    </customValue>
+    <customValue>
+        <fullName>1803</fullName>
+        <default>false</default>
+        <label>Dist-Out of Home</label>
+    </customValue>
+    <customValue>
+        <fullName>1804</fullName>
+        <default>false</default>
+        <label>Dist-Combo any Above-1804</label>
+    </customValue>
+    <customValue>
+        <fullName>1818</fullName>
+        <default>false</default>
+        <label>Dist-Combo any Above-1818</label>
+    </customValue>
+    <customValue>
+        <fullName>101</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>101</label>
+    </customValue>
+    <customValue>
+        <fullName>615</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>615</label>
+    </customValue>
+    <customValue>
+        <fullName>616</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>616</label>
+    </customValue>
+    <customValue>
+        <fullName>707</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>707</label>
+    </customValue>
+    <customValue>
+        <fullName>Nestle Owned Office</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Nestle Owned Office</label>
+    </customValue>
+    <customValue>
+        <fullName>High School</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>High School</label>
+    </customValue>
+    <customValue>
+        <fullName>Sandwich Place</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Sandwich Place</label>
+    </customValue>
+    <customValue>
+        <fullName>Country or Golf Club</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Country or Golf Club</label>
+    </customValue>
+    <customValue>
+        <fullName>Convention Center</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Convention Center</label>
+    </customValue>
+    <customValue>
+        <fullName>Hotel 0-1 star</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Hotel 0-1 star</label>
+    </customValue>
+    <customValue>
+        <fullName>Long Term Care</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Long Term Care</label>
+    </customValue>
+    <customValue>
+        <fullName>Bar/Snooker/PoolHall</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Bar/Snooker/PoolHall</label>
+    </customValue>
+    <customValue>
+        <fullName>Home Care Delivery</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Home Care Delivery</label>
+    </customValue>
+    <customValue>
+        <fullName>Family Restaurant</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Family Restaurant</label>
+    </customValue>
+    <customValue>
+        <fullName>Medical Offices</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Medical Offices</label>
+    </customValue>
+    <customValue>
+        <fullName>Convenience Store</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Convenience Store</label>
+    </customValue>
+    <customValue>
+        <fullName>Rehab Clinic</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Rehab Clinic</label>
+    </customValue>
+    <customValue>
+        <fullName>Petrol - with Shop</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Petrol - with Shop</label>
+    </customValue>
+    <customValue>
+        <fullName>Priv Acdmy/Train Ctr</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Priv Acdmy/Train Ctr</label>
+    </customValue>
+    <customValue>
+        <fullName>Correctional</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Correctional</label>
+    </customValue>
+    <customValue>
+        <fullName>Summercamps</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Summercamps</label>
+    </customValue>
+    <customValue>
+        <fullName>PMO:Conv Stores</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>PMO:Conv Stores</label>
+    </customValue>
+    <customValue>
+        <fullName>603</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>603</label>
+    </customValue>
+    <customValue>
+        <fullName>606</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>606</label>
+    </customValue>
+    <customValue>
+        <fullName>103</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>103</label>
+    </customValue>
+    <customValue>
+        <fullName>612</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>612</label>
+    </customValue>
+    <customValue>
+        <fullName>201</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>201</label>
+    </customValue>
+    <customValue>
+        <fullName>901</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>901</label>
+    </customValue>
+    <customValue>
+        <fullName>905</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>905</label>
+    </customValue>
+    <customValue>
+        <fullName>601</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>601</label>
+    </customValue>
+    <customValue>
+        <fullName>211</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>211</label>
+    </customValue>
+    <customValue>
+        <fullName>702</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>702</label>
+    </customValue>
+    <customValue>
+        <fullName>607</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>607</label>
+    </customValue>
+    <customValue>
+        <fullName>610</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>610</label>
+    </customValue>
+    <customValue>
+        <fullName>605</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>605</label>
+    </customValue>
+    <customValue>
+        <fullName>609</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>609</label>
+    </customValue>
+    <customValue>
+        <fullName>Family Dining Place</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Family Dining Place</label>
+    </customValue>
+    <customValue>
+        <fullName>Military Commissary</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Military Commissary</label>
+    </customValue>
+    <customValue>
+        <fullName>Chicken Place</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Chicken Place</label>
+    </customValue>
+    <customValue>
+        <fullName>Naval - Land and Sea</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Naval - Land and Sea</label>
+    </customValue>
+    <customValue>
+        <fullName>Cookie Store</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Cookie Store</label>
+    </customValue>
+    <customValue>
+        <fullName>Coffee/Snack Place</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Coffee/Snack Place</label>
+    </customValue>
+    <customValue>
+        <fullName>Office Coffee Svc.</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Office Coffee Svc.</label>
+    </customValue>
+    <customValue>
+        <fullName>B2B eCommerce</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>B2B eCommerce</label>
+    </customValue>
+    <customValue>
+        <fullName>Local Types</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Local Types</label>
+    </customValue>
+    <customValue>
+        <fullName>Casual Restaurant</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Casual Restaurant</label>
+    </customValue>
+    <customValue>
+        <fullName>Hotel 4+ stars</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Hotel 4+ stars</label>
+    </customValue>
+    <customValue>
+        <fullName>Not classified</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Not classified</label>
+    </customValue>
+    <customValue>
+        <fullName>Coffee to Go</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Coffee to Go</label>
+    </customValue>
+    <customValue>
+        <fullName>Cafes</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Cafes</label>
+    </customValue>
+    <customValue>
+        <fullName>Casino/Gambling Hall</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Casino/Gambling Hall</label>
+    </customValue>
+    <customValue>
+        <fullName>Other Country Foods</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Other Country Foods</label>
+    </customValue>
+    <customValue>
+        <fullName>Cruiseline(r)</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Cruiseline(r)</label>
+    </customValue>
+    <customValue>
+        <fullName>Beer/Wines/Alcohol</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Beer/Wines/Alcohol</label>
+    </customValue>
+    <customValue>
+        <fullName>Hotel 2-3 stars</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Hotel 2-3 stars</label>
+    </customValue>
+    <customValue>
+        <fullName>Hospital: Specialist</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Hospital: Specialist</label>
+    </customValue>
+    <customValue>
+        <fullName>Hospital: University</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Hospital: University</label>
+    </customValue>
+    <customValue>
+        <fullName>Theme Restaurant</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Theme Restaurant</label>
+    </customValue>
+    <customValue>
+        <fullName>Upper Midscale</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Upper Midscale</label>
+    </customValue>
+    <customValue>
+        <fullName>Remote Site Company</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Remote Site Company</label>
+    </customValue>
+    <customValue>
+        <fullName>Hospital: Public Gen</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Hospital: Public Gen</label>
+    </customValue>
+    <customValue>
+        <fullName>Retirement Home</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Retirement Home</label>
+    </customValue>
+    <customValue>
+        <fullName>Company Canteen/Rest</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Company Canteen/Rest</label>
+    </customValue>
+    <customValue>
+        <fullName>Nestle North America</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Nestle North America</label>
+    </customValue>
+    <customValue>
+        <fullName>311</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>311</label>
+    </customValue>
+    <customValue>
+        <fullName>801</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>801</label>
+    </customValue>
+    <customValue>
+        <fullName>604</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>604</label>
+    </customValue>
+    <customValue>
+        <fullName>621</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>621</label>
+    </customValue>
+    <customValue>
+        <fullName>602</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>602</label>
+    </customValue>
+    <customValue>
+        <fullName>LTC-Interme Care Fac</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>LTC-Interme Care Fac</label>
+    </customValue>
+    <customValue>
+        <fullName>LTC -Assisted Living</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>LTC -Assisted Living</label>
+    </customValue>
+    <customValue>
+        <fullName>Hospital: Basic Care</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Hospital: Basic Care</label>
+    </customValue>
+    <customValue>
+        <fullName>University/College</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>University/College</label>
+    </customValue>
+    <customValue>
+        <fullName>Catering Company</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Catering Company</label>
+    </customValue>
+    <customValue>
+        <fullName>Mini model</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Mini model</label>
+    </customValue>
+    <customValue>
+        <fullName>Midscale</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Midscale</label>
+    </customValue>
+    <customValue>
+        <fullName>White Table Cloth</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>White Table Cloth</label>
+    </customValue>
+    <customValue>
+        <fullName>Religious/Church</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Religious/Church</label>
+    </customValue>
+    <customValue>
+        <fullName>B &amp; B/Hostel/Pension</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>B &amp; B/Hostel/Pension</label>
+    </customValue>
+    <customValue>
+        <fullName>Motel</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Motel</label>
+    </customValue>
+    <customValue>
+        <fullName>Military Catering</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Military Catering</label>
+    </customValue>
+    <customValue>
+        <fullName>Hotel</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Hotel</label>
+    </customValue>
+    <customValue>
+        <fullName>Hospital: Priv Gen</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Hospital: Priv Gen</label>
+    </customValue>
+    <customValue>
+        <fullName>611</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>611</label>
+    </customValue>
+    <customValue>
+        <fullName>403</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>403</label>
+    </customValue>
+    <customValue>
+        <fullName>402</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>402</label>
+    </customValue>
+    <customValue>
+        <fullName>0</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>0</label>
+    </customValue>
+    <customValue>
+        <fullName>#N/A</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>#N/A</label>
+    </customValue>
+    <customValue>
+        <fullName>104</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>104</label>
+    </customValue>
+    <customValue>
+        <fullName>304</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>304</label>
+    </customValue>
+    <customValue>
+        <fullName>902</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>902</label>
+    </customValue>
+    <customValue>
+        <fullName>111</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>111</label>
+    </customValue>
+    <description>Created this as a part of NCPSL-21598</description>
+    <masterLabel>Segment</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

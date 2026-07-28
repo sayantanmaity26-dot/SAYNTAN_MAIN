@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <sharingCriteriaRules>
+        
+        <fullName>Share_NAE_Corporate_Notes_rec_to_All_Siblings</fullName>
+        
+        <accessLevel>Edit</accessLevel>
+        
+        <label>Share NAE Corporate Notes rec to All Siblings</label>
+        
+        <sharedTo>
+            
+            <group>NAE_Users</group>
+            
+        </sharedTo>
+        
+        <criteriaItems>
+            
+            <field>RecordTypeId</field>
+            
+            <operation>equals</operation>
+            
+            <value>National Account Note</value>
+            
+        </criteriaItems>
+        
+    </sharingCriteriaRules>
+    
+    <sharingCriteriaRules>
+        
+        <fullName>Share_Regional_Notes_rec_to_All_Users</fullName>
+        
+        <accessLevel>Edit</accessLevel>
+        
+        <label>Share Regional Notes rec to All Users</label>
+        
+        <sharedTo>
+            
+            <group>NCP_Users</group>
+            
+        </sharedTo>
+        
+        <criteriaItems>
+            
+            <field>RecordTypeId</field>
+            
+            <operation>equals</operation>
+            
+            <value>Regional Account Note</value>
+            
+        </criteriaItems>
+        
+    </sharingCriteriaRules>
+    
+</SharingRules>

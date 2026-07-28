@@ -1,0 +1,23 @@
+<html>
+<head>
+	<title></title>
+</head>
+<body style="height: auto; min-height: auto;">
+<div style="text-align: center;"><br />
+<span style="color:#c0392b;"><span style="font-family:Arial Black,Arial,Helvetica,sans-serif;">*** NEW CASE ASSIGNMENT NOTIFICATION ***</span></span></div>
+<br />
+<span style="font-family:Gill Sans,Arial,Helvetica,sans-serif;">Hi {{{Case.Case_Owner_Name__c}}},<br />
+<br />
+The following case has been assigned to you.<br />
+<br />
+<strong>Account</strong><strong>:</strong>&nbsp;{{{Case.Account_Name__c}}}<br />
+<strong>Case #:&nbsp;</strong>{{{Case.CaseNumber}}}<br />
+<strong>Subject:&nbsp;</strong>{{{Case.Subject}}}<br />
+<strong>Reason:&nbsp;</strong>{{{Case.Reason}}}<br />
+<br />
+Click on the link to access and update owner of the case:&nbsp;</span><a href="{{{Case.Base_URL__c}}}/lightning/r/Case/{{{Case.Id}}}/view">{{{Case.CaseNumber}}}</a><br />
+<br />
+<span style="font-family:Gill Sans,Arial,Helvetica,sans-serif;">Thanks,<br />
+NPS Salesforce Team.<br />
+{{{Case.Thread_Token}}}</span></body>
+</html>

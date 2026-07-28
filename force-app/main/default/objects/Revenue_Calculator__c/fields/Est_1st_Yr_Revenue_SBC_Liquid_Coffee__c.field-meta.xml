@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Est_1st_Yr_Revenue_SBC_Liquid_Coffee__c</fullName>
+    <externalId>false</externalId>
+    <formula>(SBC_Liquid_Coffee_Units_cases_per_week__c *  $CustomMetadata.Calculator_Assumptions__mdt.SBC_Liquid_Coffee.per_case__c ) * 52</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Est. 1st Yr. Revenue - SBC Liquid Coffee</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

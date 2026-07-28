@@ -1,0 +1,1648 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Profile xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <custom>true</custom>
+
+	<layoutAssignments>
+        <layout>WorkOrder-Work Order Layout</layout>
+    </layoutAssignments>
+    <layoutAssignments>
+       
+        <layout>OppStagePolicy__mdt-Opportunity Stage Policy Layout</layout>
+       
+    </layoutAssignments>
+    <layoutAssignments>
+       
+        <layout>Integration_Event_Control__mdt-Integration Event Control Layout</layout>
+       
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>TA_Checklist__c-TA Checklist Layout</layout>
+    </layoutAssignments>
+	<layoutAssignments>        
+        <layout>Exception_Log__c-Error Log Layout</layout>        
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Exceedra_Templates__c-Exceedra Template Layout</layout>
+        <recordType>Exceedra_Templates__c.Exceedra_Template_RecordPage</recordType>
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Account-NCP Account Layout</layout>
+        
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Customer_Trade__c-Customer Trade Layout</layout>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Customer_Trade__c-Customer Trade Layout</layout>
+        <recordType>Customer_Trade__c.Existing_Deal_Customer_Trade</recordType>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Customer_Trade__c-Customer Trade Layout</layout>
+        <recordType>Customer_Trade__c.New_Deal_Customer_Trade</recordType>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Deal__c-Deal Layout</layout>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Deal__c-Deal Layout</layout>
+        <recordType>Deal__c.Existing_Deal</recordType>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Deal__c-Deal Layout</layout>
+        <recordType>Deal__c.New_Deal</recordType>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Competitive_Landscape__c-Corporate Competitive Landscape</layout>
+        <recordType>Competitive_Landscape__c.Corporate_Competitive_Landscape</recordType>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Competitive_Landscape__c-Standard Competitive Landscape</layout>
+        <recordType>Competitive_Landscape__c.Standard_Competitive_Landscape</recordType>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Detail_P_L_Projection__c-Detail P%26L Projection Layout</layout>
+    </layoutAssignments>
+	<layoutAssignments>
+        <layout>Loaned_Equipment_Investment__c-Loaned Equipment Investment Layout</layout>
+    </layoutAssignments>
+	 <layoutAssignments>
+        <layout>Finance_Constants__c-Finance Constants Layout</layout>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Opportunity_Plan__c-Corporate Opportunity Plan</layout>
+        <recordType>Opportunity_Plan__c.Corporate_Opportunity_Plan</recordType>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Opportunity_Plan__c-Standard Opportunity Plan</layout>
+        <recordType>Opportunity_Plan__c.Standard_Opportunity_Plan</recordType>
+    </layoutAssignments>
+	<layoutAssignments>
+        <layout>Proforma__c-Proforma Layout</layout>
+    </layoutAssignments>
+	<layoutAssignments>
+        <layout>Revenue_Growth__c-Revenue Growth Layout</layout>
+    </layoutAssignments>
+ 
+    <layoutAssignments>
+
+        <layout>Intake_Request__c-NCP Intake Request Layout</layout>
+
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Invoice_Line_Item__c-Invoice Line Item Layout</layout>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Invoice__c-Invoice Layout</layout>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>NCP_RFP_Config__mdt-NCP RFP Config Layout</layout>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>RFP__c-RFP Layout</layout>
+    </layoutAssignments>
+    <layoutAssignments>
+        
+        <layout>Account-NCP Account Layout</layout>
+        
+        <recordType>Account.Prospect</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Account-NCP CORPORATE ACCOUNT</layout>
+        
+        <recordType>Account.Corporate_Account</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Account-NCP Regional Account Layout</layout>
+        
+        <recordType>Account.Regional_Account</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Account-NCP SAP Account</layout>
+        
+        <recordType>Account.Customer_SAP</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>AccountContactRelation-Account Contact Relationship Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>AccountTeamMember-NCP Account Team Member Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Account_Group__c-Account Group Layout</layout>
+        
+    </layoutAssignments>
+
+    <layoutAssignments>
+
+        <layout>Account_Plan__c-Account Plan Layout</layout>
+
+    </layoutAssignments>
+
+    <layoutAssignments>
+
+        <layout>Account_Plan__c-Corporate Account Plan</layout>
+
+        <recordType>Account_Plan__c.Corporate_Account_Plan</recordType>
+
+    </layoutAssignments>
+
+    <layoutAssignments>
+
+        <layout>Account_Plan__c-Standard Account Plan</layout>
+
+        <recordType>Account_Plan__c.Standard_Account_Plan</recordType>
+
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Asset-NCP Asset Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>AssetRelationship-Asset Relationship Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Bypass_Flow__mdt-Bypass Flow Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Bypass_Trigger__mdt-Bypass Trigger Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Bypass_Validation_Rules__mdt-Validation Rule Reference Layout</layout>
+        
+    </layoutAssignments>
+
+    <layoutAssignments>
+       
+        <layout>EmailSettings__mdt-EmailSettings Layout</layout>
+       
+    </layoutAssignments>
+
+    <layoutAssignments>
+       
+        <layout>Wyndham_Phase_Mapping__mdt-Wyndham Phase Mapping Layout</layout>
+       
+    </layoutAssignments>
+
+    <layoutAssignments>
+       
+        <layout>MicrositeUsers__mdt-MicrositeUser Layout</layout>
+       
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Campaign-Campaign Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>CampaignInfluenceModel-Campaign Influence Model Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>CampaignMember-Campaign Member Page Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Case-Case Layout</layout>
+        
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Case-NCP Marketing Request Page Layout</layout>
+        <recordType>Case.Marketing_Request</recordType>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Case-Billing Escalation Layout</layout>
+        <recordType>Case.Billing_Escalation</recordType>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Case-Case Layout</layout>
+        <recordType>Case.Default_Case</recordType>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Case-Install Escalation Layout</layout>
+        <recordType>Case.Install_Escalation</recordType>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Case-Service Escalation Layout</layout>
+        <recordType>Case.Service_Escalation</recordType>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Case-Equipment Service Request</layout>
+        <recordType>Case.Equipment_Service_Request</recordType>
+    </layoutAssignments>
+	<layoutAssignments>
+        <layout>CaseClose-Close Case Layout</layout>
+        <recordType>Case.Equipment_Service_Request</recordType>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Case-Portal Contact Us</layout>
+        <recordType>Case.Portal_Contact_Us</recordType>
+    </layoutAssignments>
+	<layoutAssignments>
+        <layout>CaseClose-Close Case Layout</layout>
+        <recordType>Case.Portal_Contact_Us</recordType>
+    </layoutAssignments>
+    <layoutAssignments>
+        
+        <layout>CaseClose-Close Case Layout</layout>
+        
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>CaseClose-Close Case Layout</layout>
+        <recordType>Case.Billing_Escalation</recordType>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>CaseClose-Close Case Layout</layout>
+        <recordType>Case.Default_Case</recordType>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>CaseClose-Close Case Layout</layout>
+        <recordType>Case.Install_Escalation</recordType>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>CaseClose-Close Case Layout</layout>
+	<recordType>Case.Service_Escalation</recordType>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Case-NCP Case Layout</layout>
+        <recordType>Case.NCP_Case</recordType>
+    </layoutAssignments>
+	<layoutAssignments>
+        <layout>CaseClose-Close Case Layout</layout>
+	<recordType>Case.NCP_Case</recordType>
+    </layoutAssignments>
+	
+	<layoutAssignments>
+
+        <layout>Task-Genesys Call Task Layout</layout>
+
+        <recordType>Task.Genesys_Task</recordType>
+        
+    </layoutAssignments>
+    <layoutAssignments>
+        
+        <layout>CaseInteraction-Case Feed Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Clone_Order_Product__mdt-Clone Order Product Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Clone_Order__mdt-Order Cloning Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Contact-NCP Contact Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Contact-NCP National Contact Layout</layout>
+        
+        <recordType>Contact.Corporate_Contact</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Contact-NCP Contact Layout</layout>
+        
+        <recordType>Contact.NCP_Contact</recordType>
+        
+    </layoutAssignments>
+
+    <layoutAssignments>
+
+        <layout>Contact_Relationship_Strategy__c-Contact Relationship Strategy Layout</layout>
+
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Contract-Contract Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Convert_QLI__mdt-Clone QLI Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Convert_Quote__mdt-Clone Quote Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>DuplicateRecordSet-Duplicate Record Set Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>EmailMessage-Email Message Layout</layout>
+        
+    </layoutAssignments>
+
+    <layoutAssignments>
+
+        <layout>Genesys_Performance_Logs__c-Genesys Performance Logs Layout</layout>
+
+    </layoutAssignments>
+
+    <layoutAssignments>
+
+        <layout>Genesys_Performance_Logs__c-Genesys Performance Logs Layout</layout>
+
+        <recordType>Genesys_Performance_Logs__c.Agent_Performance</recordType>
+
+    </layoutAssignments>
+
+    <layoutAssignments>
+
+        <layout>Genesys_Performance_Logs__c-Genesys Performance Logs Layout</layout>
+
+        <recordType>Genesys_Performance_Logs__c.Queue_Performance</recordType>
+
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Event-Event Layout</layout>
+        
+    </layoutAssignments>
+    <layoutAssignments>        
+        <layout>Extension_Request__c-Extension Request Layout</layout>        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>FSM_Account_Clone_Mapping__mdt-FSM Account Clone Mapping Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Global-Global Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Group_Purchasing_Organization__c-GPO Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Idea-Idea Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Image-Image Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Lead-NCP EXISTING CUST LEAD INTAKE</layout>
+        
+        <recordType>Lead.Existing_Customer_Lead_Intake</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Lead-NCP Lead Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Lead-NCP Lead Layout</layout>
+        
+        <recordType>Lead.NCP_Lead</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Lead-NCP New Customer LEAD Intake</layout>
+        
+        <recordType>Lead.New_Customer_Lead_Intake</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Macro-Macro Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>NCP_Basket_Product__c-NCP Basket Product Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>NCP_Contract__c-NCP Evergreen Contract Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>NCP_Contract__c-NCP Evergreen Contract Layout</layout>
+        
+        <recordType>NCP_Contract__c.Evergreen_Contract</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>NCP_Contract__c-NCP Negotiate Contract Layout</layout>
+        
+        <recordType>NCP_Contract__c.Negotiated_Contract</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>NCP_Corporate_Account_Notes__c-NCP Corporate Account Note Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>NCP_Corporate_Account_Notes__c-NCP Corporate Account Note Layout</layout>
+        
+        <recordType>NCP_Corporate_Account_Notes__c.National_Account_Note</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>NCP_Corporate_Account_Notes__c-NCP Corporate Account Note Layout</layout>
+        
+        <recordType>NCP_Corporate_Account_Notes__c.Regional_Account_Note</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>NCP_Corporate_Account_Summary__c-NCP Corporate Account Summary</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>NCP_Corporate_Account_Summary__c-NCP Corporate Account Summary</layout>
+        
+        <recordType>NCP_Corporate_Account_Summary__c.Corporate_Account_Summary</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>NCP_Corporate_Account_Summary__c-NCP Corporate Account Summary</layout>
+        
+        <recordType>NCP_Corporate_Account_Summary__c.Regional_Account_Summary</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>NCP_Task_Owner_Config__mdt-NCP Task Owner Config Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Opportunity-NCP Corporate Opportunity Layout</layout>
+        
+        <recordType>Opportunity.NCP_Corporate_Opportunity</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Opportunity-NCP Opportunity Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Opportunity-NCP Opportunity Layout</layout>
+        
+        <recordType>Opportunity.NCP_Standard_Opportunity</recordType>
+        
+    </layoutAssignments>
+
+    <layoutAssignments>
+        <layout>Opportunity-Contract Opportunity Layout</layout>
+        <recordType>Opportunity.Contract_Opportunity</recordType>
+    </layoutAssignments>
+
+    <layoutAssignments>
+        <layout>Opportunity-Evergreen Contract Opportunity Layout</layout>
+        <recordType>Opportunity.Evergreen_Contract_Opportunity</recordType>
+    </layoutAssignments>
+
+    <layoutAssignments>
+		<layout>Opportunity-NP Standard Opportunity Layout</layout>
+        <recordType>Opportunity.NP_Standard_Opportunity</recordType>
+    </layoutAssignments>
+    <layoutAssignments>
+		<layout>Opportunity-NPS Business Risk</layout>
+        <recordType>Opportunity.Business_At_Risk</recordType>
+    </layoutAssignments>
+
+    <layoutAssignments>
+
+        <layout>OpportunityContactRole-Opportunity Contact Role Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>OpportunityLineItem-NP Opportunity Product Layout</layout>
+        
+    </layoutAssignments>
+
+    <layoutAssignments>
+
+        <layout>Opportunity_Plan__c-Opportunity Plan Layout</layout>
+
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Order-NCP DRAFT FG ORDER</layout>
+        
+        <recordType>Order.NCP_Order_Draft</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Order-NCP DRAFT FG SAMPLE ORDER</layout>
+        
+        <recordType>Order.NCP_DRAFT_FG_SAMPLE</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Order-NCP DRAFT TAP EVENTS ORDER</layout>
+        
+        <recordType>Order.NCP_DRAFT_TAP_EVENT</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Order-NCP DRAFT TAP ORDER</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Order-NCP DRAFT TAP ORDER</layout>
+        
+        <recordType>Order.NCP_DRAFT_TAP_ORDER</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Order-NCP DRAFT TAR EVENTS ORDER</layout>
+        
+        <recordType>Order.NCP_DRAFT_TAR_EVENT</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Order-NCP DRAFT TAR ORDER</layout>
+        
+        <recordType>Order.NCP_DRAFT_TAR_ORDER</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Order-NCP Order FG Submitted</layout>
+        
+        <recordType>Order.NCP_Order_Submitted</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Order-NCP SUBMITTED FG SAMPLE ORDER</layout>
+        
+        <recordType>Order.NCP_SUBMIT_FG_SAMPLE</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Order-NCP SUBMITTED TAP EVENTS ORDER</layout>
+        
+        <recordType>Order.NCP_SUBMIT_TAP_EVENT</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Order-NCP SUBMITTED TAP ORDER</layout>
+        
+        <recordType>Order.NCP_Submitted_TAP_Order</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Order-NCP SUBMITTED TAR EVENTS ORDER</layout>
+        
+        <recordType>Order.NCP_SUBMIT_TAR_EVENT</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Order-NCP SUBMITTED TAR ORDER</layout>
+        
+        <recordType>Order.NCP_Submitted_TAR_Order</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>OrderItem-NCP Order Product</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>OrgInformation__mdt-Quote Record Type Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Pricebook2-Price Book Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>PricebookEntry-Price Book Entry Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Product2-NCP Product Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>ProfileSkill-Skill Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>ProfileSkillEndorsement-Endorsement Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>ProfileSkillUser-Skill User Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Profile_Check_For_Account_Onboarding__mdt-Profile Check For Account Onboarding Layout</layout>
+        
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Proforma_Product_Type__mdt-Proforma Product Type Layout</layout>
+    </layoutAssignments>
+    <layoutAssignments>
+        
+        <layout>QA_Survey__c-NCP QA</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>QA_Survey__c-NCP QA</layout>
+        
+        <recordType>QA_Survey__c.NCP_QA_Survey_Rec</recordType>
+        
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>QA_Survey_Answer__c-QA Survey Answer Layout</layout>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>QA_Survey_Question__c-QA Audit Question Layout</layout>
+    </layoutAssignments>
+    <layoutAssignments>
+        
+        <layout>Quote-NCP FG QUOTE</layout>
+        
+        <recordType>Quote.Quote_Finished_Goods</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Quote-NCP TA QUOTE</layout>
+        
+        <recordType>Quote.Quote_Trade_Asset</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>QuoteLineItem-NCP QUOTE LINE ITEM</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Quote_Clone_Mapping__mdt-Quote Clone Mapping Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Quote_Line_Item_Clone_Mapping__mdt-Quote Line Item Clone Mapping Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Related_Account__c-NCP Bill To Related Accounts Layout</layout>
+        
+        <recordType>Related_Account__c.NCP_Onboarding_Bill_To</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Related_Account__c-NCP National Related Account</layout>
+        
+        <recordType>Related_Account__c.Related_National_Account</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Related_Account__c-Related Account Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Related_Account__c-Related Account Layout</layout>
+        
+        <recordType>Related_Account__c.Hidden_Related_Accounts</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Related_Account__c-Related Account Layout</layout>
+        
+        <recordType>Related_Account__c.NCP_Related_Accounts</recordType>
+        
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Revenue_Calculator__c-NCP Proforma Revenue Calculator Layout</layout>
+        <recordType>Revenue_Calculator__c.Proforma_Revenue_Calculator</recordType>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Revenue_Calculator__c-Revenue Calculator Layout</layout>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Revenue_Calculator__c-Revenue Calculator Layout</layout>
+        <recordType>Revenue_Calculator__c.Standard_Revenue_Calculator</recordType>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>PricingStaging__c-Pricing Staging Layout</layout>
+    </layoutAssignments>
+    <layoutAssignments>
+        
+        <layout>Scorecard-Scorecard Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>ScorecardAssociation-Scorecard Association Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>ScorecardMetric-Scorecard Metric Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Solution-Solution Layout</layout>
+        
+    </layoutAssignments>
+
+    <layoutAssignments>
+        
+        <layout>Task-NCP BROADLINER QUEUE TASK</layout>
+        
+        <recordType>Task.Update_Remove_Broadliner_Relationships</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Task-NCP BUS ADMIN QUEUE TASK</layout>
+        
+        <recordType>Task.Update_Attribute</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Task-NCP Existing Equip Queue Task</layout>
+        
+        <recordType>Task.Equipment_Retire_Sell_in_Place_or_Transfer</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Task-NCP GPO PRICING QUEUE TASK</layout>
+        
+        <recordType>Task.Task</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Task-NCP NEW EQUIP QUEUE TASK</layout>
+        
+        <recordType>Task.Equipment_Customer_Owned_or_Found</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Task-NCP PRICING%2C PROGRAM QUEUE TASK</layout>
+        
+        <recordType>Task.Broadliner_Relationships</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Task-NCP Task Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Task-NCP Task Layout</layout>
+        
+        <recordType>Task.Standard_Task</recordType>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>User-User Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>UserAlt-User Profile Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>UserAppMenuItem-Application Layout</layout>
+        
+    </layoutAssignments>
+    
+    <layoutAssignments>
+        
+        <layout>Venue__c-NCP Venue Layout</layout>
+        
+    </layoutAssignments>
+    
+    <loginIpRanges>
+        
+        <endAddress>255.255.255.255</endAddress>
+        
+        <startAddress>0.0.0.0</startAddress>
+        
+    </loginIpRanges>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Account.Corporate_Account</recordType>
+        
+        <visible>false</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Account.Customer_SAP</recordType>
+        
+        <visible>false</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>true</default>
+        
+        <recordType>Account.Prospect</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Account.Regional_Account</recordType>
+        
+        <visible>false</visible>
+        
+    </recordTypeVisibilities>
+    <recordTypeVisibilities>
+        <default>false</default>
+        <recordType>Customer_Trade__c.Existing_Deal_Customer_Trade</recordType>
+        <visible>true</visible>
+    </recordTypeVisibilities>
+    <recordTypeVisibilities>
+        <default>true</default>
+        <personAccountDefault>true</personAccountDefault>
+        <recordType>Customer_Trade__c.New_Deal_Customer_Trade</recordType>
+        <visible>true</visible>
+    </recordTypeVisibilities>
+    <recordTypeVisibilities>
+        <default>false</default>
+        <recordType>Competitive_Landscape__c.Corporate_Competitive_Landscape</recordType>
+        <visible>true</visible>
+    </recordTypeVisibilities>
+    <recordTypeVisibilities>
+        <default>true</default>
+        <recordType>Competitive_Landscape__c.Standard_Competitive_Landscape</recordType>
+        <visible>true</visible>
+    </recordTypeVisibilities>
+    <recordTypeVisibilities>
+        <default>false</default>
+        <recordType>Opportunity_Plan__c.Corporate_Opportunity_Plan</recordType>
+        <visible>true</visible>
+    </recordTypeVisibilities>
+    <recordTypeVisibilities>
+        <default>true</default>
+        <recordType>Opportunity_Plan__c.Standard_Opportunity_Plan</recordType>
+        <visible>true</visible>
+    </recordTypeVisibilities>
+    <recordTypeVisibilities>    
+        <default>true</default>    
+        <recordType>Extension_Request__c.Extension_Request</recordType>    
+        <visible>true</visible>    
+    </recordTypeVisibilities>
+    <recordTypeVisibilities>
+        <default>false</default>
+        <recordType>Case.Billing_Escalation</recordType>
+        <visible>true</visible>
+    </recordTypeVisibilities>
+    <recordTypeVisibilities>
+        <default>false</default>
+        <recordType>Case.Default_Case</recordType>
+        <visible>false</visible>
+    </recordTypeVisibilities>
+    <recordTypeVisibilities>
+        <default>true</default>
+        <recordType>Case.Install_Escalation</recordType>
+        <visible>true</visible>
+    </recordTypeVisibilities>
+    <recordTypeVisibilities>
+        <default>false</default>
+        <recordType>Case.Service_Escalation</recordType>
+        <visible>true</visible>
+    </recordTypeVisibilities>
+    <recordTypeVisibilities>
+        <default>false</default>
+        <recordType>Case.NCP_Case</recordType>
+        <visible>true</visible>
+    </recordTypeVisibilities>
+    <recordTypeVisibilities>
+        <default>true</default>
+        <recordType>Genesys_Performance_Logs__c.Agent_Performance</recordType>
+        <visible>true</visible>
+    </recordTypeVisibilities>
+    <recordTypeVisibilities>
+        <default>false</default>
+        <recordType>Genesys_Performance_Logs__c.Queue_Performance</recordType>
+        <visible>true</visible>
+    </recordTypeVisibilities>
+	
+	<recordTypeVisibilities>
+
+        <default>false</default>
+
+        <recordType>Task.Genesys_Task</recordType>
+
+        <visible>false</visible>
+
+    </recordTypeVisibilities>
+    <recordTypeVisibilities>
+
+        <default>true</default>
+
+        <personAccountDefault>true</personAccountDefault>
+
+        <recordType>Loaned_Equipment_Investment__c.Existing_Deal_Loaned_Equipment_Investment</recordType>
+
+        <visible>true</visible>
+
+    </recordTypeVisibilities>
+
+    <recordTypeVisibilities>
+
+        <default>false</default>
+
+        <recordType>Loaned_Equipment_Investment__c.New_Deal_Loaned_Equipment_Investment</recordType>
+
+        <visible>true</visible>
+
+    </recordTypeVisibilities>
+
+    <recordTypeVisibilities>
+
+        <default>true</default>
+
+        <personAccountDefault>true</personAccountDefault>
+
+        <recordType>Revenue_Growth__c.Existing_Deal_Revenue_Growth</recordType>
+
+        <visible>true</visible>
+
+    </recordTypeVisibilities>
+
+    <recordTypeVisibilities>
+
+        <default>false</default>
+
+        <recordType>Revenue_Growth__c.New_Deal_Revenue_Growth</recordType>
+
+        <visible>true</visible>
+
+    </recordTypeVisibilities>
+
+	<recordTypeVisibilities>
+        <default>false</default>
+        <recordType>Deal__c.Existing_Deal</recordType>
+        <visible>true</visible>
+    </recordTypeVisibilities>
+    <recordTypeVisibilities>
+        <default>true</default>
+        <recordType>Deal__c.New_Deal</recordType>
+        <visible>true</visible>
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Contact.Corporate_Contact</recordType>
+        
+        <visible>false</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>true</default>
+        
+        <recordType>Contact.NCP_Contact</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Lead.Existing_Customer_Lead_Intake</recordType>
+        
+        <visible>false</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>true</default>
+        
+        <recordType>Lead.NCP_Lead</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Lead.New_Customer_Lead_Intake</recordType>
+        
+        <visible>false</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>true</default>
+        
+        <recordType>NCP_Contract__c.Evergreen_Contract</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>NCP_Contract__c.Negotiated_Contract</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>NCP_Corporate_Account_Notes__c.National_Account_Note</recordType>
+        
+        <visible>false</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>true</default>
+        
+        <personAccountDefault>true</personAccountDefault>
+        
+        <recordType>NCP_Corporate_Account_Notes__c.Regional_Account_Note</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>NCP_Corporate_Account_Summary__c.Corporate_Account_Summary</recordType>
+        
+        <visible>false</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>true</default>
+        
+        <personAccountDefault>true</personAccountDefault>
+        
+        <recordType>NCP_Corporate_Account_Summary__c.Regional_Account_Summary</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+
+    <recordTypeVisibilities>
+
+        <default>false</default>
+
+        <recordType>Account_Plan__c.Corporate_Account_Plan</recordType>
+
+        <visible>true</visible>
+
+    </recordTypeVisibilities>
+
+    <recordTypeVisibilities>
+
+        <default>true</default>
+
+        <recordType>Account_Plan__c.Standard_Account_Plan</recordType>
+
+        <visible>true</visible>
+
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Opportunity.NCP_Corporate_Opportunity</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>true</default>
+        
+        <recordType>Opportunity.NCP_Standard_Opportunity</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+
+    <recordTypeVisibilities>
+        <default>false</default>
+        <recordType>Opportunity.NP_Standard_Opportunity</recordType>
+        <visible>true</visible>
+    </recordTypeVisibilities>
+    <recordTypeVisibilities>
+        <default>false</default>
+        <recordType>Opportunity.Business_At_Risk</recordType>
+        <visible>true</visible>
+    </recordTypeVisibilities>
+
+    <recordTypeVisibilities>
+        <default>false</default>
+        <recordType>Opportunity.Contract_Opportunity</recordType>
+        <visible>false</visible>
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Order.NCP_DRAFT_FG_SAMPLE</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Order.NCP_DRAFT_TAP_EVENT</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Order.NCP_DRAFT_TAP_ORDER</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Order.NCP_DRAFT_TAR_EVENT</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Order.NCP_DRAFT_TAR_ORDER</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>true</default>
+        
+        <recordType>Order.NCP_Order_Draft</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Order.NCP_Order_Submitted</recordType>
+        
+        <visible>false</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Order.NCP_SUBMIT_FG_SAMPLE</recordType>
+        
+        <visible>false</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Order.NCP_SUBMIT_TAP_EVENT</recordType>
+        
+        <visible>false</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Order.NCP_SUBMIT_TAR_EVENT</recordType>
+        
+        <visible>false</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Order.NCP_Submitted_TAP_Order</recordType>
+        
+        <visible>false</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Order.NCP_Submitted_TAR_Order</recordType>
+        
+        <visible>false</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>true</default>
+        
+        <recordType>QA_Survey__c.NCP_QA_Survey_Rec</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>true</default>
+        
+        <recordType>Quote.Quote_Finished_Goods</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Quote.Quote_Trade_Asset</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Related_Account__c.Hidden_Related_Accounts</recordType>
+        
+        <visible>false</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Related_Account__c.NCP_Onboarding_Bill_To</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>true</default>
+        
+        <personAccountDefault>true</personAccountDefault>
+        
+        <recordType>Related_Account__c.NCP_Related_Accounts</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Related_Account__c.Related_National_Account</recordType>
+        
+        <visible>false</visible>
+        
+    </recordTypeVisibilities>
+    <recordTypeVisibilities>
+        <default>false</default>
+        <recordType>Revenue_Calculator__c.Proforma_Revenue_Calculator</recordType>
+        <visible>false</visible>
+    </recordTypeVisibilities>
+    <recordTypeVisibilities>
+        <default>true</default>
+        <recordType>Revenue_Calculator__c.Standard_Revenue_Calculator</recordType>
+        <visible>true</visible>
+    </recordTypeVisibilities>
+    <recordTypeVisibilities>
+        <default>true</default>
+        <recordType>Exceedra_Templates__c.Exceedra_Template_RecordPage</recordType>
+        <visible>true</visible>
+    </recordTypeVisibilities>
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Task.Broadliner_Relationships</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Task.Equipment_Customer_Owned_or_Found</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Task.Equipment_Retire_Sell_in_Place_or_Transfer</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+            
+    <recordTypeVisibilities>
+        
+        <default>true</default>
+        
+        <recordType>Task.Standard_Task</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Task.Task</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Task.Update_Attribute</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        
+        <default>false</default>
+        
+        <recordType>Task.Update_Remove_Broadliner_Relationships</recordType>
+        
+        <visible>true</visible>
+        
+    </recordTypeVisibilities>
+    
+    <recordTypeVisibilities>
+        <default>false</default>
+        <recordType>Case.Equipment_Service_Request</recordType>
+        <visible>false</visible>
+    </recordTypeVisibilities>    
+    <recordTypeVisibilities>
+        <default>false</default>
+        <recordType>Case.Portal_Contact_Us</recordType>
+        <visible>false</visible>
+    </recordTypeVisibilities>
+    
+    <userLicense>Salesforce</userLicense>
+    
+</Profile>

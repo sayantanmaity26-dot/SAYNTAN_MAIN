@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Standard_Task</fullName>
+    <active>true</active>
+    <compactLayoutAssignment>NCP_Tasks</compactLayoutAssignment>
+    <label>Standard Task</label>
+    <picklistValues>
+        <picklist>Priority</picklist>
+        <values>
+            <fullName>High</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Low</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Medium</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Status</picklist>
+        <values>
+            <fullName>Cancelled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In Progress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Open</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Subject</picklist>
+        <values>
+            <fullName>Account Termination</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Account Update</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Campaign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Credit Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Portal Support</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Delivery Issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Equipment Only Transfer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Follow-up</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New RFP Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Order Block Support</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PSS Removal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PSS Signup</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Proactive Outreach</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>QA Survey Compliance Follow up</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Return Call</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Schedule</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TA Installation Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tax Issue</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type</picklist>
+        <values>
+            <fullName>Standard Task</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type__c</picklist>
+        <values>
+            <fullName>Contract Renewal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Standard Task</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Outreach/Bookings</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Docusign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Site Readiness</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Onboarding</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non-Compliant</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Task_Subtype__c</picklist>
+        <values>
+            <fullName>Customer Owned Equipment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Found</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NONE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Remove Relationship</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Retire</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sell in Place</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Transfer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Update Banner</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Update Network</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Update Pricing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Update Program and Authorization Info</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Update Relationship</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Update Tier</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Add New GPO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Replace Current GPO with New GPO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Remove Current GPO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outreach 1st Attempt</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outreach 2nd Attempt</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outreach 3rd Attempt</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outreach Booked Appointment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outreach Booking Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outreach Booking No Show</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outreach Non-Responsive</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outreach Non-Responsive Unopened</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Docusign Sent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Docusign Follow Up (2nd Send)</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Docusign Follow Up (3rd Send)</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Docusign Validated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Docusign Non-Responsive</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Site Readiness Sent - Preinstall Checklist/Photos</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Site Readiness - Customer Onsite Modifications</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Site Readiness - Site Ready</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Site Readiness - Order Placed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Site Readiness Waived - Owned Re-calibration</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Site Readiness - Non-Responsive</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Onboarding - Ready to Begin</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Onboarding - Complete</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non-Compliant - Not Interested</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non-Compliant - Not Compatible</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non-Compliant - Flag Change</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non-Compliant - Exception Request</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

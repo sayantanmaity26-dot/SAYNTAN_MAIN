@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Regional_Channel_s__c</fullName>
+    <externalId>false</externalId>
+    <label>Regional Channel(s)</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        
+            <restricted>true</restricted>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>Foodservice</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Foodservice</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Workplace Marketplace</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Workplace Marketplace</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

@@ -1,0 +1,7 @@
+<aura:documentation>
+	<aura:description>Documentation</aura:description>
+	<aura:example name="qaSurveyCmp" ref="qaSurveyCmp" label="qaSurveyCmp">
+		This component is used to call a LWC component which is used to upload the photo.
+        The LWC component named, qaSurveyLwc is used here. It takes one parameter acctId being the QASurveyId.
+	</aura:example>
+</aura:documentation>

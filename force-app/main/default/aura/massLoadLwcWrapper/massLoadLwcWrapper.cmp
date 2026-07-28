@@ -1,0 +1,22 @@
+<!--
+ *  @name           massLoadLwcWrapper
+ *  @author         Vinod Puvvada ***vinod.puvvada@accenture.com
+ *  @sprint			MR1 Sprint 1, NCPSL-6894
+ *  @created Date	05/19/2020
+ *  @description    Used for to Adding Trade Assets Under Order Object based on the Ownership Status to 'Loan'
+--> 
+<aura:component implements="lightning:isUrlAddressable" >
+    <aura:attribute name="recordId" type="String" />
+    <lightning:navigation aura:id="navService" />
+    
+    <aura:html tag="style">
+        .slds-modal__container{
+        max-width: 80rem !important;
+        width:90% !important;
+        }
+    </aura:html> 
+    
+    <c:massLoad columnApiNames="Name,Venue__c,InstallDate,Position__c,Manufacture_Serial_Number__c,Nestle_Serial_Number__c,Product_SKU_Formula__c" childObjectApiName="Asset" lookupFieldApiName="AccountId"
+                  selectRecordsButtonLabel="Add Trade Assets" orderByField="Name" bShowDebugInfo="true"
+                  recordId="{!v.pageReference.state.c__recordId}"  onquit="{!c.quit}" ></c:massLoad>
+</aura:component>

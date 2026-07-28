@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ProgramType__c</fullName>
+    <description>Holds the value of program type</description>
+    <externalId>false</externalId>
+    <label>ProgramType</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Brew Only</fullName>
+                <default>false</default>
+                <label>Brew Only</label>
+            </value>
+            <value>
+                <fullName>Espresso</fullName>
+                <default>false</default>
+                <label>Espresso</label>
+            </value>
+            <value>
+                <fullName>Espresso/Frappuccino</fullName>
+                <default>false</default>
+                <label>Espresso/Frappuccino</label>
+            </value>
+            <value>
+                <fullName>Espresso/Refreshers</fullName>
+                <default>false</default>
+                <label>Espresso/Refreshers</label>
+            </value>
+            <value>
+                <fullName>Espresso/Cold Brew</fullName>
+                <default>false</default>
+                <label>Espresso/Cold Brew</label>
+            </value>
+            <value>
+                <fullName>Espresso/Cold Foam</fullName>
+                <default>false</default>
+                <label>Espresso/Cold Foam</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

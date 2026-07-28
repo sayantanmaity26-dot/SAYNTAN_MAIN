@@ -1,0 +1,100 @@
+<aura:component implements="force:lightningQuickActionWithoutHeader,force:appHostable,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId" controller="SellingGuidePdfExport" >
+    <aura:attribute name="recordId" type="String" />
+    <aura:attribute name="url" type="String"  />
+    <aura:attribute name="brand" type="List" default="[]"/>
+    <aura:attribute name="type" type="List" default="[]"/>
+    <aura:attribute name="selectedBrand" type="String[]"/> 
+    
+    <aura:attribute name="checkboxFieldValue" type="Boolean" default="true" /> 
+    <aura:attribute name="options" type="List" default="[
+                                                        {'label': 'Include Price', 'value': 'includePrice'},
+                                                        {'label': 'Include Images', 'value': 'includeImage'},
+                                                        {'label': 'Include Discount', 'value': 'includeDiscount'},
+                                                        ]"/>
+    <aura:attribute name="value" type="List" default="includePrice"/>    
+    <aura:attribute name="fileType" type="List" 
+                    default="[{'label': 'PDF File', 'value': 'pdf'},
+                             {'label': 'CSV File', 'value': 'csv'}]"/>
+    <aura:attribute name="valueRadio" type="String" default="pdf"/>
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}"/>
+    <!--Declare Attributes-->
+    <aura:attribute name="GenreList" type="List" default="[]" description="Genre Picklist Values"/>
+    <aura:attribute name="selectedBrandList" type="List" default="[]" description="Selected Genre Picklist Values"/>
+    <aura:attribute name="selectedTypeList" type="List" default="[]" description="Selected Type Picklist Values"/> 
+    
+    <!--<aura:handler name="selectChange" event="c:SelectChange" action="{!c.handleComponentEvent}"/> -->
+    
+    <div class="modal-header slds-modal__header slds-size_1-of-1">
+        <h4 class="title slds-text-heading--medium"><b>Product Guide PDF Creation</b></h4>
+    </div>
+    <br></br>
+    <div class="slds-box">
+        <div class="slds-form-element slds-form-element_stacked">
+            <!--<lightning:select aura:id="brand" name="brand" label="Brands" onchange="{!c.handleBrandChange}">
+                <aura:iteration items="{!v.brand}" var="itemBrand">
+                    <option value="{!itemBrand}">{!itemBrand}</option>
+                </aura:iteration>
+            </lightning:select> -->
+            
+            <!--<c:MultiSelectProductBrand  />-->
+            <div class="slds-m-around_xx-large">
+                <lightning:dualListbox aura:id="selectGenre"
+                                       name="Genre"
+                                       label="Select Brand(s)"
+                                       sourceLabel="Available Brands"
+                                       selectedLabel="Selected Brands"
+                                       options="{!v.brand }"
+                                       value="{!v.selectedBrandList}"
+                                       onchange="{!c.handleGenreChange}"
+                                       disableReordering="true"
+                                       min="{!v.min}"
+                                       max="{!v.max}"/>
+            </div>
+            
+            <div class="slds-m-around_xx-large">
+                <lightning:dualListbox aura:id="selectType"
+                                       name="Type"
+                                       label="Select Type(s)"
+                                       sourceLabel="Available Types"
+                                       selectedLabel="Selected Types"
+                                       options="{!v.type}"
+                                       value="{!v.selectedTypeList}"
+                                       onchange="{!c.handleTypeChange}"
+                                       disableReordering="true"
+                                       min="{!v.min}"
+                                       max="{!v.max}"/>
+            </div>
+            <!--<br></br>
+            <lightning:select aura:id="type" name="type" label="Types">
+                <aura:iteration items="{!v.type}" var="itemType">
+                    <option value="{!itemType.key}">{!itemType.value}</option>
+                </aura:iteration>
+            </lightning:select>
+            <br></br>-->           
+            
+            <lightning:radioGroup name="radioGroup"
+                                  label="Product Guide Format"
+                                  options="{! v.fileType}"
+                                  value="{! v.valueRadio}"
+                                  type="radio"/> <br/>
+            <aura:if isTrue="{!v.valueRadio == 'pdf'}">
+            
+            <lightning:checkboxGroup aura:id="CheckboxGroup"  name="Checkbox Group"
+                                     options="{! v.options }"
+                                     value="{! v.value }"
+                                     onchange="{! c.handleChange }"/>
+            </aura:if>
+        </div>
+    </div>
+    <br></br>
+    <footer class="slds-modal__footer">
+        <lightning:button label="Cancel" onclick="{!c.handleCancel}" /> 
+        <aura:if isTrue="{!v.valueRadio == 'pdf'}">
+        <lightning:button variant="brand" label="Create PDF" onclick="{!c.handleCreatePdf}" />
+        </aura:if>
+        <aura:if isTrue="{!v.valueRadio == 'csv'}">
+        <lightning:button variant="brand" label="Create CSV" onclick="{!c.handleCreateCsv}" />
+        </aura:if>
+        <lightning:spinner aura:id="mySpinner" alternativeText="Processing.." title="Processing.." variant="brand" size="large" class="slds-hide"/>
+    </footer>
+</aura:component>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Include any notes required to appear on the Install/Removal from (RTF) --></help>
+    <label><!-- Service Provider Notes --></label>
+    <name>RTF_Notes__c</name>
+</CustomFieldTranslation>

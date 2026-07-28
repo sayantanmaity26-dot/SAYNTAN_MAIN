@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cannot_Change_Representative_Account</fullName>
+    <active>true</active>
+    <description>Representative Account (therefore the pricebook) cannot be changed on a quote. Please clone the Quote to get a new set of prices. 
+Created as part of NCPSL-3174</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Quote.RecordType_Name__c ,RecordType.DeveloperName ) ,
+ISCHANGED(Representative_Account__c)
+,
+false))</errorConditionFormula>
+    <errorMessage>Representative Account cannot be changed once a Quote is created. Create a new Quote to use different representative pricing.</errorMessage>
+</ValidationRule>

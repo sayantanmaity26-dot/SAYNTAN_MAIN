@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Revenue_Growth_Total_for_SBC</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( AND (NOT(ISNEW()),Product_Category__c = &apos;SBC&apos;, Bypass_Validation__c = false, Core__c + Specialty__c &lt;&gt; 1), true, false)</errorConditionFormula>
+    <errorMessage>Total coffee mix must be 100%.</errorMessage>
+</ValidationRule>

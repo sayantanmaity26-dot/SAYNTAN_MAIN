@@ -1,0 +1,9 @@
+.slds-box {
+    border: 1.5px solid midnightblue;
+}
+.icon-color-custom{
+    --slds-c-badge-icon-color-foreground: #fff
+}
+.wrapped-content{
+    overflow-wrap: break-word;
+}

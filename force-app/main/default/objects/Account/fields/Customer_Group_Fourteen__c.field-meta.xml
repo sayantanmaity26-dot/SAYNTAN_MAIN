@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Customer_Group_Fourteen__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>If this customer will be using the Nestle equipment service line (844-263-5403) please select &apos;Foodservice Equipment Service Provided&apos;.</inlineHelpText>
+    <label>Equipment Provided?</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <controllingField>Price_Group__c</controllingField>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>U01</fullName>
+                
+                    <default>false</default>
+                
+                    <label>No Equipment</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>U02</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Foodservice Equipment Service Provided</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>U03</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Workplace Marketplace Equipment Provided</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>UJ</controllingFieldValue>
+            
+                <controllingFieldValue>UK</controllingFieldValue>
+            
+                <valueName>U01</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>UJ</controllingFieldValue>
+            
+                <valueName>U02</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>UK</controllingFieldValue>
+            
+                <valueName>U03</valueName>
+            
+            </valueSettings>
+        
+        </valueSet>
+</CustomField>

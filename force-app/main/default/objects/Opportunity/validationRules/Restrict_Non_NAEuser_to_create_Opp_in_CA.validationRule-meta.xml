@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Non_NAEuser_to_create_Opp_in_CA</fullName>
+    <active>true</active>
+    <description>3417- Restrict Non NAE user tries to create Opportunity under Corporate account
+Error Message Updated as part of NCPSL-9786</description>
+    <errorConditionFormula>IF
+            ( 
+            CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ),
+            false,
+            AND(( RecordType.DeveloperName  = &apos;NCP_Corporate_Opportunity&apos; || RecordType.DeveloperName = &apos;NCP_Standard_Opportunity&apos; || RecordType.DeveloperName = &apos;Contract_Opportunity&apos;) ,AND(NOT( $Permission.Opportunity_Creation_for_NAE_Users),$UserRole.DeveloperName!=&apos;Sr_Dir_National_Accounts&apos;,$UserRole.DeveloperName!=&apos;Field_Sales_VP&apos;), Account.RecordType.DeveloperName=&apos;Corporate_Account&apos;, $Profile.Name &lt;&gt; &quot;System Administrator&quot;)
+            
+            )</errorConditionFormula>
+    <errorMessage>You are not authorized to create Opportunities for National Accounts.</errorMessage>
+</ValidationRule>

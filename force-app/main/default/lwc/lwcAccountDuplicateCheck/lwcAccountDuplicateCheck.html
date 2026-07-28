@@ -1,0 +1,127 @@
+<template>
+    <div if:false={isShow}>
+        <lightning-card title="Duplicate Account Information">
+            <template if:true={hideHeading}>
+                <p class="slds-p-horizontal_small header-margin">We found potential duplicate Accounts below. Please
+                    check
+                    if any of
+                    these Accounts exist in
+                    Salesforce or select "Next" to continue with the onboarding process.</p>
+            </template>
+            <div class="slds-var-m-around_large">
+                <div if:true={isLoading} class="slds-is-relative">
+                    <lightning-spinner alternative-text="Loading..." variant="brand"></lightning-spinner>
+                </div>
+            </div>
+            <template if:false={isLoading}>
+                <div class="max-hight">
+                    <template if:true={showDatatable}>
+                        <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_striped"
+                            aria-label="Example table of Account with striped rows">
+                            <thead>
+                                <tr class="slds-line-height_reset">
+                                    <th class="table-head" scope="col">
+                                        <div class="slds-truncate" title="no"></div>
+                                    </th>
+                                    <th class="table-head" scope="col">
+                                        <div class="slds-truncate" title="Account Name">Account Name</div>
+                                    </th>
+                                    <th class="table-head" scope="col">
+                                        <div class="slds-truncate" title="SAP Id">SAP ID</div>
+                                    </th>
+                                    <th class="table-head" scope="col">
+                                        <div class="slds-truncate" title="Shipping Street">Shipping Street</div>
+                                    </th>
+                                    <th class="table-head" scope="col">
+                                        <div class="slds-truncate" title="Shipping City">Shipping City</div>
+                                    </th>
+                                    <th class="table-head" scope="col">
+                                        <div class="slds-truncate" title="Shipping State">Shipping State</div>
+                                    </th>
+                                    <th class="table-head" scope="col">
+                                        <div class="slds-truncate" title="Shipping ZIP">Shipping Zip
+                                        </div>
+                                    </th>
+                                    <!--<th class="table-head" scope="col">
+                                        <div class="slds-truncate" title="Shipping Country">Shipping Country</div>
+                                    </th>-->
+                                    <th class="table-head" scope="col">
+                                        <div class="slds-truncate" title="Company Code">Company Code</div>
+                                    </th>
+                                    <th class="table-head" scope="col">
+                                        <div class="slds-truncate" title="Sales Area">Sales Area</div>
+                                    </th>
+                                    <th class="table-head" scope="col">
+                                        <div class="slds-truncate" title="Shipping Country">Overall Match</div>
+                                    </th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <template iterator:it={wrapperData}>
+                                    <tr key={it.value.sapId} class="slds-hint-parent">
+                                        <th data-label="No" scope="row">
+                                            <div class="slds-truncate" title="No">{it.value.sNo}</div>
+                                        </th>
+                                        <td data-label="Account Name">
+                                            <div class="slds-truncate" title="Account Name">{it.value.accountname}</div>
+                                        </td>
+                                        <td data-label="SAP Id">
+                                            <div class="slds-truncate" title="SAP Id">{it.value.externalId}</div>
+                                        </td>
+                                        <td data-label="Shipping Street">
+                                            <div class="slds-truncate" title="Shipping Street">{it.value.thoroughfares}
+                                            </div>
+                                        </td>
+                                        <td data-label="Shipping City">
+                                            <div class="slds-truncate" title="Shipping City">{it.value.Locality}</div>
+                                        </td>
+                                        <td data-label="Shipping State">
+                                            <div class="slds-truncate" title="Shipping State">
+                                                {it.value.administrativeAreas}</div>
+                                        </td>
+                                        <td data-label="Shipping ZIP">
+                                            <div class="slds-truncate" title="Shipping ZIP">{it.value.postCodes}
+                                            </div>
+                                        </td>
+                                        <!--<td data-label="Shipping Country">
+                                            <div class="slds-truncate" title="Shipping Country">
+                                                {it.value.countryShortName}</div>
+                                        </td>-->
+                                        <td data-label="Company Code">
+                                            <div class="slds-truncate" title="Company Code">{it.value.companyCodes}
+                                            </div>
+                                        </td>
+                                        <td data-label="Sales Area">
+                                            <div class="slds-truncate" title="Sales Area">{it.value.salesArea}</div>
+                                        </td>
+                                        <td data-label="Overall Match">
+                                            <div class="slds-truncate" title="Overall Match">
+                                                {it.value.matchingScoreString}</div>
+                                        </td>
+                                    </tr>
+                                </template>
+                            </tbody>
+                        </table>
+                    </template>
+                </div>
+                <template if:false={hideDatatable}>
+                    <p class="slds-text-align_center">No duplicate Accounts found. Select "Next" to continue with
+                        the onboarding process</p>
+                    <br />
+                </template>
+                <template if:true={handleError}>
+                    <p class="slds-text-align_center" style="color:red">Looks like some issue there ,please contact
+                        with System Admin
+                    </p>
+                    <br />
+                </template>
+            </template>
+            <p slot="footer">
+                <lightning-button variant="brand-outline" label="Cancel" class="slds-m-left_x-small"
+                    onclick={handlecancelFlow}></lightning-button>
+                <lightning-button variant="brand" label="Next" onclick={handleNextFlow}
+                    class="slds-m-left_x-small"></lightning-button>
+            </p>
+        </lightning-card>
+    </div>
+</template>

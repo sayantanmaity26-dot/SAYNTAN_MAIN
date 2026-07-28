@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Two_Role_Rule</fullName>
+    <active>false</active>
+    <description>Prevents the user from entering Team Roles other than Lead and Specialist. For NCPSL-13717.</description>
+    <errorConditionFormula>IF(( ISPICKVAL( TeamMemberRole , &quot;BDM&quot;) || ISPICKVAL( TeamMemberRole , &quot;ROS&quot;)), FALSE, TRUE)</errorConditionFormula>
+    <errorMessage>Users can have only Lead and Specialist Team Roles.</errorMessage>
+</ValidationRule>

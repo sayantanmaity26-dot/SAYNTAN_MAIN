@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingCriteriaRules>
+        <fullName>Corporate_Account_Sharing_rule</fullName>
+        <accessLevel>Read</accessLevel>
+        <accountSettings>
+            <caseAccessLevel>Read</caseAccessLevel>
+            <contactAccessLevel>None</contactAccessLevel>
+            <opportunityAccessLevel>Read</opportunityAccessLevel>
+        </accountSettings>
+        <label>Corporate Account Sharing rule</label>
+        <sharedTo>
+            <group>NCP_Users</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>National Account</value>
+        </criteriaItems>
+        
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>Legal_Team_Account_Sharing</fullName>
+        <accessLevel>Edit</accessLevel>
+        <accountSettings>
+            <caseAccessLevel>Edit</caseAccessLevel>
+            <contactAccessLevel>Edit</contactAccessLevel>
+            <opportunityAccessLevel>Edit</opportunityAccessLevel>
+        </accountSettings>
+        <description>Sharing rule to give Legal Team group users access to accounts.</description>
+        <label>Legal Team Account Sharing</label>
+        <sharedTo>
+            <group>Legal_Team</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Prospect,Customer (SAP),National Account,Regional Account</value>
+        </criteriaItems>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>NCP_Sales_User_Sharing_Rule</fullName>
+        <accessLevel>Edit</accessLevel>
+        <accountSettings>
+            <caseAccessLevel>Edit</caseAccessLevel>
+            <contactAccessLevel>Edit</contactAccessLevel>
+            <opportunityAccessLevel>Edit</opportunityAccessLevel>
+        </accountSettings>
+        <description>Created as part of NCPSL -2030</description>
+        <label>NCP Sales User -Sharing Rule</label>
+        <sharedTo>
+            <group>NCP_Users</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Customer (SAP),Prospect</value>
+        </criteriaItems>
+    
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>Share_Corporate_account_with_NAE_siblings</fullName>
+        <accessLevel>Edit</accessLevel>
+        <accountSettings>
+            <caseAccessLevel>Edit</caseAccessLevel>
+            <contactAccessLevel>Edit</contactAccessLevel>
+            <opportunityAccessLevel>Edit</opportunityAccessLevel>
+        </accountSettings>
+        <label>Share Corporate account with NAE siblings</label>
+        <sharedTo>
+            <group>NAE_Users</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>National Account</value>
+        </criteriaItems>
+        
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>Share_Regional_Account_with_NCP_Users</fullName>
+        <accessLevel>Edit</accessLevel>
+        <accountSettings>
+            <caseAccessLevel>Edit</caseAccessLevel>
+            <contactAccessLevel>Edit</contactAccessLevel>
+            <opportunityAccessLevel>Edit</opportunityAccessLevel>
+        </accountSettings>
+        <label>Share Regional Account with NCP Users</label>
+        <sharedTo>
+            <group>NCP_Users</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Regional Account</value>
+        </criteriaItems>
+        
+    </sharingCriteriaRules>
+</SharingRules>

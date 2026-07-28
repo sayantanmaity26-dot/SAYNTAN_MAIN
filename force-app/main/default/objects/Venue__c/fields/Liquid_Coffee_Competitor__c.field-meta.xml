@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Liquid_Coffee_Competitor__c</fullName>
+    <externalId>false</externalId>
+    <label>Liquid Coffee Competitor</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        
+            <controllingField>Liquid_Coffee__c</controllingField>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>Café Bustelo</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Café Bustelo</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Douwe Egberts</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Douwe Egberts</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Farmer Brothers</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Farmer Brothers</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Folgers</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Folgers</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Javo</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Javo</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Maxwell House</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Maxwell House</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Royal Cup</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Royal Cup</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Shamrock</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Shamrock</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Other</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Other</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Café Bustelo</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Douwe Egberts</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Farmer Brothers</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Folgers</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Javo</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Maxwell House</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Royal Cup</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Shamrock</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Other</valueName>
+            
+            </valueSettings>
+        
+        </valueSet>
+    <visibleLines>5</visibleLines>
+</CustomField>

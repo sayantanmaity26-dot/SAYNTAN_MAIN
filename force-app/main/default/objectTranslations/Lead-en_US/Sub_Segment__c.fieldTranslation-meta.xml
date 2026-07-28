@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Sub-Segment --></label>
+    <name>Sub_Segment__c</name>
+    <picklistValues>
+        
+            <masterLabel>AF MWR</masterLabel>
+        
+            <translation><!-- AF MWR --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Aircraft Carrier</masterLabel>
+        
+            <translation><!-- Aircraft Carrier --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Airline Club</masterLabel>
+        
+            <translation><!-- Airline Club --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Airport</masterLabel>
+        
+            <translation><!-- Airport --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Amusement Park</masterLabel>
+        
+            <translation><!-- Amusement Park --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Army MWR</masterLabel>
+        
+            <translation><!-- Army MWR --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Beverage Manufacturer</masterLabel>
+        
+            <translation><!-- Beverage Manufacturer --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Bookstore</masterLabel>
+        
+            <translation><!-- Bookstore --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Casino/Gambling Hall</masterLabel>
+        
+            <translation><!-- Casino/Gambling Hall --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Casual Restaurant</masterLabel>
+        
+            <translation><!-- Casual Restaurant --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Cinema/Theater</masterLabel>
+        
+            <translation><!-- Cinema/Theater --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Coast Guard</masterLabel>
+        
+            <translation><!-- Coast Guard --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Convenience Store</masterLabel>
+        
+            <translation><!-- Convenience Store --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Convention Center</masterLabel>
+        
+            <translation><!-- Convention Center --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Corporate Dining</masterLabel>
+        
+            <translation><!-- Corporate Dining --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Country or Golf Club</masterLabel>
+        
+            <translation><!-- Country or Golf Club --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Cruiseline(r)</masterLabel>
+        
+            <translation><!-- Cruiseline(r) --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Department Store</masterLabel>
+        
+            <translation><!-- Department Store --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Dist-Foodservice</masterLabel>
+        
+            <translation><!-- Dist-Foodservice --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Dist-OCS</masterLabel>
+        
+            <translation><!-- Dist-OCS --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Economy</masterLabel>
+        
+            <translation><!-- Economy --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Fast Casual</masterLabel>
+        
+            <translation><!-- Fast Casual --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Fine Dining</masterLabel>
+        
+            <translation><!-- Fine Dining --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Full Service</masterLabel>
+        
+            <translation><!-- Full Service --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Gov&apos;t Offices/Admin</masterLabel>
+        
+            <translation><!-- Gov&apos;t Offices/Admin --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Hospital: Basic Care</masterLabel>
+        
+            <translation><!-- Hospital: Basic Care --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>InFlight Catering Co</masterLabel>
+        
+            <translation><!-- InFlight Catering Co --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>LTC -Assisted Living</masterLabel>
+        
+            <translation><!-- LTC -Assisted Living --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Luxury</masterLabel>
+        
+            <translation><!-- Luxury --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Marines MWR</masterLabel>
+        
+            <translation><!-- Marines MWR --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Medical Offices</masterLabel>
+        
+            <translation><!-- Medical Offices --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Metro/Rail Station</masterLabel>
+        
+            <translation><!-- Metro/Rail Station --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Midscale</masterLabel>
+        
+            <translation><!-- Midscale --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Military Catering</masterLabel>
+        
+            <translation><!-- Military Catering --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Military Commissary</masterLabel>
+        
+            <translation><!-- Military Commissary --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Military Exchange</masterLabel>
+        
+            <translation><!-- Military Exchange --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Naval - Land and Sea</masterLabel>
+        
+            <translation><!-- Naval - Land and Sea --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Navy CNIC</masterLabel>
+        
+            <translation><!-- Navy CNIC --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Navy MWR</masterLabel>
+        
+            <translation><!-- Navy MWR --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Not classified</masterLabel>
+        
+            <translation><!-- Not classified --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Office Coffee Svc.</masterLabel>
+        
+            <translation><!-- Office Coffee Svc. --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Office Supply</masterLabel>
+        
+            <translation><!-- Office Supply --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Primary/Scndry/Other</masterLabel>
+        
+            <translation><!-- Primary/Scndry/Other --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Private Club</masterLabel>
+        
+            <translation><!-- Private Club --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Retirement Home</masterLabel>
+        
+            <translation><!-- Retirement Home --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Ski Resort</masterLabel>
+        
+            <translation><!-- Ski Resort --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Stadium/Arena</masterLabel>
+        
+            <translation><!-- Stadium/Arena --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Supermarket - Big</masterLabel>
+        
+            <translation><!-- Supermarket - Big --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Supermarket - Medium</masterLabel>
+        
+            <translation><!-- Supermarket - Medium --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Supermarket - Small</masterLabel>
+        
+            <translation><!-- Supermarket - Small --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Travel/Roadside Stop</masterLabel>
+        
+            <translation><!-- Travel/Roadside Stop --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>University/College</masterLabel>
+        
+            <translation><!-- University/College --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Upper Midscale</masterLabel>
+        
+            <translation><!-- Upper Midscale --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Upper Upscale</masterLabel>
+        
+            <translation><!-- Upper Upscale --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Upscale</masterLabel>
+        
+            <translation><!-- Upscale --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

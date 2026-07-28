@@ -1,0 +1,2701 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Excluded_Banners__c</fullName>
+    <externalId>false</externalId>
+    <label>Excluded Banners</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        
+            <restricted>true</restricted>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>None</fullName>
+                
+                    <default>false</default>
+                
+                    <label>None</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B9999</fullName>
+                
+                    <default>false</default>
+                
+                    <label>N/A</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0001</fullName>
+                
+                    <default>false</default>
+                
+                    <label>AAFES</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0002</fullName>
+                
+                    <default>false</default>
+                
+                    <label>AC Hotels</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0003</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Acosta Military</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0155</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Adventist Health System</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0004</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Alaska Airlines</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0264</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Albertsons</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0062</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Aloft</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0304</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Alterra Mountain Company</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0005</fullName>
+                
+                    <default>false</default>
+                
+                    <label>AMC Theaters</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0063</fullName>
+                
+                    <default>false</default>
+                
+                    <label>American Airlines</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0006</fullName>
+                
+                    <default>false</default>
+                
+                    <label>American Hotel Register Company</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0065</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Americinn</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0066</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Andaz</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0007</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Army</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0008</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Autograph Collection</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0009</fullName>
+                
+                    <default>false</default>
+                
+                    <label>B&amp;N Bookstores</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0191</fullName>
+                
+                    <default>false</default>
+                
+                    <label>B&amp;N College Bookstores</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0067</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bank of America</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0068</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Baymont</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0265</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Ben E Keith</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0012</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Best Western</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0071</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Best Western Plus</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0266</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Birite Foodservice</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0267</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bk Miller</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0268</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bk Specialty Foods</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0074</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Blue Cross Blue Shield</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0075</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Boeing</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0013</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Boyd Gaming Corporation</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0014</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Burger King</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0076</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Canopy</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0077</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Capital One</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0163</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Caption by Hyatt</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0078</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Caterpillar</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0269</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Cheney Brothers</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0015</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Cinemark Cinema</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0080</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Citi Bank</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0081</fullName>
+                
+                    <default>false</default>
+                
+                    <label>ClubCorp</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0016</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Columbia Hospitality</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0083</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Conrad</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0270</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Core Mark</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0017</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Courtyard</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0018</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Crowne Plaza</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0084</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Curio</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0085</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Days Inn</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0019</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Delta Airlines</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0086</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Delta Hotels</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0087</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Delta Sky Club</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0156</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Destination Hotels | Two Roads</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0271</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Dicarlo Food Service</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0088</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Disney</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0089</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Dolce</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0272</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Dori Foods</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0020</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Doubletree</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0273</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Driscoll Foods</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0167</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Edition</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0173</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Element Hotels</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0021</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Embassy Suites</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0274</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Essendant Co</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0022</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Fairfield Inn And Suites</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0092</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Fidelity Investments</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0192</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Follett College Stores</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0275</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Food Serv Of America</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0174</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Four Points by Sheraton</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0023</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Gaylord</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0276</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Gordon Food Service</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0024</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Grand Hyatt</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0277</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Guest Supply</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0278</fullName>
+                
+                    <default>false</default>
+                
+                    <label>HFM Foodservice</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0193</fullName>
+                
+                    <default>false</default>
+                
+                    <label>HMS Host</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0097</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Hampton</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0279</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Hansen Foodservice</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0280</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Harbor Wholesale</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0099</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Hawthorne Suites</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0188</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Hilton - New Brand/Misc</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0026</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Hilton Garden Inn</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0101</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Hilton Grand Vacations</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0025</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Hilton Hotel &amp; Resorts</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0027</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Hilton Vacation Club</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0028</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Holiday Inn</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0029</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Holland America Princess</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0102</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Home2Suites</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0103</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Homewood Suites</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0104</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Horizon Air</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0105</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Howard Johnson</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0030</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Hyatt</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0162</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Hyatt - New Brand/Misc</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0160</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Hyatt Centric</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0031</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Hyatt House</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0032</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Hyatt Place Hotels</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0033</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Hyatt Regency</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0106</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Hyatt Residence Club</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0107</fullName>
+                
+                    <default>false</default>
+                
+                    <label>JP Morgan Chase</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0034</fullName>
+                
+                    <default>false</default>
+                
+                    <label>JW Marriott</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0281</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Java Bulter</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0282</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Jkings</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0161</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Joie de Vivre Hotels</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0111</fullName>
+                
+                    <default>false</default>
+                
+                    <label>LXR</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0108</fullName>
+                
+                    <default>false</default>
+                
+                    <label>LaQuinta</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0283</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Labatt Food Service</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0109</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Lavazza</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0172</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Le Meridian</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0110</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Legoland</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0035</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Loews Resorts &amp; Hotels</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0036</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Macys</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0284</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Maines Paper &amp; Foodservice</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0037</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Marriott</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0189</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Marriott - New Brand/Misc</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0113</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Marriott Vacation Club</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0285</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Master Wholesale</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0286</fullName>
+                
+                    <default>false</default>
+                
+                    <label>McLane Distribution Center</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0116</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Metlife Insurance</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0117</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Microtel</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0118</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Military Food Service</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0157</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Miraval</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0166</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Misc select service</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0119</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Motto</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0176</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Moxy Hotels</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0038</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Navy</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0120</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Navy CNIC</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0121</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Norwegian Cruise Lines</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0112</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Office Depot</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0061</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Omni Hotels Mgmt Group</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0123</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Park Hyatt</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0287</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Performance Food Group Inc</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0039</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Pf Changs</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0186</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Preferred Connect</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0184</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Preferred LVX</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0183</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Preferred Legend</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0185</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Preferred Lifestyle</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0187</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Preferred Residences</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0177</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Protea Hotels</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0040</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Providence Health</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0180</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Radisson Blu</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0041</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Radisson Hotels</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0181</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Radisson Red</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0125</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Ramada</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0042</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Regal Cinemas</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0288</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Reinhart Food Service</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0043</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Renaissance</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0044</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Residence Inn</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0127</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Ritz Carlton</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0045</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Royal Caribbean</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0289</fullName>
+                
+                    <default>false</default>
+                
+                    <label>S P Richards Co Inc</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0290</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SP Richards</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0291</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Sarnow Food Group</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0046</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Sea World Adventure Park</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0292</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Shamrock Foods</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0047</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Sheraton</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0048</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Ships Afloat</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0130</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Ships Stores</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0131</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Signia Hilton</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0049</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Silver Cloud Inns And Hotel</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0050</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Sky Chefs</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0303</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Sonesta</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0051</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Springhill Suites</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0133</fullName>
+                
+                    <default>false</default>
+                
+                    <label>St Regis</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0134</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Staples</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0052</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Subway Cafe</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0135</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Super 8</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0293</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Sws Inc</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0294</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Sygma</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0295</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Sysco</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0296</fullName>
+                
+                    <default>false</default>
+                
+                    <label>System Services of America</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0138</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Tapestry</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0190</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Tempo</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0170</fullName>
+                
+                    <default>false</default>
+                
+                    <label>The Luxury Collection</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0158</fullName>
+                
+                    <default>false</default>
+                
+                    <label>The Unbound Collection</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0159</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Thompson Hotels | Two Roads</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0178</fullName>
+                
+                    <default>false</default>
+                
+                    <label>TownePlace Suites</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0139</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Trademark</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0195</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Travel Traders</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0140</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Travelodge</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0179</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Tribute Portfolio</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0141</fullName>
+                
+                    <default>false</default>
+                
+                    <label>tru</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0142</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Tryp</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0297</fullName>
+                
+                    <default>false</default>
+                
+                    <label>US Foods</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0053</fullName>
+                
+                    <default>false</default>
+                
+                    <label>USAF</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0144</fullName>
+                
+                    <default>false</default>
+                
+                    <label>USCG (United States Coast Guard)</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0154</fullName>
+                
+                    <default>false</default>
+                
+                    <label>USMC</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0060</fullName>
+                
+                    <default>false</default>
+                
+                    <label>United Airlines</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0054</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Vail Resorts Management Company</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0298</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Vend Catering Supply</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0146</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Verizon</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0194</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Veterans Canteen</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0299</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Vip Foodservice</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0300</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Vistar</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0171</fullName>
+                
+                    <default>false</default>
+                
+                    <label>W Hotels Worldwide</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0206</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - A-Z Office Resource Inc</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0196</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - A.H. Management</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0197</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Accent</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0198</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Alta Coffee Services</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0199</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - American Food &amp; Vending</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0200</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - American Paper And Twine</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0201</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Amo Office Supply</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0202</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Antique Coffee</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0203</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Aroma</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0204</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Associated Coffee Services</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0205</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Automatic Foodservice</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0207</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Beach Audio</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0208</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Benjamin Office Sply&amp;Srv Inc</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0209</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Best Office Coffee</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0210</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Best Source Stationers</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0211</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Bisonoffice Llc</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0212</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Blaisdell&apos;S</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0213</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Cam Office Services</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0214</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Canteen</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0215</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Capitol Coffee</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0216</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Century Theater</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0217</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Coffee Unlimited</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0218</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Columbia Omni</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0219</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Corporate Coffee</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0220</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Cromer</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0221</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Crystal Rock</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0222</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Davians</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0223</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Ds Services</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0224</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Elite Cuisine</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0225</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Essendant</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0226</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Farmer Brothers</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0227</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - First Choice</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0228</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - First Class Vending</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0229</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Five Star</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0230</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Florida Fresh</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0231</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Garner Supply</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0232</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Garveys Office Products</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0233</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Greenville Office Supply</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0234</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Guernsey</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0235</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Hitouch Business Services</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0236</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Impact Office Group Llc</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0237</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Java Works</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0238</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Lighthouse Coffee Company</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0239</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Mark Vend Company</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0240</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Marquis Beverage</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0241</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Mcliff</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0242</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Merus</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0243</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Metropolitan Office Products</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0244</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Millers</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0245</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Nestlé Waters Ready Refresh</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0246</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Office Chase</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0247</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Office Essentials</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0248</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Parks Coffee</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0249</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Plexsupply</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0250</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Premier 525</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0251</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Proftech</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0252</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Quill Corporation</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0253</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Royal Cup</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0254</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Rudolph Office &amp;Comp Sup Inc</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0255</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Runco</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0256</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Shoplet</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0257</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Toner Quest</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0258</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Vistar</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0259</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Vistar Phoenix</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0260</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Vistar So Cal</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0261</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Warehouse Direct Inc</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0262</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Wb Mason</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0263</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WPMP - Weeks Lerman Group</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0055</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Waldorf Astoria</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0149</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Walmart</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0150</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Wells Fargo</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0056</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Westin</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0301</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Westrock</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0151</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Wingate</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0057</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Wyndham Garden</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0058</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Wyndham Grand</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0059</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Wyndham Hotels And Resort</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0152</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Wyndham Vacation</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B0302</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Y Hata</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

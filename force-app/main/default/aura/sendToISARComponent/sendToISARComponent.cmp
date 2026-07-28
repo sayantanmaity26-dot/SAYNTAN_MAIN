@@ -1,0 +1,11 @@
+<!--
+* Aura Component: sendToISARComponent
+* Created By:Hitesh Mittal
+* Created On: 24-Feb-2019
+* Requirement/Project Name:Sprint 1 MVP+ : NCPSL-3408
+* Description:On click of Action Button (Send To ISAR) this component will be called and
+this component helps in calling Send_Account_to_ISAR Visual Flow.-->
+<aura:component implements="force:appHostable,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId,forceCommunity:availableForAllPageTypes,force:lightningQuickAction,lightning:availableForFlowScreens" access="global">
+<aura:handler name="init" value="{!this}" action="{!c.init}" />
+<lightning:flow aura:id="Send_Account_to_ISAR" onstatuschange="{!c.statusChange}" />
+</aura:component>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Type__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>SAP Accounts are direct customers. Non-SAP Accounts are indirect customers.</inlineHelpText>
+    <label>Account Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>Prospect Account</fullName>
+                
+                    <default>true</default>
+                
+                    <label>Prospect Account</label>
+                
+                </value>
+
+                <value>
+
+                    <fullName>Non-SAP Account</fullName>
+
+                    <default>false</default>
+
+                    <label>Non-SAP Account</label>
+                    
+                </value>
+            
+                <value>
+                
+                    <fullName>Under ISAR Review</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Under ISAR Review</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Onboarding in Process</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Onboarding in Process</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>SAP Account</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP Account</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Corporate Account</fullName>
+                
+                    <default>false</default>
+                
+                    <label>National Account</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Regional Account</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Regional Account</label>
+                
+                </value>
+                            
+            </valueSetDefinition>
+        
+        </valueSet>
+</CustomField>

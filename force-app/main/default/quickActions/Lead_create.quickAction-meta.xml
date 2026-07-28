@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <fieldOverrides>
+        
+        <field>LastName</field>
+        
+        <formula>&quot;UNKNOWN&quot;</formula>
+        
+    </fieldOverrides>
+    
+    <optionsCreateFeedItem>true</optionsCreateFeedItem>
+    
+    <quickActionLayout>
+        
+        <layoutSectionStyle>TwoColumnsLeftToRight</layoutSectionStyle>
+        
+        <quickActionLayoutColumns>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Name</field>
+                
+                <uiBehavior>Required</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Email</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Phone</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Company</field>
+                
+                <uiBehavior>Required</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Title</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Status</field>
+                
+                <uiBehavior>Required</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+        </quickActionLayoutColumns>
+        
+        <quickActionLayoutColumns>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Address</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>OwnerId</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Industry</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>MobilePhone</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>CampaignId</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>LeadSource</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+        </quickActionLayoutColumns>
+        
+    </quickActionLayout>
+    
+    <standardLabel>New</standardLabel>
+    
+    <successMessage>Record has been created successfully</successMessage>
+    
+    <targetObject>Lead</targetObject>
+    
+    <type>Create</type>
+    
+</QuickAction>

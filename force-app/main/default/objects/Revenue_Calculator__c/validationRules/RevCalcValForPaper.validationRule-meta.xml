@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RevCalcValForPaper</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,  
+IF(AND( 
+ISPICKVAL(Paper__c, &apos;Yes&apos;),
+AND
+(ISBLANK( SBC_Units_lbs_per_week__c ),
+ISBLANK( SBUX_Units_lbs_per_week__c ),
+ISBLANK( Refreshers_Units_cups_per_day__c ),
+ISBLANK( Frappuccino_Units_cups_per_day__c ),
+ISBLANK( SBUX_Cold_Brew_Powder_cups_per_day__c )
+),
+OR
+(
+NOT
+( 
+OR
+(
+ISPICKVAL(Opportunity_Name__r.StageName, &apos;Won-Open&apos;),
+ISPICKVAL(Opportunity_Name__r.StageName, &apos;Opportunity-Lost&apos;)
+)
+),
+ISNEW()
+)
+),TRUE,FALSE  ))</errorConditionFormula>
+    <errorMessage>If selecting Yes under Paper, you must complete at least one of the following fields: SBUX, Frappuccino, Refreshers, SBC, SBUX Cold Brew Powder</errorMessage>
+</ValidationRule>

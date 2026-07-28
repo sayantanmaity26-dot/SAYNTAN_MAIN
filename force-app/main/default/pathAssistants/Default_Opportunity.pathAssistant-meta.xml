@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <active>true</active>
+    
+    <entityName>Opportunity</entityName>
+    
+    <fieldName>StageName</fieldName>
+    
+    <masterLabel>Default</masterLabel>
+    
+    <pathAssistantSteps>
+        
+        <fieldNames>Opportunity_Lost_Reason__c</fieldNames>
+        
+        <info>&lt;p&gt;&lt;span style=&quot;font-size: 13.3333px;&quot;&gt;When closing an Opportunity as Lost, evaluate if you should create an additional Opportunity to plan for follow-up with this Account in the future.&lt;/span&gt;&lt;/p&gt;</info>
+        
+        <picklistValueName>Opportunity-Lost</picklistValueName>
+        
+    </pathAssistantSteps>
+    
+    <pathAssistantSteps>
+        
+        <fieldNames>Proforma_Required__c</fieldNames>
+        
+        <fieldNames>Proforma_Approved__c</fieldNames>
+        
+        <fieldNames>CloseDate</fieldNames>
+        
+        <info>&lt;p&gt;If the Opportunity’s total discount rate is 5% or less, request Proforma approval from your Manager/Sr. Manager. If its total discount rate is 10% or less, request Proforma approval from your Director and Sr. Manager. If its total discount rate is above 10%, request approval from your VP, Director, Sr. Manager, Finance, Legal and Pricing. Please upload all approvals to the Files section of this Opportunity.&lt;/p&gt;</info>
+        
+        <picklistValueName>Proposed</picklistValueName>
+        
+    </pathAssistantSteps>
+    
+    <pathAssistantSteps>
+        
+        <fieldNames>AccountId</fieldNames>
+        
+        <fieldNames>Name</fieldNames>
+        
+        <fieldNames>CloseDate</fieldNames>
+        
+        <info>&lt;p&gt;&lt;span style=&quot;font-size: 13.3333px;&quot;&gt;City and State should be captured on the Account at this time.&lt;/span&gt;&lt;/p&gt;</info>
+        
+        <picklistValueName>Target</picklistValueName>
+        
+    </pathAssistantSteps>
+    
+    <pathAssistantSteps>
+        
+        <fieldNames>CloseDate</fieldNames>
+        
+        <info>&lt;p&gt;Be sure to validate that the Close Date has been updated to reflect the date that the customer is open and ready for business.&lt;/p&gt;</info>
+        
+        <picklistValueName>Won-Open</picklistValueName>
+        
+    </pathAssistantSteps>
+    
+    <pathAssistantSteps>
+        
+        <fieldNames>CloseDate</fieldNames>
+        
+        <fieldNames>Proforma_Approved__c</fieldNames>
+        
+        <info>&lt;p&gt;&lt;span style=&quot;font-size: 13.3333px;&quot;&gt;Complete the Operational Readiness fields prior to moving the Opportunity to Won-Open status.&lt;/span&gt;&lt;/p&gt;</info>
+        
+        <picklistValueName>Won-Pending</picklistValueName>
+        
+    </pathAssistantSteps>
+    
+    <pathAssistantSteps>
+        
+        <fieldNames>Estimated_First_Year_Product_Revenue__c</fieldNames>
+        
+        <fieldNames>Total_Est_Equipment_Revenue__c</fieldNames>
+        
+        <fieldNames>CloseDate</fieldNames>
+        
+        <info>&lt;p&gt;&lt;span style=&quot;font-size: 13.3333px;&quot;&gt;Full address and contact information should be captured on the Account at this time.&lt;/span&gt;&lt;/p&gt;</info>
+        
+        <picklistValueName>Working</picklistValueName>
+        
+    </pathAssistantSteps>
+    
+    <recordTypeName>__MASTER__</recordTypeName>
+    
+</PathAssistant>

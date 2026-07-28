@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- For TAP, complete the following fields: Venue/Brew Site, Ownership Status, Calibration Brand, Service Authorization, Service Invoicing
+
+For TAR, complete the following fields: Venue/Brew Site, Serial Number, Reason for Return --></help>
+    <label><!-- Ready to Submit? --></label>
+    <name>Ready_to_Submit__c</name>
+</CustomFieldTranslation>

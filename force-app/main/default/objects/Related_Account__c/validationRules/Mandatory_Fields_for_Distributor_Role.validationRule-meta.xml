@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Mandatory_Fields_for_Distributor_Role</fullName>
+    <active>true</active>
+    <description>NCPSL-9031</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,AND(ISPICKVAL(Partner_Function__c, &apos;Distributor&apos;),  OR(ISBLANK(Related_Account__c),   ISBLANK(Broadliner_Customer_Number__c),  ISPICKVAL(Distributor_Active__c , &apos;&apos;))))</errorConditionFormula>
+    <errorMessage>To add a new Distributor Related Account, Related Account, Broadliner Customer Number, Distributor Active? must be completed.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Unit of Measure Type --></label>
+    <name>Unit_of_Measure_Type__c</name>
+    <picklistValues>
+        
+            <masterLabel>Sell</masterLabel>
+        
+            <translation><!-- Sell --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

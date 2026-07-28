@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Closed_Reason_Mandatory_Status_Closed</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c, $Profile.Name),
+false,
+AND(
+RecordType.DeveloperName = &apos;Marketing_Request&apos;,
+AND(ISPICKVAL(Status, &apos;Closed&apos;),ISBLANK( Closed_Reason__c )),
+$Permission.NCP_FS_Marketing_Request_Case 
+)
+)</errorConditionFormula>
+    <errorDisplayField>Closed_Reason__c</errorDisplayField>
+    <errorMessage>Provide Closed Reason when Status is Closed</errorMessage>
+</ValidationRule>

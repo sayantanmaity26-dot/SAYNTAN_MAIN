@@ -1,0 +1,212 @@
+<apex:page controller="ExportPdfProductSellingGuide"  standardStylesheets="false" title="ABC" applyBodyTag="false" contentType="application/pdf#ABC.pdf" applyHtmlTag="false" sidebar="false" showHeader="false" renderAs="pdf">
+    <html>
+        <head>
+            <title>Selling Guide</title>
+            <style type="text/css">
+                .leadTable{
+                margin: 10px !important;
+                }
+                @page {
+                margin-top: 150px;
+                padding:0px;
+                margin-bottom: 90px;
+                @top-left {
+                content: element(header);
+                }
+                @bottom-center{
+                content: element(footer);
+                }
+                @bottom-left {
+                content: "Page" counter(page);
+                width: 400px;
+                color: #000000;
+                text-align: center;
+                }
+                }
+                @page :first {
+                @top-left {}
+                /*@bottom-center{}*/
+                @bottom-left {}
+                }
+                table {
+                table-layout: auto;
+                width: 100%;
+                }
+                div.header {
+                margin-top:10px;
+                position: running(header);
+                width: 100%;
+                margin-right: 10px;
+                }
+                div.footer {
+                position: running(footer);
+                width: 700px;
+                color: #000000;
+                }
+                .repeatTableHeader{-fs-table-paginate: paginate;}
+            </style>
+        </head>
+        <body style="font-family:SansSerif !important;margin-left:12px;margin-right:12px;">
+            <div class="header">
+                <div class="leftpane" > 
+                    <table width = "100%"> 
+                        <tr>  
+                            <td align="left" valign="top" width="100px" >
+                                <apex:image url="{!$Resource.NCPSL_Logo_Black}" height="50px" width="250px" />
+                            </td> 
+                            <td align="right" valign="top" width="10px"> 
+                                <apex:outputPanel rendered="{!acc.NCP_Representative_Account__c = False}"> 
+                                    <div style="text-align:right;font-size: 18px;"> 
+                                        <apex:outputText style="left:300px" value="{!acc.Name}"/> 
+                                        <br/> 
+                                        <apex:outputText value="#{!acc.SAP_Ext_ID__c}"/>
+                                    </div>  
+                                </apex:outputPanel>
+                                <apex:outputPanel rendered="{!acc.NCP_Representative_Account__c = True}"> 
+                                    <div style="text-align:right;font-size: 18px;"> 
+                                        <apex:outputText style="left:300px" value="{!acc.Name}"/> 
+                                    </div>  
+                                </apex:outputPanel>
+                            </td> 
+                        </tr> 
+                    </table> 
+                </div> 
+            </div>
+            <div class="footer" >
+                <div style="text-align:center;">
+                    <div style='font-family:Calibri,sans-serif;font-size:16px;'>
+                        <span>
+                            <apex:outputText value="Generated On {0,date,MM/dd/yy}"> <apex:param value="{!TODAY()}" /> </apex:outputText>
+                        </span>     
+                    </div>   
+                </div>
+                <div style='font-family:Calibri,sans-serif;font-size:12px;text-align:center;'>
+                    <apex:outputPanel rendered="{!acc.NCP_Representative_Account__c = False}">
+                        <div>
+                            <span>Please check </span>
+                            
+                            https://www.nestlecoffeepartnerssl.com 
+                            
+                            for up-to-date pricing and product information.
+                        </div>
+                    </apex:outputPanel>
+                    <apex:outputPanel rendered="{!acc.NCP_Representative_Account__c = True}">
+                        <div>
+                            <span>Please check </span>
+                            
+                            https://www.nestlecoffeepartnerssl.com 
+                            
+                            for additional information.
+                        </div>
+                    </apex:outputPanel>
+                    <div>
+                        <span>Need help? Call +1 (800) 344-1575.</span>
+                    </div>
+                    <div>
+                        <span>Product Guide reflects Solutions Lab direct pricing as of the generation date.</span>    
+                    </div>  
+                </div>
+            </div>
+            
+            <div class="leadTable">
+                <div style='font-family:Calibri,sans-serif;text-align:center'>
+                    <div >
+                        <apex:image url="{!$Resource.NCP_Selling_Guide_Front}" width="624px" height="415px" /> 
+                    </div>
+                    <apex:outputPanel rendered="{!acc.NCP_Representative_Account__c = False}">
+                        <div style="text-align: center;font-size: 20pt;line-height: 150%;">
+                            <br/>
+                            <b><apex:outputText value="{!acc.Name}"/></b>
+                            <br/>
+                            <apex:outputText value="#{!acc.SAP_Ext_ID__c}"/>
+                        </div>
+                    </apex:outputPanel>
+                    <apex:outputPanel rendered="{!acc.NCP_Representative_Account__c = True}">
+                        <div style="text-align: center;font-size: 20pt;line-height: 150%;">
+                            <br/>
+                            <b><apex:outputText value="{!acc.Name}"/></b>
+                        </div>
+                    </apex:outputPanel>
+                    <div >
+                        <apex:image url="{!$Resource.NCPSL_SellingGuide_CoverPage_Logo}" width="333px" height="240px" /> 
+                    </div>
+                </div> 
+                <div style="page-break-after: always;">  
+                </div>
+                
+                <table class="repeatTableHeader">
+                    
+                    <apex:outputPanel rendered="{!imgFlag = True}" > 
+                        <apex:repeat value="{!prodWra}" var="prod"> <!-- This loop is for brand --> 
+                            <apex:variable var="i" value="{!0}" />  
+                            <div style='page-break-inside:avoid'> 
+                                <table style="font-family:Arial;page-break-inside:avoid"  width="100%">
+                                    <tr style="background-color: #7e888c;font-size:16x"> 
+                                        <th style= "color:white;font-size:16pt" align='center' colspan="2">{!prod.prodBrand} </th>
+                                    </tr> 
+                                    <br/> 
+                                    <apex:repeat value="{!prod.prodType}" var="pType"> <!-- This loop is for type --> 
+                                        <tr style="background-color: #7e888c;font-size:10x" > 
+                                            <td colspan="2" align='center' style= "color:white;font-size:10pt" ><b>{!pType.typeName}</b></td> 
+                                        </tr> 
+                                        <apex:repeat value="{!pType.prodRecord}" var="prodRecord"> <!-- This loop is for type --> 
+                                           
+                                            <tr>
+                                                <td width="30%"><apex:image url="{!prodRecord.actImage}" width="130px" height="117px" /></td>
+                                                
+                                                <td> <h STYLE="font-size:11x"><b>{!prodRecord.name}</b></h> <br/> 
+                                                    <h STYLE="font-style:italic;font-size:8x" >{!prodRecord.description}</h> <br/> <br/>
+                                                     <apex:outputPanel rendered="{!if(prodRecord.discount != '', true, false)}">
+                                                    <b> SKU: {!prodRecord.sku}</b> {!prodRecord.uom} | {!prodRecord.prodSize}<b> {!prodRecord.prodAmt} </b>  <b>|{!prodRecord.discount} </b>
+                                                	</apex:outputPanel>
+                                                    <apex:outputPanel rendered="{!if(prodRecord.discount == '', true, false)}">
+                                                    <b> SKU: {!prodRecord.sku}</b> {!prodRecord.uom} | {!prodRecord.prodSize}<b> {!prodRecord.prodAmt} </b> 
+                                                	</apex:outputPanel>
+                                                    </td>                                         
+                                            </tr>
+                                            <tr> 
+                                                <td colspan="2"><hr/></td> 
+                                            </tr> 
+                                               
+                                        </apex:repeat>
+                                    </apex:repeat> 
+                                </table> 
+                            </div> 
+                        </apex:repeat>
+                    </apex:outputPanel> 
+                    <apex:outputPanel rendered="{!imgFlag = False}"> 
+                        <apex:repeat value="{!prodWra}" var="prod"> <!-- This loop is for brand --> 
+                            <apex:variable var="i" value="{!0}" />  
+                            <div style='page-break-inside:avoid'> 
+                                <table style="font-family:Arial;page-break-inside:avoid"  width="100%">
+                                    <tr style="background-color: #7e888c;font-size:16x"> 
+                                        <th style= "color:white;font-size:16pt" align='center' colspan="2">{!prod.prodBrand} </th>
+                                    </tr> 
+                                    <br/> 
+                                    <apex:repeat value="{!prod.prodType}" var="pType"> <!-- This loop is for type --> 
+                                        <tr style="background-color: #7e888c;font-size:10x" > 
+                                            <td colspan="2" align='center' style= "color:white;font-size:10pt" ><b>{!pType.typeName}</b></td> 
+                                        </tr> 
+                                        <apex:repeat value="{!pType.prodRecord}" var="prodRecord"> <!-- This loop is for type -->      
+                                            <tr> 
+                                                <td width="30%"> <b> SKU: {!prodRecord.sku}</b> {!prodRecord.uom}</td> 
+                                                <td STYLE="font-size:11x"><b>{!prodRecord.name}</b></td>
+                                            </tr> 
+                                            <tr>  
+                                                <td>{!prodRecord.size} <br/> {!prodRecord.countPerUom}<br/> <b> {!prodRecord.amount} </b> <br/> <b> {!prodRecord.discount} </b> </td>                           
+                                                <td STYLE="font-style:italic;font-size:8x">{!prodRecord.description}</td>
+                                            </tr> 
+                                            <tr> 
+                                                <td colspan="2"><hr/></td> 
+                                            </tr> 
+                                        </apex:repeat>
+                                    </apex:repeat> 
+                                </table> 
+                            </div> 
+                        </apex:repeat> 
+                    </apex:outputPanel>                     
+                </table>
+            </div>
+        </body>
+    </html>
+</apex:page>

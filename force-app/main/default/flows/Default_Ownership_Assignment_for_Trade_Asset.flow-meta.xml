@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>62.0</apiVersion>
+    <assignments>
+        <name>Default_Assignment_to_Loan</name>
+        <label>Default Assignment to Loan</label>
+        <locationX>50</locationX>
+        <locationY>395</locationY>
+        <assignmentItems>
+            <assignToReference>$Record.Ownership_Status__c</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Loan</stringValue>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <decisions>
+        <description>Added Validation rule for the story NCPSL-22049</description>
+        <name>Product_is_Trade_Asset_or_Not</name>
+        <label>Product is Trade Asset or Not ?</label>
+        <locationX>182</locationX>
+        <locationY>287</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Yes_Trade_Asset</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Product2.Material_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>ZGNV</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Default_Assignment_to_Loan</targetReference>
+            </connector>
+            <label>Yes Trade Asset</label>
+        </rules>
+    </decisions>
+    <description>Added Validation rule for the story NCPSL-22049</description>
+    <environments>Default</environments>
+    <interviewLabel>Default Ownership Assignment for Trade Asset {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Default Ownership Assignment for Trade Asset</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>56</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Product_is_Trade_Asset_or_Not</targetReference>
+        </connector>
+        <filterFormula>ISBLANK(TEXT({!$Record.Ownership_Status__c}))</filterFormula>
+        <object>OpportunityLineItem</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordBeforeSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

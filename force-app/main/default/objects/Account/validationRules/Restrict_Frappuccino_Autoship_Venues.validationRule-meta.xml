@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Frappuccino_Autoship_Venues</fullName>
+    <active>true</active>
+    <description>Created as part of NCPSL-3579</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Account.RecordType_Name__c , RecordType.DeveloperName ) ,
+IF(OR(RecordType.DeveloperName = &apos;Prospect&apos; , RecordType.DeveloperName = &apos;Customer_SAP&apos;),
+AND( Autoship_Frapp_Active__c =False , Auto_Frappuccino_Venues__c &gt; 0),false),false))</errorConditionFormula>
+    <errorMessage>Frappuccino Pre-scheduled Venues must be left blank or as 0 if Frappuccino Pre-scheduled Active? is not selected.</errorMessage>
+</ValidationRule>

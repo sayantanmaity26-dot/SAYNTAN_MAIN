@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Including tea dispensers, 2L pitchers/lids, and shakers. To be free of stains scratches and chips --></help>
+    <label><!-- Tea Supplies in Good Condition --></label>
+    <name>Tea_Supplies_in_Good_Condition__c</name>
+    <picklistValues>
+        
+            <masterLabel>N/A</masterLabel>
+        
+            <translation><!-- N/A --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>No</masterLabel>
+        
+            <translation><!-- No --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Yes</masterLabel>
+        
+            <translation><!-- Yes --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

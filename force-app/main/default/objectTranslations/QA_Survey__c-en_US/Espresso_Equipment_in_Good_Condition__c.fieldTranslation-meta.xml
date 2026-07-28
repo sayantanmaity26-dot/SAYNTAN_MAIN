@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Including spout. To be clean, free from dust and debris on top and underneath, and in good operating condition --></help>
+    <label><!-- Espresso Equipment in Good Condition --></label>
+    <name>Espresso_Equipment_in_Good_Condition__c</name>
+    <picklistValues>
+        
+            <masterLabel>N/A</masterLabel>
+        
+            <translation><!-- N/A --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>No</masterLabel>
+        
+            <translation><!-- No --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Yes</masterLabel>
+        
+            <translation><!-- Yes --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

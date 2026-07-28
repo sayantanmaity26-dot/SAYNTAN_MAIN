@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>This email template is created for NCPSL-18319 - To be sent to the approver when a record is submitted for approval</description>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>Approval Process Email Template For Finished Goods Sample Order</name>
+    <style>none</style>
+    <subject>Finished Goods Sample Order - Approval required</subject>
+    <type>text</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

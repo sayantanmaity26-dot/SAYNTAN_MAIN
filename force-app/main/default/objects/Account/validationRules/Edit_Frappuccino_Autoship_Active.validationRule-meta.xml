@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Edit_Frappuccino_Autoship_Active</fullName>
+    <active>true</active>
+    <description>Frappuccino Pre-scheduled Active? cannot be checked if &apos;Approved for Frappuccino&apos; and &apos;SBUX Pre-scheduled active&apos; is not checked. Edited further for NCPSL-16384.</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+            ,false, IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Account.RecordType_Name__c , RecordType.DeveloperName ) ,
+            IF(OR(RecordType.DeveloperName = &apos;Prospect&apos; , RecordType.DeveloperName = &apos;Customer_SAP&apos;),
+            IF(Autoship_Frapp_Active__c = FALSE,
+            FALSE,
+            IF(AND(Approved_For_Frapp__c =TRUE, Autoship_SBUX_Active__c = TRUE, Auto_SBUX_Espresso_Venues__c &gt;= 1),FALSE,TRUE)),
+            false),
+            false)
+            )</errorConditionFormula>
+    <errorMessage>Frappuccino Pre-scheduled Active? cannot be selected if Approved for Frappuccino? and SBUX Pre-scheduled Active? are not selected and SBUX Espresso Pre-scheduled Venues is less than 1.</errorMessage>
+</ValidationRule>

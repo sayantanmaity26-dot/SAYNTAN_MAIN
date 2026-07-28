@@ -1,0 +1,489 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <description>The User can create the Account from the plus icon on the global Level</description>
+    
+    <fieldOverrides>
+        
+        <field>Account_Type__c</field>
+        
+        <literalValue>Prospect Account</literalValue>
+        
+    </fieldOverrides>
+    
+    <optionsCreateFeedItem>true</optionsCreateFeedItem>
+    
+    <quickActionLayout>
+        
+        <layoutSectionStyle>TwoColumnsLeftToRight</layoutSectionStyle>
+        
+        <quickActionLayoutColumns>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Account_Type__c</field>
+                
+                <uiBehavior>Readonly</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Name</field>
+                
+                <uiBehavior>Required</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>DBA_Name__c</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Unit_Number__c</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Customer_Type__c</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>ShippingAddress</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Price_Group__c</field>
+                
+                <uiBehavior>Required</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Segment__c</field>
+                
+                <uiBehavior>Required</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Route_To_Market__c</field>
+                
+                <uiBehavior>Required</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Banner__c</field>
+                
+                <uiBehavior>Required</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Network__c</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Ownership_Group__c</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Management_Group__c</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Customer_Account_Group__c</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>FSM__c</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Brands__c</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>SBUX_Brew_Program__c</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>SBUX_Espresso_Program__c</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Approved_For_Frapp__c</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Liquid_Program__c</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Cold_Brew_Programs__c</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Tea_Programs__c</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Customer_Group_Fourteen__c</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Equipment__c</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+        </quickActionLayoutColumns>
+        
+        <quickActionLayoutColumns>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>OwnerId</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Open_Date__c</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Phone</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Customer_Tier__c</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>true</emptySpace>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>true</emptySpace>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Region__c</field>
+                
+                <uiBehavior>Required</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>IndustryCode__c</field>
+                
+                <uiBehavior>Required</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>true</emptySpace>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Planning_Account__c</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>true</emptySpace>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>true</emptySpace>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>true</emptySpace>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>Regional_Account__c</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>false</emptySpace>
+                
+                <field>FSM_Start_Date__c</field>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>true</emptySpace>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>true</emptySpace>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>true</emptySpace>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>true</emptySpace>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>true</emptySpace>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>true</emptySpace>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>true</emptySpace>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>true</emptySpace>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+            <quickActionLayoutItems>
+                
+                <emptySpace>true</emptySpace>
+                
+                <uiBehavior>Edit</uiBehavior>
+                
+            </quickActionLayoutItems>
+            
+        </quickActionLayoutColumns>
+        
+    </quickActionLayout>
+    
+    <standardLabel>New</standardLabel>
+    
+    <targetObject>Account</targetObject>
+    
+    <targetRecordType>Account.Prospect</targetRecordType>
+    
+    <type>Create</type>
+    
+</QuickAction>

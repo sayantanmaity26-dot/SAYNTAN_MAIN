@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Key_Opportunity_Edit_Check</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ),false,
+IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Opportunity.RecordType_Name__c , RecordType.DeveloperName ),
+
+IF(OR(RecordType.DeveloperName = &apos;NCP_Standard_Opportunity&apos;, RecordType.DeveloperName =&apos;NCP_Corporate_Opportunity&apos;), AND(ISCHANGED(Key_Opportunity__c),
+
+OR(
+NOT(CONTAINS($Label.FS_WPMP_Manager_Roles , $UserRole.DeveloperName +&apos;,&apos;)),
+ISBLANK($UserRole.DeveloperName))), false),
+false))</errorConditionFormula>
+    <errorMessage>Key opportunity field can only be edited by Manager, Sr. Manager, Director</errorMessage>
+</ValidationRule>

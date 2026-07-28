@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AuraDefinitionBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>56.0</apiVersion>
+    <description>Component is used for U.I for territory Planning .
+Ticket NCPSL-18759</description>
+</AuraDefinitionBundle>

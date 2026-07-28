@@ -1,0 +1,15 @@
+<aura:component implements="force:lightningQuickActionWithoutHeader,force:appHostable,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId" access="global" >
+	<aura:html tag="style">
+        .slds-modal__container {
+            max-width: 63rem !important;
+            width: 63% !important;
+         <!--   overflow-y:hidden !important;
+            height:unset !important;
+            max-height:unset !important;
+-->
+        }
+    </aura:html>
+
+    <aura:attribute name="recordId" type="Id" />
+    <c:qaSurveyEditLwc acctId="{!v.recordId}" onclose="{!c.close}" onrefresh="{!c.handleRefresh}"/>
+</aura:component>

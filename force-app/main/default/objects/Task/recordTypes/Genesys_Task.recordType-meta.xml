@@ -1,0 +1,944 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Genesys_Task</fullName>
+    <active>true</active>
+    <compactLayoutAssignment>Genesys_Task</compactLayoutAssignment>
+    <label>Genesys Task</label>
+    <picklistValues>
+        <picklist>Priority</picklist>
+        <values>
+            <fullName>High</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Low</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Medium</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Status</picklist>
+        <values>
+            <fullName>Cancelled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In Progress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Open</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Subject</picklist>
+        <values>
+            <fullName>Account Termination</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Account Update</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Credit Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Portal Support</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Delivery Issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Equipment Only Transfer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Follow-up</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New RFP Request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Order Block Support</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PSS Removal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PSS Signup</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Proactive Outreach</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>QA Survey Compliance Follow up</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Return Call</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Schedule</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tax Issue</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type</picklist>
+        <values>
+            <fullName>Equipment - Customer Owned or Found</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Equipment - Retire%2C Sell in Place%2C or Transfer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Standard Task</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Update Attribute</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Update GPO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Update Pricing or Authorizations</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Update%2FRemove Broadliner Relationships</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type__c</picklist>
+        <values>
+            <fullName>Standard Task</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Genesys Task</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+            <picklist>Interaction_Reason_1__c</picklist>
+            <values>
+                <fullName>Account Update</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Call Quality</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Campaign</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Claim</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Credit Block</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Equipment Repair %2F Services</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>ISAR</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>NUSA</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>New Account</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Onboarding Follow Up</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Order</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>PSS Conversation</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Product Question</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Requests</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Starbucks</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Tier 3 Brand Stewardship</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Tracking</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Website</fullName>
+                <default>false</default>
+            </values>
+        </picklistValues>
+	<picklistValues>
+            <picklist>Interaction_Reason_2__c</picklist>
+            <values>
+                <fullName>Account Update</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Call Quality</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Campaign</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Claim</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Credit Block</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Equipment Repair %2F Services</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>ISAR</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>NUSA</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>New Account</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Onboarding Follow Up</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Order</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>PSS Conversation</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Product Question</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Requests</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Starbucks</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Tier 3 Brand Stewardship</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Tracking</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Website</fullName>
+                <default>false</default>
+            </values>
+        </picklistValues>
+	<picklistValues>
+            <picklist>Interaction_Reason_3__c</picklist>
+            <values>
+                <fullName>Account Update</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Call Quality</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Campaign</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Claim</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Credit Block</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Equipment Repair %2F Services</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>ISAR</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>NUSA</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>New Account</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Onboarding Follow Up</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Order</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>PSS Conversation</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Product Question</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Requests</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Starbucks</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Tier 3 Brand Stewardship</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Tracking</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Website</fullName>
+                <default>false</default>
+            </values>
+        </picklistValues>	
+    <picklistValues>
+            <picklist>Interaction_Sub_Reason_1__c</picklist>
+            <values>
+                <fullName>Account Name</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Account Update</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Application Follow Up</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Application Instruction</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>BOL Notes</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Back In Stock</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Company Operated %2F Licensed</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Contacts</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Credit Card Set Up</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Credit Memo</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Delivery Exception</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Details</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Documents</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Email Carrier for Delay</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Equipment Invoice %2F New Equipment</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Error</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Follow Up</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>General Public</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Health Science</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Interest</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Invoice</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Marketing</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>NDS</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Navigation</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Nestle Professional</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>OS%26D %2F QA %2F Misspick</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Opt In</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Order Adjustment</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Order Confirmation</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Order Credit Block</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Other Nestle Products</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Overall Block</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>PSS</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Pricing</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Product Info %2F Price</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Purina</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Registration %2F Login %2F PW Reset</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Removal</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Reorder</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Rush</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>SKU Number</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Shipping %2F Billing Information</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Standard</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Tax</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Too Much Products</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Waters</fullName>
+                <default>false</default>
+            </values>
+        </picklistValues>	
+        <picklistValues>
+            <picklist>Interaction_Sub_Reason_2__c</picklist>
+            <values>
+                <fullName>Account Name</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Account Update</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Application Follow Up</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Application Instruction</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>BOL Notes</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Back In Stock</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Company Operated %2F Licensed</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Contacts</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Credit Card Set Up</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Credit Memo</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Delivery Exception</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Details</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Documents</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Email Carrier for Delay</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Equipment Invoice %2F New Equipment</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Error</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Follow Up</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>General Public</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Health Science</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Interest</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Invoice</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Marketing</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>NDS</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Navigation</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Nestle Professional</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>OS%26D %2F QA %2F Misspick</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Opt In</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Order Adjustment</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Order Confirmation</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Order Credit Block</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Other Nestle Products</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Overall Block</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>PSS</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Pricing</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Product Info %2F Price</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Purina</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Registration %2F Login %2F PW Reset</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Removal</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Reorder</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Rush</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>SKU Number</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Shipping %2F Billing Information</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Standard</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Tax</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Too Much Products</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Waters</fullName>
+                <default>false</default>
+            </values>
+        </picklistValues>
+    <picklistValues>
+            <picklist>Interaction_Sub_Reason_3__c</picklist>
+            <values>
+                <fullName>Account Name</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Account Update</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Application Follow Up</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Application Instruction</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>BOL Notes</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Back In Stock</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Company Operated %2F Licensed</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Contacts</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Credit Card Set Up</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Credit Memo</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Delivery Exception</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Details</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Documents</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Email Carrier for Delay</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Equipment Invoice %2F New Equipment</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Error</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Follow Up</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>General Public</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Health Science</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Interest</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Invoice</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Marketing</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>NDS</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Navigation</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Nestle Professional</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>OS%26D %2F QA %2F Misspick</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Opt In</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Order Adjustment</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Order Confirmation</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Order Credit Block</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Other Nestle Products</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Overall Block</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>PSS</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Pricing</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Product Info %2F Price</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Purina</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Registration %2F Login %2F PW Reset</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Removal</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Reorder</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Rush</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>SKU Number</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Shipping %2F Billing Information</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Standard</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Tax</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Too Much Products</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Waters</fullName>
+                <default>false</default>
+            </values>
+        </picklistValues>
+</RecordType>

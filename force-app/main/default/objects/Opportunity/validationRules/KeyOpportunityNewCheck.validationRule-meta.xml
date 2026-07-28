@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>KeyOpportunityNewCheck</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ),
+false,
+IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Opportunity.RecordType_Name__c , RecordType.DeveloperName ) &amp;&amp;  NOT(Skip_Validation__c) ,
+(
+ISNEW() &amp;&amp;  Key_Opportunity__c 
+),
+false))</errorConditionFormula>
+    <errorMessage>Key Opportunity cannot be selected upon Opportunity creation. Please deselect the Key Opportunity checkbox.</errorMessage>
+</ValidationRule>

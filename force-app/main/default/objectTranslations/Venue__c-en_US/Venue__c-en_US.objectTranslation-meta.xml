@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        
+        <plural>false</plural>
+        
+        <value>Venue</value>
+        
+    </caseValues>
+    <caseValues>
+        
+        <plural>true</plural>
+        
+        <value>Venues</value>
+        
+    </caseValues>
+    <layouts>
+        
+        <layout>NCP Venue Layout</layout>
+        
+        <sections>
+            
+            <label><!-- Custom Links --></label>
+            
+            <section>Custom Links</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Programs --></label>
+            
+            <section>Programs</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Venue Notes --></label>
+            
+            <section>Venue Notes</section>
+            
+        </sections>
+        
+    </layouts>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        
+        <errorMessage><!-- To select  Frappuccino in Frappuccino Field you need to remove  SBUX in Espresso Field --></errorMessage>
+        
+        <name>Restriction_for_selection_of_Frappuccino</name>
+        
+    </validationRules>
+    <webLinks>
+        
+        <label><!-- PDFGenerator --></label>
+        
+        <name>PDFGenerator</name>
+        
+    </webLinks>
+</CustomObjectTranslation>

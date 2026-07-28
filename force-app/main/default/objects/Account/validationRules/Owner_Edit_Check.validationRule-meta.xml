@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Owner_Edit_Check</fullName>
+    <active>true</active>
+    <description>Created as part of NCPSL-1935</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ),false,
+IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Account.RecordType_Name__c , RecordType.DeveloperName ) ,
+IF(OR(RecordType.DeveloperName =&apos;Prospect&apos; ,RecordType.DeveloperName = &apos;Customer_SAP&apos;),
+If(NOT(OR($Profile.Name =&apos;System Administrator&apos;, $Profile.Name =&apos;NCP ISAR&apos;)),
+
+AND(ISCHANGED( OwnerId) ,
+
+OR( /*current owner change owner of Prospect accounts*/
+OR(ISPICKVAL(Account_Type__c, &apos;SAP Account&apos;) ,ISPICKVAL(Account_Type__c, &apos;Onboarding in Process&apos;) ),
+
+AND(PRIORVALUE(OwnerId)&lt;&gt;$User.Id ,or(ISPICKVAL(Account_Type__c, &apos;Prospect Account&apos;))),
+
+AND(PRIORVALUE(OwnerId)&lt;&gt;$User.Id ,or(ISPICKVAL(Account_Type__c, &apos;Under ISAR Review&apos;)))),
+
+
+/* RM roles change the account owners*/
+AND(OR(
+Not(ISPICKVAL(Account_Type__c, &apos;Under ISAR Review&apos;)),
+Not(ISPICKVAL(Account_Type__c, &apos;Prospect Account&apos;)),
+Not(ISPICKVAL(Account_Type__c, &apos;Onboarding in Process&apos;)),
+Not(ISPICKVAL(Account_Type__c, &apos;SAP Account&apos;))),
+
+OR(
+NOT(CONTAINS($Label.FS_WPMP_Manager_Roles, $UserRole.DeveloperName +&apos;,&apos;)),
+ISBLANK($UserRole.DeveloperName)))), false), false), false))</errorConditionFormula>
+    <errorMessage>Account Owner on Prospect Accounts may only be edited by the current Account Owner, ISARs, Admins, and Sr. Managers, Directors. Once the Account has been submitted to SAP, Account Owner may only be edited by ISARs, Admins, and Sr. Managers, Directors.</errorMessage>
+</ValidationRule>

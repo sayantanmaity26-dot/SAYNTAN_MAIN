@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Check_for_Site_Not_Ready</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( OR(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ) ,ISPICKVAL( Order.Status , &quot;Draft&quot;),
+ISPICKVAL( Order.Status , &quot;Ready to Submit&quot;) )
+,false, AND(
+  Site_Not_Ready__c= TRUE,
+  OR(
+  ISPICKVAL( Site_Not_Ready_Charge__c , &quot;&quot;),
+  ISPICKVAL( Site_Not_Ready_Reason_Code__c , &quot;&quot;)
+ )
+)  )</errorConditionFormula>
+    <errorMessage>Site Not Ready Reason Code and Site Not Ready Charge Applicable? must be populated if Site Not Ready? is selected.</errorMessage>
+</ValidationRule>

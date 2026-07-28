@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Product__c</fullName>
+    <description>Created as part of  NCPSL-18347</description>
+    <externalId>false</externalId>
+    <formula>HYPERLINK(&quot;/?sort=&quot; &amp;Product2.Name, &quot;&quot;, &apos;_self&apos;) &amp; HYPERLINK(&quot;/&quot;+Id,Product2.Name)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Product</label>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

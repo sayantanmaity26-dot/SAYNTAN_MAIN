@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Trade_Show_Name_Field</fullName>
+    <active>true</active>
+    <description>Created as part of NCPSL-8824</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+ IF( AND(ISPICKVAL( Approved_Trade_Show__c , &apos;Yes&apos;),OR(RecordType.DeveloperName =&apos;NCP_DRAFT_FG_SAMPLE&apos;,RecordType.DeveloperName =&apos;NCP_DRAFT_TAP_EVENT&apos;)) ,  ISBLANK( Trade_Show_Name__c ) , false) 
+)</errorConditionFormula>
+    <errorMessage>If this Order is for an Approved Trade Show, please add the Trade Show Name.</errorMessage>
+</ValidationRule>

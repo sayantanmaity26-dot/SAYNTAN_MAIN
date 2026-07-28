@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Edit_to_Segment_AND_Subsegment</fullName>
+    <active>true</active>
+    <description>Created as part of NCPSL-19402.</description>
+    <errorConditionFormula>IF(OR(CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c, $Profile.Name),$Profile.Name = &apos;Technical Support&apos;)
+,false,
+AND(OR(ISCHANGED( Segment__c),
+ISCHANGED(IndustryCode__c )),
+( RecordType.DeveloperName = &apos;Customer_SAP&apos;),
+( $Profile.Name &lt;&gt;&apos;NCP ISAR&apos;)))</errorConditionFormula>
+    <errorMessage>Only ISARs can change the Segment and Sub-Segment on a SAP Account.</errorMessage>
+</ValidationRule>

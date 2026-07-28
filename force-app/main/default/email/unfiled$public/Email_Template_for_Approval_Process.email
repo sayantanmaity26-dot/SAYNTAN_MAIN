@@ -1,0 +1,12 @@
+Hi,
+
+Please review and approve the following Proforma, {!Proforma__c.Link}. 
+
+Proforma Number :{!Proforma__c.Name}
+Proforma Created By :{!Proforma__c.CreatedBy}
+Account :{!Proforma__c.Customer_Name__c}
+SAP ID :{!Proforma__c.Customer_SAP_Id__c}
+Opportunity :{!Proforma__c.Opportunity__c}
+
+Thank you for your consideration,
+NPS Sales Team

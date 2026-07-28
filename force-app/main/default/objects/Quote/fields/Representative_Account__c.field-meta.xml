@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Representative_Account__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Ncpsl - 159 : This field is for Proposal Quote types, where user can select their own representative account.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Include Representative Account on a Proposal to indicate the Representative pricing desired. Select a Representative Account by searching &quot;FS USD USA&quot;.</inlineHelpText>
+    <label>Representative Account</label>
+    <lookupFilter>
+        
+            <active>true</active>
+        
+            <filterItems>
+            
+                <field>Account.NCP_Representative_Account__c</field>
+            
+                <operation>equals</operation>
+            
+                <value>True</value>
+            
+            </filterItems>
+        
+            <isOptional>true</isOptional>
+        
+        </lookupFilter>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>Quotes</relationshipLabel>
+    <relationshipName>Quotes</relationshipName>
+    <required>false</required>
+    <type>Lookup</type>
+</CustomField>

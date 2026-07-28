@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Enter the date this order should arrive. Please note that Finished Goods Orders have a standard delivery time of 3 days and Trade Asset Orders have a standard delivery time of 7 days. --></help>
+    <label><!-- Requested Delivery Date --></label>
+    <name>Requested_Delivery_Date__c</name>
+</CustomFieldTranslation>

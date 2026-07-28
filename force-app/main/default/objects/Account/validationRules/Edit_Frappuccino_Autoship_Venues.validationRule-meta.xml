@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Edit_Frappuccino_Autoship_Venues</fullName>
+    <active>true</active>
+    <description>&apos;Frappuccino Pre-scheduled Venues&apos; is required if &apos;Frappuccino Pre-scheduled Active?&apos; is selected.</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Account.RecordType_Name__c , RecordType.DeveloperName ) ,
+IF(OR(RecordType.DeveloperName = &apos;Prospect&apos; , RecordType.DeveloperName = &apos;Customer_SAP&apos;),
+AND( Autoship_Frapp_Active__c =TRUE , OR(NOT(Auto_Frappuccino_Venues__c &gt;0), ISBLANK(Auto_Frappuccino_Venues__c)) ),false),false))</errorConditionFormula>
+    <errorMessage>Frappuccino Pre-scheduled Venues is required if Frappuccino Pre-scheduled Active? is selected.</errorMessage>
+</ValidationRule>

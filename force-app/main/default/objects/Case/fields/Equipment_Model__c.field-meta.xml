@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Equipment_Model__c</fullName>
+    <description>Captures the Equipment Model selected by Customer</description>
+    <externalId>false</externalId>
+    <label>Equipment Model</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>cw-pour-over</fullName>
+                <default>false</default>
+                <label>CW Pour Over</label>
+            </value>
+            <value>
+                <fullName>cwtf-airpot-brewer</fullName>
+                <default>false</default>
+                <label>CWTF Airpot Brewer</label>
+            </value>
+            <value>
+                <fullName>grinder</fullName>
+                <default>false</default>
+                <label>Grinder</label>
+            </value>
+            <value>
+                <fullName>hot-water-tower</fullName>
+                <default>false</default>
+                <label>Hot Water Tower</label>
+            </value>
+            <value>
+                <fullName>serenade</fullName>
+                <default>false</default>
+                <label>Serenade</label>
+            </value>
+            <value>
+                <fullName>tb3-tea-brewer</fullName>
+                <default>false</default>
+                <label>TB3 Tea Brewer</label>
+            </value>
+            <value>
+                <fullName>titan</fullName>
+                <default>false</default>
+                <label>Titan</label>
+            </value>
+            <value>
+                <fullName>thermofresh-brewer</fullName>
+                <default>false</default>
+                <label>Thermofresh Brewer</label>
+            </value>
+            <value>
+                <fullName>50-series-brewer</fullName>
+                <default>false</default>
+                <label>50 Series Brewer</label>
+            </value>
+            <value>
+                <fullName>60-series-brewer</fullName>
+                <default>false</default>
+                <label>60 Series Brewer</label>
+            </value>
+            <value>
+                <fullName>70-series-brewer</fullName>
+                <default>false</default>
+                <label>70 Series Brewer</label>
+            </value>
+            <value>
+                <fullName>24-gallon-dispener</fullName>
+                <default>false</default>
+                <label>24 Gallon Dispener</label>
+            </value>
+            <value>
+                <fullName>6-gallon-dispenser</fullName>
+                <default>false</default>
+                <label>6 Gallon Dispenser</label>
+            </value>
+            <value>
+                <fullName>appia-1</fullName>
+                <default>false</default>
+                <label>Appia 1</label>
+            </value>
+            <value>
+                <fullName>appia-grinder</fullName>
+                <default>false</default>
+                <label>Appia Grinder</label>
+            </value>
+            <value>
+                <fullName>Aurelia</fullName>
+                <default>false</default>
+                <label>Aurelia</label>
+            </value>
+            <value>
+                <fullName>Adonis</fullName>
+                <default>false</default>
+                <label>Adonis</label>
+            </value>
+            <value>
+                <fullName>eagle-one</fullName>
+                <default>false</default>
+                <label>Eagle One</label>
+            </value>
+            <value>
+                <fullName>appia-life</fullName>
+                <default>false</default>
+                <label>Appia Life</label>
+            </value>
+            <value>
+                <fullName>g60-grinder</fullName>
+                <default>false</default>
+                <label>G60 Grinder</label>
+            </value>
+            <value>
+                <fullName>mythos-grinder</fullName>
+                <default>false</default>
+                <label>Mythos Grinder</label>
+            </value>
+            <value>
+                <fullName>inline-cold-berverage-dispenser</fullName>
+                <default>false</default>
+                <label>Inline Cold Berverage Dispenser</label>
+            </value>
+            <value>
+                <fullName>nitrogen-generator</fullName>
+                <default>false</default>
+                <label>Nitrogen Generator</label>
+            </value>
+            <value>
+                <fullName>black-white-ctms-espresso-machine</fullName>
+                <default>false</default>
+                <label>Black &amp;amp; White CTMC Espresso Machine</label>
+            </value>
+            <value>
+                <fullName>black-white-ctm-espresso-machine</fullName>
+                <default>false</default>
+                <label>Black &amp;amp; White CTM Espresso Machine</label>
+            </value>
+            <value>
+                <fullName>black-white-cts-espresso-machine</fullName>
+                <default>false</default>
+                <label>Black &amp;amp; White CTS Espresso Machine</label>
+            </value>
+            <value>
+                <fullName>verismo-701</fullName>
+                <default>false</default>
+                <label>Verismo 701</label>
+            </value>
+            <value>
+                <fullName>carbotek-nitro-dispenser</fullName>
+                <default>false</default>
+                <label>Carbotek Nitro Dispenser</label>
+            </value>
+            <value>
+                <fullName>ncb-600</fullName>
+                <default>false</default>
+                <label>NCB 600</label>
+            </value>
+            <value>
+                <fullName>kegerator</fullName>
+                <default>false</default>
+                <label>Kegerator</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>coffee-art</fullName>
+                <default>false</default>
+                <label>Coffee Art</label>
+            </value>
+            <value>
+                <fullName>axiom-airpot-brewer</fullName>
+                <default>false</default>
+                <label>Axiom Airpot Brewer</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

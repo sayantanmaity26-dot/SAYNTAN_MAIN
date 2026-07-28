@@ -1,0 +1,29 @@
+<!--
+ *  @name           massTaskGeneratorWrapper
+ *  @author         Vinod Puvvada ***vinod.puvvada@accenture.com
+ *  @sprint			MR1 Sprint 1, NCPSL-6893
+ *  @created Date	05/26/2020
+ *  @description    This is built to create Tasks for one or more Trade Assets Under Account Object 
+--> 
+<aura:component implements="lightning:isUrlAddressable" access="global">
+	<lightning:navigation aura:id="navService" />
+    
+    <aura:html tag="style">
+        .slds-modal__container{
+        max-width: 80rem !important;
+        width:70% !important;
+        }
+    </aura:html>
+    
+        <c:bulkTaskGeneratorLwc columnApiNames="Name,Venue__c,InstallDate,Position__c,Manufacture_Serial_Number__c,Nestle_Serial_Number__c,Product_SKU_Formula__c" 
+                                    childObjectApiName="Asset" 
+                                    lookupFieldApiName="AccountId"
+                  					selectRecordsButtonLabel="Add Trade Assets" 
+                                    orderByField="Name" 
+                                    bShowDebugInfo="true"
+                  					recordId="{!v.pageReference.state.c__recordId}"  
+                                    onquit="{!c.quit}" >
+        </c:bulkTaskGeneratorLwc>
+      
+    
+</aura:component>

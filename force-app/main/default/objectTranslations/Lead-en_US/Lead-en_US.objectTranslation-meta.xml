@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <layouts>
+        
+        <layout>NCP Lead Layout</layout>
+        
+        <sections>
+            
+            <label><!-- Contact Information --></label>
+            
+            <section>Contact Information</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Lead Information --></label>
+            
+            <section>Lead Information</section>
+            
+        </sections>
+        
+    </layouts>
+    <recordTypes>
+        
+        <label><!-- NCP Lead --></label>
+        
+        <name>NCP_Lead</name>
+        
+    </recordTypes>
+    <validationRules>
+        
+        <errorMessage><!-- To mark a Lead as Working, Account Name, Channel, Segment, Sub-Segment, City, and State must be completed. --></errorMessage>
+        
+        <name>AddressValidation</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- To convert a Lead, Account Name, Channel, Segment, Sub-Segment, City, State, Region, Banner, and Route To Market must be completed. --></errorMessage>
+        
+        <name>ConvertedRequiredStage</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- To mark a Lead as Disqualified, Disqualification Reason must be completed. --></errorMessage>
+        
+        <name>DisqualificationReasonRequiredStage</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- To mark a Lead as Closed, Closed Reason must be completed. --></errorMessage>
+        
+        <name>Mandatory_Fields_For_Closed_Reason</name>
+        
+    </validationRules>
+    <webLinks>
+        
+        <label><!-- GoogleMaps --></label>
+        
+        <name>GoogleMaps</name>
+        
+    </webLinks>
+    <webLinks>
+        
+        <label><!-- GoogleNews --></label>
+        
+        <name>GoogleNews</name>
+        
+    </webLinks>
+    <webLinks>
+        
+        <label><!-- GoogleSearch --></label>
+        
+        <name>GoogleSearch</name>
+        
+    </webLinks>
+</CustomObjectTranslation>

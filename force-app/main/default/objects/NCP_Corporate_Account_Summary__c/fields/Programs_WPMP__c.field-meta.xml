@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Programs_WPMP__c</fullName>
+    <externalId>false</externalId>
+    <label>Programs</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        
+            <restricted>true</restricted>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>Serenade</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Serenade</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Cafecation - Bean to Cup</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Cafecation - Bean to Cup</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Black and White</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Black and White</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>On the Go</fullName>
+                
+                    <default>false</default>
+                
+                    <label>On the Go</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Kegerator</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Kegerator</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

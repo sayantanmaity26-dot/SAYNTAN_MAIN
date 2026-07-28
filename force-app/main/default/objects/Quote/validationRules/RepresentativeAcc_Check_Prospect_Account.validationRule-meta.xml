@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RepresentativeAcc_Check_Prospect_Account</fullName>
+    <active>true</active>
+    <description>This rule is for asking user to select  &apos;Representative Account&apos; against Prospect Account.</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Quote.RecordType_Name__c ,RecordType.DeveloperName  ) ,
+AND(OR(Opportunity.Account_Type__c = &quot;Prospect Account&quot;, Opportunity.Account_Type__c ==&quot;Onboarding in Process&quot;),
+ISBLANK(Representative_Account__c)
+),false))</errorConditionFormula>
+    <errorMessage>Please add a Representative Account to the Quote, as a Prospect Account does not have defined pricing.</errorMessage>
+</ValidationRule>

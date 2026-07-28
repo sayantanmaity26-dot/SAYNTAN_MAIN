@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    
+    <label>Starbucks Coffee: Inclusion</label>
+    
+    <protected>false</protected>
+    
+    <values>
+        
+        <field>Brand_Type_Mapping__c</field>
+        
+        <value xsi:type="xsd:string">Starbucks Coffee: Inclusion</value>
+        
+    </values>
+    
+    <values>
+        
+        <field>Product_Brand__c</field>
+        
+        <value xsi:type="xsd:string">Starbucks Coffee</value>
+        
+    </values>
+    
+    <values>
+        
+        <field>Product_Type__c</field>
+        
+        <value xsi:type="xsd:string">Inclusion</value>
+        
+    </values>
+    
+</CustomMetadata>

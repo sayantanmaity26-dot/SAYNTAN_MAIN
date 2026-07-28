@@ -1,0 +1,63 @@
+<template>
+          <!--Created sitePhotosUpload as part of NCPSL-23719-->
+            <lightning-quick-action-panel header="Add Local File">
+                <template if:true={isSaving}>
+            <div class="slds-spinner_container">
+                <div class="slds-spinner slds-spinner_medium" aria-hidden="false" role="alert">
+                    <div class="slds-spinner__dot-a"></div>
+                    <div class="slds-spinner__dot-b"></div>
+                </div>
+            </div>
+        </template>
+                     <div class="slds-box slds-m-bottom_medium slds-theme_shade">
+                    <div class="slds-text-heading_small slds-m-bottom_x-small"><strong>Exterior Front of the Location</strong></div>                   <template if:true={image1Name}>
+                   <p class=" slds-m-top_x-small">
+                       Existing File Uploaded: <em class="slds-text-title_bold"> {image1Name}</em>
+                     </p>  
+                 </template>
+                    <lightning-file-upload accept={getacceptedFormats} onuploadfinished={handleFrontFile}></lightning-file-upload >
+                    <template if:true={frontFileName}>
+                        <p class="slds-text-color_success slds-m-top_x-small"> File Uploaded: {frontFileName}</p>
+                    </template>
+                </div>
+                <div class="slds-box slds-m-bottom_medium slds-theme_shade">
+               <div class="slds-text-heading_small slds-m-bottom_x-small"><strong>Approach to the Location</strong></div>                    <template if:true={image2Name}>
+                   <p class="slds-m-top_x-small">
+                      Existing File Uploaded: <em class="slds-text-title_bold">{image2Name}</em>
+                     </p>  
+                 </template>
+                    <lightning-file-upload  accept={getacceptedFormats} onuploadfinished={handleInstallFile}></lightning-file-upload >
+                    <template if:true={installFileName}>
+                        <p class="slds-text-color_success slds-m-top_x-small"> File Uploaded: {installFileName}</p>
+                    </template>
+                </div>
+                <div class="slds-box slds-m-bottom_medium slds-theme_shade">
+                    <div class="slds-text-heading_small slds-m-bottom_x-small"><strong>Actual Functioning Execution of the Location</strong></div>
+                    <template if:true={image3Name}>
+                   <p class="slds-m-top_x-small">
+                     Existing File Uploaded: <em class="slds-text-title_bold">{image3Name}</em>
+                     </p>  
+                 </template>
+                       <lightning-file-upload  accept={getacceptedFormats} onuploadfinished={handleExecutionFile}></lightning-file-upload >
+                    <template if:true={executionFileName}>
+                        <p class="slds-text-color_success slds-m-top_x-small"> File Uploaded: {executionFileName}</p>
+                    </template>
+                </div>
+          
+            
+            <footer class="slds-modal__footer slds-grid slds-grid_align-center">
+                <lightning-button 
+                    label="Cancel" 
+                    variant="neutral" 
+                    onclick={handleCancel}
+                    class="slds-m-right_x-small">
+                </lightning-button>
+                <lightning-button 
+                    label="Save" 
+                    variant="brand" 
+                    onclick={handleSave}
+                    disabled={isSaving}>
+                </lightning-button>
+            </footer>
+</lightning-quick-action-panel>
+    </template>

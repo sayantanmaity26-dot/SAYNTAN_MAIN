@@ -1,0 +1,13 @@
+Hi Legal Team,
+
+Please prepare the Contract for the following new Contract Opportunity, 
+{!Opportunity.Link}
+
+Opportunity Owner : {!Opportunity.OwnerFullName}
+Account : {!Opportunity.Account_Name_Apex__c}
+SAP ID :  {!Opportunity.SAP_ID_Apex__c}
+Purpose of Request :  {!Opportunity.Purpose_of_Request__c}
+
+Thank you for your consideration,
+
+NPS Sales Team

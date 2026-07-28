@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Order_Creation_For_FSM_Account</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+if( ISNEW(),
+IF(OR(ISPICKVAL(Account.NCP_Account_Status__c, &apos;Terminated&apos;), ISPICKVAL(Account.Account_Status__c, &apos;Inactive&apos;) ) , true, false),false))</errorConditionFormula>
+    <errorMessage>Orders cannot be created on inactive or terminated Accounts.</errorMessage>
+</ValidationRule>

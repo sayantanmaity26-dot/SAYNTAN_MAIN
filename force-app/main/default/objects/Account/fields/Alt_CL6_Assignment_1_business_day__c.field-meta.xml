@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Alt_CL6_Assignment_1_business_day__c</fullName>
+    <externalId>false</externalId>
+    <formula>DATETIMEVALUE(
+IF(
+WEEKDAY(DATEVALUE(Atl_CL6_Assignment_Date__c )) = 7,
+Atl_CL6_Assignment_Date__c + 2,
+IF(
+WEEKDAY(DATEVALUE(Atl_CL6_Assignment_Date__c )) = 6,
+Atl_CL6_Assignment_Date__c + 3,
+Atl_CL6_Assignment_Date__c + 1
+)
+)
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Alt CL6 Assignment 1 business day</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>DateTime</type>
+</CustomField>

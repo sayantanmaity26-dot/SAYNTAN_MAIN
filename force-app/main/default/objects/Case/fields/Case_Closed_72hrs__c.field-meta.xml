@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Case_Closed_72hrs__c</fullName>
+    <description>NCPSL-18841 Boolean field to check 72 hrs passed after case closed</description>
+    <externalId>false</externalId>
+    <formula>CASE(WEEKDAY(Datevalue(ClosedDate)), 4, ClosedDate + 6, 5, ClosedDate + 5, 6, ClosedDate + 4, ClosedDate + 3) &lt;  NOW()</formula>
+    <label>Case Closed &gt; 72hrs</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

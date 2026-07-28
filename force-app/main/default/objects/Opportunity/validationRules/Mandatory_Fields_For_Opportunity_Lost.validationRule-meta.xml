@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Mandatory_Fields_For_Opportunity_Lost</fullName>
+    <active>true</active>
+    <description>Opportunity Lost Reason cannot be blank if the Opportunity stage is to be marked as Opportunity-Lost.
+Created as part of NCPSL-42</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name)
+            ,false,
+            
+            IF(OR(
+            RecordType.DeveloperName = &apos;NCP_Standard_Opportunity&apos;,
+            RecordType.DeveloperName = &apos;NCP_Corporate_Opportunity&apos;,           
+            RecordType.DeveloperName = &apos;Contract_Opportunity&apos;,
+            RecordType.DeveloperName = &apos;Evergreen_Contract_Opportunity&apos;,RecordType.DeveloperName = &apos;NP_Standard_Opportunity&apos;
+            ), (AND((ISPICKVAL( StageName ,&quot;Opportunity-Lost&quot;)) ,(ISBLANK( TEXT(Opportunity_Lost_Reason__c ))))), false))</errorConditionFormula>
+    <errorMessage>To mark an Opportunity as Opportunity-Lost, Opportunity-Lost Reason must be completed.</errorMessage>
+</ValidationRule>

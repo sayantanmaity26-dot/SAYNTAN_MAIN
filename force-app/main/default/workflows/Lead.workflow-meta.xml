@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fieldUpdates>
+        <fullName>Status_Update_for_New_Cust_Lead_Intake</fullName>
+        <field>Status</field>
+        <literalValue>Lead Intake</literalValue>
+        <name>Status Update for New Cust Lead Intake</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+    
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Lead_Record_Type_New_Cust_Intake</fullName>
+        <field>RecordTypeId</field>
+        <lookupValue>New_Customer_Lead_Intake</lookupValue>
+        <lookupValueType>RecordType</lookupValueType>
+        <name>Update Lead Record Type New Cust Intake</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>LookupValue</operation>
+        <protected>false</protected>
+        
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Lead_Type_field</fullName>
+        <field>Lead_Type__c</field>
+        <literalValue>New Customer Lead Intake</literalValue>
+        <name>Update Lead Type field</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_the_Lead_status_to_New</fullName>
+        <field>Status</field>
+        <literalValue>New</literalValue>
+        <name>Update the Lead status to New</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_the_recordtype_to_New_Lead</fullName>
+        <field>RecordTypeId</field>
+        <lookupValue>NCP_Lead</lookupValue>
+        <lookupValueType>RecordType</lookupValueType>
+        <name>Update the recordtype to New Lead</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>LookupValue</operation>
+        <protected>false</protected>
+        
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>update_Lead_type_to_New_Customer_Lead</fullName>
+        <field>Lead_Type__c</field>
+        <literalValue>New Customer Lead</literalValue>
+        <name>update Lead type to New Customer Lead</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>update_the_Lead_Record_Type</fullName>
+        <field>RecordTypeId</field>
+        <lookupValue>Existing_Customer_Lead_Intake</lookupValue>
+        <lookupValueType>RecordType</lookupValueType>
+        <name>update the Lead Record Type</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>LookupValue</operation>
+        <protected>false</protected>
+        
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>update_the_lead_type_existing</fullName>
+        <field>Lead_Type__c</field>
+        <literalValue>Existing Customer Lead Intake</literalValue>
+        <name>update the lead type existing</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        
+    </fieldUpdates>
+    <rules>
+        <fullName>Update record type to New Customer Lead Intake</fullName>
+        <actions>
+            <name>Status_Update_for_New_Cust_Lead_Intake</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <actions>
+            <name>Update_Lead_Record_Type_New_Cust_Intake</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <actions>
+            <name>Update_Lead_Type_field</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>false</active>
+        <formula>AND( Account__c = null, ISPICKVAL(LeadSource, &apos;Magento&apos;) ,  CreatedBy.Alias  = &apos;cinte&apos;)</formula>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update the Lead Record Type to new Customer Lead</fullName>
+        <actions>
+            <name>Update_the_Lead_status_to_New</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <actions>
+            <name>Update_the_recordtype_to_New_Lead</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <actions>
+            <name>update_Lead_type_to_New_Customer_Lead</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>Lead.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>New Customer Lead Intake</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Lead.Status</field>
+            <operation>equals</operation>
+            <value>Requirements Met</value>
+        </criteriaItems>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+    </rules>
+    <rules>
+        <fullName>Update the record type to Existing Cust Lead Intake</fullName>
+        <actions>
+            <name>update_the_Lead_Record_Type</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <actions>
+            <name>update_the_lead_type_existing</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>false</active>
+        <formula>AND( CreatedBy.Alias =&apos;cinte&apos; ,Account__c!=null,  ISPICKVAL(LeadSource, &apos;Magento&apos;))</formula>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+    </rules>
+</Workflow>

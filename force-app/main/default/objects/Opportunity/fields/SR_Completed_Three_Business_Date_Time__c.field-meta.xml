@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SR_Completed_Three_Business_Date_Time__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(ISNULL(Site_Readiness_End_Date__c),NULL,DATETIMEVALUE(TEXT(YEAR(CASE(WEEKDAY(Site_Readiness_End_Date__c),
+1,Site_Readiness_End_Date__c + 3,
+2,Site_Readiness_End_Date__c + 3,
+3,Site_Readiness_End_Date__c + 3,
+4,Site_Readiness_End_Date__c + 5,
+5,Site_Readiness_End_Date__c + 5,
+6,Site_Readiness_End_Date__c + 5,
+7,Site_Readiness_End_Date__c + 4,null)))+&quot;-&quot;+TEXT(MONTH(CASE(WEEKDAY(Site_Readiness_End_Date__c),
+1,Site_Readiness_End_Date__c + 3,
+2,Site_Readiness_End_Date__c + 3,
+3,Site_Readiness_End_Date__c + 3,
+4,Site_Readiness_End_Date__c + 5,
+5,Site_Readiness_End_Date__c + 5,
+6,Site_Readiness_End_Date__c + 5,
+7,Site_Readiness_End_Date__c + 4,null)))+&quot;-&quot;+TEXT(DAY(CASE(WEEKDAY(Site_Readiness_End_Date__c),
+1,Site_Readiness_End_Date__c + 3,
+2,Site_Readiness_End_Date__c + 3,
+3,Site_Readiness_End_Date__c + 3,
+4,Site_Readiness_End_Date__c + 5,
+5,Site_Readiness_End_Date__c + 5,
+6,Site_Readiness_End_Date__c + 5,
+7,Site_Readiness_End_Date__c + 4,null)))+&quot; &quot;+&quot;23:59:00&quot;))</formula>
+    <label>Site Readiness Deactivation(Date/Time)</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>DateTime</type>
+</CustomField>

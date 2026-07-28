@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Shipping_Amount__c</fullName>
+    <description>data type is changed as it is used in grand total field due to text type value is not calculated. Changes as part of NCPSL-1995</description>
+    <externalId>false</externalId>
+    <label>Shipping</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <type>Currency</type>
+</CustomField>

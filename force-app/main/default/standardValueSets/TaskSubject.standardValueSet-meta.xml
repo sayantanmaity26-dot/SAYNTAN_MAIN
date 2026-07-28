@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>Account Termination</fullName>
+        <default>false</default>
+        <label>Account Termination</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Account Update</fullName>
+        <default>false</default>
+        <label>Account Update</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Campaign</fullName>
+        <default>false</default>
+        <label>Campaign</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Credit Request</fullName>
+        <default>false</default>
+        <label>Credit Request</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Customer Portal Support</fullName>
+        <default>false</default>
+        <label>Customer Portal Support</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Delivery Issue</fullName>
+        <default>false</default>
+        <label>Delivery Issue</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Email</fullName>
+        <default>false</default>
+        <label>Email</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Equipment Only Transfer</fullName>
+        <default>false</default>
+        <label>Equipment Only Transfer</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Follow-up</fullName>
+        <default>false</default>
+        <label>Follow-up</label>
+    </standardValue>
+    <standardValue>
+        <fullName>New RFP Request</fullName>
+        <default>false</default>
+        <label>New RFP Request</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Order Block Support</fullName>
+        <default>false</default>
+        <label>Order Block Support</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Other</fullName>
+        <default>false</default>
+        <label>Other</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Proactive Outreach</fullName>
+        <default>false</default>
+        <label>Proactive Outreach</label>
+    </standardValue>
+    <standardValue>
+        <fullName>PSS Removal</fullName>
+        <default>false</default>
+        <label>PSS Removal</label>
+    </standardValue>
+    <standardValue>
+        <fullName>PSS Signup</fullName>
+        <default>false</default>
+        <label>PSS Signup</label>
+    </standardValue>
+    <standardValue>
+        <fullName>QA Survey Compliance Follow up</fullName>
+        <default>false</default>
+        <label>QA Survey Compliance Follow up</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Request Review</fullName>
+        <default>false</default>
+        <label>Request Review</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Return Call</fullName>
+        <default>false</default>
+        <label>Return Call</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Schedule</fullName>
+        <default>false</default>
+        <label>Schedule</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Tax Issue</fullName>
+        <default>false</default>
+        <label>Tax Issue</label>
+    </standardValue>
+    <standardValue>
+        <fullName>TA Installation Request</fullName>
+        <default>false</default>
+        <label>TA Installation Request</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Proforma Approval Request</fullName>
+        <default>false</default>
+        <label>Proforma Approval Request</label>
+    </standardValue>
+</StandardValueSet>

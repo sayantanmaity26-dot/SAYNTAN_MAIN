@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- FSM --></label>
+    <name>FSM__c</name>
+    <picklistValues>
+        
+            <masterLabel>ABL Management</masterLabel>
+        
+            <translation><!-- ABL Management --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>AVI Foodsystems</masterLabel>
+        
+            <translation><!-- AVI Foodsystems --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Abigail Kirsch</masterLabel>
+        
+            <translation><!-- Abigail Kirsch --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Aladdin Food Management</masterLabel>
+        
+            <translation><!-- Aladdin Food Management --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>American Food &amp; Vending</masterLabel>
+        
+            <translation><!-- American Food &amp; Vending --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Ameriserve</masterLabel>
+        
+            <translation><!-- Ameriserve --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Aramark</masterLabel>
+        
+            <translation><!-- Aramark --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Aramark ARS</masterLabel>
+        
+            <translation><!-- Aramark ARS --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Aviands</masterLabel>
+        
+            <translation><!-- Aviands --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Bateman Community Living</masterLabel>
+        
+            <translation><!-- Bateman Community Living --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Bon Appetit</masterLabel>
+        
+            <translation><!-- Bon Appetit --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Canteen Dining</masterLabel>
+        
+            <translation><!-- Canteen Dining --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Canteen Services-Best Vendor Management</masterLabel>
+        
+            <translation><!-- Canteen Services-Best Vendor Management --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Canteen Services-Franchise</masterLabel>
+        
+            <translation><!-- Canteen Services-Franchise --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Catalyst Kitchen</masterLabel>
+        
+            <translation><!-- Catalyst Kitchen --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Centerplate</masterLabel>
+        
+            <translation><!-- Centerplate --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Chartwells</masterLabel>
+        
+            <translation><!-- Chartwells --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Consolidated Food Service Management (CFM)</masterLabel>
+        
+            <translation><!-- Consolidated Food Service Management (CFM) --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Constellation Culinary Group</masterLabel>
+        
+            <translation><!-- Constellation Culinary Group --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Continental</masterLabel>
+        
+            <translation><!-- Continental --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Corporate Chefs</masterLabel>
+        
+            <translation><!-- Corporate Chefs --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Crothall Healthcare</masterLabel>
+        
+            <translation><!-- Crothall Healthcare --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Culinaire</masterLabel>
+        
+            <translation><!-- Culinaire --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Culinart Incorporated</masterLabel>
+        
+            <translation><!-- Culinart Incorporated --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Cura Hospitality</masterLabel>
+        
+            <translation><!-- Cura Hospitality --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Delaware North</masterLabel>
+        
+            <translation><!-- Delaware North --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Design Cuisine</masterLabel>
+        
+            <translation><!-- Design Cuisine --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Dicarlo Food Service</masterLabel>
+        
+            <translation><!-- Dicarlo Food Service --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Eurest</masterLabel>
+        
+            <translation><!-- Eurest --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>FitzVogt</masterLabel>
+        
+            <translation><!-- FitzVogt --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Flik</masterLabel>
+        
+            <translation><!-- Flik --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Food Service Incorporate</masterLabel>
+        
+            <translation><!-- Food Service Incorporate --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Gourmet Dining Service</masterLabel>
+        
+            <translation><!-- Gourmet Dining Service --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Guckenheimer Services</masterLabel>
+        
+            <translation><!-- Guckenheimer Services --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Guest Services</masterLabel>
+        
+            <translation><!-- Guest Services --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Jazzmans</masterLabel>
+        
+            <translation><!-- Jazzmans --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Lackman</masterLabel>
+        
+            <translation><!-- Lackman --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Lancer Hospitality</masterLabel>
+        
+            <translation><!-- Lancer Hospitality --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Levy</masterLabel>
+        
+            <translation><!-- Levy --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Lindley</masterLabel>
+        
+            <translation><!-- Lindley --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Metz And Associates</masterLabel>
+        
+            <translation><!-- Metz And Associates --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Morrison</masterLabel>
+        
+            <translation><!-- Morrison --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>N/A</masterLabel>
+        
+            <translation><!-- N/A --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>NexDine</masterLabel>
+        
+            <translation><!-- NexDine --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Outtakes</masterLabel>
+        
+            <translation><!-- Outtakes --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Parkhurst Dining Services</masterLabel>
+        
+            <translation><!-- Parkhurst Dining Services --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Preferred Meals</masterLabel>
+        
+            <translation><!-- Preferred Meals --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Restaurant Associates</masterLabel>
+        
+            <translation><!-- Restaurant Associates --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SSC - Support Services Worldwide</masterLabel>
+        
+            <translation><!-- SSC - Support Services Worldwide --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Seasons Culinary</masterLabel>
+        
+            <translation><!-- Seasons Culinary --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Sidekim Foods</masterLabel>
+        
+            <translation><!-- Sidekim Foods --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Sodexo</masterLabel>
+        
+            <translation><!-- Sodexo --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Southern Foodservice</masterLabel>
+        
+            <translation><!-- Southern Foodservice --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Starr Catering</masterLabel>
+        
+            <translation><!-- Starr Catering --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Thomas Cuisine Management</masterLabel>
+        
+            <translation><!-- Thomas Cuisine Management --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Thompson Hospitality</masterLabel>
+        
+            <translation><!-- Thompson Hospitality --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Touchpoint</masterLabel>
+        
+            <translation><!-- Touchpoint --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Unidine</masterLabel>
+        
+            <translation><!-- Unidine --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Valley Services</masterLabel>
+        
+            <translation><!-- Valley Services --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Wolfgang Puck</masterLabel>
+        
+            <translation><!-- Wolfgang Puck --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

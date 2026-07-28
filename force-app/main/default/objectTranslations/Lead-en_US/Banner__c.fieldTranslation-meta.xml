@@ -1,0 +1,1641 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Banner --></label>
+    <name>Banner__c</name>
+    <picklistValues>
+        
+            <masterLabel>AAFES</masterLabel>
+        
+            <translation><!-- AAFES --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>AC Hotels</masterLabel>
+        
+            <translation><!-- AC Hotels --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>AMC Theaters</masterLabel>
+        
+            <translation><!-- AMC Theaters --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Acosta Military</masterLabel>
+        
+            <translation><!-- Acosta Military --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Adventist Health System</masterLabel>
+        
+            <translation><!-- Adventist Health System --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Alaska Airlines</masterLabel>
+        
+            <translation><!-- Alaska Airlines --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Albertsons</masterLabel>
+        
+            <translation><!-- Albertsons --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Aloft</masterLabel>
+        
+            <translation><!-- Aloft --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Alterra Mountain Company</masterLabel>
+        
+            <translation><!-- Alterra Mountain Company --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>American Airlines</masterLabel>
+        
+            <translation><!-- American Airlines --></translation>
+        
+        </picklistValues>
+
+        <picklistValues>
+
+            <masterLabel>American Food &amp; Vending</masterLabel>
+
+            <translation><!-- American Food &amp; Vending --></translation>
+
+        </picklistValues>
+
+    <picklistValues>
+        
+            <masterLabel>American Hotel Register Company</masterLabel>
+        
+            <translation><!-- American Hotel Register Company --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Americinn</masterLabel>
+        
+            <translation><!-- Americinn --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Andaz</masterLabel>
+        
+            <translation><!-- Andaz --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Army</masterLabel>
+        
+            <translation><!-- Army --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Autograph Collection</masterLabel>
+        
+            <translation><!-- Autograph Collection --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>B&amp;N Bookstores</masterLabel>
+        
+            <translation><!-- B&amp;N Bookstores --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>B&amp;N College Bookstores</masterLabel>
+        
+            <translation><!-- B&amp;N College Bookstores --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Bank of America</masterLabel>
+        
+            <translation><!-- Bank of America --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Baymont</masterLabel>
+        
+            <translation><!-- Baymont --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Best Western</masterLabel>
+        
+            <translation><!-- Best Western --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Best Western Plus</masterLabel>
+        
+            <translation><!-- Best Western Plus --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Blue Cross Blue Shield</masterLabel>
+        
+            <translation><!-- Blue Cross Blue Shield --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Boeing</masterLabel>
+        
+            <translation><!-- Boeing --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Boyd Gaming Corporation</masterLabel>
+        
+            <translation><!-- Boyd Gaming Corporation --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Burger King</masterLabel>
+        
+            <translation><!-- Burger King --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Canopy</masterLabel>
+        
+            <translation><!-- Canopy --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Capital One</masterLabel>
+        
+            <translation><!-- Capital One --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Caption by Hyatt</masterLabel>
+        
+            <translation><!-- Caption by Hyatt --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Caterpillar</masterLabel>
+        
+            <translation><!-- Caterpillar --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Cinemark Cinema</masterLabel>
+        
+            <translation><!-- Cinemark Cinema --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Citi Bank</masterLabel>
+        
+            <translation><!-- Citi Bank --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>ClubCorp</masterLabel>
+        
+            <translation><!-- ClubCorp --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Columbia Hospitality</masterLabel>
+        
+            <translation><!-- Columbia Hospitality --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Conrad</masterLabel>
+        
+            <translation><!-- Conrad --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Courtyard</masterLabel>
+        
+            <translation><!-- Courtyard --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Crowne Plaza</masterLabel>
+        
+            <translation><!-- Crowne Plaza --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Curio</masterLabel>
+        
+            <translation><!-- Curio --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Days Inn</masterLabel>
+        
+            <translation><!-- Days Inn --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Delta Airlines</masterLabel>
+        
+            <translation><!-- Delta Airlines --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Delta Hotels</masterLabel>
+        
+            <translation><!-- Delta Hotels --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Delta Sky Club</masterLabel>
+        
+            <translation><!-- Delta Sky Club --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Destination Hotels | Two Roads</masterLabel>
+        
+            <translation><!-- Destination Hotels | Two Roads --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Disney</masterLabel>
+        
+            <translation><!-- Disney --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Dolce</masterLabel>
+        
+            <translation><!-- Dolce --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Doubletree</masterLabel>
+        
+            <translation><!-- Doubletree --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Edition</masterLabel>
+        
+            <translation><!-- Edition --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Element Hotels</masterLabel>
+        
+            <translation><!-- Element Hotels --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Embassy Suites</masterLabel>
+        
+            <translation><!-- Embassy Suites --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Fairfield Inn And Suites</masterLabel>
+        
+            <translation><!-- Fairfield Inn And Suites --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Fidelity Investments</masterLabel>
+        
+            <translation><!-- Fidelity Investments --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Follett College Stores</masterLabel>
+        
+            <translation><!-- Follett College Stores --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Four Points by Sheraton</masterLabel>
+        
+            <translation><!-- Four Points by Sheraton --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Gaylord</masterLabel>
+        
+            <translation><!-- Gaylord --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Grand Hyatt</masterLabel>
+        
+            <translation><!-- Grand Hyatt --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>HMS Host</masterLabel>
+        
+            <translation><!-- HMS Host --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Hampton</masterLabel>
+        
+            <translation><!-- Hampton --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Hawthorne Suites</masterLabel>
+        
+            <translation><!-- Hawthorne Suites --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Hilton - New Brand/Misc</masterLabel>
+        
+            <translation><!-- Hilton - New Brand/Misc --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Hilton Garden Inn</masterLabel>
+        
+            <translation><!-- Hilton Garden Inn --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Hilton Grand Vacations</masterLabel>
+        
+            <translation><!-- Hilton Grand Vacations --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Hilton Hotel &amp; Resorts</masterLabel>
+        
+            <translation><!-- Hilton Hotel &amp; Resorts --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Hilton Vacation Club</masterLabel>
+        
+            <translation><!-- Hilton Vacation Club --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Holiday Inn</masterLabel>
+        
+            <translation><!-- Holiday Inn --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Holland America Princess</masterLabel>
+        
+            <translation><!-- Holland America Princess --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Home2Suites</masterLabel>
+        
+            <translation><!-- Home2Suites --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Homewood Suites</masterLabel>
+        
+            <translation><!-- Homewood Suites --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Horizon Air</masterLabel>
+        
+            <translation><!-- Horizon Air --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Howard Johnson</masterLabel>
+        
+            <translation><!-- Howard Johnson --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Hyatt</masterLabel>
+        
+            <translation><!-- Hyatt --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Hyatt - New Brand/Misc</masterLabel>
+        
+            <translation><!-- Hyatt - New Brand/Misc --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Hyatt Centric</masterLabel>
+        
+            <translation><!-- Hyatt Centric --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Hyatt House</masterLabel>
+        
+            <translation><!-- Hyatt House --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Hyatt Place Hotels</masterLabel>
+        
+            <translation><!-- Hyatt Place Hotels --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Hyatt Regency</masterLabel>
+        
+            <translation><!-- Hyatt Regency --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Hyatt Residence Club</masterLabel>
+        
+            <translation><!-- Hyatt Residence Club --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>JP Morgan Chase</masterLabel>
+        
+            <translation><!-- JP Morgan Chase --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>JW Marriott</masterLabel>
+        
+            <translation><!-- JW Marriott --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Joie de Vivre Hotels</masterLabel>
+        
+            <translation><!-- Joie de Vivre Hotels --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>LXR</masterLabel>
+        
+            <translation><!-- LXR --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>LaQuinta</masterLabel>
+        
+            <translation><!-- LaQuinta --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Lavazza</masterLabel>
+        
+            <translation><!-- Lavazza --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Le Meridian</masterLabel>
+        
+            <translation><!-- Le Meridian --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Legoland</masterLabel>
+        
+            <translation><!-- Legoland --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Loews Resorts &amp; Hotels</masterLabel>
+        
+            <translation><!-- Loews Resorts &amp; Hotels --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Macys</masterLabel>
+        
+            <translation><!-- Macys --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Marriott</masterLabel>
+        
+            <translation><!-- Marriott --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Marriott - New Brand/Misc</masterLabel>
+        
+            <translation><!-- Marriott - New Brand/Misc --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Marriott Vacation Club</masterLabel>
+        
+            <translation><!-- Marriott Vacation Club --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Metlife Insurance</masterLabel>
+        
+            <translation><!-- Metlife Insurance --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Microtel</masterLabel>
+        
+            <translation><!-- Microtel --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Military Food Service</masterLabel>
+        
+            <translation><!-- Military Food Service --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Miraval</masterLabel>
+        
+            <translation><!-- Miraval --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Misc select service</masterLabel>
+        
+            <translation><!-- Misc select service --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Motto</masterLabel>
+        
+            <translation><!-- Motto --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Moxy Hotels</masterLabel>
+        
+            <translation><!-- Moxy Hotels --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>N/A</masterLabel>
+        
+            <translation><!-- N/A --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Navy</masterLabel>
+        
+            <translation><!-- Navy --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Navy CNIC</masterLabel>
+        
+            <translation><!-- Navy CNIC --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Norwegian Cruise Lines</masterLabel>
+        
+            <translation><!-- Norwegian Cruise Lines --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Office Depot</masterLabel>
+        
+            <translation><!-- Office Depot --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Omni Hotels Mgmt Group</masterLabel>
+        
+            <translation><!-- Omni Hotels Mgmt Group --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Park Hyatt</masterLabel>
+        
+            <translation><!-- Park Hyatt --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Pf Changs</masterLabel>
+        
+            <translation><!-- Pf Changs --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Preferred Connect</masterLabel>
+        
+            <translation><!-- Preferred Connect --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Preferred LVX</masterLabel>
+        
+            <translation><!-- Preferred LVX --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Preferred Legend</masterLabel>
+        
+            <translation><!-- Preferred Legend --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Preferred Lifestyle</masterLabel>
+        
+            <translation><!-- Preferred Lifestyle --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Preferred Residences</masterLabel>
+        
+            <translation><!-- Preferred Residences --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Protea Hotels</masterLabel>
+        
+            <translation><!-- Protea Hotels --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Providence Health</masterLabel>
+        
+            <translation><!-- Providence Health --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Radisson Blu</masterLabel>
+        
+            <translation><!-- Radisson Blu --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Radisson Hotels</masterLabel>
+        
+            <translation><!-- Radisson Hotels --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Radisson Red</masterLabel>
+        
+            <translation><!-- Radisson Red --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Ramada</masterLabel>
+        
+            <translation><!-- Ramada --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Regal Cinemas</masterLabel>
+        
+            <translation><!-- Regal Cinemas --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Renaissance</masterLabel>
+        
+            <translation><!-- Renaissance --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Residence Inn</masterLabel>
+        
+            <translation><!-- Residence Inn --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Ritz Carlton</masterLabel>
+        
+            <translation><!-- Ritz Carlton --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Royal Caribbean</masterLabel>
+        
+            <translation><!-- Royal Caribbean --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Royal Sonesta</masterLabel>
+        
+            <translation><!-- Royal Sonesta --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Sea World Adventure Park</masterLabel>
+        
+            <translation><!-- Sea World Adventure Park --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Sheraton</masterLabel>
+        
+            <translation><!-- Sheraton --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Ships Afloat</masterLabel>
+        
+            <translation><!-- Ships Afloat --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Ships Stores</masterLabel>
+        
+            <translation><!-- Ships Stores --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Signia Hilton</masterLabel>
+        
+            <translation><!-- Signia Hilton --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Silver Cloud Inns And Hotel</masterLabel>
+        
+            <translation><!-- Silver Cloud Inns And Hotel --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Sky Chefs</masterLabel>
+        
+            <translation><!-- Sky Chefs --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Sonesta</masterLabel>
+        
+            <translation><!-- Sonesta --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Sonesta ES Suites</masterLabel>
+        
+            <translation><!-- Sonesta ES Suites --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Sonesta Select</masterLabel>
+        
+            <translation><!-- Sonesta Select --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Sonesta Simply Suites</masterLabel>
+        
+            <translation><!-- Sonesta Simply Suites --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Springhill Suites</masterLabel>
+        
+            <translation><!-- Springhill Suites --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>St Regis</masterLabel>
+        
+            <translation><!-- St Regis --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Staples</masterLabel>
+        
+            <translation><!-- Staples --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Subway Cafe</masterLabel>
+        
+            <translation><!-- Subway Cafe --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Super 8</masterLabel>
+        
+            <translation><!-- Super 8 --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Tapestry</masterLabel>
+        
+            <translation><!-- Tapestry --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Tempo</masterLabel>
+        
+            <translation><!-- Tempo --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>The Luxury Collection</masterLabel>
+        
+            <translation><!-- The Luxury Collection --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>The Unbound Collection</masterLabel>
+        
+            <translation><!-- The Unbound Collection --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Thompson Hotels | Two Roads</masterLabel>
+        
+            <translation><!-- Thompson Hotels | Two Roads --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>TownePlace Suites</masterLabel>
+        
+            <translation><!-- TownePlace Suites --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Trademark</masterLabel>
+        
+            <translation><!-- Trademark --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Travel Traders</masterLabel>
+        
+            <translation><!-- Travel Traders --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Travelodge</masterLabel>
+        
+            <translation><!-- Travelodge --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Tribute Portfolio</masterLabel>
+        
+            <translation><!-- Tribute Portfolio --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Tryp</masterLabel>
+        
+            <translation><!-- Tryp --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>USAF</masterLabel>
+        
+            <translation><!-- USAF --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>USCG (United States Coast Guard)</masterLabel>
+        
+            <translation><!-- USCG (United States Coast Guard) --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>USMC</masterLabel>
+        
+            <translation><!-- USMC --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>United Airlines</masterLabel>
+        
+            <translation><!-- United Airlines --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Vail Resorts Management Company</masterLabel>
+        
+            <translation><!-- Vail Resorts Management Company --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Verizon</masterLabel>
+        
+            <translation><!-- Verizon --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Veterans Canteen</masterLabel>
+        
+            <translation><!-- Veterans Canteen --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>W Hotels Worldwide</masterLabel>
+        
+            <translation><!-- W Hotels Worldwide --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - A-Z Office Resource Inc</masterLabel>
+        
+            <translation><!-- WPMP - A-Z Office Resource Inc --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - A.H. Management</masterLabel>
+        
+            <translation><!-- WPMP - A.H. Management --></translation>
+        
+        </picklistValues>
+
+    <picklistValues>
+        
+            <masterLabel>WPMP - Alta Coffee Services</masterLabel>
+        
+            <translation><!-- WPMP - Alta Coffee Services --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - American Paper And Twine</masterLabel>
+        
+            <translation><!-- WPMP - American Paper And Twine --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Amo Office Supply</masterLabel>
+        
+            <translation><!-- WPMP - Amo Office Supply --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Antique Coffee</masterLabel>
+        
+            <translation><!-- WPMP - Antique Coffee --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Aroma</masterLabel>
+        
+            <translation><!-- WPMP - Aroma --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Associated Coffee Services</masterLabel>
+        
+            <translation><!-- WPMP - Associated Coffee Services --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Automatic Foodservice</masterLabel>
+        
+            <translation><!-- WPMP - Automatic Foodservice --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Beach Audio</masterLabel>
+        
+            <translation><!-- WPMP - Beach Audio --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Benjamin Office Sply&amp;Srv Inc</masterLabel>
+        
+            <translation><!-- WPMP - Benjamin Office Sply&amp;Srv Inc --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Best Office Coffee</masterLabel>
+        
+            <translation><!-- WPMP - Best Office Coffee --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Best Source Stationers</masterLabel>
+        
+            <translation><!-- WPMP - Best Source Stationers --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Bisonoffice Llc</masterLabel>
+        
+            <translation><!-- WPMP - Bisonoffice Llc --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Blaisdell&apos;S</masterLabel>
+        
+            <translation><!-- WPMP - Blaisdell&apos;S --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Cam Office Services</masterLabel>
+        
+            <translation><!-- WPMP - Cam Office Services --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Canteen</masterLabel>
+        
+            <translation><!-- WPMP - Canteen --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Capitol Coffee</masterLabel>
+        
+            <translation><!-- WPMP - Capitol Coffee --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Century Theater</masterLabel>
+        
+            <translation><!-- WPMP - Century Theater --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Coffee Unlimited</masterLabel>
+        
+            <translation><!-- WPMP - Coffee Unlimited --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Columbia Omni</masterLabel>
+        
+            <translation><!-- WPMP - Columbia Omni --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Corporate Coffee</masterLabel>
+        
+            <translation><!-- WPMP - Corporate Coffee --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Cromer</masterLabel>
+        
+            <translation><!-- WPMP - Cromer --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Crystal Rock</masterLabel>
+        
+            <translation><!-- WPMP - Crystal Rock --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Davians</masterLabel>
+        
+            <translation><!-- WPMP - Davians --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Ds Services</masterLabel>
+        
+            <translation><!-- WPMP - Ds Services --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Elite Cuisine</masterLabel>
+        
+            <translation><!-- WPMP - Elite Cuisine --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Essendant</masterLabel>
+        
+            <translation><!-- WPMP - Essendant --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Farmer Brothers</masterLabel>
+        
+            <translation><!-- WPMP - Farmer Brothers --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - First Choice</masterLabel>
+        
+            <translation><!-- WPMP - First Choice --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - First Class Vending</masterLabel>
+        
+            <translation><!-- WPMP - First Class Vending --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Five Star</masterLabel>
+        
+            <translation><!-- WPMP - Five Star --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Florida Fresh</masterLabel>
+        
+            <translation><!-- WPMP - Florida Fresh --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Garner Supply</masterLabel>
+        
+            <translation><!-- WPMP - Garner Supply --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Garveys Office Products</masterLabel>
+        
+            <translation><!-- WPMP - Garveys Office Products --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Greenville Office Supply</masterLabel>
+        
+            <translation><!-- WPMP - Greenville Office Supply --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Guernsey</masterLabel>
+        
+            <translation><!-- WPMP - Guernsey --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Hitouch Business Services</masterLabel>
+        
+            <translation><!-- WPMP - Hitouch Business Services --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Impact Office Group Llc</masterLabel>
+        
+            <translation><!-- WPMP - Impact Office Group Llc --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Java Works</masterLabel>
+        
+            <translation><!-- WPMP - Java Works --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Lighthouse Coffee Company</masterLabel>
+        
+            <translation><!-- WPMP - Lighthouse Coffee Company --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Mark Vend Company</masterLabel>
+        
+            <translation><!-- WPMP - Mark Vend Company --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Marquis Beverage</masterLabel>
+        
+            <translation><!-- WPMP - Marquis Beverage --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Mcliff</masterLabel>
+        
+            <translation><!-- WPMP - Mcliff --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Merus</masterLabel>
+        
+            <translation><!-- WPMP - Merus --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Metropolitan Office Products</masterLabel>
+        
+            <translation><!-- WPMP - Metropolitan Office Products --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Millers</masterLabel>
+        
+            <translation><!-- WPMP - Millers --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Nestlé Waters Ready Refresh</masterLabel>
+        
+            <translation><!-- WPMP - Nestlé Waters Ready Refresh --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Office Chase</masterLabel>
+        
+            <translation><!-- WPMP - Office Chase --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Office Essentials</masterLabel>
+        
+            <translation><!-- WPMP - Office Essentials --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Parks Coffee</masterLabel>
+        
+            <translation><!-- WPMP - Parks Coffee --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Plexsupply</masterLabel>
+        
+            <translation><!-- WPMP - Plexsupply --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Premier 525</masterLabel>
+        
+            <translation><!-- WPMP - Premier 525 --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Proftech</masterLabel>
+        
+            <translation><!-- WPMP - Proftech --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Quill Corporation</masterLabel>
+        
+            <translation><!-- WPMP - Quill Corporation --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Royal Cup</masterLabel>
+        
+            <translation><!-- WPMP - Royal Cup --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Rudolph Office &amp;Comp Sup Inc</masterLabel>
+        
+            <translation><!-- WPMP - Rudolph Office &amp;Comp Sup Inc --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Runco</masterLabel>
+        
+            <translation><!-- WPMP - Runco --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Shoplet</masterLabel>
+        
+            <translation><!-- WPMP - Shoplet --></translation>
+        
+        </picklistValues>
+
+        <picklistValues>
+
+            <masterLabel>WPMP - Sodexo InReach</masterLabel>
+
+            <translation><!-- WPMP - Sodexo InReach --></translation>
+
+        </picklistValues>
+        
+    <picklistValues>
+        
+            <masterLabel>WPMP - Toner Quest</masterLabel>
+        
+            <translation><!-- WPMP - Toner Quest --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Vistar</masterLabel>
+        
+            <translation><!-- WPMP - Vistar --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Vistar Phoenix</masterLabel>
+        
+            <translation><!-- WPMP - Vistar Phoenix --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Vistar So Cal</masterLabel>
+        
+            <translation><!-- WPMP - Vistar So Cal --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Warehouse Direct Inc</masterLabel>
+        
+            <translation><!-- WPMP - Warehouse Direct Inc --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Wb Mason</masterLabel>
+        
+            <translation><!-- WPMP - Wb Mason --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WPMP - Weeks Lerman Group</masterLabel>
+        
+            <translation><!-- WPMP - Weeks Lerman Group --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Waldorf Astoria</masterLabel>
+        
+            <translation><!-- Waldorf Astoria --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Walmart</masterLabel>
+        
+            <translation><!-- Walmart --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Wells Fargo</masterLabel>
+        
+            <translation><!-- Wells Fargo --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Westin</masterLabel>
+        
+            <translation><!-- Westin --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Wingate</masterLabel>
+        
+            <translation><!-- Wingate --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Wyndham Garden</masterLabel>
+        
+            <translation><!-- Wyndham Garden --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Wyndham Grand</masterLabel>
+        
+            <translation><!-- Wyndham Grand --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Wyndham Hotels And Resort</masterLabel>
+        
+            <translation><!-- Wyndham Hotels And Resort --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Wyndham Vacation</masterLabel>
+        
+            <translation><!-- Wyndham Vacation --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>tru</masterLabel>
+        
+            <translation><!-- tru --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

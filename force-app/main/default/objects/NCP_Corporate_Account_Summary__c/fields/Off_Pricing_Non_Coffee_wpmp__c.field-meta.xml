@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Off_Pricing_Non_Coffee_wpmp__c</fullName>
+    <description>As a part of AZDO :1456695 Created a new field type Picklist value  and remove the FLS except the Data Migration field</description>
+    <externalId>false</externalId>
+    <inlineHelpText>If the customer is said to receive % Off List, please include the discounted percentage.</inlineHelpText>
+    <label>% Off Pricing (Non-Coffee)/OLD</label>
+    <length>300</length>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>2</visibleLines>
+</CustomField>

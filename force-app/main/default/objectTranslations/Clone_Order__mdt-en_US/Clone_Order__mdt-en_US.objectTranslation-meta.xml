@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        
+        <plural>false</plural>
+        
+        <value>Clone Order</value>
+        
+    </caseValues>
+    <caseValues>
+        
+        <plural>true</plural>
+        
+        <value>Clone Orders</value>
+        
+    </caseValues>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        
+        <errorMessage><!-- Please enter the value of true or false if data type value is Boolean. --></errorMessage>
+        
+        <name>Valid_Values_for_Checkbox</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- Please enter a valid date in the format of MM/DD/YYYY if data type value is Date. --></errorMessage>
+        
+        <name>Valid_Values_for_Date</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- Please enter a valid number if data type value is Number. --></errorMessage>
+        
+        <name>Valid_Values_for_Number</name>
+        
+    </validationRules>
+</CustomObjectTranslation>

@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Object_Type__c</fullName>
+    <externalId>false</externalId>
+    <label>Object Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>1.5 SAT-BR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>15 SAT-BR</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>1.5 SHTL</fullName>
+                
+                    <default>false</default>
+                
+                    <label>15 SHTL</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>3.0 SAT-BR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>30 SAT-BR</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>3.0 SHTL</fullName>
+                
+                    <default>false</default>
+                
+                    <label>30 SHTL</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>B&amp;W3</fullName>
+                
+                    <default>false</default>
+                
+                    <label>BLACK AND WHITE</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>BLENDER</fullName>
+                
+                    <default>false</default>
+                
+                    <label>BLENDER</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CUSTOM</fullName>
+                
+                    <default>false</default>
+                
+                    <label>CUSTOM</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CUST_OWNED</fullName>
+                
+                    <default>false</default>
+                
+                    <label>CUSTOMER OWNED</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>ESPRESSO</fullName>
+                
+                    <default>false</default>
+                
+                    <label>ESPRESSO</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FILTRATION</fullName>
+                
+                    <default>false</default>
+                
+                    <label>FILTRATION</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>GRINDER</fullName>
+                
+                    <default>false</default>
+                
+                    <label>GRINDER</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>ICED-TBR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>ICED_TBR</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>ICED-TDISP</fullName>
+                
+                    <default>false</default>
+                
+                    <label>ICED_TDISP</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>ICUP</fullName>
+                
+                    <default>false</default>
+                
+                    <label>ICUP</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>LIQ_COFFEE</fullName>
+                
+                    <default>false</default>
+                
+                    <label>LIQUID COFFEE</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>MEGA-BR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>MEGA_BR</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>MEGA-S</fullName>
+                
+                    <default>false</default>
+                
+                    <label>MEGA-S</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>MISC</fullName>
+                
+                    <default>false</default>
+                
+                    <label>MISC</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>ON THE GO</fullName>
+                
+                    <default>false</default>
+                
+                    <label>ON THE GO</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>SAP-BR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP_BR</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>SERENADEFS</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SERENADEFS</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>SERENADEOC</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SERENADEOC</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>SPECIALTY</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SPECIALTY</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>TAP-BR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>TAP_BR</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>V-PRO-FS</fullName>
+                
+                    <default>false</default>
+                
+                    <label>V_PRO_FS</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>V-PRO-OCS</fullName>
+                
+                    <default>false</default>
+                
+                    <label>V_PRO_OCS</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>WATER_TWER</fullName>
+                
+                    <default>false</default>
+                
+                    <label>WATER TOWER</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+</CustomField>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FieldSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Location_Photos</fullName>
+    <description>Used in QA Survey</description>
+    <displayedFields>
+        <field>Are_Three_Location_Photos_in_Salesforce__c</field>
+        <isFieldManaged>false</isFieldManaged>
+        <isRequired>true</isRequired>
+    </displayedFields>
+    <displayedFields>
+        <field>Location_photos_not_avail_in_Salesforce__c</field>
+        <isFieldManaged>false</isFieldManaged>
+        <isRequired>true</isRequired>
+    </displayedFields>
+    <label>Location Photos</label>
+</FieldSet>

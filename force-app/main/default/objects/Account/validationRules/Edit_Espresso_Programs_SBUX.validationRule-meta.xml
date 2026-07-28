@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Edit_Espresso_Programs_SBUX</fullName>
+    <active>true</active>
+    <description>Espresso Programs &quot;SBUX&quot; cannot be selected if &quot;SBUX&quot; is not selected within Brands.
+Created as part of NCPSL-74.</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Account.RecordType_Name__c , RecordType.DeveloperName ) ,
+IF(OR(RecordType.DeveloperName = &apos;Prospect&apos; , RecordType.DeveloperName = &apos;Customer_SAP&apos;),
+AND(NOT(INCLUDES(Brands__c ,&quot;BR0004&quot;) ),INCLUDES( SBUX_Espresso_Program__c ,&quot;EP0004&quot;)),false),false))</errorConditionFormula>
+    <errorMessage>SBUX cannot be selected for Espresso Programs if it is not selected within Brands.</errorMessage>
+</ValidationRule>

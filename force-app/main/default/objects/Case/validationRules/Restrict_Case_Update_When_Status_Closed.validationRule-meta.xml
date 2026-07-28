@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Case_Update_When_Status_Closed</fullName>
+    <active>true</active>
+    <description>NCPSL-18441</description>
+    <errorConditionFormula>IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ),
+false,IF(ISNEW(),false,
+IF(AND(OR(RecordType.DeveloperName = &apos;Billing_Escalation&apos;,RecordType.DeveloperName = &apos;Install_Escalation&apos;, RecordType.DeveloperName = &apos;Service_Escalation&apos;,RecordType.DeveloperName = &apos;NCP_Case&apos;), ISPICKVAL( PRIORVALUE(Status) , &apos;Closed&apos;), Is_Bypass_Close_Case_Check__c = false),true,false)))</errorConditionFormula>
+    <errorMessage>The Case is closed. Please reopen the Case to make any changes.</errorMessage>
+</ValidationRule>

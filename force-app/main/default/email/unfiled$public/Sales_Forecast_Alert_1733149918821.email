@@ -1,0 +1,14 @@
+<html>
+<head>
+	<title></title>
+</head>
+<body style="height: auto; min-height: auto;">Account Name:&nbsp;<a href="https://nestlesl--ppd.sandbox.lightning.force.com/lightning/r/Account/{{{Opportunity.AccountId}}}/view">{{{Opportunity.Account_Name_Apex__c}}}</a><br />
+<br />
+Account SAP ID:&nbsp;{{{Opportunity.SAP_ID_Apex__c}}}<br />
+<br />
+Opportunity Name:&nbsp;<a href="https://nestlesl--ppd.sandbox.lightning.force.com/lightning/r/Opportunity/{{{Opportunity.Id}}}/view">{{{Opportunity.Opportunity_Name_Apex__c}}}</a><br />
+<br />
+Opportunity Amount: {{{Opportunity.Opportunity_Amount__c}}}<br />
+<br />
+Opportunity Owner:&nbsp;{{{Opportunity.Owner_Alias_Apex__c}}}</body>
+</html>

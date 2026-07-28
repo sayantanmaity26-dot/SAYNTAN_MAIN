@@ -1,0 +1,83 @@
+<aura:component implements="lightning:availableForFlowScreens,force:appHostable,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId,force:lightningQuickAction" access="global"
+                controller="KitController" >
+    <aura:attribute name="productDetails" type="List"/>
+    <aura:attribute name="products" type="String" access="global"/> 
+    <aura:attribute name="productsWithQuantity" type="String" access="global"/> 
+    <aura:attribute name="uploadProdWithQuantity" type="String" access="global"/><!-- Added as ncpsl-16386-->
+    <aura:attribute name="nextButtonVisible" type="Boolean" default="false"/>
+    <!-- Footer part -->
+    <aura:attribute name="nextLabel" type="String"/>
+    <aura:attribute name="pauseLabel" type="String"/>
+    <aura:attribute name="backLabel" type="String"/>
+    <aura:attribute name="finishLabel" type="String"/>
+    <aura:attribute name="canPause" type="Boolean" />
+    <aura:attribute name="canBack" type="Boolean" />
+    <aura:attribute name="canNext" type="Boolean" />
+    <aura:attribute name="canFinish" type="Boolean" />
+    <!-- End Of Footer Part -->
+    
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}" />  
+    <div class="slds-m-around_medium">
+        <aura:if isTrue="{!greaterthan(v.productDetails.length,0)}">
+            <div class="slds-m-around_medium">
+                <div class="slds-text-align_center slds-box slds-box_small" style="padding:0.5rem;background:#16325c">
+                    <h4 class="title slds-text-heading--small slds-text-color_inverse"><b>Selected Products</b> </h4>
+                </div>
+                <br/>
+                <table class="slds-table slds-table_bordered slds-table_cell-buffer">
+                    <thead>
+                        <tr class="slds-line-height_reset"> 
+                            <th scope="col"><div class="slds-truncate" title="SKU">Product SKU</div></th>
+                            <th scope="col"><div class="slds-truncate" title="ProductName">Product Name</div></th>
+                            <th scope="col"><div class="slds-truncate" title="Quantity">Quantity</div></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <aura:iteration items="{!v.productDetails}" var="prod" >
+                            <tr>
+                                <td><div class="slds-truncate" title="SKU">{!prod.SKU}</div></td>
+                                <td><div class="slds-truncate" title="Name">{!prod.Name}</div></td>
+                                <td>
+                                    <lightning:input aura:id="quantity"  type="number" min="1"
+                                                     messageWhenRangeUnderflow = "Can't save order products with negative or zero quantities: Quantity"
+                                                     messageWhenStepMismatch ="Can't save order products with Decimal quantities: Quantity"
+                                                     name="Quantity" value="{!prod.Quantity}" 
+                                                     onchange="{!c.onQntyChange}"/>                                    
+                                </td>
+                            </tr>
+                        </aura:iteration>
+                    </tbody>
+                </table>
+            </div>
+        </aura:if> 
+    </div>
+    <!-- Footer part -->
+    <div aura:id="actionButtonBar" class="slds-clearfix slds-p-top_medium">
+        <hr class="slds-m-bottom_small"/> 
+        <!-- If Previous is available, display to the left -->
+        <div class="slds-float_left">
+            <aura:if isTrue="{!v.canPause}">
+                <lightning:button aura:id="PAUSE" label="{!v.pauseLabel}"
+                                  variant="neutral" onclick="{!c.onButtonPressed}" />
+            </aura:if>
+        </div>
+        <div class="slds-float_right slds-m-top_none">
+            <!-- If Pause, Next, or Finish are available, display to the right --> 
+            <aura:if isTrue="{!v.canBack}">
+                <lightning:button aura:id="BACK" label="{!v.backLabel}"
+                                  variant="neutral" onclick="{!c.onButtonPressed}" />
+            </aura:if>
+            <aura:if isTrue="{!v.nextButtonVisible}">
+                <aura:if isTrue="{!v.canNext}">
+                    <lightning:button aura:id="NEXT" label="{!v.nextLabel}" 
+                                      variant="brand" onclick="{!c.onButtonPressed}" />
+                </aura:if>
+            </aura:if>
+            <aura:if isTrue="{!v.canFinish}">
+                <lightning:button aura:id="FINISH" label="{!v.finishLabel}"
+                                  variant="brand" onclick="{!c.onButtonPressed}" />
+            </aura:if>
+        </div>
+    </div>
+    <!-- End Of Footer Part -->
+</aura:component>

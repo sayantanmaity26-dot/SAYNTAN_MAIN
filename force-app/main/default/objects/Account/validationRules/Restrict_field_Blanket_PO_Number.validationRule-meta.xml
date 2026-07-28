@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_field_Blanket_PO_Number</fullName>
+    <active>true</active>
+    <description>Created as part of NCPSL-1935 This Rule is applied on NCP Account Layout hence related assigned record type is chosen as filter.</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Account.RecordType_Name__c , RecordType.DeveloperName ) ,
+
+IF(RecordType.DeveloperName = &apos;Prospect&apos;, 
+IF( ISPICKVAL( Customer_Group_Nine__c , &apos;PO2&apos;) , Blanket_PO_Num__c =&apos;&apos;, False)
+,false),false))</errorConditionFormula>
+    <errorMessage>Blanket PO Number is required if the Account PO Requirement is selected as Blanket PO Number.</errorMessage>
+</ValidationRule>

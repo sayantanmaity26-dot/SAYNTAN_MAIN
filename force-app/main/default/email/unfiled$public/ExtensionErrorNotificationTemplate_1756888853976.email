@@ -1,0 +1,28 @@
+<html>
+<head>
+	<title></title>
+</head>
+<body style="font-family: Arial, sans-serif; color: rgb(51, 51, 51); line-height: 1.6; height: auto; min-height: auto;">
+<p>Dear Recipient,</p>
+
+<p>We were unable to process your extension request due to the following issue:</p>
+
+<p><strong>Error Type:</strong> {Error.Type}<br />
+<strong>Details:</strong> {Error.Message}<br />
+<strong>Subject of the original email:</strong> {Email.Subject}</p>
+
+<p>Please ensure that:</p>
+
+<ul>
+	<li>The SAP ID is included in the email body</li>
+	<li>It is exactly 10 digits long</li>
+	<li>It contains only numeric characters</li>
+	<li>It matches an existing account in our system</li>
+</ul>
+
+<p>If you need assistance, please contact the <strong>Salesforce Admin</strong>.</p>
+
+<p>Regards,<br />
+<strong>NPS Salesforce Admin.</strong></p>
+</body>
+</html>

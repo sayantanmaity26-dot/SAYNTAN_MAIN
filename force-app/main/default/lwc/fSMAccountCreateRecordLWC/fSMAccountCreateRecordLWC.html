@@ -1,0 +1,14 @@
+<template>
+        <lightning-card class="slds-text-title_bold">  
+            <template if:true={data}>
+                        <div class="slds-m-vertical_large">
+                                FSM Account Created Successfully!!!
+                        </div>
+                </template>
+             <template if:true={error}>
+                            <div class="slds-m-vertical_large">
+                                    Error: {error}
+                            </div>
+                </template>
+        </lightning-card>
+</template>

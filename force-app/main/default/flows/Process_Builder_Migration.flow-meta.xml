@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>55.0</apiVersion>
+    <decisions>
+        <name>Check_for_open_date_populated</name>
+        <label>Check for open date populated</label>
+        <locationX>567</locationX>
+        <locationY>1223</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Is_Open_date_populated</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>is_populated</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>create_event</targetReference>
+            </connector>
+            <label>Is Open date populated</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_If_the_Account_Type_changed_and_Order_Block_Removed</name>
+        <label>Check If the Account Type changed and Order Block Removed</label>
+        <locationX>567</locationX>
+        <locationY>323</locationY>
+        <defaultConnector>
+            <targetReference>Check_for_open_date_populated</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Account_Type_changed_To_SAP_Account</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Account_Type__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>SAP Account</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Account_Type__c</leftValueReference>
+                <operator>IsChanged</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Order_Block__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Get_the_Queue_Group_Id</targetReference>
+            </connector>
+            <label>Account Type changed To SAP Account</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_the_Current_Tax_Exempted_Value</name>
+        <label>Check the Current Tax Exempted Value</label>
+        <locationX>182</locationX>
+        <locationY>647</locationY>
+        <defaultConnector>
+            <targetReference>Create_Task_for_the_ISAR_User_for_Tax_Verification</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Tax_Value_is_R</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Tax_Exempt__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>R</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_the_Onboarding_Status_To_Complete</targetReference>
+            </connector>
+            <label>Tax Value is R</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Check_the_Tax_Verification_Criteria</name>
+        <label>Check the Tax Verification Criteria</label>
+        <locationX>380</locationX>
+        <locationY>539</locationY>
+        <defaultConnector>
+            <targetReference>Check_for_open_date_populated</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Tax_Exempted_Is_No</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Previous_Tax_Exempt__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>No</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Tax_Verification_Task__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Check_the_Current_Tax_Exempted_Value</targetReference>
+            </connector>
+            <label>Tax Exempted Is No</label>
+        </rules>
+    </decisions>
+    <description>Created as a part of NCPSL-17758,
+Updated as a Part Of AZDO : 1544411.</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>dueDateVar</name>
+        <dataType>Date</dataType>
+        <expression>CASE(WEEKDAY({!$Flow.CurrentDate}),
+1,{!$Flow.CurrentDate} + 2,
+2,{!$Flow.CurrentDate} + 2,
+3,{!$Flow.CurrentDate} + 2,
+4,{!$Flow.CurrentDate} + 2,
+5,{!$Flow.CurrentDate} + 4,
+6,{!$Flow.CurrentDate} + 4,
+7,{!$Flow.CurrentDate} + 3,null)</expression>
+    </formulas>
+    <formulas>
+        <name>enddate</name>
+        <dataType>Date</dataType>
+        <expression>DATETIMEVALUE(TEXT(YEAR({!$Record.Open_Date__c}))+&quot;-&quot;+TEXT(MONTH({!$Record.Open_Date__c}))+&quot;-&quot;+TEXT(DAY({!$Record.Open_Date__c}))+&quot; &quot;+&quot;16:00:00&quot;)</expression>
+    </formulas>
+    <formulas>
+        <name>enddateevent</name>
+        <dataType>DateTime</dataType>
+        <expression>DATETIMEVALUE(TEXT(YEAR({!$Record.Open_Date__c}))+&quot;-&quot;+TEXT(MONTH({!$Record.Open_Date__c}))+&quot;-&quot;+TEXT(DAY({!$Record.Open_Date__c}))+&quot; &quot;+&quot;16:00:00&quot;)</expression>
+    </formulas>
+    <formulas>
+        <name>is_populated</name>
+        <dataType>Boolean</dataType>
+        <expression>OR(AND(ISNEW() ,NOT(ISBLANK({!$Record.Open_Date__c})))
+,AND(ISBLANK( PRIORVALUE({!$Record.Open_Date__c} ) ), ISCHANGED({!$Record.Open_Date__c} )))</expression>
+    </formulas>
+    <formulas>
+        <name>NotificationBody</name>
+        <dataType>String</dataType>
+        <expression>&apos;Account &apos;+{!$Record.Name}+&apos; is eligible for tax exemption. Navigate to the Account to send tax document to Tax Team.&apos;</expression>
+    </formulas>
+    <formulas>
+        <name>NotificationTitle</name>
+        <dataType>String</dataType>
+        <expression>&apos;Send Tax Document for Account &apos;+{!$Record.Name}</expression>
+    </formulas>
+    <formulas>
+        <name>ReminderDate</name>
+        <dataType>DateTime</dataType>
+        <expression>DATETIMEVALUE(TEXT(YEAR({!threeBusinessDay}))+&quot;-&quot;+TEXT(MONTH({!threeBusinessDay}))+&quot;-&quot;+TEXT(DAY({!threeBusinessDay}))+&quot; &quot;+&quot;15:30:00&quot;)</expression>
+    </formulas>
+    <formulas>
+        <name>startdate</name>
+        <dataType>Date</dataType>
+        <expression>DATETIMEVALUE(TEXT(YEAR({!$Record.Open_Date__c}))+&quot;-&quot;+TEXT(MONTH({!$Record.Open_Date__c}))+&quot;-&quot;+TEXT(DAY({!$Record.Open_Date__c} ))+&quot; &quot;+&quot;15:00:00&quot;)</expression>
+    </formulas>
+    <formulas>
+        <name>Startdateevent</name>
+        <dataType>DateTime</dataType>
+        <expression>DATETIMEVALUE(TEXT(YEAR({!$Record.Open_Date__c}))+&quot;-&quot;+TEXT(MONTH({!$Record.Open_Date__c}))+&quot;-&quot;+TEXT(DAY({!$Record.Open_Date__c} ))+&quot; &quot;+&quot;15:00:00&quot;)</expression>
+    </formulas>
+    <formulas>
+        <name>threeBusinessDay</name>
+        <dataType>Date</dataType>
+        <expression>CASE(WEEKDAY({!$Flow.CurrentDate}),
+1,{!$Flow.CurrentDate} + 3,
+2,{!$Flow.CurrentDate} + 3,
+3,{!$Flow.CurrentDate} + 3,
+4,{!$Flow.CurrentDate} + 5,
+5,{!$Flow.CurrentDate} + 5,
+6,{!$Flow.CurrentDate} + 5,
+7,{!$Flow.CurrentDate} + 4,null)</expression>
+    </formulas>
+    <interviewLabel>Process Builder Migration -Autogeneration of Account Opening Event {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Process Builder Migration -Autogeneration of Account Opening Event</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordCreates>
+        <name>create_event</name>
+        <label>create event</label>
+        <locationX>435</locationX>
+        <locationY>1331</locationY>
+        <inputAssignments>
+            <field>Description</field>
+            <value>
+                <stringValue>Auto-generated Event indicating day of Account Opening.</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>EndDateTime</field>
+            <value>
+                <elementReference>enddateevent</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Location</field>
+            <value>
+                <elementReference>$Record.Name</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Meeting_Type__c</field>
+            <value>
+                <stringValue>Virtual</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>OwnerId</field>
+            <value>
+                <elementReference>$Record.Owner.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>StartDateTime</field>
+            <value>
+                <elementReference>Startdateevent</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Subject</field>
+            <value>
+                <stringValue>Account Opening</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>WhatId</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Event</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordCreates>
+    <recordCreates>
+        <name>Create_Task_for_the_ISAR_User_for_Tax_Verification</name>
+        <label>Create Task for the ISAR User for Tax Verification</label>
+        <locationX>314</locationX>
+        <locationY>755</locationY>
+        <connector>
+            <targetReference>Update_the</targetReference>
+        </connector>
+        <inputAssignments>
+            <field>Account_Region__c</field>
+            <value>
+                <elementReference>$Record.Region__c</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>ActivityDate</field>
+            <value>
+                <elementReference>dueDateVar</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Bypass__c</field>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Description</field>
+            <value>
+                <elementReference>$Label.TaxVerificationTaskComment</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>IsReminderSet</field>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>OwnerId</field>
+            <value>
+                <elementReference>Get_the_Queue_Group_Id.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Priority</field>
+            <value>
+                <stringValue>High</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>ReminderDateTime</field>
+            <value>
+                <elementReference>ReminderDate</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Status</field>
+            <value>
+                <stringValue>Open</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Subject</field>
+            <value>
+                <elementReference>$Label.TaxVerificationTaskSubject</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Type</field>
+            <value>
+                <stringValue>Standard Task</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Type__c</field>
+            <value>
+                <stringValue>Standard Task</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>WhatId</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Task</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordCreates>
+    <recordLookups>
+        <description>Get Element to Fetch the ISAR Queue Group Id</description>
+        <name>Get_the_Queue_Group_Id</name>
+        <label>Get the Queue Group Id</label>
+        <locationX>380</locationX>
+        <locationY>431</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Check_the_Tax_Verification_Criteria</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>DeveloperName</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>ISAR_Onboarding_Queue</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Type</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Queue</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Group</object>
+        <queriedFields>Id</queriedFields>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <name>Update_the</name>
+        <label>Update the Task Verification Flag</label>
+        <locationX>314</locationX>
+        <locationY>863</locationY>
+        <connector>
+            <targetReference>Check_for_open_date_populated</targetReference>
+        </connector>
+        <inputAssignments>
+            <field>Tax_Verification_Task__c</field>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_the_Onboarding_Status_To_Complete</name>
+        <label>Update the Onboarding Status To Complete</label>
+        <locationX>50</locationX>
+        <locationY>755</locationY>
+        <connector>
+            <targetReference>Check_for_open_date_populated</targetReference>
+        </connector>
+        <inputAssignments>
+            <field>Tax_Date__c</field>
+            <value>
+                <elementReference>$Flow.CurrentDateTime</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Tax_Status__c</field>
+            <value>
+                <stringValue>Completed</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Tax_Verification_Task__c</field>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>441</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Check_If_the_Account_Type_changed_and_Order_Block_Removed</targetReference>
+        </connector>
+        <filterFormula>NOT({!$Permission.ByPass_Territory_Publish})</filterFormula>
+        <object>Account</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>ReciverIds</name>
+        <dataType>String</dataType>
+        <isCollection>true</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>

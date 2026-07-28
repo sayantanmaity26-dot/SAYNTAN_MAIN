@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Non_Controlled_Accounts_is_Required</fullName>
+    <active>true</active>
+    <description>If Yes is selected on field,Any Accounts not controlled by Customer?, user should provide the value in a field, Non-Controlled Accounts.</description>
+    <errorConditionFormula>IF( CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c, $Profile.Name),
+false,
+AND(
+RecordType.DeveloperName = &apos;Contract_Opportunity&apos;,
+AND(ISPICKVAL( Any_Accounts_not_controlled_by_Customer__c , &apos;Yes&apos;),ISBLANK( Non_Controlled_Accounts__c  )
+)
+)
+)</errorConditionFormula>
+    <errorDisplayField>Non_Controlled_Accounts__c</errorDisplayField>
+    <errorMessage>If Yes is selected as Any Accounts not controlled by Customer?, please provide additional information.</errorMessage>
+</ValidationRule>

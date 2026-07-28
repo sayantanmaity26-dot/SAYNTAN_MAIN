@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Validation_On_Pricing_Update_Requested</fullName>
+    <active>true</active>
+    <description>Created as part of NCPSL-4112</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF( RecordType.DeveloperName  = &apos;Broadliner_Relationships&apos;, 
+IF(
+ISBLANK(Pricing_Update_s_Requested__c ),TEXT( Task_Subtype__c )  = &apos;Update Pricing&apos; , false) 
+,false)  
+)</errorConditionFormula>
+    <errorMessage>To create a Task for updating pricing, Pricing Update(s) Requested and Effective Date must be completed.</errorMessage>
+</ValidationRule>

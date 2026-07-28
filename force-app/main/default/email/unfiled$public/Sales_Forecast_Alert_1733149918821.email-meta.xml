@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>This email template is created for NCPSL-21751 - NPS | Sales Forecast Alert when Opportunity is in Propose Stage and a Line Item is over $100K</description>
+    <encodingKey>UTF-8</encodingKey>
+    <name>Sales Forecast Alert</name>
+    <relatedEntityType>Opportunity</relatedEntityType>
+    <style>none</style>
+    <subject>Opportunity for Sales Forecast - {{{Opportunity.SAP_ID_Apex__c}}}</subject>
+    <type>custom</type>
+    <uiType>SFX</uiType>
+</EmailTemplate>

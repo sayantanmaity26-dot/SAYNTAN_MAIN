@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NAE_Approved_mandatory</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF( RecordType.DeveloperName = &apos;Task&apos;,
+AND(
+If(OR(
+TEXT( Task_Subtype__c ) = &apos;Remove Current GPO&apos;),
+
+OR(
+ISPICKVAL( NAE_Approved__c, &quot;&quot; ),
+ISBLANk( Current_GPO_Effective_End_Date__c  )),false)),false))</errorConditionFormula>
+    <errorMessage>To create a Task for removing a GPO,  Current GPO - Effective End Date and CAM Approved? must be completed.</errorMessage>
+</ValidationRule>

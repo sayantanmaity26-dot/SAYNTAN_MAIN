@@ -1,0 +1,1697 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>Account_Delete_For_Placeholder_Logic</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Account Delete For Placeholder Logic</shortDescription>
+        <value>System Administrator,Technical Support</value>
+    </labels>
+    <labels>
+        <fullName>Account_Name_Length_for_QA_Survery_Files</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Account Name Length for QA Survery Files</shortDescription>
+        <value>65</value>
+    </labels>
+    <labels>
+        <fullName>Account_Number</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Account Number</shortDescription>
+        <value>Account Number</value>
+    </labels>
+    <labels>
+        <fullName>Account_Onboarded_To_ISAR_Already</fullName>
+        <categories>This label is used in &quot;Send TO ISAR&quot; Flow</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Account Onboarded To ISAR Already</shortDescription>
+        <value>This Account has already been sent to the ISAR to complete the onboarding process.</value>
+    </labels>
+    <labels>
+        <fullName>Add_Trade_Assets_Button_Ownership_status</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Add Trade Assets Button Ownership status</shortDescription>
+        <value>Loan</value>
+    </labels>
+    <labels>
+        <fullName>Address_Verification_NEW</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Address Verification NEW</shortDescription>
+        <value>https://tools.usps.com/go/ZipLookupAction_input</value>
+    </labels>
+    <labels>
+        <fullName>Address_Verification_URL</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Address_Verification_URL</shortDescription>
+        <value>https://tools.usps.com/zip-code-lookup.htm?byaddress</value>
+    </labels>
+    <labels>
+        <fullName>Authorized_Objects_For_Queued_Task</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Authorized Objects For Queued Task</shortDescription>
+        <value>Account.Onboarding in Process,Account.SAP Account</value>
+    </labels>
+    <labels>
+        <fullName>Authorized_Objects_For_Standard_Task</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Authorized Objects For Standard Task</shortDescription>
+        <value>Account,Opportunity,AssetRelationship,Campaign,Case,ContactRequest,Contract,ListEmail,NCP_Contract__c,Product2,Solution,Contact,QA_Survey__c,RFP__c,Account_Plan__c,Opportunity_Plan__c</value>
+    </labels>
+    <labels>
+        <fullName>Azure_Maps_Load_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Azure Maps Load Error</shortDescription>
+        <value>Whoops, couldn&apos;t load the map.</value>
+    </labels>
+    <labels>
+        <fullName>Azure_Maps_Loading</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Azure Maps Loading</shortDescription>
+        <value>Preparing the map...</value>
+    </labels>
+    <labels>
+        <fullName>BUNN_Default_BillTo_Name</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>BUNN Default BillTo Name</shortDescription>
+        <value>Nestle Service Account</value>
+    </labels>
+    <labels>
+        <fullName>BUNN_Default_SAP_ID</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>BUNN Default SAP ID</shortDescription>
+        <value>502410</value>
+    </labels>
+    <labels>
+        <fullName>Batch_Size_for_Product2Services_Basket</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Batch Size for Product2Services Basket</shortDescription>
+        <value>2000</value>
+    </labels>
+    <labels>
+        <fullName>Bypass_NCP_Baskets_Quantity_Check_more_than_Zero</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Bypass NCP Baskets Quantity Check more than Zero</shortDescription>
+        <value>CPQ Integration User,Integration</value>
+    </labels>
+    <labels>
+        <fullName>CreditDocument_emails</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Credit and Master mailboxes for sending Credit Document emails</shortDescription>
+        <value>customercredit@us.nestle.com;  mdcustomers@us.nestle.com</value>
+    </labels>
+    <labels>
+        <fullName>CSA_Partner</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CSA Partner</shortDescription>
+        <value>10910569</value>
+    </labels>
+    <labels>
+        <fullName>CancelRequest_WO_Status</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CancelRequest WO Status</shortDescription>
+        <value>New;Scheduled</value>
+    </labels>
+    <labels>
+        <fullName>Cancellation</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Cancellation</shortDescription>
+        <value>Cancellation</value>
+    </labels>
+    <labels>
+        <fullName>City</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>City</shortDescription>
+        <value>City</value>
+    </labels>
+    <labels>
+        <fullName>Commercial_Development_Team</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Commercial Development Team</shortDescription>
+        <value>Commercial Development Team Queue</value>
+    </labels>
+    <labels>
+        <fullName>Commercial_Development_Team_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Commercial Development Team Error</shortDescription>
+        <value>You can not assign a task to the Commercial Development Team Queue.</value>
+    </labels>
+    <labels>
+        <fullName>Company_Name</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Company Name</shortDescription>
+        <value>Your Company Name</value>
+    </labels>
+    <labels>
+        <fullName>Campaign_Name_for_Choice</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Created as part of NCPSL-24534</shortDescription>
+        <value>Choice</value>
+    </labels>
+    <labels>
+        <fullName>Campaign_Name_for_Wyndham</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Created as part of NCPSL-24534</shortDescription>
+        <value>Wyndham</value>
+    </labels>
+    <labels>
+        <fullName>DELETE_ERROR_MESSAGE</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>DELETE ERROR MESSAGE</shortDescription>
+        <value>You do not have permission to delete this record. Contact the record creator or the system administrator for help.</value>
+    </labels>
+    <labels>
+        <fullName>DELETE_ORDER_ERROR</fullName>
+        <categories>Used in OrderServices Apex Class</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>DELETE_ORDER_ERROR</shortDescription>
+        <value>In order to delete this Order, the Order must be in Draft or Ready to Submit status.</value>
+    </labels>
+    <labels>
+        <fullName>DELETE_QUOTE_ERROR</fullName>
+        <categories>Used in QuoteServices apex class</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>DELETE QUOTE ERROR</shortDescription>
+        <value>In order to delete this Quote, the Quote must be in Draft status.</value>
+    </labels>
+    <labels>
+        <fullName>Equipment_Location</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Equipment Location</shortDescription>
+        <value>Machine Location</value>
+    </labels>
+    <labels>
+        <fullName>Equipment_Manufacturer</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Equipment Manufacturer</shortDescription>
+        <value>Equipment Manufacturer</value>
+    </labels>
+    <labels>
+        <fullName>Equipment_Model</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Equipment Model</shortDescription>
+        <value>Equipment Model</value>
+    </labels>
+    <labels>
+        <fullName>Equipment_Plant_SAP_IDs</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Equipment Plant SAP IDs</shortDescription>
+        <value>0005147363,0005147383,0005638209,0005638220</value>
+    </labels>
+    <labels>
+        <fullName>Equipment_Queue</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Equipment Queue</shortDescription>
+        <value>Equipment Queue</value>
+    </labels>
+    <labels>
+        <fullName>Equipment_Service_Request</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Equipment Service Request</shortDescription>
+        <value>Equipment Service Request</value>
+    </labels>
+    <labels>
+        <fullName>Equipment_Service_Request_End_Text</fullName>
+        <categories>EquipmentServiceCaseViaEmail Class</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Equipment Service Request End Text</shortDescription>
+        <value>EXPLORE</value>
+    </labels>
+    <labels>
+        <fullName>Equipment_Service_Request_Start_Text</fullName>
+        <categories>Used as start string in EquipmentServiceCaseViaEmail class</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Equipment Service Request Start Text</shortDescription>
+        <value>Submitted Data:</value>
+    </labels>
+    <labels>
+        <fullName>ErrorLogMessage</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>ErrorLogMessage Added as part of NCPSL -24844</shortDescription>
+        <value>Failed to add the following Products, as they are no longer available for NCP Use:</value>
+    </labels>
+    <labels>
+        <fullName>ErrorMessageProformaStatus</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>ErrorMessageProformaStatusSubmitedforApproval</shortDescription>
+        <value>Proforma record is locked since it has been approved. Please contact System Admin for help.</value>
+    </labels>
+    <labels>
+        <fullName>ErrorMessageProformaStatusNotOwner</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>ErrorMessageProformaStatusNotOwner</shortDescription>
+        <value>Only the Opportunity Owner can update Proforma. Please contact System Admin for help.</value>
+    </labels>
+    <labels>
+        <fullName>ErrorMessageProformaStatusSubmitedforApproved</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>ErrorMessageProformaStatusSubmitedforApproved</shortDescription>
+        <value>Proforma record is locked since it is under approval process. Please contact System Admin for help.</value>
+    </labels>
+    <labels>
+        <fullName>Error_Msg_FSM_Field_Validate</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error Msg FSM Field Validate</shortDescription>
+        <value>To Create an FSM Account FSM Field value should not be N/A</value>
+    </labels>
+    <labels>
+        <fullName>Error_Msg_for_Valid_To_Date_Null_Check</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error Msg for Valid To Date Null Check</shortDescription>
+        <value>Cannot create an FSM Account if &quot;FSM Valid To&quot;  field is blank</value>
+    </labels>
+    <labels>
+        <fullName>Error_Msg_on_Mobile_App_For_Add_Trade_Asset_Button</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error Msg on Mobile App For Add Trade Asset Button</shortDescription>
+        <value>You may not create TARs within the app. Please use the browser version.</value>
+    </labels>
+    <labels>
+        <fullName>Error_Msg_on_Mobile_App_For_New_Task</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Error Msg on Mobile App For New Task</shortDescription>
+        <value>You may not create Queued Equipment Tasks via the Trade Assets related list within the app. Please either create a Queued Equipment Task via the Quick Action on Accounts within the app, or via the Trade Assets related list on Accounts within browser version.</value>
+    </labels>
+    <labels>
+        <fullName>ExceptionLogRecipient</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>ExceptionLogRecipient</shortDescription>
+        <value>USNCPSLSustainSFCognizantTeam@internal.nestle.com</value>
+    </labels>
+    <labels>
+        <fullName>FS_WPMP_Manager_Roles</fullName>
+        <categories>NCPSL-10695</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Manager+ Roles</shortDescription>
+        <value>FS_Sales_VP,FS_Sr_Director,FS_Director_West_1,FS_Director_South_2,FS_Director_Midwest_3,FS_Director_Northeast_4,FS_Director_Mid_Atlantic_5,FS_Director_Southeast_6,Sr_Manager_South,Sr_Manager_Midwest,Sr_Manager_Northeast,Sr_Manager_Mid_Atlantic,Sr_Manager_Southeast, Sr_Director_Customer_Account_CC_D,Sr_Director_Customer_Account_Non_Com,Director_Customer_Account_Onsite,Director_Customer_Account_Compass,Director_Customer_Account_TLL,Director_Corporate_Chef,Sr_Director_Distributor_Sales,Sr_Manager_Distributor_Sales </value>
+    </labels>
+    <labels>
+        <fullName>Finished_Goods_Material_Type</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Finished Goods Material Type</shortDescription>
+        <value>FERT</value>
+    </labels>
+    <labels>
+        <fullName>FlowErrorMessage</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>FlowErrorMessage</shortDescription>
+        <value>Oops Something went wrong. Please Contact System Admin.</value>
+    </labels>
+    <labels>
+        <fullName>GPO_Date_Validation</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>GPO Date Validation</shortDescription>
+        <value>GPO&apos;s Valid To Date must be after the Valid From Date.</value>
+    </labels>
+    <labels>
+        <fullName>GPO_overlap_error_message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>GPO overlap error message</shortDescription>
+        <value>Please update the Valid From/Valid To dates to ensure no overlap among other existing GPO Records with respect to Account:</value>
+    </labels>
+    <labels>
+        <fullName>HTML_TAG_PATTERN</fullName>
+        <categories>Email Service Parse Html Tags</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>HTML TAG PATTERN</shortDescription>
+        <value>&lt;.*?&gt;</value>
+    </labels>
+    <labels>
+        <fullName>HTML_format_not_correct</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>HTML format not correct</shortDescription>
+        <value>The email HTML format is not correct. Please check the Format and search keyword.</value>
+    </labels>
+    <labels>
+        <fullName>Hours_of_Operation</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Hours of Operation</shortDescription>
+        <value>Hours of Operation</value>
+    </labels>
+    <labels>
+        <fullName>HtmlMarketingRequest</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>HtmlMarketingRequest</shortDescription>
+        <value>&lt;p style=&quot;margin-top: 0; margin-bottom: 10px; font-size: 18px; color: #00203b;&quot;&gt;Operator Marketing Approval (FSMarketing) Submission form was submitted by &lt;a href=&quot;https://r2.ddlnk.net/te/click/7LAR/98534923-8b3b-426d-9a62-e249ba719dbd?url=aHR0cHM6Ly9xYS5ib3NlcnZpY2VzLm5lc3RsZWNvZmZlZXBhcnRuZXJzc2wuY29tL21hZ2VudG9hZG1pbi9jdXN0b21lci9pbmRleC9lZGl0L2lkLzU3MzQ1L2tleS9iMDA0Mjk3MTM2ZmUzZTk3NWI4N2MwZDFhNDM2ZTExMTEzZDA1Zjk2NWExMDdkMTA1YTM4ZDJkN2U2NzA3N2Y0Lw%3D%3D&amp;amp;h=ad9eb25e48c2c400c375c7d6609236f8&quot; style=&quot;text-decoration: none; color: #00203b;&quot; target=&quot;_blank&quot;&gt;Atit Patel&lt;/a&gt;, &lt;/p&gt; &lt;p style=&quot;margin-top: 0; margin-bottom: 10px; font-size: 18px; color: #00203b;&quot;&gt;which you can see by the following &lt;a href=&quot;https://r2.ddlnk.net/te/click/7LAR/98534923-8b3b-426d-9a62-e249ba719dbd?url=aHR0cHM6Ly9xYS5ib3NlcnZpY2VzLm5lc3RsZWNvZmZlZXBhcnRuZXJzc2wuY29tL21hZ2VudG9hZG1pbi9hbWFzdHlfY3VzdG9tZm9ybS9hbnN3ZXIvZWRpdC9pZC8xNjAwL2tleS9hZjFkNWZjN2Q5MjBjYzUyNDM5ZTA3Mzc1M2NiNjQ4MTYzNzdkMTc5MWJkZDMxYzdiMjM3MzAwZDh</value>
+    </labels>
+    <labels>
+        <fullName>ISAR_Check_in_Send_To_ISAR_Flow</fullName>
+        <categories>This label is used in &quot;Send TO ISAR&quot; Flow</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>ISAR Check in Send To ISAR Flow</shortDescription>
+        <value>To send this Account to your ISAR for onboarding, you must add the ISAR to the Account Team.</value>
+    </labels>
+    <labels>
+        <fullName>ItemServices_Class_Order_Status</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>ItemServices Class Order Status</shortDescription>
+        <value>Draft,Ready to Submit</value>
+    </labels>
+    <labels>
+        <fullName>LineBreak</fullName>
+        <categories>QA Survey</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>LineBreak</shortDescription>
+        <value>|
+|</value>
+    </labels>
+    <labels>
+        <fullName>Maintenance_or_Malfunction</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Maintenance or Malfunction</shortDescription>
+        <value>Which Equipment Support is Needed?</value>
+    </labels>
+    <labels>
+        <fullName>MarketingRequest_End_Text</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>MarketingRequest_End_Text</shortDescription>
+        <value>Please check the box below to certify you have read the logo, menu, and mobile ordering requirements</value>
+    </labels>
+    <labels>
+        <fullName>MarketingRequest_Start_Text</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>MarketingRequest_Start_Text</shortDescription>
+        <value>Submitted Data:</value>
+    </labels>
+    <labels>
+        <fullName>MinimumLoginDays_DeactivationPolicy</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>MinimumLoginDays - DeactivationPolicy</shortDescription>
+        <value>90</value>
+    </labels>
+    <labels>
+        <fullName>NAE_Roles</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CAM+ Roles</shortDescription>
+        <value>Field_Sales_VP,Sr_Director_Customer_Account_Non_Com,Director_Customer_Account_Onsite,Director_Customer_Account_Compass,Director_Customer_Account_TLL,Sr_Manager_Customer_Account_CMC,Manager_Customer_Account_CMC,Manager_Customer_Account_Onsite,Manager_Customer_Account_Compass,Manager_Customer_Account_TLL,Director_Customer_Account_Commercial,Sr_Director_Customer_Account_CC_D,Manager_Customer_Account_Commercial,Manager_Customer_Account_CC_D,Director_Corporate_Chef,Consultant_Corporate_Chef,Sr_Director_Distributor_Sales,Sr_Manager_Distributor_Sales</value>
+    </labels>
+    <labels>
+        <fullName>NCP_AzureMaps_Subscription_key</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>NCP AzureMaps Subscription key</shortDescription>
+        <value>Replace this text with Subscription key</value>
+    </labels>
+    <labels>
+        <fullName>NCP_Label_for_Item_Services_Class</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>NCP Label for Item Services Class</shortDescription>
+        <value>CPI Integration</value>
+    </labels>
+    <labels>
+        <fullName>NCP_csv_product_guide_first_row</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>NCP csv product guide first row</shortDescription>
+        <value>Nestle Coffee Partners Solutions Lab Product Guide generated for:</value>
+    </labels>
+    <labels>
+        <fullName>NCP_csv_product_guide_footer</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>NCP csv product guide footer</shortDescription>
+        <value>Please check https://www.nestlecoffeepartnerssl.com for up-to-date pricing and product information. Need help? Call +1 (800) 344-1575. Product Guide reflects current Solutions Lab direct pricing. Check with your distributor for up-to-date distributor pricing and product availability.</value>
+    </labels>
+    <labels>
+        <fullName>New_Task_Button_Ownership_status</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>New Task Button Ownership status</shortDescription>
+        <value>Loan</value>
+    </labels>
+    <labels>
+        <fullName>NoContractPresent</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>NoContractPresent</shortDescription>
+        <value>No NCP Contract is associated with the Account. Please create NCP Contract with tax document file before proceeding further.</value>
+    </labels>
+    <labels>
+        <fullName>NoFilePresentContract</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>NoFilePresentContract</shortDescription>
+        <value>No attachment is found under the selected NCP Contract record. Please upload tax document before proceeding further.</value>
+    </labels>
+    <labels>
+        <fullName>No_Credit_Document_Present</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>No Credit Document Present</shortDescription>
+        <value>No attachment is found under the selected NCP Contract record. Please upload credit document before proceeding further.</value>
+    </labels>
+    <labels>
+        <fullName>OrderAgingEmail</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>OrderAgingEmail</shortDescription>
+        <value>USNCPSLSustainSFCognizantTeam@internal.nestle.com</value>
+    </labels>
+    <labels>
+        <fullName>OrderItem_Ready_For_Submit_Check</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>OrderItem Ready For Submit Check</shortDescription>
+        <value>Please make sure all Order Line Items are marked as Ready to Submit.  Once complete click the Submit button.</value>
+    </labels>
+    <labels>
+        <fullName>OrderSplitingError</fullName>
+        <categories>Error</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>OrderSplitingError</shortDescription>
+        <value>There is a problem in TAP Order splitting. Please contact administrator for more details.</value>
+    </labels>
+    <labels>
+        <fullName>OrderSplitingSucess</fullName>
+        <categories>Sucess</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>OrderSplitingSucess</shortDescription>
+        <value>This TAP Order is split into multiple Orders and Submitted to SAP. Please click Finish to be redirected to the Orders related list on the respective Account.</value>
+    </labels>
+    <labels>
+        <fullName>Order_Product_Validation_Before_Submitting_to_SAP</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Order Product Validation Before Submitting to SAP</shortDescription>
+        <value>Product(s) added to this Order have an inactive listing (meaning its pricebook listing is inactive). Please delete the product(s) that have a selected Inactive Listing? checkbox, and then proceed to submitting the Order.</value>
+    </labels>
+    <labels>
+        <fullName>Order_Validation_Before_Submitting_To_SAP</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Order Validation Before Submitting To SAP</shortDescription>
+        <value>Before submitting the Order, ensure the Order is in the Ready to Submit status.</value>
+    </labels>
+    <labels>
+        <fullName>Order_Validation_With_No_Products</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Order Validation With No Products</shortDescription>
+        <value>An Order must have at least one Product.</value>
+    </labels>
+    <labels>
+        <fullName>Order_Validation_With_Type_Finished_Goods_Sample_Total_ItemsCount</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Order Validation With Type Finished Goods Sample Total ItemsCount</shortDescription>
+        <value>Sample Orders with more than 25 cases or over $500 require Manager approval. Please request approval from your Manager via email, including the Sample Order details, and copy MBFoodserviceInsides@us.nestle.com. Failure to do so will cause delays to processing this Order.</value>
+    </labels>
+    <labels>
+        <fullName>Order_Validation_With_Type_TA_Placement_Event_Total_ItemsCount</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Order Validation With Type TA_Placement_Event Total ItemsCount</shortDescription>
+        <value>Trade Assets Placement Order for Events over $10,000 require Director approval. Please request approval from your Director via email, including the Trade Assets Placement Order for Events details, and copy MB-BrandedSolutionsEquip@us.nestle.com. Failure to do so will cause delays to processing this Order.</value>
+    </labels>
+    <labels>
+        <fullName>Other_Hours</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Other Hours</shortDescription>
+        <value>Other Hours</value>
+    </labels>
+    <labels>
+        <fullName>Other_Preventative_Maintenance_Issue</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Other Preventative Maintenance Issue</shortDescription>
+        <value>Other Preventative Maintenance Issue</value>
+    </labels>
+    <labels>
+        <fullName>Ownership_Status_Placeholder</fullName>
+        <categories>Used in NCP_MassLoadController for excluding SCRP Ownership Status. NCPSL-14685.</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Ownership Status Placeholder</shortDescription>
+        <value>SCRP</value>
+    </labels>
+    <labels>
+        <fullName>Phone_Number</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Phone Number</shortDescription>
+        <value>Your Phone Number</value>
+    </labels>
+    <labels>
+        <fullName>Please_describe</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Please describe</shortDescription>
+        <value>Please describe</value>
+    </labels>
+    <labels>
+        <fullName>Please_select_a_maintenance_issue</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Please select a maintenance issue</shortDescription>
+        <value>Maintenance Issue</value>
+    </labels>
+    <labels>
+        <fullName>Please_select_a_malfunction_issue</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Please select a malfunction issue</shortDescription>
+        <value>Malfunction Issue, If Applicable</value>
+    </labels>
+    <labels>
+        <fullName>Profile_Check_Error_for_SendToSAP_FLow</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Profile Check Error for SendToSAP FLow</shortDescription>
+        <value>Accounts can only be submitted for onboarding by an ISAR. Please send this Account to your ISAR to review the Account record and submit for onboarding.</value>
+    </labels>
+    <labels>
+        <fullName>Profile_Check_for_Account_Team_Member</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Profile Check for Account Team Member</shortDescription>
+        <value>Data Migration,Integration,NCP ISAR,System Administrator</value>
+    </labels>
+    <labels>
+        <fullName>Related_Account_Placeholder</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Related Account Placeholder SAP Id</shortDescription>
+        <value>RA0000000001</value>
+    </labels>
+    <labels>
+        <fullName>Related_Account_Required_values_for_Banner</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Related Account Required values for Banner</shortDescription>
+        <value>B0015,B0042,B0195,B0194</value>
+    </labels>
+    <labels>
+        <fullName>Related_Account_Required_values_for_FSM</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Related Account Required values for FSM</shortDescription>
+        <value>FSM0010,FSM0053,FSM0054,FSM0055,FSM0007,FSM0060,FSM0012,FSM0003,FSM0008,FSM0033,FSM0066,FSM0068,FSM0004,FSM0073,FSM0009,FSM0076,FSM0032,FSM0016,FSM0078,FSM0081,FSM0002,FSM0049,FSM0001,FSM0065,FSM0027,FSM0011,FSM0013</value>
+    </labels>
+    <labels>
+        <fullName>Related_Account_Trigger_User_Name</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Related Account Trigger User Name</shortDescription>
+        <value>CPI Integration</value>
+    </labels>
+    <labels>
+        <fullName>Requested_Status</fullName>
+        <categories>Used in EquipmentServiceCaseViaEmail class</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Requested Status</shortDescription>
+        <value>Requested</value>
+    </labels>
+    <labels>
+        <fullName>Restrict_access_Account_Team_validation_error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Restrict_access_Account_Team_validation_error</shortDescription>
+        <value>You are unable to update the Account Team after the Account has been onboarded. Reach out to your ISAR or Admin if updates are needed.</value>
+    </labels>
+    <labels>
+        <fullName>Restrict_selection_of_NAE_role_in_National_Account_Team_Record</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Restrict selection of CAM role in National Account Team Record</shortDescription>
+        <value>You may only add CAMs to Account Teams on National Accounts.</value>
+    </labels>
+    <labels>
+        <fullName>Restrict_selection_of_Role_in_account_team_record_for_Food_Service_Channel</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Restrict selection of Role in account team record for Food Service(Channel)</shortDescription>
+        <value>This Account Team Role cannot be added to Foodservice Accounts.</value>
+    </labels>
+    <labels>
+        <fullName>Restrict_selection_of_Role_in_account_team_record_for_Work_Place_Channel</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Restrict selection of Role in account team record for Work Place(Channel)</shortDescription>
+        <value>This Account Team Role cannot be added to Workplace Marketplace Accounts.</value>
+    </labels>
+    <labels>
+        <fullName>RoleName_For_ValidationRule</fullName>
+        <categories>Used in Validation Rule-Edit_Proforma_Approved and in Validation Rule-Key_Opportunity_Edit_Check</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RoleName_For_ValidationRule</shortDescription>
+        <value>FS_Sales_VP,FS_Sr_Director,FS_Director_West_1,FS_Director_South_2,FS_Director_Midwest_3,FS_Director_Northeast_4,FS_Director_Mid_Atlantic_5,FS_Director_Southeast_6,Sr_Director_Customer_Account_Non_Com,Director_Customer_Account_Onsite,Director_Customer_Account_Compass,Director_Customer_Account_TLL,Director_Customer_Account_Commercial,Sr_Director_Customer_Account_CC_D,Sr_Manager_West,Sr_Manager_South,Sr_Manager_Midwest,Sr_Manager_Northeast,Sr_Manager_Mid_Atlantic,Sr_Manager_Southeast,Sr_Manager_Customer_Account_CMC</value>
+    </labels>
+    <labels>
+        <fullName>Roles_Director_VP</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Roles - Director &amp; VP</shortDescription>
+        <value>FS_Sales_VP,FS_Sr_Director,FS_Director_West_1,FS_Director_South_2,FS_Director_Midwest_3,FS_Director_Northeast_4,FS_Director_Mid_Atlantic_5,FS_Director_Southeast_6,Sr_Director_Customer_Account_Non_Com,Director_Customer_Account_Onsite,Director_Customer_Account_Compass,Director_Customer_Account_TLL,Director_Customer_Account_Commercial,Sr_Director_Customer_Account_CC_D</value>
+    </labels>
+    <labels>
+        <fullName>SYS_CPI_Integration</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SYS CPI Integration</shortDescription>
+        <value>CPI Integration</value>
+    </labels>
+    <labels>
+        <fullName>SYS_Integration</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SYS_Integration</shortDescription>
+        <value>Integration</value>
+    </labels>
+    <labels>
+        <fullName>SYS_SystemAdmin</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SYS_SystemAdmin</shortDescription>
+        <value>System Administrator</value>
+    </labels>
+    <labels>
+        <fullName>Schedule_hour_for_Basket_Batch_Job</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Schedule Hour for Basket Batch Job – System Time</shortDescription>
+        <value>22</value>
+    </labels>
+    <labels>
+        <fullName>SendToSAP_Flow_Account_Team_record_check_FS</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SendToSAP Flow Account Team record check-FS</shortDescription>
+        <value>Foodservice Accounts must have a Lead, Sr.Manager, or CAMs, as well as a Specialist on the Account Team before submitting for onboarding.</value>
+    </labels>
+    <labels>
+        <fullName>SendToSAP_Flow_Account_Team_record_check_WPMP</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SendToSAP Flow Account Team record check-WPMP</shortDescription>
+        <value>Workplace Marketplace Accounts must have a Specialist or NAE on the Account Team before submitting for onboarding.</value>
+    </labels>
+    <labels>
+        <fullName>Serial_Number</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Serial Number</shortDescription>
+        <value>Serial Number</value>
+    </labels>
+    <labels>
+        <fullName>Service_Address</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Service Address</shortDescription>
+        <value>Account Address</value>
+    </labels>
+    <labels>
+        <fullName>Severity_of_Malfunction</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Severity of Malfunction</shortDescription>
+        <value>Severity of Malfunction</value>
+    </labels>
+    <labels>
+        <fullName>SingleOrderSucess</fullName>
+        <categories>Sucess</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SingleOrderSucess</shortDescription>
+        <value>Order has been submitted to SAP</value>
+    </labels>
+    <labels>
+        <fullName>Special_Building_Access_Instructions</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Special Building Access Instructions</shortDescription>
+        <value>Special Building Access Instructions</value>
+    </labels>
+    <labels>
+        <fullName>Standard_Task_Trigger_Error_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Standard Task Trigger Error Label</shortDescription>
+        <value>You may not create Tasks on Venues, Quotes, Trade Assets, or Orders.</value>
+    </labels>
+    <labels>
+        <fullName>TAR_Order_Delivery_Date_Profile</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>TAR Order Delivery Date Profile</shortDescription>
+        <value>Integration</value>
+    </labels>
+    <labels>
+        <fullName>Task_Trigger_Error_Label_For_Accounts</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Task Trigger Error Label For Accounts</shortDescription>
+        <value>You may only create queued Tasks on Onboarding in Process or SAP Account records.</value>
+    </labels>
+     <labels>
+        <fullName>RestrictTask</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RestrictTask</shortDescription>
+        <value>The following Task Types are only available on SAP Accounts: Update Attribute or GPO, Broadliner Relationships, Equipment - Lost, Sell in Place, or Transfer, Equipment - Customer Owned or Found, Update Pricing or Authorizations, Schedule C.</value>
+    </labels>
+    <labels>
+        <fullName>State</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>State</shortDescription>
+        <value>State</value>
+    </labels>
+    <labels>
+        <fullName>Termination_Reason_For_FSM_Account</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Termination Reason For FSM Account</shortDescription>
+        <value>FSM Change: Kept Business</value>
+    </labels>
+    <labels>
+        <fullName>preventDeleteForOrderItem</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>preventDeleteForOrderItem</shortDescription>
+        <value>Order cannot be updated once the Order has been submitted to SAP.</value>
+        </labels>
+        <labels>
+            <fullName>Territory_Planning_Cmp_body</fullName>
+            <language>en_US</language>
+            <protected>false</protected>
+            <shortDescription>Territory Planning Cmp body</shortDescription>
+            <value>Total number of Accounts :</value>
+        </labels>
+        <labels>
+            <fullName>Territory_Planning_Cmp_body1</fullName>
+            <language>en_US</language>
+            <protected>false</protected>
+            <shortDescription>Territory Planning Cmp body1</shortDescription>
+            <value>[Note: By clicking on the below &quot;Proceed&quot; button the Account owners will be updated, according to the published Lead Account Alignment.]</value>
+        </labels>
+        <labels>
+            <fullName>Territory_Planning_Cmp_button</fullName>
+            <language>en_US</language>
+            <protected>false</protected>
+            <shortDescription>Territory Planning Cmp button</shortDescription>
+            <value>Reset</value>
+        </labels>
+        <labels>
+            <fullName>Territory_Planning_Cmp_button1</fullName>
+            <language>en_US</language>
+            <protected>false</protected>
+            <shortDescription>Territory Planning Cmp button1</shortDescription>
+            <value>Proceed</value>
+    </labels>
+    <labels>
+        <fullName>Trade_Asset_Material_Type</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Trade Asset Material Type</shortDescription>
+        <value>ZGNV</value>
+    </labels>
+    <labels>
+        <fullName>TaxEmailEmailCaptureStart</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>TaxEmailEmailCaptureStart</shortDescription>
+        <value>(###-Salesforce Account :</value>
+    </labels>
+    <labels>
+        <fullName>TaxEmailEmailCaptureStartEnd</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>TaxEmailEmailCaptureStartEnd</shortDescription>
+        <value>-ID###)</value>
+    </labels>
+    <labels>
+        <fullName>TaxEmailRecipient</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>TaxEmailRecipient</shortDescription>
+        <value>NestleSolonBSCSalesTaxExemptionRequests@us.nestle.com</value>
+    </labels>
+    <labels>
+        <fullName>ISAR_Onboarding_Queue_Name</fullName>
+        <categories>Used in StandardTaskServices</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>ISAR Onboarding Queue Name</shortDescription>
+        <value>ISAR Onboarding Queue</value>
+    </labels>
+    <labels>
+        <fullName>ISAR_Queue_Validation_Error_Label</fullName>
+        <categories>ISAR Queue Validation On Task</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>ISAR Queue Validation Error Label</shortDescription>
+        <value>You can not assign a task to the ISAR Onboarding Queue. Please assign the task to the ISAR on the Account Team.</value>
+    </labels>
+    <labels>
+        <fullName>TAP_Order_All_Error_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>TAP Order All Error Message</shortDescription>
+        <value>One or more Products that have been selected are not available for NCP Use and have been removed from the order. Please refer to the error log for more details.</value>
+    </labels>
+    <labels>
+        <fullName>TAP_Order_Not_All_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>TAP Order Not All Message</shortDescription>
+        <value>One or more Products that have been selected are not available for NCP Use. Please remove the following Products and re-submit the Order :</value>
+    </labels>
+    <labels>
+        <fullName>InstallationTeamAddress</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Used in Case Email Send Flow</shortDescription>
+        <value>MB-TAOrders_SolutionsLab@us.nestle.com</value>
+    </labels>
+    <labels>
+        <fullName>BillingEscalationAddress</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Used in Case Email Send Flow</shortDescription>
+        <value>MB-TABilling_SolutionsLab@us.nestle.com</value>
+    </labels>
+    <labels>
+        <fullName>ServiceEscalationAddress</fullName>
+        <categories>Used in Case Email Send Flow</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>ServiceEscalationAddress</shortDescription>
+        <value>ServiceEscalations@us.nestle.com</value>
+    </labels>
+    <labels>
+        <fullName>US_NCP_Pricing_Solutions_Lab</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>US: NCP Pricing - Solutions Lab</shortDescription>
+        <value>ncppricing@us.nestle.com</value>
+    </labels>
+    <labels>
+        <fullName>TaxEmailCCAddress</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>TaxEmailCCAddress</shortDescription>
+        <value>taxemailinbound@ud60rk5v8up29uxkrhj9efuq7p5owh9ijdfrvk99mr9kb6vnh.56-ckmiea4.cs42.apex.sandbox.salesforce.com</value>
+    </labels>
+    <labels>
+        <fullName>TaxEmailRecipient</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>TaxEmailRecipient</shortDescription>
+        <value>arjun.acharya@nestle.com</value>
+    </labels>
+    <labels>
+        <fullName>HTML_TAG_PATTERN</fullName>
+        <categories>Email Service Parse Html Tags</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>HTML TAG PATTERN</shortDescription>
+        <value>&lt;.*?&gt;</value>
+    </labels>
+    <labels>
+        <fullName>TaxVerificationTaskComment</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>TaxVerificationTaskComment</shortDescription>
+        <value>Review Tax Code on Account. Reach out to Tax team if there is update needed. Please COMPLETE the task to confirm Tax setup is completed.</value>
+    </labels>
+    <labels>
+        <fullName>TaxVerificationTaskSubject</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>TaxVerificationTaskSubject</shortDescription>
+        <value>Tax Setup Verification</value>
+    </labels>
+    <labels>
+        <fullName>No_Contract_Present_for_Credit_Doc</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>No Contract Present for Credit Doc</shortDescription>
+        <value>No NCP Contract is associated with the Account. Please create NCP Contract with credit document file before proceeding further.</value>
+    </labels>
+    <labels>
+        <fullName>No_Credit_Document_Present</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>No Credit Document Present</shortDescription>
+        <value>No attachment is found under the selected NCP Contract record. Please upload credit document before proceeding further.</value>
+    </labels>
+    <labels>
+        <fullName>CreditVerificationTaskComment</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CreditVerificationTaskComment</shortDescription>
+        <value>Verify confirmation email from Credit Analyst. Reach out to Credit team if there is update needed. Please COMPLETE the task to confirm Credit Line Approval is completed.</value>
+    </labels>
+    <labels>
+        <fullName>CreditVerificationTaskSubject</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>CreditVerificationTaskSubject</shortDescription>
+        <value>Credit Approval Verification</value>
+    </labels>
+    <labels>
+        <fullName>Genesys_CSA_Queue</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Genesys CSA Queue</shortDescription>
+        <value>5427b669-67f6-4aaa-8cbb-645a307740d2</value>
+    </labels>
+    <labels>
+        <fullName>AccountOnBoardingBatchSize</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>AccountOnBoardingBatchSize</shortDescription>
+        <value>1</value>
+    </labels>
+	<labels>
+        <fullName>OnboardingTrackerQuery</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>OnboardingTrackerQuery</shortDescription>
+        <value>SELECT Id, Name, SF_12_Ext_Id__c, Account_Onboarding_Completed__c FROM Account</value>
+    </labels>
+    <labels>
+        <fullName>Opportunity_NP_Record_Type</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Opportunity NP Record Type</shortDescription>
+        <value>NP_Standard_Opportunity</value>
+    </labels>
+    <labels>
+        <fullName>PricingSyncStagingHistory</fullName>
+        <categories>The label is used to contain the logic and methods for existing all duplicate, success, and failure records are moved to the  Salesforce Staging History table.</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>PricingSyncStagingHistory</shortDescription>
+        <value>SELECT Id, Name, Percent__c, Account_DisChan_Product2_ExtID__c, Base_Price__c, Currency__c, Distribution_Channel__c, Failure_Description__c, IsActive__c, IsDuplicate__c, IsFailure__c, IsLatest__c, Pricebook_SF_Id__c, PricebookEntry_Id__c, Product_SF_Id__c, IsProcessed__c, IsValid__c, Pricebook2Id__c, Product2Id__c, Sales_UnitOfMeasure__c, UnitPrice__c FROM PricebookEntry_Staging__c</value>
+    </labels>
+    <labels>
+        <fullName>PricingHardDeleteIsActiveStagingRecords</fullName>
+        <categories>Listings and Pricing Validation</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>PricingHardDeleteIsActiveStagingRecords</shortDescription>
+        <value>TRUE</value>
+    </labels>
+    <labels>
+        <fullName>PricingHardDeleteStagingRecords</fullName>
+        <categories>Listings and Pricing Validation</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>PricingHardDeleteStagingRecords</shortDescription>
+        <value>SELECT Id, Name, CreatedDate FROM PricebookEntry_Staging__c Order BY CreatedDate ASC LIMIT 685818</value>
+    </labels>
+    <labels>
+        <fullName>Customer_Communication_Installation_and_Training_Subject</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Customer Communication Installation and Training Subject</shortDescription>
+        <value>Review Installation &amp; Training Schedule</value>
+    </labels>
+    <labels>
+        <fullName>Customer_Communication_about_Scheduled</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Customer Communication about Scheduled</shortDescription>
+        <value>Customer Communication about Scheduled Installation and Training</value>
+    </labels>
+    <labels>
+        <fullName>EmailTemplateSLR</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>EmailTemplateSLR</shortDescription>
+        <value>Activate Site Readiness SLR</value>
+    </labels>
+    <labels>
+        <fullName>HTML_Training_Type_Link_Brewed_Coffee</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>HTML_Training_Type_Link_Brewed_Coffee</shortDescription>
+        <value>https://www.nestlecoffeepartnerssl.com/operator-training/wps-starbucks-brewed-training/brewed-coffee-basics-training-video</value>
+    </labels>
+    <labels>
+        <fullName>HTML_Training_Type_Link_Espresso</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>HTML_Training_Type_Link_Espresso</shortDescription>
+        <value>https://www.nestlecoffeepartnerssl.com/virtual-barista-foundations-of-espresso-basics-and-standards-training</value>
+    </labels>
+    <labels>
+        <fullName>HTML_Training_Type_Link_General</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>HTML_Training_Type_Link_General</shortDescription>
+        <value>https://www.nestlecoffeepartnerssl.com/operator-training</value>
+    </labels>
+	<labels>
+        <fullName>NoQuoteLineItemsPresent</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>NoQuoteLineItemsPresent</shortDescription>
+        <value>No Line Item is associated with this Quote. Please add Line Items before proceeding further.</value>
+    </labels>
+    <labels>
+        <fullName>NoQuotePresent</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>NoQuotePresent</shortDescription>
+        <value>There is no quote associated with the Opportunity. Please create Quote before proceeding further.</value>
+    </labels>
+    <labels>
+        <fullName>Preinstallation_Checklist_Organization_Wide_Address</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Preinstallation Checklist Organization Wide Address</shortDescription>
+        <value>NCP Salesforce Communications</value>
+    </labels>
+    <labels>
+        <fullName>Preinstallation_Checklist_Signature</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Preinstallation Checklist Signature</shortDescription>
+        <value>Preinstallation Checklist Signature</value>
+    </labels>
+    <labels>
+        <fullName>QuoteTemplateId</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>QuoteTemplateId</shortDescription>
+        <value>0EH55000000g9AC</value>
+    </labels>
+    <labels>
+        <fullName>SystemAdminUserName</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SystemAdminUserName</shortDescription>
+        <value>Business Admin Queue</value>
+    </labels>
+    <labels>
+        <fullName>Training_Type_Link_Brewed_Coffee</fullName>
+        <categories>SLR - Virtual Training Type Link</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Training Type Link Brewed Coffee</shortDescription>
+        <value>https://www.nestlecoffeepartnerssl.com/operator-training/wps-starbucks-brewed-training/brewed-coffee-basics-training-video[A]WPS Starbucks Brewed Coffee[N]</value>
+    </labels>
+    <labels>
+        <fullName>Training_Type_Link_Espresso</fullName>
+        <categories>SLR - Virtual Training Type Link</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Training Type Link Espresso</shortDescription>
+        <value>https://www.nestlecoffeepartnerssl.com/virtual-barista-foundations-of-espresso-basics-and-standards-training[A]WPS Starbucks Expresso Handcrafted[N]</value>
+    </labels>
+    <labels>
+        <fullName>Training_Type_Link_General</fullName>
+        <categories>SLR - Virtual Training Type Link</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Training Type Link General</shortDescription>
+        <value>https://www.nestlecoffeepartnerssl.com/operator-training[A]Customer Portal Operator[N]</value>
+    </labels>
+    <labels>
+        <fullName>Update_Site_Photo_EmailTemplate</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Update_Site_Photo_EmailTemplate</shortDescription>
+        <value>Upload Site Photo(s) | Nestlé Professional Solutions</value>
+    </labels>
+    <labels>
+        <fullName>sub_Image_Task</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sub_Image_Task</shortDescription>
+        <value>Validate submitted site image(s) for Opportunity</value>
+    </labels>
+    <labels>
+        <fullName>Default_Price_Book</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Default Price Book</shortDescription>
+        <value>NPS List Price</value>
+    </labels>
+    <labels>
+        <fullName>Record_Type_as_NP_Standard_Opp</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Record Type as NP Standard Opp</shortDescription>
+        <value>NCP_Standard_Opportunity</value>
+    </labels>
+    <labels>
+        <fullName>PricebookArchivingStagingHistory</fullName>
+        <categories>Listings and Pricing Validation</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>PricebookArchivingStagingHistory</shortDescription>
+        <value>SELECT Id, Name FROM PricebookEntry_History__c WHERE CreatedDate &lt;&gt; LAST_N_DAYS:30</value>
+    </labels>
+    <labels>
+        <fullName>Creamer_Equipments</fullName>
+        <categories>Used in Flow : Set the Sales Price to zero</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Creamer Equipments</shortDescription>
+        <value>90057419, 90057420</value>
+    </labels>
+    <labels>
+        <fullName>Beverage</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Beverage</shortDescription>
+        <value>LP,LD,LE,LG,LH,LJ,LI,LF</value>
+    </labels>
+    <labels>
+        <fullName>Culinary</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Culinary</shortDescription>
+        <value>LO,LL,LM,LQ,LS,LK,LR,LN,LT,LU,LV</value>
+    </labels>   
+    <labels>
+        <fullName>DistChannel_08</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>DistChannel_08</shortDescription>
+        <value>BR0010,BR0011,BR0012,BR0013,BR0015,BR0016,BR0017,BR0018,BR0019,BR0020,BR0007,BR0004,BR0005,BR0024,BR0025</value>
+    </labels>
+    <labels>
+        <fullName>DistChannel_09</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>DistChannel_09</shortDescription>
+        <value>BR0013,BR0017,BR0020,BR0023,BR0025</value>
+    </labels>
+    <labels>
+        <fullName>DistChannel_10</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>DistChannel_10</shortDescription>
+        <value>BR0013,BR0017,BR0018,BR0021,BR0022,BR0023,BR0025</value>
+    </labels>
+    <labels>
+        <fullName>DistChannel_13</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>DistChannel_13</shortDescription>
+        <value>BR0012,BR0018,BR0007,BR0004,BR0025</value>
+    </labels>
+    <labels>
+        <fullName>Other_Malfunction_issue</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Other Malfunction issue - NCPSL-22050</shortDescription>
+        <value>Other Malfunction issue</value>
+    </labels>
+    <labels>
+        <fullName>Equipment_malfunction</fullName>
+        <categories>Equipment Service Request EmailClass</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Equipment malfunction</shortDescription>
+        <value>Equipment malfunction</value>
+    </labels>
+    <labels>
+        <fullName>External_Exception</fullName>
+        <categories>HandleException</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>External Exception</shortDescription>
+        <value>External Exception</value>
+    </labels>
+    <labels>
+        <fullName>FS_USD_USA_List_Price</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>FS USD USA List Price</shortDescription>
+        <value>FS USD USA List Price</value>
+    </labels>
+    <labels>
+        <fullName>FS_USD_USA_List_PriceFG</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>FS USD USA List PriceFG</shortDescription>
+        <value>01s55000000d2APAAY</value>
+    </labels>
+    <labels>
+        <fullName>FS_USD_USA_List_PriceFG_Name</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>FS USD USA List PriceFG Name</shortDescription>
+        <value>FS USD USA List PriceFG</value>
+    </labels>
+    <labels>
+        <fullName>FS_USD_USA_List_PriceTA</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>FS USD USA List PriceTA Id</shortDescription>
+        <value>01s55000000d2AOAAY</value>
+    </labels>
+    <labels>
+        <fullName>FS_USD_USA_List_PriceTA_Name</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>FS USD USA List PriceTA Name</shortDescription>
+        <value>FS USD USA List PriceTA</value>
+    </labels>
+    <labels>
+        <fullName>DeletePricingStaging</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>DeletePricingStaging</shortDescription>
+        <value>SELECT Id FROM PricingStaging__c</value>
+    </labels>
+    <labels>
+        <fullName>DeletePricingStagingBatchSize</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>DeletePricingStagingBatchSize</shortDescription>
+        <value>200</value>
+    </labels>
+    <labels>
+        <fullName>DeletePricingStagingRecords</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>DeletePricingStagingRecords</shortDescription>
+        <value>TRUE</value>
+    </labels>
+    <labels>
+        <fullName>PowerBIURL</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>PowerBIURL</shortDescription>
+        <value>https://app.powerbi.com/reportEmbed?reportId=c8f783bf-cf86-494a-a578-83f8ee205464&amp;autoAuth=true&amp;ctid=12a3af23-a769-4654-847f-958f3d479f4a&amp;$filter=Dim_ALTCH%2FAccountID%20eq%20</value>
+    </labels>
+    <labels>
+        <fullName>Link_of_Sandbox_or_PROD</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Link of Sandbox or PROD</shortDescription>
+        <value>https://nestlesl.lightning.force.com/</value>
+    </labels>
+    <labels>
+        <fullName>my_Domain_link</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Domain link</shortDescription>
+        <value>https://nestlesl.lightning.force.com/</value>
+    </labels>  
+    <labels>
+        <fullName>PSS_report_Name</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>PSS report Name</shortDescription>
+        <value>PSS Order Status Report</value>
+    </labels>
+    <labels>
+        <fullName>NPS_Salesforce_Admin_Email</fullName>
+        <categories>Email</categories>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>NPS_Salesforce_Admin_Email</shortDescription>
+        <value>npssalesforceadmin@us.nestle.com</value>
+    </labels>
+    <labels>
+        <fullName>EDRFoodservice</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>EDRFoodservice</shortDescription>
+        <value>Foodservice Accounts must have a Lead, ISAR, as well as a Specialist on the Account Team.</value>
+    </labels>
+    <labels>
+        <fullName>EDRRelatedContact</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>EDRRelatedContact</shortDescription>
+        <value>Account must have an active Related Contact.</value>
+    </labels>
+    <labels>
+        <fullName>EDRWorkplaceMarketplace</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>EDRWorkplaceMarketplace</shortDescription>
+        <value>Workplace Marketplace Accounts must have a Lead and Specialist or CAM on the Account Team.</value>
+    </labels>
+    <labels>
+        <fullName>EDR_Extension_Status_Validation</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>EDR Extension Status Validation</shortDescription>
+        <value>There is an existing Extension Request in progress. Please complete the existing Extension Request before submitting a new request.</value>
+    </labels>
+    <labels>
+        <fullName>EDRCreditValidation</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>EDRCreditValidation</shortDescription>
+        <value>Credit Application Required? must be YES or NO.</value>
+    </labels>
+    <labels>
+        <fullName>Digital_Team_Mail_Address</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Digital Team Mail Address</shortDescription>
+        <value>usnpsdigitalbusinesssystems@internal.nestle.com</value>
+    </labels>
+    <labels>
+        <fullName>Extension_Email_Service_Address</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Extension Email Service Address</shortDescription>
+        <value>	extensioncompletionemail@e-279jnn65ppr7ssnkpqthuzs39tvlhop5wu08cjycyecjkluxpr.di-tvj2ae.usa870s.apex.sandbox.salesforce.com</value>
+    </labels>
+    <labels>
+        <fullName>PipelineReachCloseDateDescription</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>PipelineReachCloseDateDescription</shortDescription>
+        <value>Your pipeline is approaching Close Date. Please adjust Close Date or update pipeline status accordingly.</value>
+    </labels>
+    <labels>
+        <fullName>PipelineReachCloseDateSubject</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>PipelineReachCloseDateSubject</shortDescription>
+        <value>Pipeline Reach Close Date</value>
+    </labels>
+    <labels>
+        <fullName>Reminder_Fallback_Queue_DevName</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Reminder_Fallback_Queue_DevName</shortDescription>
+        <value>Business_Admin_Queue</value>
+    </labels>
+    <labels>
+        <fullName>PowerBIURLforNPSMachineHistory</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>PowerBIURLforNPSMachineHistory</shortDescription>
+        <value>https://app.powerbi.com/reportEmbed?reportId=69abbc57-fa7a-4d88-9964-9a676d57e590&amp;appId=b1bf7032-d494-4bd7-b5d5-557e60ad8e31&amp;autoAuth=true&amp;ctid=12a3af23-a769-4654-847f-958f3d479f4a&amp;$filter=Merged_Trade_Asset_Customers_Hierarchy%2FCustomerID%20eq%20</value>
+    </labels>
+    <labels>
+        <fullName>PowerBIURLforNPSOpenOrders</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>PowerBIURLforNPSOpenOrders</shortDescription>
+        <value>https://app.powerbi.com/reportEmbed?reportId=26a9ba56-c44d-456f-a631-151b1bdb91c2&amp;appId=b1bf7032-d494-4bd7-b5d5-557e60ad8e31&amp;autoAuth=true&amp;ctid=12a3af23-a769-4654-847f-958f3d479f4a&amp;$filter=Merged_Trade_Asset_Customers_Hierarchy%2FCustomerID%20eq%20</value>
+    </labels>
+    <labels>
+        <fullName>PowerBIURLforTicketsandWorkOrder</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>PowerBIURLforTicketsandWorkOrder</shortDescription>
+        <value>https://app.powerbi.com/reportEmbed?reportId=637d37d1-1d69-43dd-9ae1-1c570393eb1d&amp;autoAuth=true&amp;ctid=12a3af23-a769-4654-847f-958f3d479f4a&amp;$filter=Merged_Trade_Asset_Customers_Hierarchy%2FCustomerID%20eq%20</value>
+    </labels> 
+    <labels>
+        <fullName>Opp_Auto_Close_Days</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Number of days after Close Date when the system auto-closes Opportunities.</shortDescription>
+        <value>30</value>
+    </labels>
+    <labels>
+        <fullName>Opp_Reminder_Days_Before_Close</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Opp Task Reminder Days Before Close</shortDescription>
+        <value>7</value>
+    </labels>
+    <labels>
+        <fullName>RFP_under_Opportunity_CC_Emails</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RFP under Opportunity CC Emails</shortDescription>
+        <value>benjamin.donaker@us.nestle.com</value>
+    </labels>
+    <labels>
+        <fullName>RFP_under_Opportunities_To_Emails</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>RFP under Opportunities To Emails</shortDescription>
+        <value>npscommercialdevelopment@us.nestle.com</value>
+    </labels>
+    <labels>
+        <fullName>Valid_Customer_Tiers</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Valid Customer Tiers for powerBI Report</shortDescription>
+        <value>Tier 1,Tier 2</value>
+    </labels>
+    <labels>
+        <fullName>Brand_Name_Choice</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Brand_Name_Choice</shortDescription>
+        <value>Choice</value>
+    </labels>
+    <labels>
+        <fullName>Brand_Name_Wyndham</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Brand_Name_Wyndham</shortDescription>
+        <value>Wyndham</value>
+    </labels>
+    <labels>
+        <fullName>Choice_Close_Date</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Choice Close Date</shortDescription>
+        <value>2026-07-31</value>
+    </labels>
+    <labels>
+        <fullName>Batch_Error_Body</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>BatchClassForDeactivateUser NCPSL-24844</shortDescription>
+        <value>There is an error while deactivating the following user.</value>
+    </labels>
+    <labels>
+        <fullName>Batch_Error_Subject</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>BatchClassForDeactivateUser NCPSL-24844</shortDescription>
+        <value>Errors occurred during batch process.</value>
+    </labels>
+    <labels>
+        <fullName>Error_Fail_insert_QLI</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Added as a part of NCPSL-24844</shortDescription>
+        <value>Failed insert Quote Line Items.</value>
+    </labels>
+    <labels>
+        <fullName>Error_Failed_to_Insert</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Added as a part of NCPSL-24844</shortDescription>
+        <value>Failed insert Order Line Items</value>
+    </labels>
+    <labels>
+        <fullName>Error_Failed_to_add_Products</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>added in NCPSL-24844</shortDescription>
+        <value>Failed to add the following Products</value>
+    </labels>
+    <labels>
+        <fullName>Error_Log_for_PB</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>added in NCPSL-24844</shortDescription>
+        <value>Failed to add the following Products, as they do not exist in the Account\&apos;s Pricebook:</value>
+    </labels>
+    <labels>
+        <fullName>Error_No_Items_in_the_Basket</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Added as a part of NCPSL-24844</shortDescription>
+        <value>No Items are present in the Basket.</value>
+    </labels>
+    <labels>
+        <fullName>Error_Order_Inactive_Products</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>added in NCPSL-24844</shortDescription>
+        <value>Could not convert the following quote line items due to inactive product listings:</value>
+    </labels>
+    <labels>
+        <fullName>Error_Unavailable_Products</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Added as a part of NCPSL-24844</shortDescription>
+        <value>Failed to add the following Products, as they are no longer available for NCP Use:</value>
+    </labels>
+    <labels>
+        <fullName>Error_in_Method</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Added as a part of NCPSL-24844</shortDescription>
+        <value>Issue in ItemServices.cloneOverrideItems class Future Metod</value>
+    </labels>
+    <labels>
+        <fullName>Failed_To_Add_Products_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>added in NCPSL-24844</shortDescription>
+        <value>Please select Products that contain the Equipment Type assigned to the Order:</value>
+    </labels>
+    <labels>
+        <fullName>Failed_To_Add_Products_Pricebook_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Added as a part of NCPSL-24844</shortDescription>
+        <value>Failed to add the following Products to the Quote, as they do not exist in the Pricebook:</value>
+    </labels>
+    <labels>
+        <fullName>Failed_To_Add_Products_To_Quote_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Added as a part of NCPSL-24844</shortDescription>
+        <value>Failed to add the following Products to the Quote</value>
+    </labels>
+    <labels>
+        <fullName>Failed_To_Create_Quote_Line_Items_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Added as a part of NCPSL-24844</shortDescription>
+        <value>Failed to create Quote line Items as no line items were found on Quote to clone.</value>
+    </labels>
+    <labels>
+        <fullName>Failed_to_add_Products_pricebook_not_Exist</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>added in NCPSL-24844</shortDescription>
+        <value>Failed to add the following Products to the Order, as they do not exist in the Pricebook:</value>
+    </labels>
+    <labels>
+        <fullName>Failed_to_create_Line_Items</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Added as a part of NCPSL-24844</shortDescription>
+        <value>Failed to create order lines as no line items were found on order to clone.</value>
+    </labels>
+    <labels>
+        <fullName>PSS_Order_Completion_Template</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>BatchPSSOrderStatusUpdate NCPSL-24844</shortDescription>
+        <value>PSS Order Completion Template</value>
+    </labels>
+    <labels>
+        <fullName>PSS_Order_Created_Body</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>BatchPSSOrderStatusUpdate NCPSL-24844</shortDescription>
+        <value>Your Pre-scheduled Shipment Orders have been created.</value>
+    </labels>
+    <labels>
+        <fullName>PSS_Order_Created_Subject</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>BatchPSSOrderStatusUpdate NCPSL-24844</shortDescription>
+        <value>PSS Order Created Successfully</value>
+    </labels>
+    <labels>
+        <fullName>Products_Equipment_Type_Validation_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>added in NCPSL-24844</shortDescription>
+        <value>. Products with more than one Equipment Type can be selected as long as one of the Types is same as the Order Equipment Type. Products with Equipment Type as NA can not be added to TAP Orders</value>
+    </labels>
+    <labels>
+        <fullName>Select_Products_Equipment_Type_Message</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>added in NCPSL-24844</shortDescription>
+        <value>Please select Products that contain the Equipment Type assigned to the Order:</value>
+    </labels>  
+</CustomLabels>

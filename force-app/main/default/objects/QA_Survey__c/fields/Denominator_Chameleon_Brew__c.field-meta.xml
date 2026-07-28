@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Denominator_Chameleon_Brew__c</fullName>
+    <externalId>false</externalId>
+    <formula>CASE( Chameleon_Water_Filters__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Chameleon_Proper_Volume__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Chameleon_Brewers_Clean__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Chameleon_Equipment_Contacts__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Chameleon_Airpots_Shuttles__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Chameleon_Clean_Labeled__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Chameleon_Proper_Cleaning__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Chameleon_Tight_Lid__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Chameleon_Filters_Covered__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Chameleon_Cups_Lids__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Chameleon_Coffee_Temp__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Chameleon_Condiments_Clean__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Chameleon_Product_Dispensers__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Chameleon_Brewing_Approved__c, &quot;N/A&quot;, 0, 1 )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Denominator Chameleon Brew</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

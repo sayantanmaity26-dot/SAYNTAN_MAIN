@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Is_Bypass_Submit_Order_Check__c</fullName>
+    <description>Bypass_Submit_Order_Date_Time__c is greater than now - 5 seconds</description>
+    <externalId>false</externalId>
+    <formula>Bypass_Submit_Order_Date_Time__c &gt;  NOW() - 0.00005787037</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Is Bypass Submit Order Check</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

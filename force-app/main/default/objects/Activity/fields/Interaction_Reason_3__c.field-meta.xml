@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Interaction_Reason_3__c</fullName>
+    <externalId>false</externalId>
+    <label>Interaction Reason 3</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Order</fullName>
+                <default>false</default>
+                <label>Order</label>
+            </value>
+            <value>
+                <fullName>Claim</fullName>
+                <default>false</default>
+                <label>Claim</label>
+            </value>
+            <value>
+                <fullName>Tracking</fullName>
+                <default>false</default>
+                <label>Tracking</label>
+            </value>
+            <value>
+                <fullName>Website</fullName>
+                <default>false</default>
+                <label>Website</label>
+            </value>
+            <value>
+                <fullName>Requests</fullName>
+                <default>false</default>
+                <label>Requests</label>
+            </value>
+            <value>
+                <fullName>ISAR</fullName>
+                <default>false</default>
+                <label>ISAR</label>
+            </value>
+            <value>
+                <fullName>Product Question</fullName>
+                <default>false</default>
+                <label>Product Question</label>
+            </value>
+            <value>
+                <fullName>Credit Block</fullName>
+                <default>false</default>
+                <label>Credit Block</label>
+            </value>
+            <value>
+                <fullName>New Account</fullName>
+                <default>false</default>
+                <label>New Account</label>
+            </value>
+            <value>
+                <fullName>Equipment Repair / Services</fullName>
+                <default>false</default>
+                <label>Equipment Repair / Services</label>
+            </value>
+            <value>
+                <fullName>NUSA</fullName>
+                <default>false</default>
+                <label>NUSA</label>
+            </value>
+            <value>
+                <fullName>Starbucks</fullName>
+                <default>false</default>
+                <label>Starbucks</label>
+            </value>
+            <value>
+                <fullName>Call Quality</fullName>
+                <default>false</default>
+                <label>Call Quality</label>
+            </value>
+            <value>
+                <fullName>Account Update</fullName>
+                <default>false</default>
+                <label>Account Update</label>
+            </value>
+            <value>
+                <fullName>Campaign</fullName>
+                <default>false</default>
+                <label>Campaign</label>
+            </value>
+            <value>
+                <fullName>Onboarding Follow Up</fullName>
+                <default>false</default>
+                <label>Onboarding Follow Up</label>
+            </value>
+            <value>
+                <fullName>PSS Conversation</fullName>
+                <default>false</default>
+                <label>PSS Conversation</label>
+            </value>
+            <value>
+                <fullName>Tier 3 Brand Stewardship</fullName>
+                <default>false</default>
+                <label>Tier 3 Brand Stewardship</label>
+            </value>
+            <value>
+                <fullName>Equipment</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Equipment</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

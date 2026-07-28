@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FieldSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Chameleon_Cold_Brew</fullName>
+    <description>QA Survey creation w/ image upload</description>
+    <displayedFields>
+        
+            <field>ChameleonColdBrew_SectionApplicable__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Cold_Brew_w_i_Shelf_Life_Standards__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Cham_Cold_Proper_Pressure__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Proper_cup_used_for_Chameleon_Cold_Brew__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Kegerator_in_Good_Condition__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Tap_Handles_Decals_in_Good_Condition__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Kegerator_Cleaned_Every_30_Days__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Cham_Cold_Cleaning_Avail__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>K_5_Cleaner_Onsite_for_Monthly_Cleaning__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Comments_Chameleon_Cold_Brew__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>false</isRequired>
+        
+        </displayedFields>
+    <label>Chameleon Cold Brew Kegerator</label>
+</FieldSet>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>Order</entityName>
+    <fieldName>Status</fieldName>
+    <masterLabel>NCP Draft FG  Sample Order</masterLabel>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;Click Update Price button for discount if applicable.&lt;/p&gt;</info>
+        <picklistValueName>Draft</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;For Sample Orders with a Total at or over $500.00 or the Total Item Count at or over 25, an approval request will be sent to the &amp;quot;Requested by&amp;quot; user&amp;#39;s manager. Order will be Submitted automatically when the Manager approves the Order. Please refer to Approval Status field to track the approval.&lt;/p&gt;</info>
+        <picklistValueName>Ready to Submit</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>NCP_DRAFT_FG_SAMPLE</recordTypeName>
+</PathAssistant>

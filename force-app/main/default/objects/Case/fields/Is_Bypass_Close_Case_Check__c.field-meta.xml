@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Is_Bypass_Close_Case_Check__c</fullName>
+    <externalId>false</externalId>
+    <formula>Bypass_Case_Close_Date_Time__c &gt; NOW() - 0.00005787037</formula>
+    <inlineHelpText>Bypass_Case_Close_Date_Time__c is greater than now - 5 seconds</inlineHelpText>
+    <label>Is Bypass Close Case Check</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,226 @@
+<template>
+    <header class="slds-modal__header slds-theme_default slds-global-header__item ">
+        <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-inverse" title="Close" onclick={handleCloseModal}>
+            <lightning-icon icon-name="utility:close" variant="inverse" alternative-text="Close" size="medium">
+            </lightning-icon>
+            <span class="slds-assistive-text">Close</span>
+        </button>
+        <div class="slds-text-align_center">
+                </div>
+        <!-- Adding as a part of NCPSL-24252 -->
+        <h2 id="modal-heading-01"  class="slds-text-heading_medium slds-hyphenate slds-text-align_center">New NPS QA Survey</h2>
+    
+    </header>
+
+    <lightning-messages></lightning-messages>
+
+<lightning-spinner data-id="spinner" alternative-text="Loading..." variant="brand" style="position: fixed;">
+</lightning-spinner><br/>
+
+    <lightning-record-edit-form data-id="form" object-api-name={qaApi}
+    class="slds-p-top_small" density="comfy" onsuccess={handleSave}  columns="2" >
+    <!-- an accordion with one section for each found field set, "General" locks open-->
+    <lightning-accordion allow-multiple-sections-open active-section-name={activeSections}
+                    onsectiontoggle={handleSectionToggle}>
+    <template for:each={sections} for:item="section">
+     <!-- Added as a part of NCPSL-24498-->   
+        <template if:true={section.showNoteBefore}> 
+            <lightning-card key={section.api} style="background-color:white;" class="slds-m-top_small slds-m-bottom_small">
+           <p class="slds-text-heading_small slds-text-color_error slds-text-align_center slds-p-horizontal_small" style="font-size: smaller;background-color:white;font-weight: bold;">
+            Note: To stay within the 30MB total photo upload limit, please set your device’s camera format to High Efficiency (HEIF).
+           </p>
+        </lightning-card>
+    </template>
+        <lightning-accordion-section key={section.api} label={section.label}
+                                    name={section.api} class="slds-theme--default text_style slds-p-around_medium" disabled>
+                <lightning-layout multiple-rows>
+                <template for:each={section.fields} for:item="field" for:index="i">
+                    <lightning-layout-item key={field.api} padding="horizontal-small" size="6">
+                        <!--Added as part of NCPSL-19457 added accountflag-->
+                        <div if:true={field.accountflag}>
+                            <lightning-input-field field-name={field.api}
+                            required={field.required} id={field.api}
+                            value={accountId} onchange={handleInputChange}>
+                            </lightning-input-field>
+                        </div>
+                        <!--End-->
+                        <div if:true={field.venueflag} style="width: 99.1%;height:50%" >
+                            <div class="slds-form-element">
+                                <div class="slds-form-element__control">
+                                    <div class="slds-combobox_container">
+                                        <div class={txtclassname} data-id="resultBox" aria-expanded="false" aria-haspopup="listbox" role="combobox">
+                                           <div class="slds-form-element__control slds-input-has-icon slds-input-has-icon slds-input-has-icon_right slds-m-left_xx-small" role="none">
+                                                <lightning-input read-only={inputReadOnly} data-id="userinput" data-my-id="in3" label={Label} name="searchText" onchange={searchField} value={selectRecordName} placeholder="Search Venues..." required ></lightning-input>
+
+                                                <div if:true={iconFlag} style="padding:0.2rem">
+                                                  <div class="slds-input__icon slds-input__icon_right slds-button slds-button_icon iconheight ">
+                                                        <lightning-icon class="slds-icon slds-input__icon_right slds-icon-text-default" icon-name="utility:search" size="x-small" alternative-text="icon" style="padding-top:0.9rem;padding-left:0.6rem" ></lightning-icon>
+                                                        <span class="slds-assistive-text">Clear</span></div>
+                                                </div>
+                                                <div if:true={clearIconFlag} style="padding:0.5rem">
+                                                    <button class="slds-input__icon slds-input__icon_right slds-button slds-button_icon iconheight" onclick={resetData}>
+                                                        <lightning-icon class="slds-icon slds-icon slds-icon-text-default" icon-name="utility:close" size="x-small" alternative-text="icon" ></lightning-icon>
+                                                        <span class="slds-assistive-text">Clear</span></button>
+                                                </div>
+                                            </div>
+
+                                            <!-- Second part display result -->
+                                            <div class="slds-dropdown slds-dropdown_length-with-icon-7 slds-dropdown_fluid" role="listbox">
+                                               <ul class="slds-listbox slds-listbox_vertical" role="presentation">
+                                                    <template for:each={searchRecords} for:item="serecord">
+                                                        <li role="presentation" class="slds-listbox__item" key={serecord.recIdTemp}>
+
+                                                            <div data-id={serecord.recIdTemp} data-name={serecord.recName} onclick={setSelectedRecord} class="slds-media slds-listbox__option slds-listbox__option_entity slds-listbox__option_has-meta" role="option">
+                                                                <span class="slds-media__figure">
+                                                                    <span class="slds-icon_container slds-icon-custom-custom65">
+                                                                        <lightning-icon icon-name="custom:custom65" size="small"></lightning-icon>
+                                                                    </span>
+                                                                </span>
+                                                                <span class="slds-media__body">
+                                                                    <span class="slds-listbox__option-text slds-listbox__option-text_entity">{serecord.recName}</span>
+                                                                    <span class="slds-listbox__option-meta slds-listbox__option-meta_entity">{serecord.recTemp}</span>
+                                                                </span>
+                                                            </div>
+                                                        </li>
+                                                    </template>
+                                               </ul>
+                                            </br>
+                                            </div>
+                                            <div if:true={messageFlag}>
+                                                No result found.
+                                            </div>
+                                            <div if:true={LoadingText}>
+                                                Loading...
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div if:false={field.venueflag}>
+                            <div if:false={field.accountflag}> <!-- Added as part of NCPSL-19457 added accountflag -->
+                                  <!-- Show all fields normally -->
+                                 <template if:false={field.hideField}> <!--Added as a part of NCPSL-22838*/ -->
+                                    <!-- Added disabled={field.disabled} as part of NCPSL-23993 -->
+                                    <lightning-input-field field-name={field.api}
+                                      required={field.required} id={field.api}
+                                      value={field.value} 
+                                      disabled={field.disabled}
+                                      onchange={handleInputChange}>
+                                </lightning-input-field>
+                                 </template>
+                                
+                           </div>
+                        </div> 
+                    </lightning-layout-item>
+                    <lightning-layout-item key={field.api} padding="horizontal-small" size="6">
+                        <div if:true={field.hideUpload}>
+                        <lightning-file-upload accept={getacceptedFormats} record-id={userId} data-question={field.api}
+                        onuploadfinished={handleFileUpload} class="slds-hide">
+                        </lightning-file-upload>
+
+                        </div>
+                        <!--Added required={field.isPhotoRequired} as part of NCPSL-23993 -->
+                        <div if:false={field.hideUpload}>
+                        <lightning-file-upload accept={getacceptedFormats} record-id={userId} data-index={i} data-question={field.api}
+                        required={field.isPhotoRequired}
+                        onuploadfinished={handleFileUpload} class="fileUploadCmp">
+                        </lightning-file-upload>
+                    <!-- ========================= NCPSL-24401: START  ========================= -->
+                    <!--  Completed: show for ANY uploaded file -->
+                        <template if:true={field.filesCompleted}>
+                            <div class="slds-m-top_x-small">
+                                <span class="slds-badge slds-theme_success">
+                                     Completed
+                                </span>
+                            </div>
+                        </template>
+
+                    <!--  Missing: show ONLY for mandatory + no file -->
+                        <template if:true={field.isPhotoRequired}>
+                            <template if:false={field.filesCompleted}>
+                                <div class="slds-m-top_x-small">
+                                    <span class="slds-badge slds-theme_warning">
+                                        Missing
+                                    </span>
+                                </div>
+                            </template>
+                        </template>
+                        
+                        <!-- Existing file names always show if there are files (mandatory or optional) -->
+                        <template if:true={field.filesList.length}>
+                            <p class="slds-m-top_x-small">
+                                 Files Uploaded :  
+                                <em class="slds-text-title_bold"> {field.existingLine}</em>
+                            </p>
+                        </template>
+                    <!-- "No files uploaded yet" only for mandatory fields -->
+                        <template if:false={field.filesList.length}>
+                            <template if:true={field.isPhotoRequired}>
+                                <p class="slds-text-color_weak slds-m-top_x-small">No files uploaded yet</p>
+                            </template>
+                        </template>
+                    <!-- ========================== NCPSL-24401: END  ========================== -->
+                        <lightning-input-field field-name=success-{field.api} id={field.api} data-index=success-{i} value="File Uploaded Successfully" class="slds-hide"></lightning-input-field>
+
+                        </div>
+
+                    </lightning-layout-item>
+                </template>
+            </lightning-layout>
+        </lightning-accordion-section>
+        <!-- Adding as a part of NCPSL-24252 -->
+        <template if:true={section.showNoteAfter}>
+            
+                 <lightning-card key={section.api} style="background-color:white;" class="slds-m-top_small slds-m-bottom_small">
+                <p class="slds-text-heading_small" style="font-size: smaller;background-color:white;font-weight: bold;">
+                    Note: If answer is "NO" for main questions, identify which of the follow up questions best describes the issue or observation at this location? Answer Yes or No and provide supporting photos for all non-compliant items.
+                </p>
+            </lightning-card>         
+        </template>
+    </template>
+</lightning-accordion>
+<footer class="slds-modal__footer">
+    <lightning-button label="Cancel" onclick={handleCancel} variant="Neutral"></lightning-button>
+    <lightning-button label="Save" onclick={handleError} variant="brand" class="slds-p-left_small">
+    </lightning-button>
+</footer>
+</lightning-record-edit-form>
+
+    <!-- additional info modal only shown when uploading photos -->
+    <div data-id="addInfoModal" class="slds-hide">
+    <section role="dialog" tabindex="-1" class="slds-modal slds-fade-in-open slds-modal_small"
+            aria-labelledby="modal-heading-01" aria-modal="true" aria-describedby="modal-content-id-1">
+        <div class="slds-modal__container">
+            <header class="slds-modal__header">
+                <h2 id="modal-heading-02" class="slds-modal__title slds-hyphenate">Add Image Information</h2>
+            </header>
+            <div class="slds-modal__content slds-p-around_medium" id="modal-content-id-1">
+                <lightning-layout multiple-rows>
+                    <lightning-layout-item size="6">
+                        <div class="slds-col slds-size_6-of-6 slds-form-element_1-col slds-p-horizontal_large">
+
+                            <lightning-input  type="text" label="QA Survey Question" data-id="imageTitle" data-question={curQuestion} value={label} name="imageTitle" class="slds-form-element_1-col slds-m-around_x-small" disabled></lightning-input>
+
+                        </div>
+                        <div class="slds-col slds-size_6-of-6 slds-form-element_1-col slds-p-horizontal_large">
+                            <lightning-textarea label="Description" data-id="imageDesc" name="imageDesc" class="slds-form-element_1-col slds-m-around_x-small" required></lightning-textarea>
+                            </div>
+
+                    </lightning-layout-item>
+                </lightning-layout>
+            </div>
+            <footer class="slds-modal__footer">
+                <lightning-button label="Cancel" onclick={closePopUp} variant="neutral">
+                </lightning-button>&nbsp;&nbsp;&nbsp;&nbsp;
+
+                <lightning-button label="Save" onclick={saveAddedInfo} variant="brand">
+                </lightning-button>
+            </footer>
+        </div>
+    </section>
+    <div class="slds-backdrop slds-backdrop_open"></div>
+    </div>
+
+    <!-- additional info modal only shown when uploading photos end -->
+</template>

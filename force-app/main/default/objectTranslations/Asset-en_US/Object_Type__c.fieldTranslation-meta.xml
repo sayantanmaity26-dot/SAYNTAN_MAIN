@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Object Type --></label>
+    <name>Object_Type__c</name>
+    <picklistValues>
+        
+            <masterLabel>15 SAT-BR</masterLabel>
+        
+            <translation><!-- 15 SAT-BR --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>15 SHTL</masterLabel>
+        
+            <translation><!-- 15 SHTL --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>30 SAT-BR</masterLabel>
+        
+            <translation><!-- 30 SAT-BR --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>30 SHTL</masterLabel>
+        
+            <translation><!-- 30 SHTL --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>BLACK AND WHITE</masterLabel>
+        
+            <translation><!-- BLACK AND WHITE --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>BLENDER</masterLabel>
+        
+            <translation><!-- BLENDER --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>CUSTOMER OWNED</masterLabel>
+        
+            <translation><!-- CUSTOMER OWNED --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>ESPRESSO</masterLabel>
+        
+            <translation><!-- ESPRESSO --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>FILTRATION</masterLabel>
+        
+            <translation><!-- FILTRATION --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>GRINDER</masterLabel>
+        
+            <translation><!-- GRINDER --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>ICED_TBR</masterLabel>
+        
+            <translation><!-- ICED_TBR --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>ICED_TDISP</masterLabel>
+        
+            <translation><!-- ICED_TDISP --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>ICUP</masterLabel>
+        
+            <translation><!-- ICUP --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>LIQUID COFFEE</masterLabel>
+        
+            <translation><!-- LIQUID COFFEE --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>MEGA_BR</masterLabel>
+        
+            <translation><!-- MEGA_BR --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>ON THE GO</masterLabel>
+        
+            <translation><!-- ON THE GO --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP_BR</masterLabel>
+        
+            <translation><!-- SAP_BR --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SERENADEFS</masterLabel>
+        
+            <translation><!-- SERENADEFS --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SERENADEOC</masterLabel>
+        
+            <translation><!-- SERENADEOC --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SPECIALTY</masterLabel>
+        
+            <translation><!-- SPECIALTY --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>TAP_BR</masterLabel>
+        
+            <translation><!-- TAP_BR --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>V_PRO_FS</masterLabel>
+        
+            <translation><!-- V_PRO_FS --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>V_PRO_OCS</masterLabel>
+        
+            <translation><!-- V_PRO_OCS --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>WATER TOWER</masterLabel>
+        
+            <translation><!-- WATER TOWER --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

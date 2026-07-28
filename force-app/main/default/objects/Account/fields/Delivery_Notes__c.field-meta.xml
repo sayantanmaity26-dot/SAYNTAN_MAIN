@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Delivery_Notes__c</fullName>
+    <description>This Field is created for MR1 Release NCPSL-3440</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Include Account-specific delivery notes that will apply to all Orders. Please note that additional information can be added to Orders on a one-off basis on Order records.</inlineHelpText>
+    <label>Delivery Notes</label>
+    <length>80</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

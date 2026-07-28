@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Impacted_Broadliner_Relationship__c</fullName>
+    <deleteConstraint>Restrict</deleteConstraint>
+    <externalId>false</externalId>
+    <label>Impacted Broadliner Relationship</label>
+    <lookupFilter>
+        
+            <active>true</active>
+        
+            <filterItems>
+            
+                <field>Related_Account__c.Partner_Function__c</field>
+            
+                <operation>equals</operation>
+            
+                <value>Distributor</value>
+            
+            </filterItems>
+        
+            <filterItems>
+            
+                <field>Related_Account__c.Primary_Account__c</field>
+            
+                <operation>equals</operation>
+            
+                <valueField>$Source.WhatId</valueField>
+            
+            </filterItems>
+        
+            <isOptional>false</isOptional>
+        
+        </lookupFilter>
+    <referenceTo>Related_Account__c</referenceTo>
+    <relationshipLabel>Activities</relationshipLabel>
+    <relationshipName>Activities</relationshipName>
+    <required>false</required>
+    <type>Lookup</type>
+</CustomField>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Ownership_Status_Req_TradeAsset_Quote</fullName>
+    <active>true</active>
+    <description>Created as part of NCPSL 3424.Activated back for NCPSL-13961</description>
+    <errorConditionFormula>IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+
+AND(
+AND( Quote.RecordType.DeveloperName = &apos;Quote_Trade_Asset&apos;,
+(Product2.Basket__c ))
+,ISBLANK(TEXT(Ownership_Status__c ))
+)
+)</errorConditionFormula>
+    <errorMessage>Ownership Status must be completed for items on Trade Asset Quotes.</errorMessage>
+</ValidationRule>

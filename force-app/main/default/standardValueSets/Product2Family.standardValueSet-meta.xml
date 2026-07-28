@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>LP</fullName>
+        <default>false</default>
+        <label>US NPS CARNATION</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LO</fullName>
+        <default>false</default>
+        <label>US NPS CHEFMATE</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LD</fullName>
+        <default>false</default>
+        <label>US NPS COFFEE MATE</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LL</fullName>
+        <default>false</default>
+        <label>US NPS CUSTOM CULINARY</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LM</fullName>
+        <default>false</default>
+        <label>US NPS HOT POCKETS</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LQ</fullName>
+        <default>false</default>
+        <label>US NPS LIBBY&apos;S PUMPKIN</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LS</fullName>
+        <default>false</default>
+        <label>US NPS MAGGI</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LK</fullName>
+        <default>false</default>
+        <label>US NPS MINOR&apos;S</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LE</fullName>
+        <default>false</default>
+        <label>US NPS NESCAFE</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LR</fullName>
+        <default>false</default>
+        <label>US NPS PRIVATE LABEL CONAGRA</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LG</fullName>
+        <default>false</default>
+        <label>US NPS SBC</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LH</fullName>
+        <default>false</default>
+        <label>US NPS SBUX</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LJ</fullName>
+        <default>false</default>
+        <label>US NPS SL OTHER</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LN</fullName>
+        <default>false</default>
+        <label>US NPS STOUFFER&apos;S</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LT</fullName>
+        <default>false</default>
+        <label>US NPS SWEET EARTH</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LI</fullName>
+        <default>false</default>
+        <label>US NPS TEAVANA</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LU</fullName>
+        <default>false</default>
+        <label>US NPS TOLLHOUSE</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LV</fullName>
+        <default>false</default>
+        <label>US NPS TRIO</label>
+    </standardValue>
+    <standardValue>
+        <fullName>LF</fullName>
+        <default>false</default>
+        <label>US NPS VITALITY</label>
+    </standardValue>
+</StandardValueSet>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Ownership_Status__c</fullName>
+    <description>Created as part of NCPSL 3424</description>
+    <externalId>false</externalId>
+    <label>Ownership Status</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>000</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Loan</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>010</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Sale</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+</CustomField>

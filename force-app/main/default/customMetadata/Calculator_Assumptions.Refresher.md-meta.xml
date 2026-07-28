@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Refresher</label>
+    <protected>false</protected>
+    <values>
+        <field>Cost_per_case_del_del__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Product_Type_del__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Product_del__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Unit_cost_16oz_del__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Yield_per_case_del__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>per_bag__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>per_case__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>per_cup__c</field>
+        <value xsi:type="xsd:double">2.86</value>
+    </values>
+    <values>
+        <field>per_cup_brew__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>per_cup_frapp__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>per_cup_refresh__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>per_gal__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>per_keg__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>per_lb__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>per_lb_chameleon__c</field>
+        <value xsi:nil="true"/>
+    </values>
+</CustomMetadata>

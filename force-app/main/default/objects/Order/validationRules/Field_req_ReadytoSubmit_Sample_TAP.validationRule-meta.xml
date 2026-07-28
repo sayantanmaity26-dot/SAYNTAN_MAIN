@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Field_req_ReadytoSubmit_Sample_TAP</fullName>
+    <active>true</active>
+    <description>Created as part of NCPSL-3810</description>
+    <errorConditionFormula>IF( OR(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ),$Permission.NCP_Order_Resubmission_Custom_Permission = TRUE)
+,false,
+AND(RecordType.DeveloperName =&apos;NCP_DRAFT_TAP_EVENT&apos;,ISPICKVAL(Status, &quot;Ready to Submit&quot;),
+OR( ISBLANK(Company_Name__c), ISBLANK( Sample_Event_Shipping_City__c ) , ISBLANK( Text(Sample_Event_Shipping_Country_Code__c )) , ISBLANK( TEXT(Sample_Event_Shipping_State_Code__c) ) , ISBLANK( Sample_Event_Shipping_Street__c ) , ISBLANK( Sample_Event_Shipping_Zip__c ) , ISBLANK( Attention_To_Label__c ) , ISBLANK( Completed_By__c) , ISBLANK(  Requested_By__c ),  ISBLANK( Installation_Date__c ), ISBLANK( Phone__c ), ISBLANK( Sample_Event_Shipping_Street_Num__c ), ISBLANK( TEXT( Residential_Delivery__c )), ISBLANK( TEXT( Approved_Trade_Show__c ) ) 
+))
+)</errorConditionFormula>
+    <errorMessage>To move to Ready to Submit, complete the following: Approved Trade Show?, Requested Installation/Retrieval Date, Company Name, Residential Delivery?, all Sample/Event Shipping address fields, Delivery Attention To, Phone, Requested By, Completed By.</errorMessage>
+</ValidationRule>

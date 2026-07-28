@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Opportunity_Close_Date_Validation</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+            ,false,           
+IF( OR(RecordType.DeveloperName = &apos;NCP_Standard_Opportunity&apos;,RecordType.DeveloperName = &apos;Contract_Opportunity&apos;,RecordType.DeveloperName = &apos;Evergreen_Contract_Opportunity&apos;,RecordType.DeveloperName = &apos;NP_Standard_Opportunity&apos;), IF( AND(ISNEW(),OR(CloseDate &lt;Today(), CloseDate &gt; ADDMONTHS(TODAY(),36))),true ,
+            if(
+            OR(CloseDate&lt; DATEVALUE(CreatedDate),CloseDate &gt; ADDMONTHS(TODAY(),36)),true,false)
+            ), false))</errorConditionFormula>
+    <errorMessage>Opportunity Close Date cannot be before the Opportunity creation date, nor more than 3 years from Today&apos;s date.</errorMessage>
+</ValidationRule>

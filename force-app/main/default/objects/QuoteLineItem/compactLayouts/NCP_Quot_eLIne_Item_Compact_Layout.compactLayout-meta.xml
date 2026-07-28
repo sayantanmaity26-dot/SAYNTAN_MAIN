@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NCP_Quot_eLIne_Item_Compact_Layout</fullName>
+    <fields>Product2Id</fields>
+    <fields>QuoteId</fields>
+    <fields>Quantity</fields>
+    <fields>Comped__c</fields>
+    <label>NCP Quot eLIne Item Compact Layout</label>
+</CompactLayout>

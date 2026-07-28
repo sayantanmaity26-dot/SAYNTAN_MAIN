@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Denominator_IcedTeaSection__c</fullName>
+    <description>Created to resolve defect NCPSL-6828</description>
+    <externalId>false</externalId>
+    <formula>CASE( Teavana_ProductsExpiration_Date_IcedTea__c ,&quot;N/A&quot;, 0, 1)+
+CASE( Tea_Supplies_in_Good_Condition__c ,&quot;N/A&quot;, 0, 1)+
+CASE( Iced_Tea_Recipes_Being_Followed__c ,&quot;N/A&quot;, 0, 1)+
+CASE( Lemonade_Subs_Prepped_w_SBUX_Lemonade__c ,&quot;N/A&quot;, 0, 1)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Denominator IcedTeaSection</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

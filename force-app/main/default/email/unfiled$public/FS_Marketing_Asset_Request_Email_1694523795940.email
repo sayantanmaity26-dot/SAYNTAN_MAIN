@@ -1,0 +1,13 @@
+<html>
+ <head>
+  <title></title>
+ </head>
+ <body style="height: auto; min-height: auto;">
+  <p><img alt="email header_NPS_1342x107" src="{[devName:email_header_NPS_1342x1073]}" title="email header_NPS_1342x107" /></p>
+  <p>Hi {{{Case.Contact_First_Name__c}}},&nbsp;&nbsp;</p>
+  <p>All digital assets including WPS Starbucks logo guidelines, menu board templates, photo assets, and logos are available to download directly on the Customer Portal. Please refer to the <a aria-label="Link WPS Starbucks Operator Brand Experience Toolkit" href="https://www.nestlecoffeepartnerssl.com/operator-brand-experience-toolkit" rel="noreferrer noopener" target="_blank" title="https://www.nestlecoffeepartnerssl.com/operator-brand-experience-toolkit">WPS Starbucks Operator Brand Experience Toolkit</a> for more information.&nbsp;&nbsp;</p>
+  <p>Please note you must be registered on the Customer Portal to access this link. Please reach out to your Nestlé Professional Solutions sales representative if you need assistance registering.&nbsp;</p>
+  <p>Thank you,&nbsp;&nbsp;</p>
+  <p><strong>FS Marketing | Nestlé Professional Solutions&nbsp;</strong>&nbsp;<br /> Nestlé Professional Solutions I 450 Alaskan Way S. Suite 400 I Seattle, WA 98104 &nbsp;<br /> Customer Portal <a aria-label="Link https://www.nestlecoffeepartnerssl.com/" href="https://www.nestlecoffeepartnerssl.com/" rel="noreferrer noopener" target="_blank" title="https://www.nestlecoffeepartnerssl.com/">https://www.nestlecoffeepartnerssl.com/</a>&nbsp;</p>
+ </body>
+</html>

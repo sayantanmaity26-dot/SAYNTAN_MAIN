@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    
+    <label>Trade Assets Placement Order for Events</label>
+    
+    <protected>false</protected>
+    
+    <values>
+        
+        <field>Draft_Record_Type__c</field>
+        
+        <value xsi:type="xsd:string">NCP_DRAFT_TAP_EVENT</value>
+        
+    </values>
+    
+    <values>
+        
+        <field>Submitted_Record_Type__c</field>
+        
+        <value xsi:type="xsd:string">NCP_SUBMIT_TAP_EVENT</value>
+        
+    </values>
+    
+</CustomMetadata>

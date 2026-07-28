@@ -1,0 +1,73 @@
+<html>
+ <head> 
+  <title></title> 
+ </head> 
+ <body style="height: auto; min-height: auto;"> 
+  <p><img alt="NCPSL Blue Header" src="{[devName:NCPSL_Blue_Header]}" style="font-size: 14px; min-width: 100%;" title="NCPSL Blue Header" /></p> 
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Hello<span style="color:#1F4E79;">&nbsp;</span>{{{Recipient.FirstName}}}<span style="color: rgb(31, 78, 121);">,&nbsp;&nbsp;</span></span></span></p> 
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Welcome to Nestle Coffee Partners Solutions Lab. I am your Sr. Operations Specialist who will assist with coordinating your initial product and equipment orders, installation, marketing set up and staff training.&nbsp;&nbsp;</span></span></p> 
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">I currently have your installation and training tentatively scheduled for the dates/times listed below. Please <strong><em><u>reply</u></em></strong> confirming these dates or let me know if there are any issues and we can adjust as needed.&nbsp;</span></span></p> 
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Equipment Installation</strong>&nbsp;– <span style="color:red;">[DATE] <sup>&nbsp;</sup>[TIME]</span><span style="color:#1F4E79;">&nbsp;</span><br /> <strong>Staff Training</strong>&nbsp;- <span style="color:red;">[DATE] <sup>&nbsp;</sup>[TIME]</span><span style="color: rgb(31, 78, 121);">&nbsp;</span></span></span></p> 
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Please see below for important information regarding your installation as well as next steps and due dates.<span style="color: rgb(31, 78, 121);">&nbsp;</span>&nbsp;&nbsp;</span></span></p> 
+  <p style="text-align:center;background:#D5DCE4;"><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong><u><span style="color: black;">INITIAL PRODUCT &amp; EQUIPMENT ORDER</span></u></strong></span></span></p> 
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Please review the attached equipment and product orders and <strong><u>sign and return</u><em>&nbsp;</em></strong>with your approval or recommended changes. Once approved, I will submit your orders for delivery&nbsp;.&nbsp;</span></span></p> 
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Equipment approval must be received by: <span style="color:red;">[DATE]</span></span><br /> <span style="font-family:Arial,Helvetica,sans-serif;">Product approval must be received by: <span style="color:red;">[DATE]</span></span></span></p> 
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>**</strong>You may unpack product and small wares once received but<strong>&nbsp;DO NOT OPEN</strong> equipment as doing so may void the warranty. Please&nbsp;store in a safe, secure area and notify me when everything is received.</span></span></p> 
+  <p style="text-align:center;background:#D5DCE4;"><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong><u><span style="color: black;">EQUIPMENT INSTALLATION</span></u></strong>&nbsp;</span></span></p> 
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">For a successful start, the following <u>must</u> be completed and returned to me 72 business hours prior to installation:</span></span></p> 
+  <ul style="margin-top:0in;list-style-type:circle"> 
+   <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><u>Close-up photos of:</u></span></span> 
+    <ul style="margin-top:0in;list-style-type:disc"> 
+     <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Each electrical outlet (brewer and espresso machine)</span></span></li> 
+     <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Each water line (brewer and espresso machine)</span></span></li> 
+     <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Drilled hole in counter (for espresso machine)</span></span></li> 
+     <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Drain (espresso machine)</span></span></li> 
+    </ul> </li> 
+   <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><u>Completed pre-installation checklist</u>&nbsp;- Site Readiness is <strong><em>critical</em></strong> to a smooth install. Please share the attached “Pre-installation checklist” sheets with your engineering/facilities team and let me know if there are any questions.</span></span></li> 
+  </ul> 
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp;**If the above are not received by end of day <span style="color:red;">[DATE]</span><span style="color:#1F4E79;">&nbsp;</span>I must regrettably postpone the install.&nbsp;</span></span></p> 
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Your equipment requires the following:&nbsp;</span></span></p> 
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong><u>Bunn TF Brewer:</u></strong></span></span></p> 
+  <span style="font-size:14px;"><img alt="BUNN TF Brewer Outlet" src="{[devName:BUNN_TF_Brewer_Outlet]}" style="max-width: 558.936px; width: 65px; height: 67px;" title="BUNN TF Brewer Outlet" /></span> 
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">L14-30&nbsp;</span></span></p> 
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">120/208-240V 30 amp with neutral and ground. Brewer must be connected to a dedicated cold water line with a shut off valve. Distance from brewer must not exceed 5 feet. See attachment.&nbsp;&nbsp;&nbsp;</span></span></p> 
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong><u>Schaerer Coffee Art Espresso Machine:</u></strong></span></span></p> 
+  <span style="font-size:14px;"> <img alt="Coffee Art Outlet" src="{[devName:Coffee_Art_Outlet_Png]}" style="max-width: 558.936px; width: 65px; height: 67px;" title="Coffee Art Outlet" /></span> 
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Three-wire, twist-lock 220V outlet with 30 amp breaker. All water lines must be <u>dedicated</u> (not shared) 3/8” <strong><em>cold</em></strong> water lines with shutoff valves. Some jurisdictions require Back Flow Preventers, which if required, must be installed by your plumber. See attachment.&nbsp;</span></span></p> 
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><em>*Please Note: If the technician arrives on the scheduled day and is unable to complete install due to the above requirements not being met, a site not ready fee of up to $300.00 per equipment may be assessed. Additionally, rescheduling the installation and training may take up to three weeks depending on schedule availability.</em><em><span style="color: rgb(31, 56, 100);">&nbsp;</span></em></span></span></p> 
+  <p style="text-align:center;background:#D5DCE4;"><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong><u><span style="color: black;">STAFF TRAINING</span></u></strong></span></span></p> 
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Prior to in-person training, the following tasks must be completed:&nbsp;</span></span></p> 
+  <ul style="margin-top:0in;list-style-type:circle"> 
+   <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Designate a “Brand Champion” to serve as your onsite expert for product ordering, day-to-day quality and training. They will be responsible for unpacking and setting up the espresso bar according to the Espresso Bar Set Up Guide (Attached) prior to training and should also be familiar with our website.</span></span></li> 
+  </ul> 
+  <ul style="margin-top:0in;list-style-type:circle"> 
+   <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color: windowtext;">Register on our Customer Portal,&nbsp;</span><a href="https://www.nestlecoffeepartnerssl.com/"><span style="color:#2980b9;">https://www.nestlecoffeepartnerssl.com/</span></a><span style="color: windowtext;">,&nbsp;</span><span style="color: windowtext;">using your account number which is&nbsp;</span><span style="color: windowtext;">{{{Account.SAP_Ext_ID__c}}}.</span><span style="color: windowtext;">&nbsp;A guide to registering is attached.</span></span></span></li> 
+  </ul> 
+  <ul style="margin-top:0in;list-style-type:circle"> 
+   <li><span style="font-family:     &quot;Arial&quot;,sans-serif;">To ensure success, Online Training is <strong><em><u>required</u></em></strong> for all staff prior to in-person training. At a minimum, please complete the “Espresso”, “Brewed Coffee” and “Frappuccino” curriculum. A guide to assigning training is attached.&nbsp;</span></li> 
+  </ul> 
+  <p style="margin-left:.5in;"><span style="font-family:&quot;Arial&quot;,sans-serif;">*** <em>A manager must register each participant. Please allow 24 hours for participants to be registered in the system prior to accessing training</em><em>. ***&nbsp;</em></span></p> 
+  <ul style="margin-top:0in;list-style-type:circle"> 
+   <li><span style="font-family:     &quot;Arial&quot;,sans-serif;">In-person training will take 4 - 5 hours. A manager must attend.</span></li> 
+  </ul> 
+  <ol style="list-style-type:circle"> 
+   <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Supplies needed for training: &nbsp;</span></span> 
+    <ul style="list-style-type:disc"> 
+     <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Ice</span></span></li> 
+     <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">2% Milk (2 gallons)</span></span></li> 
+     <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Whole milk (2 gallons)</span></span></li> 
+     <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Heavy Whipping Cream (1 quart)</span></span></li> 
+     <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Clean bar towels and sanitizer bucket</span></span></li> 
+     <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Permanent Marker for each employee&nbsp;&nbsp;</span></span></li> 
+    </ul> </li> 
+  </ol> 
+  <p style="text-align:center;background:#D5DCE4;"><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong><u><span style="color: black;">ADDITIONAL ACCOUNT INFORMATION</span></u></strong></span></span></p> 
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">See the attached “Key Contact Form” for important contacts, information on ordering, shipments, equipment service, etc.</span></span></p> 
+  <ul style="margin-top:0in;list-style-type:circle"> 
+   <li><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color: windowtext;">Your Sr. Representative Inside Sales is&nbsp;</span><span style="color: red;">[INSERT NAME]</span><span style="color: windowtext;">. They are a valuable resource for urgent or unusual requests. Their contact information is in the attached Account Contacts Form along with other important contacts and account information.</span></span></span></li> 
+  </ul> 
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;">Thank you for your partnership! I look forward to working with you and your staff. Please do not hesitate to reach out with any questions or if I can be of any assistance.&nbsp;</span></span></p> 
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong><u><span style="color: rgb(31, 78, 121); background: yellow;">BELOW FOR SPECIALIST REFERENCE ONLY!!! REMOVE BELOW BEFORE SENDING TO CUSTOMER!!!!</span></u></strong></span></span></p> 
+  <p><span style="font-size:14px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong><u>Things to attach:</u></strong></span><br /> <span style="font-family:Arial,Helvetica,sans-serif;">Pre-install checklists</span><br /> <span style="font-family:Arial,Helvetica,sans-serif;">Espresso Set up guide</span><br /> <span style="font-family:Arial,Helvetica,sans-serif;">Website Registration Job Aid</span><br /> <span style="font-family:Arial,Helvetica,sans-serif;">LMS Job Aid- Manager and Trainee Guide</span><br /> <span style="font-family:Arial,Helvetica,sans-serif;">Email Order Form</span><br /> <span style="font-family:Arial,Helvetica,sans-serif;">Key Contact Form</span></span></p> 
+ </body>
+</html>

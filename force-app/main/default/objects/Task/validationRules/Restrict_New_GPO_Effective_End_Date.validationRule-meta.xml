@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_New_GPO_Effective_End_Date</fullName>
+    <active>true</active>
+    <description>Created as part of NCPSL 8565</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF( RecordType.DeveloperName = &apos;Task&apos;,
+AND(NOT(ISBLANK( New_GPO_Effective_Start_Date__c )) , NOT( New_GPO_Effective_End_Date__c  &gt;=  New_GPO_Effective_Start_Date__c ))
+,false)
+)</errorConditionFormula>
+    <errorMessage>New GPO&apos;s Effective End Date must be after the Effective Start Date.</errorMessage>
+</ValidationRule>

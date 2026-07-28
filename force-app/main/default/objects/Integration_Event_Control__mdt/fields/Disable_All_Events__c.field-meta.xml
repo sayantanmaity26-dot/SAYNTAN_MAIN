@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Disable_All_Events__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>During data loads, This is a field the data loader toggles this to TRUE to stop publishing. This is a guardrail because orgs can hit Platform Event publish/delivery allocations under heavy update volumes</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Disable All Events</label>
+    <type>Checkbox</type>
+</CustomField>

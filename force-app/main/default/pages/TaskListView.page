@@ -1,0 +1,41 @@
+<apex:page standardController="Task" recordSetVar="Cs" extensions="TaskListViewController" lightningStylesheets="True">
+    <apex:form >  
+        <apex:pageBlock title="Mass Update Tasks" mode="edit">
+            <apex:pageMessages id="showmsg"></apex:pageMessages>
+            <div align = "center" id="errMsg" style = "Color:red"> </div>
+	
+            <apex:pageBlockSection columns="3" showHeader="true" title="Edit Tasks"  rendered="{!NOT(isNoRecords)}" >
+                <apex:inputField value="{!task.OwnerId}" required="false"  id="ownerid"/>
+                <apex:inputField value="{!task.Status}" required="false" id="status"/>
+            </apex:pageBlockSection>
+            
+            <div align="center" draggable="false" >
+                 <apex:commandButton onclick="checkInput();" value="Save" action="{!save}" rendered="{!NOT(isNoRecords)}"/>
+                <apex:commandButton value="Cancel" action="{!cancel}" rendered="{!NOT(isNoRecords)}"/>
+            </div>
+            
+            <div align="center" style = "Color:red; font-weight: bold; font-size:14px">
+                <apex:outputText rendered="{!isNoRecords}"> Please select at least 1 record to update </apex:outputText> 
+            </div>
+            <br></br>
+            <div align="center">
+                <apex:commandButton value="OK" action="{!cancel}" rendered="{!isNoRecords}"/>
+            </div>
+        </apex:pageBlock>
+        
+    </apex:form>
+    <script type="text/javascript">
+function checkInput(){
+    var ownerid = document.querySelector("[id$='ownerid']").value;
+    var status = document.querySelector("[id$='status']").value;
+    
+    if(ownerid.length == 0 && status.length == 0){
+        document.getElementById("errMsg").innerHTML="Please enter at least 1 field value to proceed with update";
+    event.preventDefault();
+        return true;
+    }else{
+        document.getElementById("errMsg").innerHTML=""; 
+    }
+}
+</script> 
+</apex:page>

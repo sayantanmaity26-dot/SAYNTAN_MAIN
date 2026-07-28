@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NCP_Restrict_Edit_to_Pricing_Fields</fullName>
+    <active>true</active>
+    <description>Created as part of NCPSL-3549</description>
+    <errorConditionFormula>IF(NOT(BypassValidationForFlow__c),IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Account.RecordType_Name__c , RecordType.DeveloperName ) ,
+AND(
+NOT($Permission.NCP_Update_Pricing_Fields),
+RecordType.DeveloperName =&apos;Customer_SAP&apos;,
+OR( ISCHANGED(Brands__c) ,
+ISCHANGED( Approved_For_Frapp__c))
+),false)),false)</errorConditionFormula>
+    <errorMessage>You are not authorized to update the Brands or Approved for Frappuccino? fields once an Account has been onboarded. If updates are needed for these fields, please log an Update Pricing or Authorizations Task.</errorMessage>
+</ValidationRule>

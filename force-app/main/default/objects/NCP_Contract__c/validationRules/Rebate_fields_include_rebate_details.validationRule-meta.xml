@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Rebate_fields_include_rebate_details</fullName>
+    <active>true</active>
+    <description>as per ncpsl-9827</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,IF( AND(INCLUDES( Rebates__c , &apos;Coffee/Volume Rebate&apos;), ISBLANK( Coffee_Volume_Rebate_lb__c ) ), true,
+IF( AND(INCLUDES( Rebates__c , &apos;Growth Rebate&apos;), ISBLANK( Notes_Other_Rebates__c ) ) ,
+true, IF(AND(INCLUDES( Rebates__c , &apos;Non-Coffee Rebate&apos;), ISBLANK( Non_Coffee_Rebate__c )), true, false) ) ))</errorConditionFormula>
+    <errorMessage>After completing the Rebates field, please include rebate details in the corresponding Coffee/Volume Rebate ($/lb) or Non-Coffee Rebate (%) field. If you selected Growth Rebate, include details in the Notes/Other (Rebates) field.</errorMessage>
+</ValidationRule>

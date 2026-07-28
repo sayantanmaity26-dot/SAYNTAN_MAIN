@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Maintenance Planning Plant --></label>
+    <name>Maintenance_Planning_Plant__c</name>
+    <picklistValues>
+        
+            <masterLabel>Duke</masterLabel>
+        
+            <translation><!-- Duke --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Geodis - NV</masterLabel>
+        
+            <translation><!-- Geodis - NV --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Geodis - TN</masterLabel>
+        
+            <translation><!-- Geodis - TN --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Virtual for Drop Ship</masterLabel>
+        
+            <translation><!-- Virtual for Drop Ship --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

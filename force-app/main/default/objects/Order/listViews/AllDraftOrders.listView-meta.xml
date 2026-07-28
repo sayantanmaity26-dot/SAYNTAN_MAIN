@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AllDraftOrders</fullName>
+    <columns>Salesforce_Order_Number__c</columns>
+    <columns>SALES.ACCOUNT.NAME</columns>
+    <columns>ORDERS.EFFECTIVE_DATE</columns>
+    <columns>ORDERS.STATUS</columns>
+    <columns>ORDERS.TYPE</columns>
+    <columns>Order_Description__c</columns>
+    <columns>PO_Order_Type__c</columns>
+    <columns>Grand_Total__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        
+            <field>ORDERS.STATUS</field>
+        
+            <operation>equals</operation>
+        
+            <value>Draft,Ready to Submit</value>
+        
+        </filters>
+    <label>All Draft Orders</label>
+</ListView>

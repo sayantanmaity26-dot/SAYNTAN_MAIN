@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Checklist_PowerForm_URL__c</fullName>
+    <description>To capture the URL link received from Power Form</description>
+    <externalId>false</externalId>
+    <label>Checklist PowerForm URL</label>
+    <length>3000</length>
+    <trackHistory>false</trackHistory>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

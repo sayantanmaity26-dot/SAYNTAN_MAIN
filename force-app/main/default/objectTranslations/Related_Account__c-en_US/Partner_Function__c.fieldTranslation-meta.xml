@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Role --></label>
+    <name>Partner_Function__c</name>
+    <picklistValues>
+        
+            <masterLabel>Bill To</masterLabel>
+        
+            <translation><!-- Bill To --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Distributor</masterLabel>
+        
+            <translation><!-- Distributor --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Payer</masterLabel>
+        
+            <translation><!-- Payer --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Ship To</masterLabel>
+        
+            <translation><!-- Ship To --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Sold To</masterLabel>
+        
+            <translation><!-- Sold To --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

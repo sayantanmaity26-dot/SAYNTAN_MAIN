@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Validate_if_quantity_is_decimal</fullName>
+    <active>true</active>
+    <description>Checks if the quantity entered is of decimal value. Created for NCPSL-15107</description>
+    <errorConditionFormula>IF((MOD( Quantity ,1)&lt;&gt; 0), true, false)</errorConditionFormula>
+    <errorDisplayField>Quantity</errorDisplayField>
+    <errorMessage>Can&apos;t save order products with decimal quantities: Quantity</errorMessage>
+</ValidationRule>

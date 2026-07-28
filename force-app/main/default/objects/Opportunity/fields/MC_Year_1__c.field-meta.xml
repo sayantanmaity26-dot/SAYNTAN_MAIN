@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MC_Year_1__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>Marginal Contribution (as a % of NPS) - MC is your NNS minus COGS, variable distribution expense, &amp; royalties. That dollar as a % of NPS is the MC %.</inlineHelpText>
+    <label>MC% Year 1</label>
+    <precision>4</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Percent</type>
+</CustomField>

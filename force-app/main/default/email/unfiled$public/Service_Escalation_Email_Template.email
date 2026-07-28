@@ -1,0 +1,14 @@
+Account Name: {!Case.Account}
+SAP ID: {!Case.SAP_ID__c}
+Trade Asset: {!Case.Trade_Asset__c}
+MFG Serial Number: {!Case.MFG_Serial_Number__c}
+Manufacturer: {!Case.Manufacturer__c}
+Asset Location if available: {!Case.Asset_Location_if_available__c}
+Contact Name: {!Case.Contact}
+Contact Email: {!Contact.Email}
+Contact Phone: {!Contact.Phone}
+Case Description: {!Case.Description}
+Vendor: {!Case.Vendor__c}
+Vendor Case/Work Order: {!Case.Vendor_Case_Work_Order__c}
+
+{!Case.Thread_Token}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>This custom metadata type is used to identify which Order and Quote record types are related to finished goods (FG) vs trade assets (TA) within custom logic, for example the pricing and listing check functionality called during order/Quote cloning and basket operations.</description>
+    <label>NCP Order &amp; Quote Type Aggregator</label>
+    <pluralLabel>NCP Order &amp; Quote Type Aggregators</pluralLabel>
+    <visibility>Public</visibility>
+</CustomObject>

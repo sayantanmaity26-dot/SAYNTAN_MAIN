@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CustomPermission xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <description>Allows users to resubmit orders, meaning they can change the status of the orders from Submitted to Ready to Submit and then back to Sending to SAP so that CPI can pickup the order for further processing. NCPSL-15715</description>
+    
+    <isLicensed>false</isLicensed>
+    
+    <label>NCP Order Resubmission Custom Permission</label>
+    
+</CustomPermission>

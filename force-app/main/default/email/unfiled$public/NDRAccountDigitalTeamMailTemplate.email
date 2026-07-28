@@ -1,0 +1,21 @@
+<html>
+<head>
+	<title></title>
+</head>
+<body style="height: auto; min-height: auto;">
+<p>Hi Digital Team,</p>
+
+<p>NDR has been submitted on Account. Please perform the hierarchy steps if needed.</p>
+
+<ul>
+	<li><strong>SFID:</strong> {Account.SFID}</li>
+	<li><strong>Customer Name:</strong> <a href="https://yourInstance.salesforce.com/{{Account.Id}}"> {Account.Name}</a></li>
+	<li><strong>Customer Number:&nbsp;</strong>{Account.SAP_Ext_ID__c}</li>
+	<li><strong>Shipping Address:</strong> {Account.ShippingStreet}&nbsp;{Account.ShippingCity}&nbsp;{Account.ShippingState} {Account.ShippingPostalCode} {Account.ShippingCountry}</li>
+	<li><strong>Banner:&nbsp;</strong>{Account.Banner__c}</li>
+	<li><strong>Pricing Notes:</strong> {{Account.Pricing_Notes__c}}</li>
+</ul>
+
+<p>Thank you</p>
+</body>
+</html>

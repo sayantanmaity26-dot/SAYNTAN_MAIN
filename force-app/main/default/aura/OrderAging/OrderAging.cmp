@@ -1,0 +1,201 @@
+<aura:component implements="flexipage:availableForAllPageTypes" access="global" controller="OrderController">
+    <aura:attribute type="Order[]" name="accs"></aura:attribute>
+    <aura:attribute type="String" name="domain"></aura:attribute>
+    <aura:attribute type="List" name="columns"></aura:attribute>
+    <aura:attribute name="selectedCount" type="integer" default="0"/>
+    <aura:attribute name="showDetail" type="Boolean" default="false" />
+    <aura:attribute name="showfilter" type="Boolean" default="false" />
+    <aura:attribute name="datefrom" type="Date" />
+    <aura:attribute name="dateto" type="Date" />
+    <aura:attribute name="OrderStatus" type="List" />
+    <aura:attribute name="today" type="Date" />
+    <aura:attribute name="options" type="List" default="[
+                                                        { label: 'Sending to SAP', value: 'Sending to SAP' },
+                                                        { label: 'Submitted', value: 'Submitted' },
+                                                        { label: 'Created', value: 'Created' },
+                                                        { label: 'In Preparation', value: 'In Preparation' },
+                                                        { label: 'Shipped/Retrieved', value: 'Shipped/Retrieved' },
+                                                        { label: 'Invoiced', value: 'Invoiced' }]"/>
+    <aura:attribute name="spinner" type="boolean" default="FALSE"/>
+    
+    <!--aura handler with waiting and donewaiting events-->
+    <aura:handler event="aura:waiting" action="{!c.showSpinner}"/>
+    <aura:handler event="aura:doneWaiting" action="{!c.hideSpinner}"/>
+    <aura:handler  name="init" value="{!this}" action="{!c.doinit}"/>
+    
+    <!--loading spinner start-->
+    <aura:if isTrue="{!v.spinner}">
+        <div aura:id="spinnerId" class="slds-spinner_container">
+            <div class="slds-spinner--brand  slds-spinner slds-spinner--large slds-is-relative" role="alert">
+                <span class="slds-assistive-text">Loading...</span>
+                <div class="slds-spinner__dot-a"></div>
+                <div class="slds-spinner__dot-b"></div>
+            </div>
+        </div>
+    </aura:if>
+    <!-- Loading spinner end-->
+    <!-- Aura Component Block Start -->
+    <!--<div class="slds-grid" style="height:300px; overflow:auto !important;">-->
+    <div class="slds-m-around_medium ">
+        <div class="slds-page-header">
+            <br/>
+            <div class="slds-text-heading_large slds-text-align_center"><b><u>ORDER AGING REPORT&nbsp;<ui:outputDate value="{!v.today}" /></u></b></div>
+            <div class="slds-text-title slds-text-align_right"><b>Version: V1.0</b></div>
+            <br></br>
+            <div class="slds-align_absolute-cente">
+                <p class="slds-page-header__title slds-truncate" title=""><lightning:buttonIcon iconName="utility:filter" variant="brand" onclick="{! c.displayfilter}" alternativeText="filter
+                                                                                                                                                                                         " title="filter"/>&nbsp;&nbsp;&nbsp;Click to open Filter Menu</p>
+                <br/>
+                <aura:if isTrue="{!v.showfilter}">
+                    <div class="slds-text-heading_medium slds-text-align_center"><b>Enter Order Filter Condition</b></div><br/><br/>
+                    <div class="slds-grid">
+                        <div class="slds-col">
+                            <lightning:input type="date" aura:id="OrderDateFrom" label="Order Date From" class="field" value="{!v.datefrom}" displayDatePicker="true" /> 
+                        </div>&nbsp;&nbsp;
+                        <div class="slds-col">
+                            <lightning:input type="date" aura:id="OrderDateTo" label="Order Date To" class="field" value="{!v.dateto}" displayDatePicker="true"  />
+                        </div>
+                    </div>
+                    <lightning:dualListbox
+                                           aura:id="OrderStatusId"
+                                           label= "Order Status"
+                                           sourceLabel="Available"
+                                           selectedLabel="Selected"
+                                           fieldLevelHelp="Select your preferred Order Status"
+                                           options="{!v.options}"
+                                           onchange="{! c.handleChange }"
+                                           value="{!v.OrderStatus}"/>
+                    <br/>
+                    <div class="slds-grid slds-grid--align-end"> 
+                        <br/>
+                        <lightning:button variant="brand"  onclick="{!c.Find}">Find</lightning:button>
+                    </div>
+                </aura:if>
+            </div>
+        </div>
+        <aura:if isTrue="{!v.showDetail}">
+            <div> 
+                <lightning:card><div class="slds-text-heading_medium slds-text-align_center"><u><b>Pending Order Details</b></u></div><br/><br/></lightning:card>
+                <div class="slds-grid" style="height:300px; overflow:auto !important;">
+                    <table class="slds-table slds-table--bordered slds-table--cell-buffer ">
+                        <thead>
+                            <tr class="slds-text-title--caps">
+                                <th style="width:3.25rem;" class="slds-text-align--right">
+                                    <div class="slds-form-element">
+                                        <div class="slds-form-element__control">
+                                            <label class="slds-checkbox">
+                                                <!--header checkbox for select all-->
+                                                <ui:inputCheckbox aura:id="box3" change="{!c.selectAll}" name ="box3"/>
+                                                <span class="slds-checkbox--faux"></span>
+                                                <span class="slds-form-element__label text"></span>
+                                            </label>
+                                        </div>
+                                    </div>
+                                </th>
+                                <th>
+                                    <span class="slds-truncate" title="SalesforceOrderNumber">Salesforce Order Number</span>
+                                </th>
+                                <th>
+                                    <span class="slds-truncate" title="Account Name">Account Name</span>      
+                                </th>
+                                <th>       
+                                    <span class="slds-truncate" title="SAP ID">SAP ID</span>
+                                </th>
+                                <th >
+                                    <div class="slds-truncate" title="Status">Status</div>
+                                </th>
+                                <th >
+                                    <div class="slds-truncate" title="Order Type">Order Type</div>
+                                </th>
+                                <th >
+                                    <div class="slds-truncate" title="Order Date/Time">Order Date/Time</div>
+                                </th>
+                                <th >
+                                    <div class="slds-truncate" title="Requested Delivery Date">Requested Delivery Date</div>
+                                </th>
+                                <th >
+                                    <div class="slds-truncate" title="Time (hrs) Since Order">Time (hrs) Since Order</div>
+                                </th>
+                                <th >
+                                    <div class="slds-truncate" title="Time (hrs) Since Order">Total Item Count</div>
+                                </th>
+                            </tr>
+                        </thead>
+                        <!--table body start, 
+         Iterate contact list as a <tr>
+         -->
+                        <tbody>
+                            <aura:iteration items="{!v.accs}" var="con">
+                                <tr>
+                                    <td scope="row" class="slds-text-align--right" style="width:3.25rem;">
+                                        <div class="slds-form-element">
+                                            <div class="slds-form-element__control">
+                                                <label class="slds-checkbox">
+                                                    <ui:inputCheckbox text="{!con.Id}" aura:id="boxPack" value="" change="{!c.checkboxSelect}" name ="boxPack"/>
+                                                    <span class="slds-checkbox--faux"></span>
+                                                    <span class="slds-form-element__label text"></span>
+                                                </label>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    
+                                    <td scope="row">
+                                        <div class="slds-truncate"  title="{!con.Order_Number__c}"><a data-id="{!con.Id}" onclick="{!c.handleClick}">{!con.Order_Number__c}</a>
+                                        </div>
+                                    </td>
+                                    <td scope="row">
+                                        <div class="slds-truncate " title="{!con.Account_Name__c}">{!con.Account_Name__c}</div>
+                                    </td>
+                                    <td scope="row">
+                                        <div class="slds-truncate" title="{!con.Account.SAP_Ext_ID__c}">{!con.Account.SAP_Ext_ID__c}</div>
+                                    </td>
+                                    <td scope="row">
+                                        <div class="slds-truncate" title="{!con.Status}">{!con.Status}</div>
+                                    </td>
+                                    <td scope="row">
+                                        <div class="slds-truncate" title="{!con.Type}">{!con.Type}</div>
+                                    </td>
+                                    <td scope="row">
+                                        <div class="slds-truncate" title="{!con.Order_Date_Time__c}">
+                                            <p><lightning:formattedDateTime value="{!con.Order_Date_Time__c}" year="numeric" month="numeric" day="numeric" hour="2-digit"
+                                                                            minute="2-digit" timeZone="UTC" timeZoneName="short" hour12="false"/></p>  
+                                        </div>
+                                    </td>
+                                    <td scope="row">
+                                        <div class="slds-truncate" title="{!con.Requested_Delivery_Date__c}">{!con.Requested_Delivery_Date__c}</div>
+                                    </td>
+                                    <td scope="row">
+                                        <div class="slds-truncate" title="{!con.Time_hrs_Since_Order_was_Submitted__c}">{!con.Time_hrs_Since_Order_was_Submitted__c}</div>
+                                    </td>
+                                    
+                                    <td scope="row">
+                                        <div class="slds-truncate" title="{!con.Time_hrs_Since_Order_was_Submitted__c}">{!con.Total_Items__c}</div>
+                                    </td>
+                                </tr>
+                            </aura:iteration>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="slds-page-header">
+                    <div class="slds-grid slds-wrap "> 
+                        <div class="slds-col slds-size_11-of-12">
+                            <span class="slds-badge">Selected Order:{!v.selectedCount}</span>
+                        </div>
+                        <div class="slds-col slds-size_1-of-12">
+                            <lightning:button variant="brand"  disabled ="{!equals(v.selectedCount,0)}" onclick="{!c.myAction}">Submit</lightning:button>
+                        </div>
+                    </div>
+                </div>    
+            </div>
+            <aura:set attribute="else">
+                <!--False -->
+                <lightning:card>
+                    <aura:set attribute="footer">
+                        <span class="slds-badge slds-text-heading_medium slds-badge_inverse">No Pending Order at this Moment</span>
+                    </aura:set>
+                </lightning:card>
+            </aura:set>
+        </aura:if>
+    </div>
+    <!-- Aura Component Block END -->
+</aura:component>

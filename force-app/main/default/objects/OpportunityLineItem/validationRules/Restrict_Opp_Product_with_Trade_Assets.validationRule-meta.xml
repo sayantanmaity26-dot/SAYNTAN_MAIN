@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Opp_Product_with_Trade_Assets</fullName>
+    <active>true</active>
+    <description>Added Validation rule for the story NCPSL-22049</description>
+    <errorConditionFormula>IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+AND(OR(ISPICKVAL(Product2.Material_Type__c, &apos;ZGNV&apos;)|| ISPICKVAL(Product2.Material_Type__c, &apos;DIEN&apos;)|| ISPICKVAL(Product2.Material_Type__c, &apos;UNBW&apos;)|| ISPICKVAL(Product2.Material_Type__c, &apos;ZTAS&apos;)),Comped__c==True))</errorConditionFormula>
+    <errorMessage>The selected line item cannot be comped.</errorMessage>
+</ValidationRule>

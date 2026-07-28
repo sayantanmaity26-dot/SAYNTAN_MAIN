@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Off_Pricing_Non_Coffee_WMPIC__c</fullName>
+    <description>Created as a part of AZDO : 1456695</description>
+    <externalId>false</externalId>
+    <inlineHelpText>If the customer is said to receive % Off List, please include the discounted percentage.</inlineHelpText>
+    <label>% Off Pricing (Non-Coffee)</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>Off_Pricing</valueSetName>
+    </valueSet>
+</CustomField>

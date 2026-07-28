@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FieldSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>General_Required</fullName>
+    <description>QA Survey creation w/ image upload</description>
+    <displayedFields>
+        
+            <field>Plexi_Cube_Risers_Cup_Holder_Clean__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Branded_Hot_Cup_Sleeve_White_Lid_Used__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Branded_Plastic_Cup_Flat_Dome_Lid_Used__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Brand_Marketing_Current_Approved__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Menu_Board_is_Properly_Branded__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Aware_of_Operator_Website_Resources__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>POS_Order_Area_Accessible_Clean__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Only_SBUX_Beverages_in_Branded_Cups__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Presenting_Premium_Customer_Experience__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Comments_General__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>false</isRequired>
+        
+        </displayedFields>
+    <label>General (Required)</label>
+</FieldSet>

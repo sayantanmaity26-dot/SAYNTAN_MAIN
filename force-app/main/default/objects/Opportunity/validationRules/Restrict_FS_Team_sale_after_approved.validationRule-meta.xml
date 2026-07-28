@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_FS_Team_sale_after_approved</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c, $Profile.Name),false,
+IF(AND($Permission.Restrict_After_Ready_for_review_stage,RecordType.DeveloperName =&apos;Contract_Opportunity&apos;),
+IF(
+OR(
+ISPICKVAL(StageName,&apos;Prepare Contract&apos;),ISPICKVAL(StageName,&apos;Negotiating&apos;),ISPICKVAL(StageName,&apos;Signed&apos;),ISPICKVAL(StageName,&apos;Opportunity-Lost&apos;),
+ISPICKVAL(PRIORVALUE(StageName),&apos;Prepare Contract&apos;),ISPICKVAL(PRIORVALUE(StageName),&apos;Negotiating&apos;),ISPICKVAL(PRIORVALUE(StageName),&apos;Signed&apos;),ISPICKVAL(PRIORVALUE(StageName),&apos;Opportunity-Lost&apos;)
+),
+OR(
+AND(NOT(OR(AND($User.Id = OwnerId,ISPICKVAL(StageName,&apos;Negotiating&apos;)),AND($User.Id = OwnerId,ISPICKVAL(PRIORVALUE(StageName),&apos;Negotiating&apos;)))),ISCHANGED(Opportunity_Lost_Reason__c )),
+ISCHANGED(Purpose_of_Request__c),ISCHANGED(Notes_Purpose_of_Request__c),ISCHANGED(Contract_End_Date__c),ISCHANGED(Customer_Legal_Name__c),ISCHANGED(DBA__c),
+ISCHANGED(Street_Address__c),ISCHANGED(City_State_Zip__c),ISCHANGED(Contract_Start_Date__c),ISCHANGED(Include_one_year_automatic_renewal__c),ISCHANGED(Approved_Accounts__c),
+ISCHANGED(Non_Controlled_Accounts__c),ISCHANGED(Any_Accounts_not_controlled_by_Customer__c),ISCHANGED(Customer_exclusive_with_NCP_SL__c),ISCHANGED(In_room_exception__c),ISCHANGED(Other_exceptions__c),
+ISCHANGED(Notes_Other_exceptions__c),ISCHANGED(Base_Quantity_Required__c),ISCHANGED(Amount_and_Type_of_Products__c),ISCHANGED(Starbucks_Discount__c),ISCHANGED(Starbucks_Discount__c),
+ISCHANGED(Solutions_Lab_Select_Discount__c),ISCHANGED(Other_Discounts__c),ISCHANGED(Volume_Allowance__c),ISCHANGED(Notes_Volume_Allowance__c),ISCHANGED(Partnership_Allowance__c),
+ISCHANGED(Notes_Partnership_Allowance__c),ISCHANGED(Growth_Allowance__c),ISCHANGED(Notes_Growth_Allowance__c),ISCHANGED(Other_Allowance__c),ISCHANGED(Notes_Other_Allowance__c),
+ISCHANGED(Standard_Loaned_Equipment_Min_Volume__c),ISCHANGED(Alternative_Minimum_Requirement__c),ISCHANGED(Additional_Terms__c),ISCHANGED(Opportunity_Detail__c),ISCHANGED(NNS__c),
+ISCHANGED(LPI_Coffee_Discount_Rate__c),ISCHANGED(Total_Discount_Rate__c),ISCHANGED(Contribution__c),ISCHANGED(OP1__c),ISCHANGED(Opportunity_Overview__c),
+ISCHANGED(Type__c),ISCHANGED(Duration_e_g_3_years__c),ISCHANGED(First_Year_Revenue__c),ISCHANGED(Total_Contract_Revenue__c),ISCHANGED(Other_Trade_Terms__c),
+ISCHANGED(Contract_Modifications__c),ISCHANGED(Opportunity_Type__c),ISCHANGED(CloseDate),ISCHANGED(Name),ISCHANGED(LeadSource),
+ISCHANGED(Purpose_of_Request__c),ISCHANGED(AccountId),ISCHANGED( SBC_Discount__c ),ISCHANGED(Venue__c),
+ISCHANGED(Total_Discount_Rate_PageLayout__c),ISCHANGED(NPS_Total_Term__c),ISCHANGED(Total_Customer_Trade_Year_1__c),ISCHANGED(Total_Customer_Trade_Total_Term__c),ISCHANGED(Total_Allowances_Rate_Year_1__c),ISCHANGED(Total_Allowances_Rate_Total_Term__c),ISCHANGED(NNS_Year_1__c),ISCHANGED(NNS_Total_Term__c),ISCHANGED(MC_Year_1__c),ISCHANGED(MC_Total_Term__c),      
+OR(
+AND($User.Id = OwnerId,ISCHANGED(StageName),ISPICKVAL(StageName,&apos;Target&apos;)),
+AND($User.Id = OwnerId,ISCHANGED(StageName),ISPICKVAL(StageName,&apos;Working&apos;)),
+AND($User.Id = OwnerId,ISCHANGED(StageName),ISPICKVAL(StageName,&apos;Proposed&apos;)),
+AND($User.Id = OwnerId,ISCHANGED(StageName),ISPICKVAL(StageName,&apos;Ready for Review&apos;))
+)
+)
+,
+false)
+,false))</errorConditionFormula>
+    <errorMessage>Once a Contract Opportunity is moved past the Ready for Review Stage, only the Legal team or your Manager can update it.</errorMessage>
+</ValidationRule>

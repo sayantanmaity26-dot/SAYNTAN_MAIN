@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Notes_Partnership_Allowance_is_Required</fullName>
+    <active>true</active>
+    <description>If Yes is selected on field,Partnership Allowance?, user should provide the value in the field, Notes: Partnership Allowance?</description>
+    <errorConditionFormula>IF( CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c, $Profile.Name),
+false,
+AND(
+RecordType.DeveloperName = &apos;Contract_Opportunity&apos;,
+AND(ISPICKVAL(Partnership_Allowance__c , &apos;Yes&apos;),ISBLANK( Notes_Partnership_Allowance__c))
+)
+)</errorConditionFormula>
+    <errorDisplayField>Notes_Partnership_Allowance__c</errorDisplayField>
+    <errorMessage>If Yes is selected as Partnership Allowance?, please provide additional information.</errorMessage>
+</ValidationRule>

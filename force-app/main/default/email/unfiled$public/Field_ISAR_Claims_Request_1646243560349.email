@@ -1,0 +1,9 @@
+<html>
+ <head>
+  <title></title>
+ </head>
+ <body style="height: auto; min-height: auto;">
+  <p><img alt="email header_NPS_1342x107" src="{[devName:email_header_NPS_1342x1072]}" title="email header_NPS_1342x107" /></p>
+  <p style="text-align: justify;">Hello Claims Team,&nbsp;<br /> <br /> Please process the attached claim. &nbsp;<br /> <br /> &nbsp;<br /> Thank you for your partnership, &nbsp;<br /> <br /> <br /> {{{Sender.FirstName}}} {{{Sender.LastName}}}&nbsp;<br /> <br /> {{{Sender.Title}}}&nbsp;<br /> <br /> {{{Sender.Email}}}&nbsp;<br /> <br /> &nbsp;<br /> (Ref: {{{Account.Id}}})&nbsp;</p>
+ </body>
+</html>

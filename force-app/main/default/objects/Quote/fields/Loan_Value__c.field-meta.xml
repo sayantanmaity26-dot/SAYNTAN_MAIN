@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Loan_Value__c</fullName>
+    <description>Created as part of NCPSL 3424</description>
+    <externalId>false</externalId>
+    <label>Loan Value</label>
+    <summarizedField>QuoteLineItem.SAP_Line_Total_Price_Order__c</summarizedField>
+    <summaryFilterItems>
+        
+            <field>QuoteLineItem.Ownership_Status__c</field>
+        
+            <operation>equals</operation>
+        
+            <value>Loan</value>
+        
+        </summaryFilterItems>
+    <summaryFilterItems>
+        
+            <field>QuoteLineItem.Comped__c</field>
+        
+            <operation>equals</operation>
+        
+            <value>False</value>
+        
+        </summaryFilterItems>
+    <summaryForeignKey>QuoteLineItem.QuoteId</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <type>Summary</type>
+</CustomField>

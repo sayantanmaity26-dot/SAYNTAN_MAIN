@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PricingNotesRestrictionWorkPlace</fullName>
+    <active>true</active>
+    <description>Created as a part of AZDO:1456695</description>
+    <errorConditionFormula>IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name)
+,false,
+IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Corporate_Summary.RecordType_Name__c , RecordType.DeveloperName ),
+OR( 
+AND(ISBLANK(Pricing_Notes_WPMP__c),ISPICKVAL(Off_Pricing_Non_Coffee_WMPIC__c ,&apos;Other, Enter Pricing Notes Comments&apos;)),
+AND(ISBLANK(Pricing_Notes_WPMP__c),ISPICKVAL(Off_Pricing_Coffee_WMPIC__c ,&apos;Other, Enter Pricing Notes Comments&apos;))
+),false))</errorConditionFormula>
+    <errorDisplayField>Pricing_Notes_WPMP__c</errorDisplayField>
+    <errorMessage>Complete Pricing Notes when &quot;Other&quot; is selected.</errorMessage>
+</ValidationRule>

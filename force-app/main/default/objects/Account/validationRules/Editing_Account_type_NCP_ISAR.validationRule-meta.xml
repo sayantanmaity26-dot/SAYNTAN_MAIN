@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Editing_Account_type_NCP_ISAR</fullName>
+    <active>true</active>
+    <description>Created as a Part of NCPSL-17188</description>
+    <errorConditionFormula>IF(OR(
+
+        CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c, $Profile.Name),
+
+        $Permission.Enable_Account_SAP_ID
+
+    ),
+
+    false,
+
+    IF($Profile.Name &lt;&gt; &quot;NCP ISAR&quot;,
+
+        false,
+
+        AND(
+
+            NOT ( OR(AND ( ISPICKVAL ( PRIORVALUE (Account_Type__c),&quot;Under ISAR Review&quot;),ISPICKVAL( Account_Type__c,&quot;Prospect Account&quot;)),AND ( ISPICKVAL ( PRIORVALUE (Account_Type__c),&quot;Prospect Account&quot;),ISPICKVAL( Account_Type__c,&quot;Non-SAP Account&quot;)))),
+
+            Is_Automation_Bypassed__c = false,
+
+            ISCHANGED( Account_Type__c)
+
+        )
+
+    )
+
+)</errorConditionFormula>
+    <errorMessage>Account Type can be updated to Prospect only. Please use the Send to SAP button to continue Onboarding</errorMessage>
+</ValidationRule>

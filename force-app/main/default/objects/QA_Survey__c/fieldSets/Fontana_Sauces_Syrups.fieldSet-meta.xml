@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FieldSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Fontana_Sauces_Syrups</fullName>
+    <description>QA Survey creation w/ image upload</description>
+    <displayedFields>
+        
+            <field>Sauces_Syrups_Section_Applicable__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Fontana_Brand_Only__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Fontana_Proper_Pump__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Sauces_Syrups_w_i_Date_Standards__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Sauce_in_Labled_Clean_Dated_bottles__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Using_Correct_Chocolate_Sauce__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Comments_Fontana_Sauces__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>false</isRequired>
+        
+        </displayedFields>
+    <label>Fontana Sauces &amp; Syrups</label>
+</FieldSet>

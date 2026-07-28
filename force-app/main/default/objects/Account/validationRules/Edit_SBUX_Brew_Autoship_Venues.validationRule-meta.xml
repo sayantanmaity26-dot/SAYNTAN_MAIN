@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Edit_SBUX_Brew_Autoship_Venues</fullName>
+    <active>true</active>
+    <description>&quot;SBUX Brew Only Pre-scheduled Venue&quot; is required if any of the SBUX Brew Only Pre-scheduled -Winter,spring summer,Fall,Holiday is checked.</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Account.RecordType_Name__c , RecordType.DeveloperName ) ,
+IF(OR(RecordType.DeveloperName = &apos;Prospect&apos; , RecordType.DeveloperName = &apos;Customer_SAP&apos;),
+AND(OR( Auto_SBUX_Brew_Winter__c=True , Auto_SBUX_Brew_Spring__c =True, Auto_SBUX_Brew_Summer__c =True, Auto_SBUX_Brew_Fall__c =True, 
+Auto_SBUX_Brew_Holiday__c=True), OR(NOT(Auto_SBUX_Brew_Venues__c &gt;0), ISBLANK(Auto_SBUX_Brew_Venues__c) )),false),false))</errorConditionFormula>
+    <errorMessage>SBUX Brew Only Pre-scheduled Venues is required if any of the SBUX Brew Only Pre-scheduled seasons are selected.</errorMessage>
+</ValidationRule>

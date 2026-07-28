@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Site_Not_Ready_Reason_Code__c</fullName>
+    <externalId>false</externalId>
+    <label>Site Not Ready Reason Code</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>Site: Plumbing not ready</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Site: Plumbing not ready</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Site: Electrical not ready</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Site: Electrical not ready</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Site: Counters/other feature not ready</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Site: Counters/other feature not ready</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Site: Could not find brewer/product onsite</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Site: Could not find brewer/product onsite</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Site: Under construction unable to safely complete</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Site: Under construction unable to safely complete</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>NCP: Product not onsite</fullName>
+                
+                    <default>false</default>
+                
+                    <label>NCP: Product not onsite</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>NCP: Incorrect brewer shipped</fullName>
+                
+                    <default>false</default>
+                
+                    <label>NCP: Incorrect brewer shipped</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>NCP: Brewer damaged</fullName>
+                
+                    <default>false</default>
+                
+                    <label>NCP: Brewer damaged</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>NCP: Brewer not onsite</fullName>
+                
+                    <default>false</default>
+                
+                    <label>NCP: Brewer not onsite</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>NCP: New unit failed out of box</fullName>
+                
+                    <default>false</default>
+                
+                    <label>NCP: New unit failed out of box</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>NCP: Refurb brewer QA issue</fullName>
+                
+                    <default>false</default>
+                
+                    <label>NCP: Refurb brewer QA issue</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Tech: Incorrectly identified as NR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Tech: Incorrectly identified as NR</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Tech: Did not connect w/proper Site contact</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Tech: Did not connect w/proper Site contact</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Tech: Arrived early/late and was turned away</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Tech: Arrived early/late and was turned away</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Tech: Refused safety training/or improper documentation</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Tech: Refused safety training/or improper documentation</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+</CustomField>

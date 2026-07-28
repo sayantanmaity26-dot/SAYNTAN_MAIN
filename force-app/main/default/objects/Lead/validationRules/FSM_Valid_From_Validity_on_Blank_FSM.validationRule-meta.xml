@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FSM_Valid_From_Validity_on_Blank_FSM</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+NOT( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ) ),
+CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Lead.RecordType_Name__c , $RecordType.DeveloperName ),
+OR( ISPICKVAL( FSM__c, &apos;&apos; ), ISPICKVAL( FSM__c, &apos;FSM9999&apos; ) ),
+NOT( ISBLANK( FSM_Valid_From__c ))
+)</errorConditionFormula>
+    <errorMessage>FSM Valid From date cannot be added to a Lead without an FSM.</errorMessage>
+</ValidationRule>

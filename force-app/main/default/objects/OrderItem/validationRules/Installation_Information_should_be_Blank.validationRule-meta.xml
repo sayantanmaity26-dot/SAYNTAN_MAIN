@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Installation_Information_should_be_Blank</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( OR(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )  )
+,false, AND(
+     OR(
+	Site_Not_Ready__c == True,
+ 	NOT(ISBLANK(TEXT(Site_Not_Ready_Charge__c))),
+ 	NOT(ISBLANK(TEXT( Site_Not_Ready_Reason_Code__c )))
+ 	),
+  	OR(
+	ISPICKVAL( Order.Status , &quot;Draft&quot;),
+	ISPICKVAL( Order.Status , &quot;Ready to Submit&quot;)
+ 	)
+))</errorConditionFormula>
+    <errorMessage>Site Not Ready fields should not be completed until the Order is submitted.</errorMessage>
+</ValidationRule>

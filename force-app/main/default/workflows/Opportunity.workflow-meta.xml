@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <alerts>
+        <fullName>Legal_Team</fullName>
+        <description>Legal Team</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>Legal_Team</recipient>
+            <type>group</type>
+        </recipients>
+        <senderAddress>npssalesforceadmin@us.nestle.com</senderAddress>
+        <senderType>OrgWideEmailAddress</senderType>
+        <template>unfiled$public/Email_template_Legal_Team</template>
+    </alerts>
+    <alerts>
+        <fullName>Sales_Forecast_Alert_when_Opportunity_is_in_Propose_Stage_and_a_Line_Item_is_ove</fullName>
+        <ccEmails>NPSCommercialDevelopment@us.nestle.com</ccEmails>
+        <description>Sales Forecast Alert when Opportunity is in Propose Stage and a Line Item is over $100K</description>
+        <protected>false</protected>
+        <senderAddress>npssalesforceadmin@us.nestle.com</senderAddress>
+        <senderType>OrgWideEmailAddress</senderType>
+        <template>unfiled$public/Sales_Forecast_Alert_1733149918821</template>
+    </alerts>
+    <fieldUpdates>
+        <fullName>Change_the_Approval_Status_to_Approved</fullName>
+        <field>Approval_Status__c</field>
+        <literalValue>Approved</literalValue>
+        <name>Change the Approval Status to Approved</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Change_the_Approval_Status_to_Rejected</fullName>
+        <field>Approval_Status__c</field>
+        <literalValue>Rejected</literalValue>
+        <name>Change the Approval Status to Rejected</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Change_the_Approval_Status_to_null</fullName>
+        <field>Approval_Status__c</field>
+        <name>Change the Approval Status to null</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Change_the_Stage_to_Prepare_Contract</fullName>
+        <field>StageName</field>
+        <literalValue>Prepare Contract</literalValue>
+        <name>Change the Stage to Prepare Contract</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Change_the_Stage_to_Working</fullName>
+        <field>StageName</field>
+        <literalValue>Working</literalValue>
+        <name>Change the Stage to Working</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Amount</fullName>
+        <field>Amount</field>
+        <formula>Estimated_First_Year_Product_Revenue__c +  Total_Est_Equipment_Revenue__c</formula>
+        <name>Update Amount</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_the_Approval_Status_to_Submitted</fullName>
+        <field>Approval_Status__c</field>
+        <literalValue>Submitted for Approval</literalValue>
+        <name>Update the Approval Status to Submitted</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <rules>
+        <fullName>Opportunity Operational Readiness Section Check</fullName>
+        <active>false</active>
+        <description>If Standard Opportunity is moved to Won-Pending stage and Operational Readiness Section fields are blank and not stay blank until 72 hours completes then a task will be created.</description>
+        <formula>AND( ISPICKVAL( StageName , &quot;Won-Pending&quot;) , RecordType.DeveloperName =&apos;NCP_Standard_Opportunity&apos;, OR( ISBLANK(TEXT( Opening_Quotes_Accepted__c ) ), ISBLANK(TEXT( Opening_Product_Smallwares_Delivered__c ) ), ISBLANK(TEXT( Opening_Product_Smallwares_Orders_Placed__c ) ), ISBLANK(TEXT( Opening_Serenade_Equipment_Delivered__c ) ), ISBLANK(TEXT( Opening_Serenade_Equipment_Orders_Placed__c ) ), ISBLANK(TEXT( Opening_Drip_Equipment_Delivered__c )) , ISBLANK(TEXT( Opening_Drip_Equipment_Orders_Placed__c)), ISBLANK(TEXT( Opening_Espresso_Equipment_Delivered__c ) ), ISBLANK(TEXT( Opening_Espresso_Equipment_Orders_Placed__c ) ), ISBLANK(TEXT( Kegerator_Delivered__c ) ), ISBLANK(TEXT( Kegerator_Orders_Placed__c ) ), ISBLANK(TEXT( Opening_Marketing_Materials_Delivered__c ) ), ISBLANK(TEXT( Opening_Marketing_Materials_Order_Placed__c ) ), ISBLANK(TEXT( Site_Ready_for_Installation__c ) ), ISBLANK(TEXT( Installation_Date_Confirmed__c ) ), ISBLANK(TEXT( Training_Date_Confirmed__c ) ) ))</formula>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+        <workflowTimeTriggers>
+            <actions>
+                <name>Please_Complete_Opportunity_Operational_Readiness_Section</name>
+                <type>Task</type>
+            </actions>
+            <timeLength>72</timeLength>
+            <workflowTimeTriggerUnit>Hours</workflowTimeTriggerUnit>
+        </workflowTimeTriggers>
+    </rules>
+    <rules>
+        <fullName>Update Amount on Save</fullName>
+        <actions>
+            <name>Update_Amount</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>false</active>
+        <description>Will update amount with total est equipement est + 1st year product review</description>
+        <formula>OR(ISCHANGED(Total_Est_Equipment_Revenue__c), ISCHANGED(Estimated_First_Year_Product_Revenue__c), ISNEW() )</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <tasks>
+        <fullName>Contract_Opportunity_Ready</fullName>
+        <assignedTo>RM</assignedTo>
+        <assignedToType>accountTeam</assignedToType>
+        <dueDateOffset>5</dueDateOffset>
+        <notifyAssignee>false</notifyAssignee>
+        <priority>Low</priority>
+        <protected>false</protected>
+        <status>Open</status>
+        <subject>Contract Opportunity - Ready for Review</subject>
+    </tasks>
+    <tasks>
+        <fullName>Contract_Opportunity_Ready_for_Review</fullName>
+        <assignedTo>RM</assignedTo>
+        <assignedToType>accountTeam</assignedToType>
+        <dueDateOffset>5</dueDateOffset>
+        <notifyAssignee>false</notifyAssignee>
+        <priority>Low</priority>
+        <protected>false</protected>
+        <status>Open</status>
+        <subject>Contract Opportunity - Ready for Review</subject>
+    </tasks>
+    <tasks>
+        <fullName>Please_Complete_Opportunity_Operational_Readiness_Section</fullName>
+        <assignedTo>ROS</assignedTo>
+        <assignedToType>accountTeam</assignedToType>
+        <dueDateOffset>1</dueDateOffset>
+        <notifyAssignee>false</notifyAssignee>
+        <priority>Medium</priority>
+        <protected>false</protected>
+        <status>Open</status>
+        <subject>Please Complete Opportunity Operational Readiness Section</subject>
+    </tasks>
+</Workflow>

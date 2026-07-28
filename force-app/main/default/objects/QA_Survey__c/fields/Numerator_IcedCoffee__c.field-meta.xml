@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Numerator_IcedCoffee__c</fullName>
+    <description>Created as part of NCPSL-107</description>
+    <externalId>false</externalId>
+    <formula>CASE( Iced_Coffee_Prepped_w_Iced_Coffee_Blend__c , &quot;Yes&quot;, 1, 0)+
+CASE( Iced_Coffee_Recipe_Being_Followed__c , &quot;Yes&quot;, 1, 0)+
+CASE( Iced_Coffee_Supplies_in_Good_Condition__c , &quot;Yes&quot;, 1, 0)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Numerator IcedCoffee</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

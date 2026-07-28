@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ProformaApprovedNewCheck</fullName>
+    <active>true</active>
+    <description>Created as part of NCPSL-9786.
+&quot;Proforma Approved? cannot be selected upon Opportunity creation.&quot;</description>
+    <errorConditionFormula>IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ),
+            false,AND(
+        ISNEW(),
+        Proforma_Approved__c,
+        OR(
+            RecordType.DeveloperName = &apos;Contract_Opportunity&apos;,
+            RecordType.DeveloperName = &apos;NCP_Standard_Opportunity&apos;
+        )
+    )
+)</errorConditionFormula>
+    <errorMessage>Proforma Approved? cannot be selected upon Opportunity creation. Please deselect the Proforma Approved? checkbox.</errorMessage>
+</ValidationRule>

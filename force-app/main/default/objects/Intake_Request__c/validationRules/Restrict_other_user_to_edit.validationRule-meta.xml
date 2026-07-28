@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_other_user_to_edit</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c, $Profile.Name),false,
+AND($User.Id &lt;&gt; OwnerId,NOT($Permission.Product_Owner_Permission)))</errorConditionFormula>
+    <errorMessage>Oops...you don&apos;t have the necessary privileges to edit this record. See your administrator for help.</errorMessage>
+</ValidationRule>

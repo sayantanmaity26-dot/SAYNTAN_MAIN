@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Contract Type --></label>
+    <name>Contract_Type__c</name>
+    <picklistValues>
+        
+            <masterLabel>Customer Agreement</masterLabel>
+        
+            <translation><!-- Customer Agreement --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Hospitality Agreement</masterLabel>
+        
+            <translation><!-- Hospitality Agreement --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Letter Agreement</masterLabel>
+        
+            <translation><!-- Letter Agreement --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Loaned Equipment Addendum</masterLabel>
+        
+            <translation><!-- Loaned Equipment Addendum --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Marketing Accrual Fund Agreement</masterLabel>
+        
+            <translation><!-- Marketing Accrual Fund Agreement --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Marketing License Agreement</masterLabel>
+        
+            <translation><!-- Marketing License Agreement --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Onboarding Documents</masterLabel>
+        
+            <translation><!-- Onboarding Documents --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Premier Provider Equipment Agreement</masterLabel>
+        
+            <translation><!-- Premier Provider Equipment Agreement --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Supply Agreement</masterLabel>
+        
+            <translation><!-- Supply Agreement --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

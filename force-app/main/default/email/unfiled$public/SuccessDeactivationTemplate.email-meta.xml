@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>Part of NCPSL-14219</description>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>SuccessDeactivationTemplate</name>
+    <style>none</style>
+    <subject>Deactivated Salesforce users Notification</subject>
+    <textOnly>Your Salesforce access was removed based on inactivity. Our policy is to deactivate Users if they have not logged-in to Salesforce for 90 or more.
+If you need to gain access to Salesforce again please email our System Administrator at ncpsalesforceadmin@us.nestle.com. Sorry for any inconvenience this may have caused.
+
+- NPS Salesforce Team</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

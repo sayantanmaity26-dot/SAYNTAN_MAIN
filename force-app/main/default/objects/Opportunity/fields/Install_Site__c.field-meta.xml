@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Install_Site__c</fullName>
+    <description>Site Name sent to Portal on the Site Readiness page.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>You can only edit this field within the Activate Site Readiness flow.</inlineHelpText>
+    <label>Install Site</label>
+    <length>255</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

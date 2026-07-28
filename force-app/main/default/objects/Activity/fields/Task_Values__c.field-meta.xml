@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Task_Values__c</fullName>
+    <externalId>false</externalId>
+    <label>Task Values</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>Pricing</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Pricing</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Equipment</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Equipment</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Broadliner</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Broadliner</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+</CustomField>

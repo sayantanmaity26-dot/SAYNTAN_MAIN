@@ -1,0 +1,1515 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ReportType xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <baseObject>Opportunity</baseObject>
+    
+    <category>opportunities</category>
+    
+    <deployed>true</deployed>
+    
+    <description>Used for reporting on Revenue Calculator</description>
+    
+    <join>
+        
+        <outerJoin>false</outerJoin>
+        
+        <relationship>Revenue_Calculators__r</relationship>
+        
+    </join>
+    
+    <label>Revenue Calculators with Opportunities</label>
+    
+    <sections>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Id</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Account</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>RecordType</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>IsPrivate</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>true</checkedByDefault>
+            
+            <field>Name</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Description</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>StageName</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>StageSortOrder</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Amount</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Probability</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>ExpectedRevenue</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>TotalOpportunityQuantity</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>CloseDate</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Type</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>NextStep</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>LeadSource</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>IsClosed</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>IsWon</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>ForecastCategoryName</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Campaign</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>HasOpportunityLineItem</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Pricebook2</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Owner</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>CreatedDate</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>CreatedBy</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>LastModifiedDate</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>LastModifiedBy</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>LastActivityDate</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>LastStageChangeDate</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Contact</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>SyncedQuote</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Contract</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Account_Name_Apex__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Account_Type__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Amount__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Channel__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Created_Date__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Est_first_Yr_Revenue_Blue_Bottle__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Est_first_Yr_Revenue_NESCAF__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Estimated_Equipment_Loan_Value__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Estimated_Equipment_Revenue__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Estimated_First_Year_Product_Revenue__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Estimated_First_Year_Revenue_Chameleon__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Estimated_First_Year_Revenue_Frappuccino__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Estimated_First_Year_Revenue_LiquidCoffe__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Estimated_First_Year_Revenue_Paper__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Estimated_First_Year_Revenue_Refreshers__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Estimated_First_Year_Revenue_SBC_Coffee__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Estimated_First_Year_Revenue_Starbucks__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Estimated_First_Year_Revenue_Teavana__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Estimated_Open_Date__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Installation_Date_Confirmed__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Kegerator_Delivered__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Kegerator_Orders_Placed__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Note_EspressoEquipOrderPlaced__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Note_MarketMaterialOrderPlaced__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Note_OpeningDripEquipOrderPlaced__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Note_OpeningProductsOrderPlaced__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Note_OpeningQuote__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Note_SiteReadyForInstallaiotn__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Note__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Notes_Kegerator_Equipment_Orders__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Opening_Drip_Equipment_Delivered__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Opening_Drip_Equipment_Orders_Placed__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Opening_Espresso_Equipment_Delivered__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Opening_Espresso_Equipment_Orders_Placed__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Opening_Marketing_Materials_Delivered__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Opening_Marketing_Materials_Order_Placed__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Opening_Product_Smallwares_Delivered__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Opening_Product_Smallwares_Orders_Placed__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Opening_Quotes_Accepted__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Opening_Serenade_Equipment_Delivered__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Opening_Serenade_Equipment_Orders_Placed__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Opportunity_External_Id__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Opportunity_Lost_Reason__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Opportunity_Name_Apex__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Opportunity_Type__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Owner_Alias_Apex__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Pending_Installation_Date__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Pending_Training_Date__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Proforma_Approved__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Proforma_Required__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Revenue_Priority__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Ship_To_Address__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Site_Ready_for_Installation__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Estimated_First_Year_Revenue_Select__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Total_Est_Equipment_Revenue__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Training_Date_Confirmed__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Venue__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>City__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>State__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Count_Of_Opportunities__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Count_Of_Won_Open_Stage__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Description__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Time_to_Open_Days__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Overdue__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Days_Past_Due__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Current_Provider__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Current_Programs__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Est_1st_Yr_Revenue_Non_Dairy__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Est_1st_Yr_Revenue_K_Cup__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Est_1st_Yr_Revenue_Other__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Est_Number_of_Sites__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Expected_Revenue_Timing__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Key_Opportunity__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Est_1st_Yr_Revenue_Syrups_Sauces__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Primary_Quote_Record_Count__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Total_Number_of_Revenue_Calculators__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Est_Equipment_Sale_Value__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Est_Equipment_Loan_Value__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Campaign_Name__c</field>
+            
+            <table>Opportunity</table>
+            
+        </columns>
+        
+        <masterLabel>Opportunities</masterLabel>
+        
+    </sections>
+    
+    <sections>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Id</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>true</checkedByDefault>
+            
+            <field>Name</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>CreatedDate</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>CreatedBy</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>LastModifiedDate</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>LastModifiedBy</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Date__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>SBUX_Units_lbs_per_week__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Frappuccino_Units_cups_per_day__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Non_Dairy_Units_cups_per_day__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Refreshers_Units_cups_per_day__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Teavana_Hot_Units_cups_per_day__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Teavana_Cold_Units_gallons_per_day__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>SBC_Units_lbs_per_week__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>SBC_Liquid_Coffee_Units_cases_per_week__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Chameleon_Kegs_Units_kegs_per_week__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Chameleon_BIB_Units_bags_per_week__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Select_Units_lbs_per_week__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>K_Cup_Units_cases_per_week__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Paper__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Other_dollars_per_week__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Chameleon_Whole_Bean_lbs_per_week__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Est_1st_Yr_Revenue_SBUX__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Est_1st_Yr_Revenue_Frappuccino__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Est_1st_Yr_Revenue_Syrups_Sauces__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Est_1st_Yr_Revenue_Non_Dairy__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Est_1st_Yr_Revenue_Refreshers__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Est_1st_Yr_Revenue_Teavana__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Est_1st_Yr_Revenue_SBC__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Est_1st_Yr_Revenue_SBC_Liquid_Coffee__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Est_1st_Yr_Revenue_Chameleon__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Est_1st_Yr_Revenue_Select__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Est_1st_Yr_Revenue_K_Cup__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Est_1st_Yr_Revenue_Other__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Est_1st_Yr_Revenue_Paper__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Syrups_Sauces_Units_cups_esp_per_day__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <columns>
+            
+            <checkedByDefault>false</checkedByDefault>
+            
+            <field>Est_1st_Yr_Total_Product_Revenue__c</field>
+            
+            <table>Opportunity.Revenue_Calculators__r</table>
+            
+        </columns>
+        
+        <masterLabel>Revenue Calculator</masterLabel>
+        
+    </sections>
+    
+</ReportType>

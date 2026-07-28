@@ -1,0 +1,579 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>Case_Owner_Update</name>
+        <label>Case Owner Update</label>
+        <locationX>2426</locationX>
+        <locationY>539</locationY>
+        <actionName>Case.Case_Owner_Change_Notification</actionName>
+        <actionType>emailAlert</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>SObjectRowId</name>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>Case.Case_Owner_Change_Notification</nameSegment>
+        <offset>0</offset>
+    </actionCalls>
+    <actionCalls>
+        <name>CSA_Team_Notification</name>
+        <label>CSA Team Notification</label>
+        <locationX>1106</locationX>
+        <locationY>755</locationY>
+        <actionName>Case.Email_Notification_New_Case_CSA_Queue_Assignment</actionName>
+        <actionType>emailAlert</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>SObjectRowId</name>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>Case.Email_Notification_New_Case_CSA_Queue_Assignment</nameSegment>
+        <offset>0</offset>
+    </actionCalls>
+    <actionCalls>
+        <name>Send_Billing_Escalation_Notification</name>
+        <label>Send Billing Escalation Notification</label>
+        <locationX>842</locationX>
+        <locationY>539</locationY>
+        <actionName>Case.Case_Billing_Escalation_Email_Notification</actionName>
+        <actionType>emailAlert</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>SObjectRowId</name>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>Case.Case_Billing_Escalation_Email_Notification</nameSegment>
+        <offset>0</offset>
+    </actionCalls>
+    <actionCalls>
+        <name>Send_Install_Escalation_Notification</name>
+        <label>Send Install Escalation Notification</label>
+        <locationX>314</locationX>
+        <locationY>539</locationY>
+        <actionName>Case.Case_Install_Escalation_Email_Notification</actionName>
+        <actionType>emailAlert</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>SObjectRowId</name>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>Case.Case_Install_Escalation_Email_Notification</nameSegment>
+        <offset>0</offset>
+    </actionCalls>
+    <actionCalls>
+        <name>Send_Mail_Contact</name>
+        <label>Send Mail Contact</label>
+        <locationX>50</locationX>
+        <locationY>539</locationY>
+        <actionName>Case.Email_Notification_New_Case_Assignment_Contact</actionName>
+        <actionType>emailAlert</actionType>
+        <connector>
+            <targetReference>Get_Records_from_AccountTeamMember</targetReference>
+        </connector>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>SObjectRowId</name>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>Case.Email_Notification_New_Case_Assignment_Contact</nameSegment>
+        <offset>0</offset>
+    </actionCalls>
+    <actionCalls>
+        <name>Send_Service_Escalation_Notification</name>
+        <label>Send Service Escalation Notification</label>
+        <locationX>578</locationX>
+        <locationY>539</locationY>
+        <actionName>Case.Case_Service_Escalation_Email_Notification</actionName>
+        <actionType>emailAlert</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>SObjectRowId</name>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>Case.Case_Service_Escalation_Email_Notification</nameSegment>
+        <offset>0</offset>
+    </actionCalls>
+    <apiVersion>59.0</apiVersion>
+    <assignments>
+        <name>Assignment_Email_to_variable</name>
+        <label>Assignment Email to variable</label>
+        <locationX>1788</locationX>
+        <locationY>1439</locationY>
+        <assignmentItems>
+            <assignToReference>Combined_Emails</assignToReference>
+            <operator>Add</operator>
+            <value>
+                <stringValue>{!Email_fetch.User.Email};</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Email_fetch</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <name>Checking_the_Record_Type</name>
+        <label>Checking the Record Type</label>
+        <locationX>974</locationX>
+        <locationY>431</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Marketing_Request_RecordType</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.RecordType.DeveloperName</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Marketing_Request</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Send_Mail_Contact</targetReference>
+            </connector>
+            <label>Marketing Request RecordType</label>
+        </rules>
+        <rules>
+            <name>Install_Escalation_RecordType</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.RecordType.DeveloperName</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Install_Escalation</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Send_Install_Escalation_Notification</targetReference>
+            </connector>
+            <label>Install Escalation RecordType</label>
+        </rules>
+        <rules>
+            <name>Service_Escalation_RecordType</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.RecordType.DeveloperName</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Service_Escalation</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Send_Service_Escalation_Notification</targetReference>
+            </connector>
+            <label>Service Escalation RecordType</label>
+        </rules>
+        <rules>
+            <name>Billing_Escalation_RecordType</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.RecordType.DeveloperName</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Billing_Escalation</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Send_Billing_Escalation_Notification</targetReference>
+            </connector>
+            <label>Billing Escalation RecordType</label>
+        </rules>
+        <rules>
+            <name>Portal_Contact_Us</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.RecordType.DeveloperName</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Portal_Contact_Us</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>ContactUS_New_Case_Template</targetReference>
+            </connector>
+            <label>Portal Contact Us</label>
+        </rules>
+        <rules>
+            <name>Default_RecordType</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.RecordType.DeveloperName</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Default_Case</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Delete_the_Case_Object</targetReference>
+            </connector>
+            <label>Default RecordType</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Condition_Check_for_Approval_Update</name>
+        <label>Condition Check for Approval Update</label>
+        <locationX>2426</locationX>
+        <locationY>431</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Approval_Code_Generated</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Status</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Approved</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Approval_Code__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.RecordType.DeveloperName</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Marketing_Request</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_the_Approval_Code</targetReference>
+            </connector>
+            <label>Approval Code Generated</label>
+        </rules>
+        <rules>
+            <name>CASE_EMAIL</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.RecordType.DeveloperName</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>NCP_Case</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.OwnerId</leftValueReference>
+                <operator>IsChanged</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Case_Owner_Update</targetReference>
+            </connector>
+            <label>CASE EMAIL</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Owner_Check</name>
+        <label>Owner Check</label>
+        <locationX>1238</locationX>
+        <locationY>647</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>CSA_Queue</name>
+            <conditionLogic>or</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Reason</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Order Support</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Reason</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Product Question</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Case_Owner_Name__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>CSA Team</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Reason</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Account Support</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>CSA_Team_Notification</targetReference>
+            </connector>
+            <label>CSA Queue</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Record_Trigger_Event</name>
+        <label>Record Trigger Event</label>
+        <locationX>1700</locationX>
+        <locationY>323</locationY>
+        <defaultConnector>
+            <targetReference>Condition_Check_for_Approval_Update</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>If_New_Record_Created</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>IsNew</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Checking_the_Record_Type</targetReference>
+            </connector>
+            <label>If New Record Created</label>
+        </rules>
+    </decisions>
+    <description>Adding Email Message to record
+NCPSL-18441, NCPSL-20133, NCPSL-20132//////////// Remove Email Notification New Case Assignment Queue and Email Notification Contact for Approval Status as per the requirement NCPSL-23594 /////// Update the Portal Contact Us Case with Case Reason = Account Support route to CSA Queue NCPSL-23717</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>ApprovalCode</name>
+        <dataType>String</dataType>
+        <expression>{!DayValue}+{!MonthValue}+TEXT(YEAR({!$Flow.CurrentDate}))+&apos;-&apos;+{!$Record.CaseNumber}</expression>
+    </formulas>
+    <formulas>
+        <name>currentTime</name>
+        <dataType>DateTime</dataType>
+        <expression>NOW()</expression>
+    </formulas>
+    <formulas>
+        <name>DayValue</name>
+        <dataType>String</dataType>
+        <expression>CASE(DAY({!$Flow.CurrentDate}),
+1, &quot;01&quot;,
+2, &quot;02&quot;,
+3, &quot;03&quot;, 
+4, &quot;04&quot;, 
+5, &quot;05&quot;, 
+6, &quot;06&quot;,
+7, &quot;07&quot;,
+8, &quot;08&quot;,
+9, &quot;09&quot;,
+10, &quot;10&quot;,
+TEXT(DAY({!$Flow.CurrentDate})))</expression>
+    </formulas>
+    <formulas>
+        <name>IsNew</name>
+        <dataType>Boolean</dataType>
+        <expression>ISNEW()</expression>
+    </formulas>
+    <formulas>
+        <name>MonthValue</name>
+        <dataType>String</dataType>
+        <expression>CASE(MONTH({!$Flow.CurrentDate}),
+1, &quot;01&quot;,
+2, &quot;02&quot;,
+3, &quot;03&quot;, 
+4, &quot;04&quot;, 
+5, &quot;05&quot;, 
+6, &quot;06&quot;,
+7, &quot;07&quot;,
+8, &quot;08&quot;,
+9, &quot;09&quot;,
+10, &quot;10&quot;,
+11, &quot;11&quot;,
+12, &quot;12&quot;,
+&quot;&quot;)</expression>
+    </formulas>
+    <interviewLabel>Case Email Send Flow {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Case Email Send Flow</label>
+    <loops>
+        <name>Email_fetch</name>
+        <label>Email fetch</label>
+        <locationX>1700</locationX>
+        <locationY>1331</locationY>
+        <collectionReference>Get_Records_from_AccountTeamMember</collectionReference>
+        <iterationOrder>Asc</iterationOrder>
+        <nextValueConnector>
+            <targetReference>Assignment_Email_to_variable</targetReference>
+        </nextValueConnector>
+        <noMoreValuesConnector>
+            <targetReference>Update_Email</targetReference>
+        </noMoreValuesConnector>
+    </loops>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordDeletes>
+        <name>Delete_the_Case_Object</name>
+        <label>Delete the Case Object</label>
+        <locationX>1634</locationX>
+        <locationY>539</locationY>
+        <inputReference>$Record</inputReference>
+    </recordDeletes>
+    <recordLookups>
+        <name>ContactUS_New_Case_Template</name>
+        <label>ContactUS - New Case Template</label>
+        <locationX>1238</locationX>
+        <locationY>539</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Owner_Check</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Name</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>ContactUs Request New Case Assignment</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>EmailTemplate</object>
+        <queriedFields>Id</queriedFields>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <name>Get_Records_from_AccountTeamMember</name>
+        <label>Get Records from AccountTeamMember</label>
+        <locationX>1700</locationX>
+        <locationY>1223</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Email_fetch</targetReference>
+        </connector>
+        <filterLogic>1 AND (2 OR 3)</filterLogic>
+        <filters>
+            <field>AccountId</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.AccountId</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>TeamMemberRole</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>ISAR</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>TeamMemberRole</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>BDM</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>false</getFirstRecordOnly>
+        <object>AccountTeamMember</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <name>Update_Email</name>
+        <label>Update Email</label>
+        <locationX>1700</locationX>
+        <locationY>1631</locationY>
+        <inputAssignments>
+            <field>Get_AccountTeamMember_Email__c</field>
+            <value>
+                <elementReference>Combined_Emails</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_the_Approval_Code</name>
+        <label>Update the Approval Code</label>
+        <locationX>2162</locationX>
+        <locationY>539</locationY>
+        <connector>
+            <targetReference>Get_Records_from_AccountTeamMember</targetReference>
+        </connector>
+        <inputAssignments>
+            <field>Approval_Code__c</field>
+            <value>
+                <elementReference>ApprovalCode</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>1574</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Record_Trigger_Event</targetReference>
+        </connector>
+        <object>Case</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <textTemplates>
+        <name>BillingEscalationTextbody</name>
+        <isViewedAsPlainText>false</isViewedAsPlainText>
+        <text>&lt;p&gt;&lt;span style=&quot;font-family: sans-serif;&quot;&gt;Account Name: {!$Record.Account.Name}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: sans-serif;&quot;&gt;SAP ID: {!$Record.Account.SAP_Ext_ID__c}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: sans-serif;&quot;&gt;Trade Asset: {!$Record.Asset.Name}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: sans-serif;&quot;&gt;MFG Serial Number: {!$Record.MFG_Serial_Number__c}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: sans-serif;&quot;&gt;Manufacturer: {!$Record.Manufacturer__c}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: sans-serif;&quot;&gt;Asset Location if available: {!$Record.Asset_Location_if_available__c}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: sans-serif;&quot;&gt;Contact Name: {!$Record.Contact.FirstName} {!$Record.Contact.LastName}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: sans-serif;&quot;&gt;Contact Email: {!$Record.ContactEmail}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: sans-serif;&quot;&gt;Contact Phone: {!$Record.ContactPhone}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: sans-serif;&quot;&gt;Case Description: {!$Record.Description}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: sans-serif;&quot;&gt;Vendor Case/Work Order: {!$Record.Vendor_Case_Work_Order__c}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: sans-serif;&quot;&gt;Nestle Invoice #: {!$Record.Nestle_Invoice__c}&lt;/span&gt;&lt;/p&gt;</text>
+    </textTemplates>
+    <textTemplates>
+        <name>InstallEscalationTextBody</name>
+        <isViewedAsPlainText>false</isViewedAsPlainText>
+        <text>&lt;p&gt;&lt;span style=&quot;font-family: sans-serif; font-size: 12px;&quot;&gt;Account Name: {!$Record.Account.Name}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: sans-serif; font-size: 12px;&quot;&gt;SAP ID: {!$Record.Account.SAP_Ext_ID__c}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: sans-serif; font-size: 12px;&quot;&gt;Order Number: {!$Record.Order_Number__r.OrderNumber}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: sans-serif; font-size: 12px;&quot;&gt;Asset Location if available: {!$Record.Asset_Location_if_available__c}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: sans-serif; font-size: 12px;&quot;&gt;Contact Name: {!$Record.Contact.FirstName} {!$Record.Contact.LastName}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: sans-serif; font-size: 12px;&quot;&gt;Contact Email: {!$Record.ContactEmail}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: sans-serif; font-size: 12px;&quot;&gt;Contact Phone: {!$Record.ContactPhone}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: sans-serif; font-size: 12px;&quot;&gt;Case Description: {!$Record.Description}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: sans-serif; font-size: 12px;&quot;&gt;Vendor: {!$Record.Vendor__c}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-family: sans-serif; font-size: 12px;&quot;&gt;Vendor Case/Work Order: {!$Record.Vendor_Case_Work_Order__c}&lt;/span&gt;&lt;/p&gt;</text>
+    </textTemplates>
+    <textTemplates>
+        <name>ServiceEscalationTextbody</name>
+        <isViewedAsPlainText>false</isViewedAsPlainText>
+        <text>Account Name: {!$Record.Account.Name}
+SAP ID: {!$Record.Account.SAP_Ext_ID__c}
+Trade Asset: {!$Record.Asset.Name}
+MFG Serial Number: {!$Record.MFG_Serial_Number__c}
+Manufacturer: {!$Record.Manufacturer__c}
+Asset Location if available: {!$Record.Asset_Location_if_available__c}
+Contact Name: {!$Record.Contact.FirstName} {!$Record.Contact.LastName}
+Contact Email: {!$Record.ContactEmail}
+Contact Phone: {!$Record.ContactPhone}
+Case Description: {!$Record.Description}
+Vendor: {!$Record.Vendor__c}
+Vendor Case/Work Order: {!$Record.Vendor_Case_Work_Order__c}</text>
+    </textTemplates>
+    <variables>
+        <name>Combined_Emails</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>InstallEscalationEmail</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>

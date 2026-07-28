@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Related_To_Account_Object</fullName>
+    <active>true</active>
+    <description>NCPSL-4108</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF( RecordType.DeveloperName = &apos;Equipment_Retire_Sell_in_Place_or_Transfer&apos;,
+ NOT(BEGINS(WhatId, &apos;001&apos;)
+),false))</errorConditionFormula>
+    <errorMessage>Only Account records should be selected within the Related To field.</errorMessage>
+</ValidationRule>

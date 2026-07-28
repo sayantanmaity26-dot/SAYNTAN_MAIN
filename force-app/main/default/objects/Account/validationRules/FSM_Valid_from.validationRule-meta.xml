@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FSM_Valid_from</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Account.RecordType_Name__c , RecordType.DeveloperName ) ,
+IF(OR(RecordType.DeveloperName = &apos;Prospect&apos; , RecordType.DeveloperName = &apos;Customer_SAP&apos;),
+IF(AND(NOT(OR(Text(FSM__c) =&apos;FSM9999&apos;,ISBLANK(Text(FSM__c)))),ISBLANK(FSM_Start_Date__c)),TRUE,False),false),false))</errorConditionFormula>
+    <errorMessage>FSM Valid From field is required if the Account has an FSM selected.</errorMessage>
+</ValidationRule>

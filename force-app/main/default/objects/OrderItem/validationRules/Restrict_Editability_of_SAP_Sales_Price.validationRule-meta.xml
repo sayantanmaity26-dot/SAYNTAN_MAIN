@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Editability_of_SAP_Sales_Price</fullName>
+    <active>false</active>
+    <description>Created as part of NCPSL-3122</description>
+    <errorConditionFormula>IF(OR(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ),$Profile.Name = &apos;Integration&apos;)
+            ,false,
+            IF(CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.validation_rule_for_NCP_Order.RecordType_Name__c ,  Order.RecordType.DeveloperName  ),
+            IF( AND (UnitPrice &lt;&gt;  PricebookEntry.UnitPrice, ISCHANGED(UnitPrice) )
+             , true, false),false) )</errorConditionFormula>
+    <errorMessage>Product prices cannot be updated.</errorMessage>
+</ValidationRule>

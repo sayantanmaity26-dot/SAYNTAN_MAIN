@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Cold Brew Competitor --></label>
+    <name>Cold_Brew_Competitor__c</name>
+    <picklistValues>
+        
+            <masterLabel>Farmer Brothers</masterLabel>
+        
+            <translation><!-- Farmer Brothers --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Grady’s</masterLabel>
+        
+            <translation><!-- Grady’s --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>HC Valentine</masterLabel>
+        
+            <translation><!-- HC Valentine --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Intelligentsia</masterLabel>
+        
+            <translation><!-- Intelligentsia --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Other</masterLabel>
+        
+            <translation><!-- Other --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Other (RTD)</masterLabel>
+        
+            <translation><!-- Other (RTD) --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Peet&apos;s Coffee</masterLabel>
+        
+            <translation><!-- Peet&apos;s Coffee --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Rise</masterLabel>
+        
+            <translation><!-- Rise --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Royal Cup</masterLabel>
+        
+            <translation><!-- Royal Cup --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Stumptown</masterLabel>
+        
+            <translation><!-- Stumptown --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

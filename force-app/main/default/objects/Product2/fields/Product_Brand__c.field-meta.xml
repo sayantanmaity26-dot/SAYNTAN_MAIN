@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Product_Brand__c</fullName>
+    <description>Created as a part of NCPSL-8583</description>
+    <externalId>false</externalId>
+    <label>Product Brand</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <restricted>false</restricted>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>Fontana</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Fontana</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Multi-brand</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Multi-brand</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Seattle&apos;s Best Coffee</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Seattle&apos;s Best Coffee</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Starbucks Coffee</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Starbucks Coffee</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Teavana Tea</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Teavana Tea</label>
+                
+                </value>
+            
+                <value>
+                    <fullName>Black Soluble</fullName>
+                    <default>false</default>
+                    <label>Black Soluble</label>
+                </value>
+                <value>
+                    <fullName>Bean to Cup</fullName>
+                    <default>false</default>
+                    <label>Bean to Cup</label>
+                </value>
+                <value>
+                    <fullName>CM - BOTTLES</fullName>
+                    <default>false</default>
+                    <label>CM - BOTTLES</label>
+                </value>
+                <value>
+                    <fullName>UNASSIGNED</fullName>
+                    <default>false</default>
+                    <label>UNASSIGNED</label>
+                </value>
+                <value>
+                    <fullName>Creamer</fullName>
+                    <default>false</default>
+                    <label>Creamer</label>
+                </value>
+                <value>
+                    <fullName>Cruise</fullName>
+                    <default>false</default>
+                    <label>Cruise</label>
+                </value>
+                <value>
+                    <fullName>Express</fullName>
+                    <default>false</default>
+                    <label>Express</label>
+                </value>
+                <value>
+                    <fullName>Pour Over</fullName>
+                    <default>false</default>
+                    <label>Pour Over</label>
+                </value>
+                <value>
+                    <fullName>RETAIL - CULINARY</fullName>
+                    <default>false</default>
+                    <label>RETAIL - CULINARY</label>
+                </value>
+                <value>
+                    <fullName>COLD STANDARD HANDMIX</fullName>
+                    <default>false</default>
+                    <label>COLD STANDARD HANDMIX</label>
+                </value>
+                <value>
+                    <fullName>STOUFFERS</fullName>
+                    <default>false</default>
+                    <label>STOUFFERS</label>
+                </value>
+                <value>
+                    <fullName>TRIO</fullName>
+                    <default>false</default>
+                    <label>TRIO</label>
+                </value>
+                <value>
+                    <fullName>COLD SOLUTIONS BIB</fullName>
+                    <default>false</default>
+                    <label>COLD SOLUTIONS BIB</label>
+                </value>
+                <value>
+                    <fullName>HOT SOLUTIONS COFFEE</fullName>
+                    <default>false</default>
+                    <label>HOT SOLUTIONS COFFEE</label>
+                </value>
+                <value>
+                    <fullName>COLD SOLUTIONS BLENDER</fullName>
+                    <default>false</default>
+                    <label>COLD SOLUTIONS BLENDER</label>
+                </value>
+                <value>
+                    <fullName>CHEF-MATE</fullName>
+                    <default>false</default>
+                    <label>CHEF-MATE</label>
+                </value>
+                <value>
+                    <fullName>CUSTOM CULINARY</fullName>
+                    <default>false</default>
+                    <label>CUSTOM CULINARY</label>
+                </value>
+                <value>
+                    <fullName>MINORS</fullName>
+                    <default>false</default>
+                    <label>MINORS</label>
+                </value>
+                <value>
+                    <fullName>HOT SOLUTIONS VCAFE</fullName>
+                    <default>false</default>
+                    <label>HOT SOLUTIONS VCAFE</label>
+                </value>
+                <value>
+                    <fullName>PIZZA</fullName>
+                    <default>false</default>
+                    <label>PIZZA</label>
+                </value>
+                <value>
+                    <fullName>STANDARD COFFEE</fullName>
+                    <default>false</default>
+                    <label>STANDARD COFFEE</label>
+                </value>
+                <value>
+                    <fullName>RETAIL BEVERAGES</fullName>
+                    <default>false</default>
+                    <label>RETAIL BEVERAGES</label>
+                </value>
+                <value>
+                    <fullName>CM - TUBS</fullName>
+                    <default>false</default>
+                    <label>CM - TUBS</label>
+                </value>
+                <value>
+                    <fullName>HOT POCKETS</fullName>
+                    <default>false</default>
+                    <label>HOT POCKETS</label>
+                </value>
+                <value>
+                    <fullName>PUMPKIN</fullName>
+                    <default>false</default>
+                    <label>PUMPKIN</label>
+                </value>
+                <value>
+                    <fullName>COLD SOLUTIONS OTHER</fullName>
+                    <default>false</default>
+                    <label>COLD SOLUTIONS OTHER</label>
+                </value>
+                <value>
+                    <fullName>RETAIL - BAKING</fullName>
+                    <default>false</default>
+                    <label>RETAIL - BAKING</label>
+                </value>
+                <value>
+                    <fullName>DESSERTS</fullName>
+                    <default>false</default>
+                    <label>DESSERTS</label>
+                </value>
+                <value>
+                    <fullName>CM - BULK</fullName>
+                    <default>false</default>
+                    <label>CM - BULK</label>
+                </value>
+                <value>
+                    <fullName>CM - POWDER</fullName>
+                    <default>false</default>
+                    <label>CM - POWDER</label>
+                </value>
+                <value>
+                    <fullName>MALT/TEA</fullName>
+                    <default>false</default>
+                    <label>MALT/TEA</label>
+                </value>
+                <value>
+                    <fullName>COLD SOLUTIONS POUR OVER</fullName>
+                    <default>false</default>
+                    <label>COLD SOLUTIONS POUR OVER</label>
+                </value>
+                <value>
+                    <fullName>SWEET EARTH</fullName>
+                    <default>false</default>
+                    <label>SWEET EARTH</label>
+                </value>
+                <value>
+                    <fullName>COCOA</fullName>
+                    <default>false</default>
+                    <label>COCOA</label>
+                </value>
+                <value>
+                    <fullName>NATURES HEART</fullName>
+                    <default>false</default>
+                    <label>NATURES HEART</label>
+                </value>
+                <value>
+                    <fullName>CUSTOM COLD</fullName>
+                    <default>false</default>
+                    <label>CUSTOM COLD</label>
+                </value>
+                <value>
+                    <fullName>PRIVATE LABEL CONAGRA</fullName>
+                    <default>false</default>
+                    <label>PRIVATE LABEL CONAGRA</label>
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+</CustomField>

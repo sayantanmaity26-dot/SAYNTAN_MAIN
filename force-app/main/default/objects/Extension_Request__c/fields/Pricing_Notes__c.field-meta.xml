@@ -1,0 +1,667 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Pricing_Notes__c</fullName>
+    <label>Pricing Notes</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Other, Enter Pricing Notes Comments</fullName>
+                <default>false</default>
+                <label>Other, Enter Pricing Notes Comments</label>
+            </value>
+            <value>
+                <fullName>Aramark SBC RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Aramark SBC RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>Aramark SBUX RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Aramark SBUX RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>ARAMARK SBUX.SBC RG - BB</fullName>
+                <default>false</default>
+                <label>ARAMARK SBUX.SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>B&amp;N CAFE SBUX RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>B&amp;N CAFE SBUX RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>B&amp;N COLLEGE SBUX RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>B&amp;N COLLEGE SBUX RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>B&amp;N COLLEGE SBUX.SBC RG - BB</fullName>
+                <default>false</default>
+                <label>B&amp;N COLLEGE SBUX.SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>CHOICE HOTELS Coffee 8% SBUX.30% SBC RG - OI</fullName>
+                <default>false</default>
+                <label>CHOICE HOTELS Coffee 8% SBUX.30% SBC RG - OI</label>
+            </value>
+            <value>
+                <fullName>CHOICE HOTELS 8% SBUX.30% SBC RG - BB</fullName>
+                <default>false</default>
+                <label>CHOICE HOTELS 8% SBUX.30% SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>CHOICE HOTELS 30% SBC RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>CHOICE HOTELS 30% SBC RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>COMPASS SBC RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>COMPASS SBC RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>COMPASS SBUX RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>COMPASS SBUX RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>COMPASS SBUX.SBC RG - BB</fullName>
+                <default>false</default>
+                <label>COMPASS SBUX.SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Elite Casino Rebate Contract</fullName>
+                <default>false</default>
+                <label>Elite Casino Rebate Contract</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 10% Off SBUX RG, 15% Off SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 10% Off SBUX RG, 15% Off SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 10% Off SBUX RG, 20% Off SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 10% Off SBUX RG, 20% Off SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 10% Off SBUX RG, 30% Off SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 10% Off SBUX RG, 30% Off SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 10% Off SBUX RG, 5% Off SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 10% Off SBUX RG, 5% Off SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 10% SBC RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 10% SBC RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 10% SBUX RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 10% SBUX RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 10% SBUX.SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 10% SBUX.SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 12% Off SBUX RG, 10% Off SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 12% Off SBUX RG, 10% Off SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 12% SBUX RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 12% SBUX RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 12% SBUX.SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 12% SBUX.SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 14% SBUX RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 14% SBUX RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 14% SBUX.SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 14% SBUX.SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 15% Off SBUX RG, 20% Off SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 15% Off SBUX RG, 20% Off SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 15% Off SBUX RG, 25% Off SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 15% Off SBUX RG, 25% Off SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 15% Off SBUX RG, 30% Off SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 15% Off SBUX RG, 30% Off SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 15% SBC RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 15% SBC RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 15% SBUX RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 15% SBUX RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 15% SBUX.SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 15% SBUX.SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 18% SBC RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 18% SBC RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 18% SBUX RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 18% SBUX RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 18% SBUX.SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 18% SBUX.SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 20% Off SBUX RG, 10% Off SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 20% Off SBUX RG, 10% Off SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 20% Off SBUX RG, 25% Off SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 20% Off SBUX RG, 25% Off SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 20% Off SBUX RG, 40% Off SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 20% Off SBUX RG, 40% Off SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 20% Off SBUX RG, 5% Off SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 20% Off SBUX RG, 5% Off SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 20% SBC RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 20% SBC RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 20% SBUX RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 20% SBUX RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 20% SBUX.SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 20% SBUX.SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 25% Off SBUX RG, 5% Off SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 25% Off SBUX RG, 5% Off SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 25% SBUX.SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 25% SBUX.SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 3% Off SBUX RG, 5% Off SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 3% Off SBUX RG, 5% Off SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 3% SBC RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 3% SBC RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 3% SBUX RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 3% SBUX RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 3% SBUX.SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 3% SBUX.SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 30% Off SBUX RG, 10% Off SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 30% Off SBUX RG, 10% Off SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 30% SBC RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 30% SBC RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 30% SBUX RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 30% SBUX RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 30% SBUX.SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 30% SBUX.SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 37% SBC RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 37% SBC RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 4% Off SBUX RG, 8% Off SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 4% Off SBUX RG, 8% Off SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 4% SBUX.SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 4% SBUX.SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 40% SBC RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 40% SBC RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 5% Off SBUX RG, 15% Off SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 5% Off SBUX RG, 15% Off SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 5% SBC RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 5% SBC RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 5% SBUX RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 5% SBUX RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 5% SBUX.SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 5% SBUX.SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 6% SBC RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 6% SBC RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 6% SBUX RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 6% SBUX RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 6% SBUX.SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 6% SBUX.SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 7% SBC RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 7% SBC RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 7% SBUX RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 7% SBUX RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 7% SBUX.SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 7% SBUX.SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 8% SBC RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 8% SBC RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 8% SBUX RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 8% SBUX RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. 8% SBUX.SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. 8% SBUX.SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>Ind. Oper. List Price SBUX RG, 20% Off SBC RG - BB</fullName>
+                <default>false</default>
+                <label>Ind. Oper. List Price SBUX RG, 20% Off SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>LIST PRICE SBC RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>LIST PRICE SBC RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>LIST PRICE SBUX RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>LIST PRICE SBUX RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>LIST PRICE SBUX.SBC RG - BB</fullName>
+                <default>false</default>
+                <label>LIST PRICE SBUX.SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>SODEXO SBC RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>SODEXO SBC RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>SODEXO SBUX RG ONLY - BB</fullName>
+                <default>false</default>
+                <label>SODEXO SBUX RG ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>SODEXO SBUX.SBC RG - BB</fullName>
+                <default>false</default>
+                <label>SODEXO SBUX.SBC RG - BB</label>
+            </value>
+            <value>
+                <fullName>WYNDHAM NESCAFE.SBC RG. TEAVANA ONLY - BB</fullName>
+                <default>false</default>
+                <label>WYNDHAM NESCAFE.SBC RG. TEAVANA ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>WYNDHAM NESCAFE.TEAVANA ONLY - BB</fullName>
+                <default>false</default>
+                <label>WYNDHAM NESCAFE.TEAVANA ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>WYNDHAM SBC RG.TEAVANA ONLY - BB</fullName>
+                <default>false</default>
+                <label>WYNDHAM SBC RG.TEAVANA ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>WYNDHAM SBUX.SBC RG.TEAVANA ONLY - BB</fullName>
+                <default>false</default>
+                <label>WYNDHAM SBUX.SBC RG.TEAVANA ONLY - BB</label>
+            </value>
+            <value>
+                <fullName>WYNDHAM SBUX.SBC.NESCAFE.TEAVANA - BB</fullName>
+                <default>false</default>
+                <label>WYNDHAM SBUX.SBC.NESCAFE.TEAVANA - BB</label>
+            </value>
+            <value>
+                <fullName>FS.10 Pct off</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.10 Pct off</label>
+            </value>
+            <value>
+                <fullName>FS.10 Pct off SBUX , FS.15 Pct off SBC</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.10 Pct off SBUX , FS.15 Pct off SBC</label>
+            </value>
+            <value>
+                <fullName>FS.10 Pct off SBUX , FS.20 Pct off SBC</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.10 Pct off SBUX , FS.20 Pct off SBC</label>
+            </value>
+            <value>
+                <fullName>FS.10 Pct off SBUX , FS.30 Pct off SBC</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.10 Pct off SBUX , FS.30 Pct off SBC</label>
+            </value>
+            <value>
+                <fullName>FS.10 Pct off SBUX , FS.5 Pct off SBC</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.10 Pct off SBUX , FS.5 Pct off SBC</label>
+            </value>
+            <value>
+                <fullName>FS.12 Pct off</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.12 Pct off</label>
+            </value>
+            <value>
+                <fullName>FS.12 Pct off SBUX , FS.10 Pct off SBC</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.12 Pct off SBUX , FS.10 Pct off SBC</label>
+            </value>
+            <value>
+                <fullName>FS.14 Pct off</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.14 Pct off</label>
+            </value>
+            <value>
+                <fullName>FS.14 Pct off SBUX , FS.10 Pct off SBC</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.14 Pct off SBUX , FS.10 Pct off SBC</label>
+            </value>
+            <value>
+                <fullName>FS.15 Pct off</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.15 Pct off</label>
+            </value>
+            <value>
+                <fullName>FS.15 Pct off SBUX , FS.10 Pct off SBC</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.15 Pct off SBUX , FS.10 Pct off SBC</label>
+            </value>
+            <value>
+                <fullName>FS.15 Pct off SBUX , FS.25 Pct off SBC</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.15 Pct off SBUX , FS.25 Pct off SBC</label>
+            </value>
+            <value>
+                <fullName>FS.15 Pct off SBUX , FS.5 Pct off SBC</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.15 Pct off SBUX , FS.5 Pct off SBC</label>
+            </value>
+            <value>
+                <fullName>FS.18 Pct off</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.18 Pct off</label>
+            </value>
+            <value>
+                <fullName>FS.20 Pct off</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.20 Pct off</label>
+            </value>
+            <value>
+                <fullName>FS.20 Pct off SBUX , FS.10 Pct off SBC</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.20 Pct off SBUX , FS.10 Pct off SBC</label>
+            </value>
+            <value>
+                <fullName>FS.20 Pct off SBUX , FS.25 Pct off SBC</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.20 Pct off SBUX , FS.25 Pct off SBC</label>
+            </value>
+            <value>
+                <fullName>FS.20 Pct off SBUX , FS.5 Pct off SBC</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.20 Pct off SBUX , FS.5 Pct off SBC</label>
+            </value>
+            <value>
+                <fullName>FS.25 Pct off</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.25 Pct off</label>
+            </value>
+            <value>
+                <fullName>FS.25 Pct off SBUX , FS.5 Pct off SBC</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.25 Pct off SBUX , FS.5 Pct off SBC</label>
+            </value>
+            <value>
+                <fullName>FS.3 Pct off</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.3 Pct off</label>
+            </value>
+            <value>
+                <fullName>FS.30 Pct off</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.30 Pct off</label>
+            </value>
+            <value>
+                <fullName>FS.30 Pct off SBUX , FS.10 Pct off SBC</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.30 Pct off SBUX , FS.10 Pct off SBC</label>
+            </value>
+            <value>
+                <fullName>FS.4 Pct off</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.4 Pct off</label>
+            </value>
+            <value>
+                <fullName>FS.4 Pct off SBUX , FS.8 Pct off SBC</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.4 Pct off SBUX , FS.8 Pct off SBC</label>
+            </value>
+            <value>
+                <fullName>FS.40 Pct off</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.40 Pct off</label>
+            </value>
+            <value>
+                <fullName>FS.5 Pct off</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.5 Pct off</label>
+            </value>
+            <value>
+                <fullName>FS.5 Pct off SBUX , FS.6 Pct off SBC</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.5 Pct off SBUX , FS.6 Pct off SBC</label>
+            </value>
+            <value>
+                <fullName>FS.6 Pct off</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.6 Pct off</label>
+            </value>
+            <value>
+                <fullName>FS.7 Pct off</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.7 Pct off</label>
+            </value>
+            <value>
+                <fullName>FS.8 Pct off</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.8 Pct off</label>
+            </value>
+            <value>
+                <fullName>FS.ALASKA</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.ALASKA</label>
+            </value>
+            <value>
+                <fullName>FS.AMC</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.AMC</label>
+            </value>
+            <value>
+                <fullName>FS.ARAMARK</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.ARAMARK</label>
+            </value>
+            <value>
+                <fullName>FS.B&amp;N</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.B&amp;N</label>
+            </value>
+            <value>
+                <fullName>FS.B&amp;N COLLEGE</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.B&amp;N COLLEGE</label>
+            </value>
+            <value>
+                <fullName>FS.COMPASS</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.COMPASS</label>
+            </value>
+            <value>
+                <fullName>FS.COURTESY</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.COURTESY</label>
+            </value>
+            <value>
+                <fullName>FS.DELTA AIRLINES</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.DELTA AIRLINES</label>
+            </value>
+            <value>
+                <fullName>FS.LIST</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.LIST</label>
+            </value>
+            <value>
+                <fullName>FS.SODEXO</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>FS.SODEXO</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

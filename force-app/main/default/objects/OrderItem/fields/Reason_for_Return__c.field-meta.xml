@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Reason_for_Return__c</fullName>
+    <externalId>false</externalId>
+    <label>Reason for Return</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>NCNN</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Not Needed</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>NCRI</fullName>
+                
+                    <default>false</default>
+                
+                    <label>QC Refurb Issue</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>NCSD</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Shipping Damage</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>NCSE</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Swap - Emergency</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>NCSR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Swap - Routine</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>NCTR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Termination</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+</CustomField>

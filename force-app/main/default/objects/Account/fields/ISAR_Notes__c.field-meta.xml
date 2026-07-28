@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ISAR_Notes__c</fullName>
+    <description>Created as part of NCPSL-3408</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Include notes for your ISAR as it relates to onboarding of the Account, including: if customer has a Letter Agreement, if separate Bill-To is required. Add N/A if no notes are required.</inlineHelpText>
+    <label>ISAR Notes</label>
+    <length>1000</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

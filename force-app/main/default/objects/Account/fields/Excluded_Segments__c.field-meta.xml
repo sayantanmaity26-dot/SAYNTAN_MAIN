@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Excluded_Segments__c</fullName>
+    <description>Created as a part of NCPSL-14234</description>
+    <externalId>false</externalId>
+    <label>Excluded Segments</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        
+            <restricted>true</restricted>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>0605</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Business/Industry</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>0201</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Convenience</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>0901</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Distribution Center</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>0612</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Education</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>0601</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Full Service Rest&apos;s</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>0611</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Government</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>0610</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Health/Wellbeing</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>0606</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Hotel/Accommodation</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>0607</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Leisure/Sports/Enter</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>0702</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Manufacturers</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>0905</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Retail</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>0103</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Supermarket</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>0609</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Travel &amp; Transport</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

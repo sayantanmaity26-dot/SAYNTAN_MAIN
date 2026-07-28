@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>Order</entityName>
+    <fieldName>Status</fieldName>
+    <masterLabel>NCP Order FG Submitted</masterLabel>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;Click Update Price button for discount if applicable.&lt;/p&gt;</info>
+        <picklistValueName>Draft</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Attention_To_Label__c</fieldNames>
+        <fieldNames>Prepared_For__c</fieldNames>
+        <fieldNames>PoNumber</fieldNames>
+        <info>&lt;p&gt;In Order to Submit the Order you must click the Submit button.&lt;/p&gt;</info>
+        <picklistValueName>Ready to Submit</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <picklistValueName>Submit_Order</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>NCP_Order_Submitted</recordTypeName>
+</PathAssistant>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Edibility_Banner_Network_field</fullName>
+    <active>true</active>
+    <description>Created as part of NCPSL -1935</description>
+    <errorConditionFormula>IF(NOT(BypassValidationForFlow__c),IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Account.RecordType_Name__c , RecordType.DeveloperName ) ,
+IF(RecordType.DeveloperName = &apos;Customer_SAP&apos;,IF(NOT($Profile.Name=&apos;System Administrator&apos;),IF( ISPICKVAL( Account_Type__c , &apos;Prospect Account&apos;) , false, OR(ISCHANGED( Banner__c), ISCHANGED( Network__c ) ) ),false)
+,false),false)),false)</errorConditionFormula>
+    <errorMessage>Banner nor Network cannot be edited once the Account is onboarded. If updates are needed for these fields, please log an Update Attribute Task.</errorMessage>
+</ValidationRule>

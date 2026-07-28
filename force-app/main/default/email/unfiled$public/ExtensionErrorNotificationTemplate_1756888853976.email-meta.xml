@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>EDR Email service Error</description>
+    <encodingKey>UTF-8</encodingKey>
+    <name>ExtensionErrorNotificationTemplate</name>
+    <style>none</style>
+    <subject>Extension Request Notification - {Error.Type}</subject>
+    <type>custom</type>
+    <uiType>SFX</uiType>
+</EmailTemplate>

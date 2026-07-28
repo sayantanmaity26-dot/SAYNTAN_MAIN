@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Est_1st_Yr_Revenue_Chameleon__c</fullName>
+    <externalId>false</externalId>
+    <formula>((Chameleon_Kegs_Units_kegs_per_week__c *  $CustomMetadata.Calculator_Assumptions__mdt.Chameleon.per_keg__c )*52) +  ((Chameleon_BIB_Units_bags_per_week__c *  $CustomMetadata.Calculator_Assumptions__mdt.Chameleon.per_bag__c )*52) + (( Chameleon_Whole_Bean_lbs_per_week__c  *  $CustomMetadata.Calculator_Assumptions__mdt.Chameleon.per_lb__c ) * 52)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Est. 1st Yr. Revenue - Chameleon</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

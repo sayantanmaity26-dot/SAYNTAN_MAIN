@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_FS_team_to_change_the_stage</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c, $Profile.Name),false,
+IF(AND($Permission.Restrict_After_Ready_for_review_stage,RecordType.DeveloperName =&apos;Contract_Opportunity&apos;),
+IF(OR(ISPICKVAL(PRIORVALUE(StageName),&apos;Prepare Contract&apos;),ISPICKVAL(PRIORVALUE(StageName),&apos;Negotiating&apos;),ISPICKVAL(PRIORVALUE(StageName),&apos;Signed&apos;),ISPICKVAL(PRIORVALUE(StageName),&apos;Opportunity-Lost&apos;)),
+AND($User.Id &lt;&gt; OwnerId,ISCHANGED(StageName)
+)  
+,
+false)
+,false))</errorConditionFormula>
+    <errorMessage>Once a Contract Opportunity is moved past the Ready for Review Stage, only the Opportunity Owner or Legal team or your Manager can update the Stage.</errorMessage>
+</ValidationRule>

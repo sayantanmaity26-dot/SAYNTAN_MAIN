@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Proforma_Required_check_for_Proposed</fullName>
+    <active>true</active>
+    <description>NCPSL-17330</description>
+    <errorConditionFormula>IF( AND(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ),CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Opportunity.RecordType_Name__c , RecordType.DeveloperName ) )
+,false,
+IF(
+OR(
+AND(RecordType.DeveloperName = &apos;Contract_Opportunity&apos;,ISPICKVAL( StageName ,&quot;Proposed&quot;), ISBLANK(TEXT( Proforma_Required__c ))),
+AND(RecordType.DeveloperName = &apos;Contract_Opportunity&apos;,ISPICKVAL( StageName ,&quot;Proposed&quot;), ISPICKVAL( Proforma_Required__c ,&quot;Yes&quot;),(Proforma_Approved__c = false))
+)
+,true,false)
+)</errorConditionFormula>
+    <errorMessage>To mark an Opportunity as Proposed, Proforma Required? and Proforma Approved? (if applicable) must be completed. Please request approval from your manager if needed.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Geography_Covered_National</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c, $Profile.Name),
+false,
+AND( 
+INCLUDES(Geography_Covered__c,&apos;National&apos;),
+OR( 
+INCLUDES(Geography_Covered__c,&apos;Cal/Nevada-US&apos;),INCLUDES(Geography_Covered__c,&apos;Central-US&apos;),
+INCLUDES(Geography_Covered__c,&apos;Mid America-US&apos;),INCLUDES(Geography_Covered__c,&apos;Mid Atlantic-US&apos;),INCLUDES(Geography_Covered__c,&apos;Northeast-US&apos;),
+INCLUDES(Geography_Covered__c,&apos;PNW &amp; Mountain-US&apos;),INCLUDES(Geography_Covered__c,&apos;South Central-US&apos;),INCLUDES(Geography_Covered__c,&apos;Southeast-US&apos;)
+)
+)
+)</errorConditionFormula>
+    <errorDisplayField>Geography_Covered__c</errorDisplayField>
+    <errorMessage>If this is a National RFP, please de-select Region(s).</errorMessage>
+</ValidationRule>

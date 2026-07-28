@@ -1,0 +1,631 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Excluded_FSMs__c</fullName>
+    <externalId>false</externalId>
+    <label>Excluded FSMs</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        
+            <restricted>true</restricted>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>None</fullName>
+                
+                    <default>false</default>
+                
+                    <label>None</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM9999</fullName>
+                
+                    <default>false</default>
+                
+                    <label>N/A</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0045</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Abigail Kirsch</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0046</fullName>
+                
+                    <default>false</default>
+                
+                    <label>ABL Management</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0028</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Aladdin Food Management</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0084</fullName>
+                
+                    <default>false</default>
+                
+                    <label>American Food &amp; Vending</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0048</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Ameriserve</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0002</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Aramark</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0049</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Aramark ARS</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0030</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Aviands</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0011</fullName>
+                
+                    <default>false</default>
+                
+                    <label>AVI Foodsystems</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0052</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bateman Community Living</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0010</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bon Appetit</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0053</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Canteen Dining</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0054</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Canteen Services-Best Vendor Management</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0055</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Canteen Services-Franchise</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0035</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Catalyst Kitchen</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0027</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Centerplate</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0007</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Chartwells</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0056</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Consolidated Food Service Management (CFM)</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0057</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Constellation Culinary Group</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0034</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Continental</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0058</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Corporate Chefs</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0060</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Crothall Healthcare</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0031</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Culinaire</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0012</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Culinart Incorporated</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0061</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Cura Hospitality</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0083</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Delaware North</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0062</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Design Cuisine</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0020</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Dicarlo Food Service</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0003</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Eurest</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0063</fullName>
+                
+                    <default>false</default>
+                
+                    <label>FitzVogt</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0008</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Flik</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0064</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Food Service Incorporate</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0033</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Gourmet Dining Service</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0013</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Guckenheimer Services</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0018</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Guest Services</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0065</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Jazzmans</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0066</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Lackman</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0067</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Lancer Hospitality</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0068</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Levy</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0069</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Lindley</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0023</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Metz And Associates</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0004</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Morrison</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0082</fullName>
+                
+                    <default>false</default>
+                
+                    <label>NexDine</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0073</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Outtakes</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0029</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Parkhurst Dining Services</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0074</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Preferred Meals</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0009</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Restaurant Associates</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0036</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Seasons Culinary</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0075</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Sidekim Foods</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0001</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Sodexo</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0022</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Southern Foodservice</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0076</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SSC - Support Services Worldwide</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0077</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Starr Catering</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0021</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Thomas Cuisine Management</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0032</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Thompson Hospitality</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0016</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Touchpoint</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0078</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Unidine</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0079</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Valley Services</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM0081</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Wolfgang Puck</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

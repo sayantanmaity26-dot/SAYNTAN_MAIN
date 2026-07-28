@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Requested_Delivery_Date__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>Please only complete this field if a special delivery date is required (i.e. expedited or future-dated delivery).</inlineHelpText>
+    <label>Requested Delivery Date</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <type>Date</type>
+</CustomField>

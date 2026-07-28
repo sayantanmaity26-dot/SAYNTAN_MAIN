@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All</fullName>
+    <columns>NAME</columns>
+    <columns>Sequence__c</columns>
+    <columns>Correct_Answer__c</columns>
+    <columns>Answer_Description__c</columns>
+    <columns>Active__c</columns>
+    <columns>LAST_ACTIVITY</columns>
+    <columns>UPDATEDBY_USER</columns>
+    <columns>UPDATEDBY_USER.ALIAS</columns>
+    <columns>LAST_UPDATE</columns>
+    <columns>Order_Answer__c</columns>
+    <columns>QA_Survey_Question__c</columns>
+    <columns>OBJECT_ID</columns>
+    <columns>Slider_Answer__c</columns>
+    <columns>Slider_Number__c</columns>
+    <filterScope>Everything</filterScope>
+    <label>All</label>
+</ListView>

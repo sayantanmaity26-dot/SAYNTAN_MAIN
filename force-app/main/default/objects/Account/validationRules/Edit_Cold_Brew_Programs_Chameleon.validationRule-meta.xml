@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Edit_Cold_Brew_Programs_Chameleon</fullName>
+    <active>true</active>
+    <description>Cold Brew Programs &quot;Chameleon&quot; cannot be selected if &quot;Chameleon&quot; is not selected within Brands.
+Created as part of NCPSL-8815.</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Account.RecordType_Name__c , RecordType.DeveloperName ) ,
+IF(OR(RecordType.DeveloperName = &apos;Prospect&apos; , RecordType.DeveloperName = &apos;Customer_SAP&apos;),
+AND(NOT(INCLUDES( Brands__c ,&quot;BR0002&quot;) ),INCLUDES( Cold_Brew_Programs__c,&quot;CBP0001&quot;)),false),false))</errorConditionFormula>
+    <errorMessage>Chameleon cannot be selected for Cold Brew Programs if it is not selected within Brands.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restricting_comp_item_with_trade_assets</fullName>
+    <active>true</active>
+    <description>NCPSL-2614:- bug fix,  Newly added , the  check for Baskets as per  NCPSL-8384 MAT Design Clarification, Updated the rule as per NCPSL-23230 bug fix</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ),
+false,
+AND(
+OR(ISPICKVAL( Order.Type , &quot;TA_Placement&quot; ),
+ISPICKVAL( Order.Type , &quot;TA_Retrieval&quot; )),Comped__c))</errorConditionFormula>
+    <errorMessage>&apos;Comped&apos; cannot be selected, if an Order type is Trade Assets Placement Order/Trade Assets Retrieval.</errorMessage>
+</ValidationRule>

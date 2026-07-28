@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PSS_Marketing_Kit__c</fullName>
+    <description>This field is created to capture the Type of PSS kit a account has selected.</description>
+    <externalId>false</externalId>
+    <label>PSS Marketing Kit</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Kit without poster</fullName>
+                <default>true</default>
+                <label>Kit without poster</label>
+            </value>
+            <value>
+                <fullName>Kit with poster</fullName>
+                <default>false</default>
+                <label>Kit with poster</label>
+            </value>
+            <value>
+                <fullName>Digital and recipe cards only</fullName>
+                <default>false</default>
+                <label>Digital and recipe cards only</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

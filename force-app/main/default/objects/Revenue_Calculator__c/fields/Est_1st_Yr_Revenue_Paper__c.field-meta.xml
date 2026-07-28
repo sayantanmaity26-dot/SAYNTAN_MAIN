@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Est_1st_Yr_Revenue_Paper__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF( ISPICKVAL(Paper__c, &apos;Yes&apos;) ,(((SBUX_Units_lbs_per_week__c + SBC_Units_lbs_per_week__c) * $CustomMetadata.Calculator_Assumptions__mdt.Paper_assuming_Grande.per_lb__c * Operational_Weeks_Per_Year__c ) + 
+(((Frappuccino_Units_cups_per_day__c * $CustomMetadata.Calculator_Assumptions__mdt.Paper_assuming_Grande.per_cup_frapp__c * Operational_Days_Per_Week__c ) * Operational_Weeks_Per_Year__c) +
+((((SBUX_Cold_Brew_Concentrate_cups_per_day__c + SBUX_Cold_Brew_Powder_cups_per_day__c) * $CustomMetadata.Calculator_Assumptions__mdt.Paper_assuming_Grande.SBUX_Cold__c * Operational_Days_Per_Week__c) * Operational_Weeks_Per_Year__c) + (((Refreshers_Units_cups_per_day__c * $CustomMetadata.Calculator_Assumptions__mdt.Paper_assuming_Grande.per_cup_refresh__c *Operational_Days_Per_Week__c)*Operational_Weeks_Per_Year__c))))),0)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Est. 1st Yr. Revenue - Paper</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

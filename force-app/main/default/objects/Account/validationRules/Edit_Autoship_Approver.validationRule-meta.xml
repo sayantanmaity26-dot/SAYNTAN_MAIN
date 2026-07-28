@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Edit_Autoship_Approver</fullName>
+    <active>true</active>
+    <description>&apos;Pre-scheduled Approver&apos; is required if  &apos;SBUX Pre-scheduled Active?&apos; OR &apos;Frappuccino Pre-scheduled Active?&apos; is selected. Edited further for NCPSL-16384.</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Account.RecordType_Name__c , RecordType.DeveloperName ) ,
+IF(OR(RecordType.DeveloperName = &apos;Prospect&apos; , RecordType.DeveloperName = &apos;Customer_SAP&apos;),
+AND( OR( Autoship_SBUX_Active__c =TRUE , Autoship_Frapp_Active__c=TRUE,  Refreshers_Pre_scheduled_Active__c  = TRUE,  Cold_Brew_Pre_scheduled_Active__c  = TRUE,  Cold_Foam_Pre_scheduled_Active__c  = TRUE) , ISBLANK(Autoship_Approver__c)),false),false))</errorConditionFormula>
+    <errorMessage>Pre-scheduled Approver is required if SBUX Pre-scheduled Active? or Frappuccino Pre-scheduled Active? or Refreshers Pre-scheduled Active ? or Cold Brew Pre-scheduled Active ? or Cold Foam Pre-scheduled Active ? is selected.</errorMessage>
+</ValidationRule>

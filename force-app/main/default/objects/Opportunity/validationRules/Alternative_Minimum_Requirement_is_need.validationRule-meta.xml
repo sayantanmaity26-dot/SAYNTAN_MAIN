@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Alternative_Minimum_Requirement_is_need</fullName>
+    <active>true</active>
+    <description>If No is selected on field,Standard Loaned Equipment Min. Volume?, user should provide the value in the field, Alternative Minimum Requirement</description>
+    <errorConditionFormula>IF( CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c, $Profile.Name),
+false,
+AND(
+RecordType.DeveloperName = &apos;Contract_Opportunity&apos;,
+AND(ISPICKVAL( Standard_Loaned_Equipment_Min_Volume__c , &apos;No&apos;),ISBLANK(  Alternative_Minimum_Requirement__c  ))
+)
+)</errorConditionFormula>
+    <errorDisplayField>Alternative_Minimum_Requirement__c</errorDisplayField>
+    <errorMessage>If No is selected as Standard Loaned Equipment Min. Volume?, please provide additional information.</errorMessage>
+</ValidationRule>

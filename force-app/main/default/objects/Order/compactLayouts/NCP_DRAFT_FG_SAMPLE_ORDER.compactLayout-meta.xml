@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NCP_DRAFT_FG_SAMPLE_ORDER</fullName>
+    <fields>Order_Number__c</fields>
+    <fields>AccountId</fields>
+    <fields>Type</fields>
+    <fields>Status</fields>
+    <fields>Subtotal_draft__c</fields>
+    <fields>Pricing_Status__c</fields>
+    <label>NCP DRAFT FG SAMPLE ORDER</label>
+</CompactLayout>

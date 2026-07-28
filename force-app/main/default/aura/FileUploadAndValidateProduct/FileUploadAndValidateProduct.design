@@ -1,0 +1,9 @@
+<design:component>
+    <design:attribute name="products" Label="Search Product "/>
+    <design:attribute name="poIdentifier" Label="PO Identifier"/>
+    <design:attribute name="productsWithQuantity" Label="ProductsSKU With Quantity"/>
+    <design:attribute name="uploadProdWithQuantity" Label="Uploaded Product "/>
+	<design:attribute name="nextLabel" label="Label for Next Button"/>
+    <design:attribute name="pauseLabel" label="Label for Pause Button"/>
+    <design:attribute name="backLabel" label="Label for Previous(Back) Button"/>
+</design:component>

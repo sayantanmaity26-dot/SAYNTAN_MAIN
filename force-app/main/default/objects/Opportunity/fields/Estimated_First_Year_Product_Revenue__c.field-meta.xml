@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Estimated_First_Year_Product_Revenue__c</fullName>
+    <description>Used to sum all Estimated_First_Year_Revenue fields value</description>
+    <externalId>false</externalId>
+    <formula>Estimated_First_Year_Revenue_Frappuccino__c + Estimated_First_Year_Revenue_Paper__c +  Estimated_First_Year_Revenue_Starbucks__c + Estimated_First_Year_Revenue_Teavana__c + Estimated_First_Year_Revenue_SBC_Coffee__c + Estimated_First_Year_Revenue_Refreshers__c + Est_first_Yr_Revenue_Blue_Bottle__c + Est_first_Yr_Revenue_NESCAF__c +
+            Est_1st_Yr_Revenue_K_Cup__c +  Est_1st_Yr_Revenue_Non_Dairy__c +
+            Est_1st_Yr_Revenue_Other__c + Est_1st_Yr_Revenue_Syrups_Sauces__c +  Est_1st_Yr_Revenue_SBUX_Cold_Brew_Co__c  +  Est_1st_Yr_Revenue_SBUX_Cold_Brew_Po__c + Est_1st_Yr_Revenue_SBC_K_Cup__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Est. 1st Yr. Total Product Revenue</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <type>Currency</type>
+</CustomField>

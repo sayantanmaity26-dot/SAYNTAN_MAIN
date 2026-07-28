@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Region --></label>
+    <name>Region__c</name>
+    <picklistValues>
+        
+            <masterLabel>Cal/Nevada-US</masterLabel>
+        
+            <translation><!-- Cal/Nevada-US --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Central-US</masterLabel>
+        
+            <translation><!-- Central-US --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Mid America-US</masterLabel>
+        
+            <translation><!-- Mid America-US --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Mid Atlantic-US</masterLabel>
+        
+            <translation><!-- Mid Atlantic-US --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Northeast-US</masterLabel>
+        
+            <translation><!-- Northeast-US --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>PNW &amp; Mountain-US</masterLabel>
+        
+            <translation><!-- PNW &amp; Mountain-US --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>South Central-US</masterLabel>
+        
+            <translation><!-- South Central-US --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Southeast-US</masterLabel>
+        
+            <translation><!-- Southeast-US --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

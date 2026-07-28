@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Current_GPO_Effective_End_Date_mandatory</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF( RecordType.DeveloperName = &apos;Task&apos;,
+AND(
+If(OR(
+TEXT( Task_Subtype__c ) = &apos;Replace Current GPO with New GPO&apos;),
+
+OR(
+ISPICKVAL(  New_GPO_Name__c , &quot;&quot; ),
+ISBLANk( New_GPO_Effective_End_Date__c ),
+ISBLANk( New_GPO_Effective_Start_Date__c ),
+ISBLANk(  Current_GPO_Effective_End_Date__c  ),
+ISPICKVAL( NAE_Approved__c, &quot;&quot; )),false)),false))</errorConditionFormula>
+    <errorMessage>To create a Task for replacing an existing GPO with a new GPO,  New GPO Name, Current GPO - Effective End Date, New GPO - Effective Start Date, New GPO - Effective End Date, and CAM Approved? must be completed.</errorMessage>
+</ValidationRule>

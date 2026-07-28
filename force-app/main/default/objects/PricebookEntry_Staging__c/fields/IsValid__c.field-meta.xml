@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>IsValid__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Data validation is true based on product2id, accountid, and price &lt; 0 null-checked scenarios.</description>
+    <externalId>false</externalId>
+    <label>IsValid</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

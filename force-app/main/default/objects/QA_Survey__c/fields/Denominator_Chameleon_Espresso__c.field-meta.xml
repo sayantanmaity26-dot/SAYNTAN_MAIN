@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Denominator_Chameleon_Espresso__c</fullName>
+    <description>Created as part of  NCPSL-13652</description>
+    <externalId>false</externalId>
+    <formula>CASE( Ch_Es_Water_Softeners_Installed_w_i_Date__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Ch_Es_Espresso_Equipment_in_Good_Conditi__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Ch_Es_Espresso_Hoppers_Labeled_Clean__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Ch_Es_Steaming_Wands_Clean_Calibrated__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Ch_Es_Dedicated_Wand_Sanitizer_Cloth_Sol__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Ch_Es_Steam_Thermometers_Available_Calib__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Ch_Es_Steaming_Pitchers_Spoons_Clean__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Ch_Es_Steam_Pitcher_Rinsed_After_Each_Us__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Ch_Es_Espresso_Grinder_Calibrated_Correc__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Ch_Es_Ground_Espresso_Beans_Fresh_in_Hop__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Ch_Es_Beverage_Prep_Instructions_Followe__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Ch_Es_Open_WB_Bags_Properly_Dated_Stored__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Ch_Es_Espresso_Shots_Pull_w_i_Standards__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Ch_Es_Latte_Cappuccino_Milk_Steamed_Corr__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Ch_Es_Using_Correct_Dairy_Substitutes__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Ch_Es_Is_Brand_Packaging_Merchandised__c, &quot;N/A&quot;, 0, 1 )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Denominator Chameleon Espresso</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Denominator_Select__c</fullName>
+    <description>Created as part of NCPSL-10923</description>
+    <externalId>false</externalId>
+    <formula>CASE( Select_Water_Filters__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Select_Proper_Volume__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Select_Brewers_Clean__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Select_Equipment_Contacts__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Select_Airpots_Shuttles__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Select_Clean_Labeled__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Select_Proper_Cleaning__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Select_Tight_Lid__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Select_Filters_Covered__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Select_Portion_Packs__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Select_Coffee_Temp__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Select_Proper_Ground__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Select_Product_Dispensers__c, &quot;N/A&quot;, 0, 1 ) +
+CASE( Select_Brewing_Approved__c, &quot;N/A&quot;, 0, 1 )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Denominator Select</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

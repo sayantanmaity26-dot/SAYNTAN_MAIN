@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Distribution_Channel_Split__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>Provide value(s) for this field when the Opportunity is going through distribution. This data is used to support warehouse forecasting.</inlineHelpText>
+    <label>Distribution Channel Split</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Frozen - 5070 - UT</fullName>
+                <default>false</default>
+                <label>Frozen - 5070 - UT</label>
+            </value>
+            <value>
+                <fullName>Frozen - 5687 - AR</fullName>
+                <default>false</default>
+                <label>Frozen - 5687 - AR</label>
+            </value>
+            <value>
+                <fullName>Frozen - 5702 - OH</fullName>
+                <default>false</default>
+                <label>Frozen - 5702 - OH</label>
+            </value>
+            <value>
+                <fullName>Frozen - 5847 - SC</fullName>
+                <default>false</default>
+                <label>Frozen - 5847 - SC</label>
+            </value>
+            <value>
+                <fullName>Ambient - 5385 - IL</fullName>
+                <default>false</default>
+                <label>Ambient - 5385 - IL</label>
+            </value>
+            <value>
+                <fullName>Ambient - 5641 - MidW</fullName>
+                <default>false</default>
+                <label>Ambient - 5641 - MidW</label>
+            </value>
+            <value>
+                <fullName>Ambient - 5410 - GA</fullName>
+                <default>false</default>
+                <label>Ambient - 5410 - GA</label>
+            </value>
+            <value>
+                <fullName>Ambient - 5420 - PA</fullName>
+                <default>false</default>
+                <label>Ambient - 5420 - PA</label>
+            </value>
+            <value>
+                <fullName>Ambient - 5490 - TX</fullName>
+                <default>false</default>
+                <label>Ambient - 5490 - TX</label>
+            </value>
+            <value>
+                <fullName>Ambient - 5641 - CA</fullName>
+                <default>false</default>
+                <label>Ambient - 5641 - CA</label>
+            </value>
+            <value>
+                <fullName>Chilled - 5173 - VA</fullName>
+                <default>false</default>
+                <label>Chilled - 5173 - VA</label>
+            </value>
+            <value>
+                <fullName>Chilled - 5397 - IN</fullName>
+                <default>false</default>
+                <label>Chilled - 5397 - IN</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

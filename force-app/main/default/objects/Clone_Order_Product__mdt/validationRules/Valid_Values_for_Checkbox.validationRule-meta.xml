@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Valid_Values_for_Checkbox</fullName>
+    <active>true</active>
+    <description>Validates the value entered on checkbox datatype is either true or false, ignores case as case doesn&apos;t matter in Apex.</description>
+    <errorConditionFormula>AND
+   (
+      ISPICKVAL(Data_Type__c, &apos;Boolean&apos;),
+      NOT(ISBLANK(Value_Override_Optional__c)),
+      NOT(Lower(Value_Override_Optional__c) == &apos;true&apos;),
+      NOT(Lower(Value_Override_Optional__c) == &apos;false&apos;)
+   )</errorConditionFormula>
+    <errorMessage>Please enter the value of true or false if data type value is Boolean.</errorMessage>
+</ValidationRule>

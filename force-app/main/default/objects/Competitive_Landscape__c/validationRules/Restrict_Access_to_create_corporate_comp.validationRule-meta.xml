@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Access_to_create_corporate_comp</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+    ,false,IF(AND(Opportunity_Plan__r.RecordType.DeveloperName = &apos;Standard_Opportunity_Plan&apos;, RecordType.DeveloperName = &apos;Corporate_Competitive_Landscape&apos;), true, false))</errorConditionFormula>
+    <errorMessage>You cannot create a Corporate Competitive Landscape on a Standard Opportunity Plan.</errorMessage>
+</ValidationRule>

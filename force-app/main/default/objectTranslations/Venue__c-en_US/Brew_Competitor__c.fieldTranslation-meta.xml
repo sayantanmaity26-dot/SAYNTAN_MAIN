@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Brew Competitor --></label>
+    <name>Brew_Competitor__c</name>
+    <picklistValues>
+        
+            <masterLabel>Aspretto</masterLabel>
+        
+            <translation><!-- Aspretto --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>C&amp;U Private Label</masterLabel>
+        
+            <translation><!-- C&amp;U Private Label --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Caribou</masterLabel>
+        
+            <translation><!-- Caribou --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Community Coffee</masterLabel>
+        
+            <translation><!-- Community Coffee --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Farmer Brothers</masterLabel>
+        
+            <translation><!-- Farmer Brothers --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Folgers</masterLabel>
+        
+            <translation><!-- Folgers --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Green Mountain</masterLabel>
+        
+            <translation><!-- Green Mountain --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Illy</masterLabel>
+        
+            <translation><!-- Illy --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Intelligentsia</masterLabel>
+        
+            <translation><!-- Intelligentsia --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Java City</masterLabel>
+        
+            <translation><!-- Java City --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Jazzman’s</masterLabel>
+        
+            <translation><!-- Jazzman’s --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>LaColombe</masterLabel>
+        
+            <translation><!-- LaColombe --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Lavazza</masterLabel>
+        
+            <translation><!-- Lavazza --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Nestle Professionals/Nespresso</masterLabel>
+        
+            <translation><!-- Nestle Professionals/Nespresso --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Peet&apos;s Coffee</masterLabel>
+        
+            <translation><!-- Peet's Coffee --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Ronnoco</masterLabel>
+        
+            <translation><!-- Ronnoco --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Royal Cup</masterLabel>
+        
+            <translation><!-- Royal Cup --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Saxby&apos;s</masterLabel>
+        
+            <translation><!-- Saxby's --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Stumptown</masterLabel>
+        
+            <translation><!-- Stumptown --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Sysco Citavo</masterLabel>
+        
+            <translation><!-- Sysco Citavo --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Tradecraft Outfitters</masterLabel>
+        
+            <translation><!-- Tradecraft Outfitters --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>US Foods Rituals</masterLabel>
+        
+            <translation><!-- US Foods Rituals --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

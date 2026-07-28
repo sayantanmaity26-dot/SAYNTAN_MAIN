@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <active>true</active>
+    
+    <entityName>Account</entityName>
+    
+    <fieldName>Account_Type__c</fieldName>
+    
+    <masterLabel>NCP SAP Account</masterLabel>
+    
+    <pathAssistantSteps>
+        
+        <info>&lt;p&gt;Once the customer has a SAP ID, Finished Goods Price Book, and Trade Assets Price Book, and has its Order Block? removed, you will be able to place Orders.&lt;/p&gt;</info>
+        
+        <picklistValueName>Onboarding in Process</picklistValueName>
+        
+    </pathAssistantSteps>
+    
+    <pathAssistantSteps>
+        
+        <info>&lt;p&gt;Remember to add Brands, Programs, Autoship information (if applicable), customer Contacts, and partners to the Account Team before clicking &amp;quot;Send to ISAR&amp;quot;.&lt;/p&gt;</info>
+        
+        <picklistValueName>Prospect Account</picklistValueName>
+        
+    </pathAssistantSteps>
+    
+    <pathAssistantSteps>
+        
+       <info>&lt;p&gt;Verify that all fields (including the Planning Account, Delivery Notes, and Credit Application fields), Account Team members, and distributor Related Accounts are completed appropriately. Add the Unit Number, if applicable, per the Corporate Account Summary. Add the Bill To Related Accounts, as needed.&lt;/p&gt;</info>
+        
+        <picklistValueName>Under ISAR Review</picklistValueName>
+        
+    </pathAssistantSteps>
+    
+    <recordTypeName>Customer_SAP</recordTypeName>
+    
+</PathAssistant>

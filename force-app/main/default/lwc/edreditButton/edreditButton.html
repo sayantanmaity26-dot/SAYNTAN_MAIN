@@ -1,0 +1,31 @@
+<template>
+    <div class="slds-grid slds-grid_align-end">
+        <lightning-button
+        label="Previous"
+        variant="neutral"
+        onclick={handlePrevious}
+        class="slds-m-Right_small">
+        </lightning-button>
+ 
+        <!--<lightning-button
+            label="Save"
+            variant="brand"
+            onclick={handleSave}
+            class="slds-m-left_small">
+        </lightning-button>-->
+ 
+        <lightning-button
+            label="Update"
+            variant="success"
+            onclick={handleSubmit}
+            class="slds-m-left_small">
+        </lightning-button>
+ 
+        <lightning-button
+            label="Cancel"
+            variant="destructive"
+            onclick={handleCancel}
+            class="slds-m-left_small">
+        </lightning-button>
+    </div>
+</template>

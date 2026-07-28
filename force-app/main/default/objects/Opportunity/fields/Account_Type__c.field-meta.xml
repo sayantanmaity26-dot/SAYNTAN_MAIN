@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Type__c</fullName>
+    <description>This field will provide information about account type in Opportunity.</description>
+    <externalId>false</externalId>
+    <formula>CASE(Account.Account_Type__c , &quot;Corporate Account&quot;, &quot;National Account&quot;,  TEXT(Account.Account_Type__c ) )</formula>
+    <inlineHelpText>Pulled from the account record.</inlineHelpText>
+    <label>Account Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

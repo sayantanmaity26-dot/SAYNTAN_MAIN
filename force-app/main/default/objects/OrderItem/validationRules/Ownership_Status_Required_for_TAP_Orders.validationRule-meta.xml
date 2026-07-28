@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Ownership_Status_Required_for_TAP_Orders</fullName>
+    <active>true</active>
+    <description>Created as part of NCPSL-12414.</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ),
+false,
+
+AND(
+OR(ISPICKVAL( Order.Type , &quot;TA_Placement_Event&quot; ),
+ISPICKVAL( Order.Type , &quot;TA_Placement&quot; )
+),
+ISBLANK(
+Text( Usage__c ))
+)
+)</errorConditionFormula>
+    <errorMessage>Ownership Status is Required for Trade Assets Placement and Trade Assets Placement for Events Orders.</errorMessage>
+</ValidationRule>

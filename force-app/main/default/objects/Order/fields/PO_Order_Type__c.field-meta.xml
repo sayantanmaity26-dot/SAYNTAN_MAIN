@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PO_Order_Type__c</fullName>
+    <externalId>false</externalId>
+    <label>Order Source</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>BPP</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP - BCP Orders</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>DDC</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP - Delivery Differences</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>E20</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP - Email2Order</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>EXCL</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP - Excel Order</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>LCMI</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP - Co-Managed Inv Local</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>MAIL</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP - Email Order</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>MUEN</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP - Orally</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>OCRF</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP - Faxed Orders</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>ORF</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP - ORF Interface</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>RCA</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP - RCA</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>SCMF</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP - Sub-contracted Manuf</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>TELS</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP - Telesales</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>WEB</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Magento</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CMI</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP - Co-Managed Inventory</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>DDE</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP - Dist Data Exchange</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>DFUE</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP - By Telecommunication</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>EDI</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP - EDI</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>HH</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP - Hand Held</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>LVMI</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP - Vendor Managed Inv Local</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>MOBI</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Salesforce</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>OCRE</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP - OCR Emailed Orders</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>OCRT</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP - Telesales Orders</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>OSAP</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP - Order Status App</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>SCHUR</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP - Written</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>TELE</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP - Telephone</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>VMI</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP - Vendor Managed Inventory</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>WEBL</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP - By Internet B2B Lite</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>SAP</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SAP</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>ALT</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Alt Ships</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+</CustomField>

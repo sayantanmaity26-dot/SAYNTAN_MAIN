@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>This queue is no longer applicable to business per requirement NCPSL-23795</description>
+    <doesSendEmailToMembers>false</doesSendEmailToMembers>
+    <name>Pricing Team Queue</name>
+    <queueMembers>
+        <publicGroups>
+            <publicGroup>Pricing_Team_Group</publicGroup>
+        </publicGroups>
+    </queueMembers>
+    <queueSobject>
+        <sobjectType>PricebookEntry_History__c</sobjectType>
+    </queueSobject>
+</Queue>

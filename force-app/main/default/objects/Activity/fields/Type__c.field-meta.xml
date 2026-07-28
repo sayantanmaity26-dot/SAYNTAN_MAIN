@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Type__c</fullName>
+    <externalId>false</externalId>
+    <label>Type</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Standard Task</fullName>
+                <default>true</default>
+                <label>Standard Task</label>
+            </value>
+            <value>
+                <fullName>Update Attribute</fullName>
+                <default>false</default>
+                <label>Update Attribute</label>
+            </value>
+            <value>
+                <fullName>Update Pricing or Authorizations</fullName>
+                <default>false</default>
+                <label>Update Pricing or Authorizations</label>
+            </value>
+            <value>
+                <fullName>Update GPO</fullName>
+                <default>false</default>
+                <label>Update GPO</label>
+            </value>
+            <value>
+                <fullName>Update/Remove Broadliner Relationships</fullName>
+                <default>false</default>
+                <label>Broadliner Update Request</label>
+            </value>
+            <value>
+                <fullName>Equipment - Retire, Sell in Place, or Transfer</fullName>
+                <default>false</default>
+                <label>Equipment - Lost, Sell in Place, or Transfer</label>
+            </value>
+            <value>
+                <fullName>Equipment - Customer Owned or Found</fullName>
+                <default>false</default>
+                <label>Equipment - Customer Owned or Found</label>
+            </value>
+            <value>
+                <fullName>Genesys Task</fullName>
+                <default>false</default>
+                <label>Genesys Task</label>
+            </value>
+            <value>
+                <fullName>Contract Renewal</fullName>
+                <default>false</default>
+                <label>Contract Renewal</label>
+            </value>
+            <value>
+                <fullName>Proforma Approval Request</fullName>
+                <default>false</default>
+                <label>Proforma Approval Request</label>
+            </value>
+            <value>
+                <fullName>Outreach/Bookings</fullName>
+                <default>false</default>
+                <label>Outreach/Bookings</label>
+            </value>
+            <value>
+                <fullName>Docusign</fullName>
+                <default>false</default>
+                <label>Docusign</label>
+            </value>
+            <value>
+                <fullName>Site Readiness</fullName>
+                <default>false</default>
+                <label>Site Readiness</label>
+            </value>
+            <value>
+                <fullName>Onboarding</fullName>
+                <default>false</default>
+                <label>Onboarding</label>
+            </value>
+            <value>
+                <fullName>Non-Compliant</fullName>
+                <default>false</default>
+                <label>Non-Compliant</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

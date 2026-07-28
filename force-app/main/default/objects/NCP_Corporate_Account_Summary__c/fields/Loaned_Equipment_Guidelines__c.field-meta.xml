@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Loaned_Equipment_Guidelines__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>Include minimum coffee pounds for loaned equipment and revenue-based loan spend allowances.</inlineHelpText>
+    <label>Equipment Guidelines</label>
+    <length>500</length>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>2</visibleLines>
+</CustomField>

@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>54.0</apiVersion>
+    <decisions>
+        <name>Created_Or_Updated</name>
+        <label>Created Or Updated</label>
+        <locationX>182</locationX>
+        <locationY>323</locationY>
+        <defaultConnector>
+            <targetReference>mainUpdate</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Is Updated</defaultConnectorLabel>
+        <rules>
+            <name>Is_Created1</name>
+            <conditionLogic>1 AND 2 AND (3 OR 4 OR 5 OR 6 OR 7 OR 8 OR 9 OR 10 OR 11 OR 12)</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Final_Numerator__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Final_Denominator__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.NCP_Brand_marketing_current_approved__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>No</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.NCP_Menu_board_is_properly_branded__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>No</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Only_approved_beverage_ingredients_used__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>No</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.NCP_Beverage_prep_instructions_followed__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>No</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Coffee_is_fresh_timers_are_being_used__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>No</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Branded_paper_is_used__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>No</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.NCP_Water_filters_installed_within_date__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>No</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Are_espresso_shots_to_quality__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Yes</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Tall_Caramel_Macchiato_prep_correct__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Yes</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>$Record.Tall_Caffe_Latte_prep_temp_correct__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Yes</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>CreateTask</targetReference>
+            </connector>
+            <label>Is Created</label>
+        </rules>
+    </decisions>
+    <description>Migrated from the: NCP_QA_Survey_NumeratorCalculator workflow rule
+Workflow rule description: Created as part of NCPSL-107&quot;
+Updating the flow as part of NCPSL-24082, 24452</description>
+    <environments>Default</environments>
+    <formulas>
+        <name>CombineComment</name>
+        <dataType>String</dataType>
+        <expression>SUBSTITUTE({!ListofNo}, &apos;|&apos; , &apos;&apos;)</expression>
+    </formulas>
+    <formulas>
+        <name>DueDate</name>
+        <dataType>Date</dataType>
+        <expression>{!$Record.CreatedDate}+14</expression>
+    </formulas>
+    <formulas>
+        <name>Final_Denominator_UpdateFormula</name>
+        <dataType>Number</dataType>
+        <expression>{!$Record.Denominator_SurveyQuestions__c}</expression>
+        <scale>4</scale>
+    </formulas>
+    <formulas>
+        <name>Final_Numerator_UpdateFormula</name>
+        <dataType>Number</dataType>
+        <expression>{!$Record.Numerator_SurveyQuestions__c}</expression>
+        <scale>4</scale>
+    </formulas>
+    <formulas>
+        <name>ListofNo</name>
+        <dataType>String</dataType>
+        <expression>(&apos;Please take action on the below Survey questions which have been marked as non-compliant. &apos;) + {!$Label.LineBreak}+
+IF(ISPICKVAL({!$Record.NCP_Brand_marketing_current_approved__c}, &apos;No&apos;), {!$Label.LineBreak}+&apos; -1. Brand Marketing Current &amp; Approved - NO &apos;, &apos;&apos;)
++IF(ISPICKVAL({!$Record.NCP_Menu_board_is_properly_branded__c}, &apos;No&apos;),  {!$Label.LineBreak}+&apos; -2. Menu Board is Properly Branded - NO &apos;, &apos;&apos;)
++IF(ISPICKVAL({!$Record.Only_approved_beverage_ingredients_used__c}, &apos;No&apos;), {!$Label.LineBreak}+ &apos; -3. Only Approved Bev Ingredients Used - NO &apos;, &apos;&apos;)
++IF(ISPICKVAL({!$Record.Are_espresso_shots_to_quality__c}, &apos;Yes&apos;),  {!$Label.LineBreak}+&apos; -4A. Are espresso shots not to quality? - YES &apos;, &apos;&apos;)
++IF(ISPICKVAL({!$Record.Tall_Caramel_Macchiato_prep_correct__c}, &apos;Yes&apos;),  {!$Label.LineBreak}+&apos; -4B. Caramel Macchiato prep not correct? - YES &apos; ,&apos;&apos;) 
++IF(ISPICKVAL({!$Record.Tall_Caffe_Latte_prep_temp_correct__c}, &apos;Yes&apos;),  {!$Label.LineBreak}+&apos; -4C. Caffe Latte prep/temp not correct? - YES &apos;, &apos;&apos;)
+ +IF(ISPICKVAL({!$Record.NCP_Beverage_prep_instructions_followed__c}, &apos;No&apos;),  {!$Label.LineBreak}+&apos; -5. Beverage Prep Instructions Followed - NO &apos;, &apos;&apos;) +IF(ISPICKVAL({!$Record.Coffee_is_fresh_timers_are_being_used__c}, &apos;No&apos;),  {!$Label.LineBreak}+&apos; -6. Coffee Fresh &amp; Timers are Being Used - NO &apos;, &apos;&apos;) +IF(ISPICKVAL({!$Record.Branded_paper_is_used__c}, &apos;No&apos;),  {!$Label.LineBreak}+&apos; -7. Branded Paper is Used - NO &apos;, &apos;&apos;) 
++IF(ISPICKVAL({!$Record.NCP_Water_filters_installed_within_date__c}, &apos;No&apos;),  {!$Label.LineBreak}+&apos; -8. Water Filters Installed and W/in Date - NO &apos;, &apos;&apos;)</expression>
+    </formulas>
+    <formulas>
+        <name>Remainderdate</name>
+        <dataType>DateTime</dataType>
+        <expression>DATETIMEVALUE(DATE(YEAR(({!RemainderdatePlus7})), MONTH(({!RemainderdatePlus7})), DAY(({!RemainderdatePlus7})))) + 16/24</expression>
+    </formulas>
+    <formulas>
+        <name>RemainderdatePlus7</name>
+        <dataType>Date</dataType>
+        <expression>Today() + 7</expression>
+    </formulas>
+    <interviewLabel>NCP_QA_Survey_NumeratorCalculator {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>NCP_QA_Survey_NumeratorCalculator</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordCreates>
+        <name>CreateTask</name>
+        <label>CreateTask</label>
+        <locationX>50</locationX>
+        <locationY>431</locationY>
+        <connector>
+            <targetReference>mainUpdate</targetReference>
+        </connector>
+        <inputAssignments>
+            <field>ActivityDate</field>
+            <value>
+                <elementReference>DueDate</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Description</field>
+            <value>
+                <elementReference>CombineComment</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>IsReminderSet</field>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Priority</field>
+            <value>
+                <stringValue>High</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>ReminderDateTime</field>
+            <value>
+                <elementReference>Remainderdate</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Status</field>
+            <value>
+                <stringValue>Open</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Subject</field>
+            <value>
+                <stringValue>QA Survey Compliance Follow up</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Type__c</field>
+            <value>
+                <stringValue>Standard Task</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>WhatId</field>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Task</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordCreates>
+    <recordUpdates>
+        <name>mainUpdate</name>
+        <label>mainUpdate</label>
+        <locationX>182</locationX>
+        <locationY>623</locationY>
+        <inputAssignments>
+            <field>Final_Denominator__c</field>
+            <value>
+                <elementReference>Final_Denominator_UpdateFormula</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>Final_Numerator__c</field>
+            <value>
+                <elementReference>Final_Numerator_UpdateFormula</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>56</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Created_Or_Updated</targetReference>
+        </connector>
+        <object>QA_Survey__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <textTemplates>
+        <name>Comment</name>
+        <isViewedAsPlainText>true</isViewedAsPlainText>
+        <text>Please take action on the below Survey questions which have been marked as non-compliant.</text>
+    </textTemplates>
+    <textTemplates>
+        <name>Comments</name>
+        <isViewedAsPlainText>false</isViewedAsPlainText>
+        <text>&lt;p&gt;{!Comment}&amp;lt;/br&amp;gt;{!ListofNo} &lt;/p&gt;</text>
+    </textTemplates>
+</Flow>

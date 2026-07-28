@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>Opportunity</entityName>
+    <fieldName>StageName</fieldName>
+    <masterLabel>NCP Evergreen Contract Opportunity</masterLabel>
+    <pathAssistantSteps>
+        <fieldNames>Opportunity_Lost_Reason__c</fieldNames>
+        <info>&lt;p&gt;&lt;span style=&quot;font-size: 13.3333px; font-family: Calibri;&quot;&gt;When closing a Evergreen Contract Opportunity as Lost, evaluate if you should create an additional Opportunity to plan for follow-up with this Account in the future.&lt;/span&gt;&lt;/p&gt;</info>
+        <picklistValueName>Opportunity-Lost</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;When the Stage is updated to Prepare Contract, the ISAR will draft the Contract and send it to the Customer.&lt;/p&gt;</info>
+        <picklistValueName>Prepare Contract</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>CloseDate</fieldNames>
+        <fieldNames>Contract_Start_Date__c</fieldNames>
+        <info>&lt;p&gt;&lt;span style=&quot;font-size: 13.3333px; font-family: Calibri;&quot;&gt;Be sure to validate that the Effective Date has been updated to reflect the date that the contract is in effect.&lt;/span&gt;&lt;/p&gt;</info>
+        <picklistValueName>Signed</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>Evergreen_Contract_Opportunity</recordTypeName>
+</PathAssistant>

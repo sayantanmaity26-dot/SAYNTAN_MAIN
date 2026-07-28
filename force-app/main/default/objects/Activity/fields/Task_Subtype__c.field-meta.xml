@@ -1,0 +1,771 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Task_Subtype__c</fullName>
+    <externalId>false</externalId>
+    <label>Task Subtype</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <controllingField>Type__c</controllingField>
+        
+            <restricted>true</restricted>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>Customer Owned Equipment</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Customer Owned Equipment</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Found</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Found</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>NONE</fullName>
+                
+                    <default>false</default>
+                
+                    <label>NONE</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Remove Relationship</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Remove Relationship</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Retire</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Lost</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Sell in Place</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Sell in Place</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Transfer</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Transfer</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Update Banner</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Update Banner</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Update Network</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Update Network</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Update Pricing</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Update Pricing</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Update Program and Authorization Info</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Update Program and Authorization Info</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Update Relationship</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Update Relationship</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Update Tier</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Update Tier</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Add New GPO</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Add New GPO</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Replace Current GPO with New GPO</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Replace Current GPO with New GPO</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Remove Current GPO</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Remove Current GPO</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Authorization Info</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Authorization Info</label>
+                
+                </value>
+
+                <value>
+
+                    <fullName>Outreach 1st Attempt</fullName>
+
+                    <default>false</default>
+
+                    <label>Outreach 1st Attempt</label>
+
+                </value>
+
+                <value>
+
+                    <fullName>Outreach 2nd Attempt</fullName>
+
+                    <default>false</default>
+
+                    <label>Outreach 2nd Attempt</label>
+
+                </value>
+
+                <value>
+
+                    <fullName>Outreach 3rd Attempt</fullName>
+
+                    <default>false</default>
+
+                    <label>Outreach 3rd Attempt</label>
+
+                </value>
+
+                <value>
+
+                    <fullName>Outreach Booked Appointment</fullName>
+
+                    <default>false</default>
+
+                    <label>Outreach Booked Appointment</label>
+
+                </value>
+
+                <value>
+
+                    <fullName>Outreach Booking Completed</fullName>
+
+                    <default>false</default>
+
+                    <label>Outreach Booking Completed</label>
+
+                </value>
+
+                <value>
+
+                    <fullName>Outreach Booking No Show</fullName>
+
+                    <default>false</default>
+
+                    <label>Outreach Booking No Show</label>
+
+                </value>
+
+                <value>
+
+                    <fullName>Outreach Non-Responsive</fullName>
+
+                    <default>false</default>
+
+                    <label>Outreach Non-Responsive</label>
+
+                </value>
+
+                <value>
+
+                    <fullName>Outreach Non-Responsive Unopened</fullName>
+
+                    <default>false</default>
+
+                    <label>Outreach Non-Responsive Unopened</label>
+
+                </value>
+
+                <value>
+
+                    <fullName>Docusign Sent</fullName>
+
+                    <default>false</default>
+
+                    <label>Docusign Sent</label>
+
+                </value>
+
+                <value>
+
+                    <fullName>Docusign Follow Up (2nd Send)</fullName>
+
+                    <default>false</default>
+
+                    <label>Docusign Follow Up (2nd Send)</label>
+
+                </value>
+
+                <value>
+
+                    <fullName>Docusign Follow Up (3rd Send)</fullName>
+
+                    <default>false</default>
+
+                    <label>Docusign Follow Up (3rd Send)</label>
+
+                </value>
+
+                <value>
+
+                    <fullName>Docusign Validated</fullName>
+
+                    <default>false</default>
+
+                    <label>Docusign Validated</label>
+
+                </value>
+
+                <value>
+
+                    <fullName>Docusign Non-Responsive</fullName>
+
+                    <default>false</default>
+
+                    <label>Docusign Non-Responsive</label>
+
+                </value>
+
+                <value>
+
+                    <fullName>Site Readiness Sent - Preinstall Checklist/Photos</fullName>
+
+                    <default>false</default>
+
+                    <label>Site Readiness Sent - Preinstall Checklist/Photos</label>
+
+                </value>
+
+                <value>
+
+                    <fullName>Site Readiness - Customer Onsite Modifications</fullName>
+
+                    <default>false</default>
+
+                    <label>Site Readiness - Customer Onsite Modifications</label>
+
+                </value>
+
+                <value>
+
+                    <fullName>Site Readiness - Site Ready</fullName>
+
+                    <default>false</default>
+
+                    <label>Site Readiness - Site Ready</label>
+
+                </value>
+
+                <value>
+
+                    <fullName>Site Readiness - Order Placed</fullName>
+
+                    <default>false</default>
+
+                    <label>Site Readiness - Order Placed</label>
+
+                </value>
+
+                <value>
+
+                    <fullName>Site Readiness Waived - Owned Re-calibration</fullName>
+
+                    <default>false</default>
+
+                    <label>Site Readiness Waived - Owned Re-calibration</label>
+
+                </value>
+
+                <value>
+
+                    <fullName>Site Readiness - Non-Responsive</fullName>
+
+                    <default>false</default>
+
+                    <label>Site Readiness - Non-Responsive</label>
+
+                </value>
+
+                <value>
+
+                    <fullName>Onboarding - Ready to Begin</fullName>
+
+                    <default>false</default>
+
+                    <label>Onboarding - Ready to Begin</label>
+
+                </value>
+
+                <value>
+
+                    <fullName>Onboarding - Complete</fullName>
+
+                    <default>false</default>
+
+                    <label>Onboarding - Complete</label>
+
+                </value>
+
+                <value>
+
+                    <fullName>Non-Compliant - Not Interested</fullName>
+
+                    <default>false</default>
+
+                    <label>Non-Compliant - Not Interested</label>
+
+                </value>
+
+                <value>
+
+                    <fullName>Non-Compliant - Not Compatible</fullName>
+
+                    <default>false</default>
+
+                    <label>Non-Compliant - Not Compatible</label>
+
+                </value>
+
+                <value>
+
+                    <fullName>Non-Compliant - Flag Change</fullName>
+
+                    <default>false</default>
+
+                    <label>Non-Compliant - Flag Change</label>
+                    
+                </value>
+
+                <value>
+
+                    <fullName>Non-Compliant - Exception Request</fullName>
+
+                    <default>false</default>
+
+                    <label>Non-Compliant - Exception Request</label>
+
+                </value>
+            
+            </valueSetDefinition>
+
+            <valueSettings>
+
+                <controllingFieldValue>Outreach/Bookings</controllingFieldValue>
+
+                <valueName>Outreach 1st Attempt</valueName>
+
+            </valueSettings>
+
+            <valueSettings>
+
+                <controllingFieldValue>Outreach/Bookings</controllingFieldValue>
+
+                <valueName>Outreach 2nd Attempt</valueName>
+
+            </valueSettings>
+
+            <valueSettings>
+
+                <controllingFieldValue>Outreach/Bookings</controllingFieldValue>
+
+                <valueName>Outreach 3rd Attempt</valueName>
+
+            </valueSettings>
+
+            <valueSettings>
+
+                <controllingFieldValue>Outreach/Bookings</controllingFieldValue>
+
+                <valueName>Outreach Booked Appointment</valueName>
+
+            </valueSettings>
+
+            <valueSettings>
+
+                <controllingFieldValue>Outreach/Bookings</controllingFieldValue>
+
+                <valueName>Outreach Booking Completed</valueName>
+
+            </valueSettings>
+
+            <valueSettings>
+
+                <controllingFieldValue>Outreach/Bookings</controllingFieldValue>
+
+                <valueName>Outreach Booking No Show</valueName>
+
+            </valueSettings>
+
+            <valueSettings>
+
+                <controllingFieldValue>Outreach/Bookings</controllingFieldValue>
+
+                <valueName>Outreach Non-Responsive</valueName>
+
+            </valueSettings>
+
+            <valueSettings>
+
+                <controllingFieldValue>Outreach/Bookings</controllingFieldValue>
+
+                <valueName>Outreach Non-Responsive Unopened</valueName>
+
+            </valueSettings>
+
+            <valueSettings>
+
+                <controllingFieldValue>Docusign</controllingFieldValue>
+
+                <valueName>Docusign Sent</valueName>
+
+            </valueSettings>
+
+            <valueSettings>
+
+                <controllingFieldValue>Docusign</controllingFieldValue>
+
+                <valueName>Docusign Follow Up (2nd Send)</valueName>
+
+            </valueSettings>
+
+            <valueSettings>
+
+                <controllingFieldValue>Docusign</controllingFieldValue>
+
+                <valueName>Docusign Follow Up (3rd Send)</valueName>
+
+            </valueSettings>
+
+            <valueSettings>
+
+                <controllingFieldValue>Docusign</controllingFieldValue>
+
+                <valueName>Docusign Validated</valueName>
+
+            </valueSettings>
+
+            <valueSettings>
+
+                <controllingFieldValue>Docusign</controllingFieldValue>
+
+                <valueName>Docusign Non-Responsive</valueName>
+
+            </valueSettings>
+
+            <valueSettings>
+
+                <controllingFieldValue>Site Readiness</controllingFieldValue>
+
+                <valueName>Site Readiness Sent - Preinstall Checklist/Photos</valueName>
+
+            </valueSettings>
+
+            <valueSettings>
+
+                <controllingFieldValue>Site Readiness</controllingFieldValue>
+
+                <valueName>Site Readiness - Customer Onsite Modifications</valueName>
+
+            </valueSettings>
+
+            <valueSettings>
+
+                <controllingFieldValue>Site Readiness</controllingFieldValue>
+
+                <valueName>Site Readiness - Site Ready</valueName>
+
+            </valueSettings>
+
+            <valueSettings>
+
+                <controllingFieldValue>Site Readiness</controllingFieldValue>
+
+                <valueName>Site Readiness - Order Placed</valueName>
+
+            </valueSettings>
+
+            <valueSettings>
+
+                <controllingFieldValue>Site Readiness</controllingFieldValue>
+
+                <valueName>Site Readiness Waived - Owned Re-calibration</valueName>
+
+            </valueSettings>
+
+            <valueSettings>
+
+                <controllingFieldValue>Site Readiness</controllingFieldValue>
+
+                <valueName>Site Readiness - Non-Responsive</valueName>
+
+            </valueSettings>
+
+            <valueSettings>
+
+                <controllingFieldValue>Onboarding</controllingFieldValue>
+
+                <valueName>Onboarding - Ready to Begin</valueName>
+
+            </valueSettings>
+
+            <valueSettings>
+
+                <controllingFieldValue>Onboarding</controllingFieldValue>
+
+                <valueName>Onboarding - Complete</valueName>
+
+            </valueSettings>
+
+            <valueSettings>
+
+                <controllingFieldValue>Non-Compliant</controllingFieldValue>
+
+                <valueName>Non-Compliant - Not Interested</valueName>
+
+            </valueSettings>
+
+            <valueSettings>
+
+                <controllingFieldValue>Non-Compliant</controllingFieldValue>
+
+                <valueName>Non-Compliant - Not Compatible</valueName>
+
+            </valueSettings>
+
+            <valueSettings>
+
+                <controllingFieldValue>Non-Compliant</controllingFieldValue>
+
+                <valueName>Non-Compliant - Flag Change</valueName>
+
+            </valueSettings>
+
+            <valueSettings>
+
+                <controllingFieldValue>Non-Compliant</controllingFieldValue>
+
+                <valueName>Non-Compliant - Exception Request</valueName>
+
+            </valueSettings>  
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Standard Task</controllingFieldValue>
+            
+                <valueName>NONE</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Update Attribute</controllingFieldValue>
+            
+                <valueName>Update Banner</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Update Attribute</controllingFieldValue>
+            
+                <valueName>Update Network</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Update Attribute</controllingFieldValue>
+            
+                <valueName>Update Tier</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Update Pricing or Authorizations</controllingFieldValue>
+            
+                <valueName>Update Pricing</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Update Pricing or Authorizations</controllingFieldValue>
+            
+                <valueName>Update Program and Authorization Info</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Update GPO</controllingFieldValue>
+            
+                <valueName>Add New GPO</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Update GPO</controllingFieldValue>
+            
+                <valueName>Remove Current GPO</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Update GPO</controllingFieldValue>
+            
+                <valueName>Replace Current GPO with New GPO</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Update/Remove Broadliner Relationships</controllingFieldValue>
+            
+                <valueName>Remove Relationship</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Update/Remove Broadliner Relationships</controllingFieldValue>
+            
+                <valueName>Update Relationship</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Equipment - Retire, Sell in Place, or Transfer</controllingFieldValue>
+            
+                <valueName>Lost</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Equipment - Retire, Sell in Place, or Transfer</controllingFieldValue>
+            
+                <valueName>Sell in Place</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Equipment - Retire, Sell in Place, or Transfer</controllingFieldValue>
+            
+                <valueName>Transfer</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Equipment - Customer Owned or Found</controllingFieldValue>
+            
+                <valueName>Customer Owned Equipment</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Equipment - Customer Owned or Found</controllingFieldValue>
+            
+                <valueName>Found</valueName>
+            
+            </valueSettings>
+        
+        </valueSet>
+</CustomField>

@@ -1,0 +1,58 @@
+.containerBG {
+    background-color: #ffffff;
+}
+
+.codeWrapper {
+    margin: 3px;
+    background-color: #202124;
+    color: #e8eaed;
+    max-height: 15rem;
+    overflow: auto;
+}
+
+.dataGrid {
+    height: 400px;
+    border: 2px solid #cccccc;
+}
+
+.notice_info {
+    border-left: 5px solid #ffb75d;
+    background-color: #ffe7ca;
+}
+
+.notice_error {
+    border-left: 5px solid #d41414;
+    background-color: #f5d0d0;
+}
+
+.refreshRotate {
+    animation: rotate .4s;
+} 
+
+.lgc-bg {
+    background-color: rgb(242, 242, 242);
+    
+}
+
+.icon_color svg{
+    fill: red;
+  }
+
+.slds-spinner {
+    position: absolute; 
+}
+.icon{
+    --sds-c-button-color-background: #F62217;
+}
+.slds-popover {
+    /*background-color: #F62217;*/
+    display:none;
+  }
+  .slds-popover__body{
+      text-align: left;
+  }
+  
+  .ErrorPop:hover .slds-popover{
+    display: block;
+    background-color: #F62217;
+  }

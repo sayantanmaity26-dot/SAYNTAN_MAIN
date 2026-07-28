@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RelatedtoEventCreation</fullName>
+    <active>true</active>
+    <description>Returns error message if Related to field contains Contracts, QA Surveys, Quotes, Venues, Trade Assets, and Orders and prevents saving of event if these fields exist. NCPSL-12413</description>
+    <errorConditionFormula>IF(  OR( 
+LEFT(WhatId,3) = &quot;a02&quot;,
+LEFT(WhatId,3) = &quot;801&quot;,
+LEFT(WhatId,3) = &quot;a03&quot;,
+LEFT(WhatId,3) = &quot;a05&quot;, 
+LEFT(WhatId,3) = &quot;02i&quot;,
+LEFT(WhatId,3) = &quot;0Q0&quot; ),
+
+true,
+false)</errorConditionFormula>
+    <errorDisplayField>WhatId</errorDisplayField>
+    <errorMessage>Events can only be created on Accounts or Opportunities.</errorMessage>
+</ValidationRule>

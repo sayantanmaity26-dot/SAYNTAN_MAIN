@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Install_Escalation</fullName>
+    <active>true</active>
+    <businessProcess>Install Escalation</businessProcess>
+    <compactLayoutAssignment>Install_Escalation</compactLayoutAssignment>
+    <label>Install Escalation</label>
+    <picklistValues>
+        <picklist>Origin</picklist>
+        <values>
+            <fullName>Email</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Phone</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Web</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Pending_Status__c</picklist>
+        <values>
+            <fullName>Pending Credit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending Customer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending Sales</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending Vendor</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Priority</picklist>
+        <values>
+            <fullName>High</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Low</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Medium</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Reason</picklist>
+        <values>
+            <fullName>Damage%2FDefective Upon Arrival</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Install Failure Due To Customer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Install Failure Due To Vendor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vendor No Show</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vendor Unresponsive</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type</picklist>
+        <values>
+            <fullName>Install Escalation</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Vendor__c</picklist>
+        <values>
+            <fullName>BUNN</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SEB</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

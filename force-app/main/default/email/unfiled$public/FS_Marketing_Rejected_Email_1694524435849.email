@@ -1,0 +1,12 @@
+<html>
+ <head>
+  <title></title>
+ </head>
+ <body style="height: auto; min-height: auto;">
+  <p><img alt="email header_NPS_1342x107" src="{[devName:email_header_NPS_1342x1073]}" title="email header_NPS_1342x107" /></p>
+  <p>Hi {{{Case.Contact_First_Name__c}}},&nbsp;&nbsp;</p>
+  <p>Thank you for the clarification. Unfortunately, since this will be a commercial broadcast to the general public, this is not an approved use of the WPS logo. As pointed out earlier in the chain, this falls under Mass advertisements on our <a aria-label="Link Logo Requirements" href="https://www.nestlecoffeepartnerssl.com/media/downloads/opbrandexptoolkit/WPS-Starbucks-Logo-Requirements.pdf" rel="noreferrer noopener" target="_blank" title="https://www.nestlecoffeepartnerssl.com/media/downloads/opbrandexptoolkit/wps-starbucks-logo-requirements.pdf">Logo Requirements</a> which is a prohibited use of the logo. Apologies for the inconvenience.&nbsp;</p>
+  <p>Thank you,&nbsp;&nbsp;</p>
+  <p><strong>FS Marketing | Nestlé Professional Solutions</strong>&nbsp;<br /> Nestlé Professional Solutions I 450 Alaskan Way S. Suite 400 I Seattle, WA 98104 &nbsp;<br /> Customer Portal <a aria-label="Link https://www.nestlecoffeepartnerssl.com/" href="https://www.nestlecoffeepartnerssl.com/" rel="noreferrer noopener" target="_blank" title="https://www.nestlecoffeepartnerssl.com/">https://www.nestlecoffeepartnerssl.com/</a>&nbsp;</p>
+ </body>
+</html>

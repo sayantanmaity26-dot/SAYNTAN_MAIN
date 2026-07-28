@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_status_change_to_Draft</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Quote.RecordType_Name__c ,RecordType.DeveloperName ) ,
+AND( NOT(ISNEW()), ISCHANGED( Status ), PRIORVALUE( Status )!=&apos;Draft&apos;, ISPICKVAL(Status, &apos;Draft&apos;), OR($Profile.Name =&apos;NCP Sales&apos;, $Profile.Name =&apos;NCP Quality&apos; , $Profile.Name =&apos;NCP ISAR&apos;)),false))</errorConditionFormula>
+    <errorMessage>You may not revert Quotes to Draft status.</errorMessage>
+</ValidationRule>

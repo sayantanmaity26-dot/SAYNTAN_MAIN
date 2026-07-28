@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Termination_Reason__c</fullName>
+    <externalId>false</externalId>
+    <label>Termination Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>FSM Change: Kept Business</fullName>
+                
+                    <default>false</default>
+                
+                    <label>FSM Change: Kept Business</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM Change: Lost Business</fullName>
+                
+                    <default>false</default>
+                
+                    <label>FSM Change: Lost Business</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Lost to Competitor: Local</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Lost to Competitor: Local</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Lost to Competitor: National</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Lost to Competitor: National</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Ownership Change: Kept Business</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Ownership Change: Kept Business</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Ownership Change: Lost Business</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Ownership Change: Lost Business</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Poor Equipment Service</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Poor Equipment Service</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Poor/Lacking Mrktg Material</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Poor/Lacking Mrktg Material</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Product Discontinuation</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Product Discontinuation</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>QA Stnds Outside Guardrails</fullName>
+                
+                    <default>false</default>
+                
+                    <label>QA Stnds Outside Guardrails</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Sales Below Cust Expectation</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Sales Below Cust Expectation</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Ship-To Acct # Consolidation: Kept Business</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Ship-To Acct # Consolidation: Kept Business</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Didn&apos;t Pay Bill</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Didn&apos;t Pay Bill</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Price Too High</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Price Too High</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Switch to Self-Op</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Switch to Self-Op</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Volume Outside Guardrails</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Volume Outside Guardrails</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Went Out Of Business</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Went Out Of Business</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Lost RFP</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Lost RFP</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+</CustomField>

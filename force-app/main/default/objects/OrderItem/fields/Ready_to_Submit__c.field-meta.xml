@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Ready_to_Submit__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(
+(AND(
+NOT(ISBLANK(Quantity)),
+OR(
+ISPICKVAL(PricebookEntry.Product2.Material_Type__c ,&quot;FERT&quot;)
+,ISPICKVAL(PricebookEntry.Product2.Material_Type__c ,&quot;UNBW&quot;)
+
+,AND(ISPICKVAL(PricebookEntry.Product2.Material_Type__c ,&quot;DIEN&quot;)
+,NOT(ISBLANK( TEXT( Usage__c ))))
+
+,AND( OR(ISPICKVAL(Order.Type,&quot;TA_Placement&quot;),ISPICKVAL(Order.Type,&quot;TA_Placement_Event&quot;))
+,ISPICKVAL(PricebookEntry.Product2.Material_Type__c ,&quot;ZGNV&quot;)
+,NOT(ISBLANK( Venue__c ))
+,NOT(ISBLANK( TEXT( Usage__c )))
+,NOT(ISBLANK( TEXT( Callibration_Brand__c  )))
+,NOT(ISBLANK( TEXT( Service_Authorization__c )))
+,NOT(ISBLANK( TEXT( Service_Invoicing__c ))))
+
+,AND( OR(ISPICKVAL(Order.Type,&quot;TA_Placement&quot;),ISPICKVAL(Order.Type,&quot;TA_Placement_Event&quot;))
+,ISPICKVAL(PricebookEntry.Product2.Material_Type__c ,&quot;ZTAS&quot;)
+,NOT(ISBLANK( TEXT( Usage__c ))))
+
+,AND( OR(ISPICKVAL(Order.Type , &quot;TA_Retrieval&quot;),ISPICKVAL(Order.Type , &quot;TA_Retrieval_Event&quot;))
+,ISPICKVAL(PricebookEntry.Product2.Material_Type__c ,&quot;ZGNV&quot;)
+,NOT(ISBLANK( Venue__c ))
+,NOT(ISBLANK( TEXT( Reason_for_Return__c ))))
+))
+),TRUE,FALSE)</formula>
+    <inlineHelpText>For TAP &amp; TAP for Events Orders, review these fields: Venue/Brew Site, Ownership Status, Calibration Brand, Service Authorization, Service Invoicing.
+
+For TAR &amp; TAR for Events Orders, review these fields: Venue/Brew Site, Reason for Return.</inlineHelpText>
+    <label>Ready to Submit?</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

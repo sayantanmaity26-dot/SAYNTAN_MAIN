@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Geography_Covered__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>Please select all the designated sales regions that you would expect this opportunity to cover.</inlineHelpText>
+    <label>Geography Covered</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>National</fullName>
+                <default>false</default>
+                <label>National</label>
+            </value>
+            <value>
+                <fullName>Cal/Nevada-US</fullName>
+                <default>false</default>
+                <label>Cal/Nevada-US</label>
+            </value>
+            <value>
+                <fullName>Central-US</fullName>
+                <default>false</default>
+                <label>Central-US</label>
+            </value>
+            <value>
+                <fullName>Mid America-US</fullName>
+                <default>false</default>
+                <label>Mid America-US</label>
+            </value>
+            <value>
+                <fullName>Mid Atlantic-US</fullName>
+                <default>false</default>
+                <label>Mid Atlantic-US</label>
+            </value>
+            <value>
+                <fullName>Northeast-US</fullName>
+                <default>false</default>
+                <label>Northeast-US</label>
+            </value>
+            <value>
+                <fullName>PNW &amp; Mountain-US</fullName>
+                <default>false</default>
+                <label>PNW &amp; Mountain-US</label>
+            </value>
+            <value>
+                <fullName>South Central-US</fullName>
+                <default>false</default>
+                <label>South Central-US</label>
+            </value>
+            <value>
+                <fullName>Southeast-US</fullName>
+                <default>false</default>
+                <label>Southeast-US</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

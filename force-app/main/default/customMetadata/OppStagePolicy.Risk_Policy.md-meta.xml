@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Risk Policy</label>
+    <protected>false</protected>
+    <values>
+        <field>Close_Action__c</field>
+        <value xsi:type="xsd:string">Closed Lost</value>
+    </values>
+    <values>
+        <field>Record_Type_DeveloperName__c</field>
+        <value xsi:type="xsd:string">Business_At_Risk</value>
+    </values>
+    <values>
+        <field>Reminder_Eligible_Stages__c</field>
+        <value xsi:type="xsd:string">Identify,Assess,Manage</value>
+    </values>
+    <values>
+        <field>Use_Stage_For_Closure__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+</CustomMetadata>

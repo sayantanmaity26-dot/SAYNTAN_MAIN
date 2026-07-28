@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Branded_Hot_Cup_Sleeve_White_Lid_Used__c</fullName>
+    <description>Created as part of NCPSL 107</description>
+    <externalId>false</externalId>
+    <inlineHelpText>To be used for all sizes being served.</inlineHelpText>
+    <label>Branded Hot Cup, Sleeve &amp; White Lid Used</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>Yes</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Yes</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>No</fullName>
+                
+                    <default>false</default>
+                
+                    <label>No</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>N/A</fullName>
+                
+                    <default>false</default>
+                
+                    <label>N/A</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+</CustomField>

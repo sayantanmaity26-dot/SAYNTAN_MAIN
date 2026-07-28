@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Numerator_RefreshersSection__c</fullName>
+    <externalId>false</externalId>
+    <formula>CASE(   Shaker_lids_in_Good_Condition__c , &quot;Yes&quot;, 1, 0)+
+CASE(   DIDHve_ProperScoopSpoonLabelDt_Refresher__c , &quot;Yes&quot;, 1, 0)+
+CASE(   PINKDRINK_Prepared_w_SBUX_Coconut_Milk__c , &quot;Yes&quot;, 1, 0)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Numerator RefreshersSection</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

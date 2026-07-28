@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Layout xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <layoutSections>
+        
+        <customLabel>false</customLabel>
+        
+        <detailHeading>false</detailHeading>
+        
+        <editHeading>false</editHeading>
+        
+        <label>Information</label>
+        
+        <layoutColumns>
+            
+            <layoutItems>
+                
+                <behavior>Required</behavior>
+                
+                <field>Name</field>
+                
+            </layoutItems>
+            
+            <layoutItems>
+                
+                <behavior>Edit</behavior>
+                
+                <field>Description</field>
+                
+            </layoutItems>
+            
+            <layoutItems>
+                
+                <behavior>Readonly</behavior>
+                
+                <field>CreatedById</field>
+                
+            </layoutItems>
+            
+            <layoutItems>
+                
+                <behavior>Edit</behavior>
+                
+                <field>BatchProcessed__c</field>
+                
+            </layoutItems>
+            
+            <layoutItems>
+                
+                <behavior>Edit</behavior>
+                
+                <field>Created_Date__c</field>
+                
+            </layoutItems>
+            
+            <layoutItems>
+                
+                <behavior>Edit</behavior>
+                
+                <field>Deleted__c</field>
+                
+            </layoutItems>
+            
+            <layoutItems>
+                
+                <behavior>Edit</behavior>
+                
+                <field>LastModifiedDate__c</field>
+                
+            </layoutItems>
+            
+            <layoutItems>
+                
+                <behavior>Edit</behavior>
+                
+                <field>SystemModstamp__c</field>
+                
+            </layoutItems>
+            
+            <layoutItems>
+                
+                <behavior>Edit</behavior>
+                
+                <field>Account_DistributionChannel_ExtID__c</field>
+                
+            </layoutItems>
+            
+            <layoutItems>
+                
+                <behavior>Edit</behavior>
+                
+                <field>ID__c</field>
+                
+            </layoutItems>
+            
+            <layoutItems>
+                
+                <behavior>Edit</behavior>
+                
+                <field>IsActive</field>
+                
+            </layoutItems>
+            
+            <layoutItems>
+                
+                <behavior>Edit</behavior>
+                
+                <field>IsStandard</field>
+                
+            </layoutItems>
+            
+            <layoutItems>
+                
+                <behavior>Readonly</behavior>
+                
+                <field>LastModifiedById</field>
+                
+            </layoutItems>
+            
+        </layoutColumns>
+        
+        <layoutColumns/>
+        
+        <style>TwoColumnsLeftToRight</style>
+        
+    </layoutSections>
+    
+    <layoutSections>
+        
+        <customLabel>true</customLabel>
+        
+        <detailHeading>true</detailHeading>
+        
+        <editHeading>false</editHeading>
+        
+        <label>Custom Links</label>
+        
+        <layoutColumns/>
+        
+        <layoutColumns/>
+        
+        <layoutColumns/>
+        
+        <style>CustomLinks</style>
+        
+    </layoutSections>
+    
+    <relatedLists>
+        
+        <relatedList>RelatedPricebookEntryListForPricebook</relatedList>
+        
+    </relatedLists>
+    
+    <relatedLists>
+        
+        <relatedList>RelatedEntityHistoryList</relatedList>
+        
+    </relatedLists>
+    
+    <showEmailCheckbox>false</showEmailCheckbox>
+    
+    <showRunAssignmentRulesCheckbox>false</showRunAssignmentRulesCheckbox>
+    
+    <showSubmitAndAttachButton>false</showSubmitAndAttachButton>
+    
+    <summaryLayout>
+        
+        <masterLabel>00h3i000001iO87</masterLabel>
+        
+        <sizeX>4</sizeX>
+        
+        <sizeY>0</sizeY>
+        
+        <summaryLayoutStyle>Default</summaryLayoutStyle>
+        
+    </summaryLayout>
+    
+</Layout>

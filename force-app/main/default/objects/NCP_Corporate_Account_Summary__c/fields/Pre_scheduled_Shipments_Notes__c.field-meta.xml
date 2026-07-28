@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Pre_scheduled_Shipments_Notes__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>Data from this field will not be automatically cascaded to the individual account level. The sales team will need to take action to apply any guardrails specified here to each individual account.</inlineHelpText>
+    <label>Pre-scheduled Shipments Notes</label>
+    <length>500</length>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

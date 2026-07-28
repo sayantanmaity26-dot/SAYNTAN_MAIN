@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Brands_SAP_Details__c</fullName>
+    <description>MG5 data preparation for SAP IM_V_MVGR5(Material group 5) Material Group 5 and generating flag IM_V_ACTION(CHAR01 data element for SYST): &quot;C&quot; create or &quot;D&quot; Delete action.</description>
+    <externalId>false</externalId>
+    <label>Brands SAP Details</label>
+    <length>32768</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

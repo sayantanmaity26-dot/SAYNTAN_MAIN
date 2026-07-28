@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>GPO_Required_Field</fullName>
+    <active>true</active>
+    <description>Created as a part of NCPSL-22294</description>
+    <errorConditionFormula>IF(CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c, $Profile.Name),false,
+(ISPICKVAL(FSM__c, &quot;FSM9999&quot;) &amp;&amp; (Count_of_Active_GPO__c = 0)))</errorConditionFormula>
+    <errorMessage>Create Group Purchasing Organizations related record for Independent FSM Account.</errorMessage>
+</ValidationRule>

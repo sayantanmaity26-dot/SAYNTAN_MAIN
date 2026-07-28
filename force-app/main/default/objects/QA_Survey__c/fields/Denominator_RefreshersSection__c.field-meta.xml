@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Denominator_RefreshersSection__c</fullName>
+    <description>Created to resolve defect NCPSL-6828</description>
+    <externalId>false</externalId>
+    <formula>CASE( Shaker_lids_in_Good_Condition__c ,&quot;N/A&quot;, 0, 1)+
+CASE( DIDHve_ProperScoopSpoonLabelDt_Refresher__c ,&quot;N/A&quot;, 0, 1)+
+CASE( PINKDRINK_Prepared_w_SBUX_Coconut_Milk__c ,&quot;N/A&quot;, 0, 1)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Denominator RefreshersSection</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

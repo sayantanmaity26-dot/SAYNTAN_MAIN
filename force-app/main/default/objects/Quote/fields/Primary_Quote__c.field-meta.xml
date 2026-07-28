@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Primary_Quote__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>NCPSL-8820</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Select if this Quote should be used for the Equipment Sale and Loan values within the associated Opportunity and Equipment forecasting.</inlineHelpText>
+    <label>Primary Quote</label>
+    <type>Checkbox</type>
+</CustomField>

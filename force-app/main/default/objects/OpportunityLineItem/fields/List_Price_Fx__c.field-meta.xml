@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>List_Price_Fx__c</fullName>
+    <description>This formula field is to display list price from custom list_price__c field, but if the custom list_price__c field is empty then it will display standard listprice</description>
+    <formula>IF(ISBLANK(List_Price__c), ListPrice, List_Price__c)</formula>
+    <label>List Price</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <type>Currency</type>
+</CustomField>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Powerformurl 21</label>
+    <protected>false</protected>
+    <values>
+        <field>Content_Version_Id__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>File_Name__c</field>
+        <value xsi:type="xsd:string">90080806_G60 Decaf Espresso Grinder Pre-installation Checklist.pdf</value>
+    </values>
+    <values>
+        <field>File_Number__c</field>
+        <value xsi:type="xsd:string">21</value>
+    </values>
+    <values>
+        <field>Powerform_URL__c</field>
+        <value xsi:type="xsd:string">https://demo.docusign.net/Member/PowerFormSigning.aspx?PowerFormId=27bad18e-a20a-4af7-b00e-c1e627ae5085&amp;env=demo&amp;acct=9f8e4fb2-f438-4262-94c0-35bef3ead257&amp;v=2</value>
+    </values>
+    <values>
+        <field>SKU__c</field>
+        <value xsi:type="xsd:string">90080806</value>
+    </values>
+</CustomMetadata>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>Order</entityName>
+    <fieldName>Status</fieldName>
+    <masterLabel>NCP SUBMITTED TAP ORDER</masterLabel>
+    <pathAssistantSteps>
+        <info>&lt;p&gt;Click Update Price button for discount if applicable.&lt;/p&gt;</info>
+        <picklistValueName>Draft</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Attention_To_Label__c</fieldNames>
+        <fieldNames>Prepared_For__c</fieldNames>
+        <fieldNames>Installation_Date__c</fieldNames>
+        <fieldNames>PoNumber</fieldNames>
+        <info>&lt;p&gt;Ensure that all Trade Asset line items on the Order are also marked as Ready to Submit, by completing all applicable information, and that the Phone number has been added. Please note if items may be refurbished in the Equipment Team Notes field.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;In Order to Submit the Order you must click the Submit button.&lt;/span&gt;&lt;/p&gt;</info>
+        <picklistValueName>Ready to Submit</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>NCP_Submitted_TAP_Order</recordTypeName>
+</PathAssistant>

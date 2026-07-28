@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <alerts>
+        <fullName>Case_Billing_Escalation_Email_Notification</fullName>
+        <ccEmails>yogita.pitla@nestle.com</ccEmails>
+        <description>Case - Billing Escalation Email Notification</description>
+        <protected>false</protected>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Billing_Escalation_Email_Template</template>
+    </alerts>
+    <alerts>
+        <fullName>Case_Install_Escalation_Email_Notification</fullName>
+        <ccEmails>yogita.pitla@nestle.com</ccEmails>
+        <description>Case - Install Escalation Email Notification</description>
+        <protected>false</protected>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Install_Escalation_Email_Template</template>
+    </alerts>
+    <alerts>
+        <fullName>Case_Owner_Change_Notification</fullName>
+        <ccEmails>Veneela.Patha@nestle.com</ccEmails>
+        <description>Case Owner Update Notification.</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderAddress>ncpsalesforceadmin@us.nestle.com</senderAddress>
+        <senderType>OrgWideEmailAddress</senderType>
+        <template>unfiled$public/Case_Owner_Update_Notification_1698432745070</template>
+    </alerts>
+    <alerts>
+        <fullName>Case_Service_Escalation_Email_Notification</fullName>
+        <ccEmails>yogita.pitla@nestle.com</ccEmails>
+        <description>Case - Service Escalation Email Notification</description>
+        <protected>false</protected>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/Service_Escalation_Email_Template</template>
+    </alerts>
+    <alerts>
+        <fullName>Email_Notification_Contact_For_Approval_Status</fullName>
+        <description>Email Notification Contact For Approval Status</description>
+        <protected>false</protected>
+        <recipients>
+            <field>ContactId</field>
+            <type>contactLookup</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>unfiled$public/FS_Marketing_Approved_Email_1694523492207</template>
+    </alerts>
+    <alerts>
+        <fullName>Email_Notification_New_Case_Assignment_Contact</fullName>
+        <description>Email Notification New Case Assignment Contact</description>
+        <protected>false</protected>
+        <recipients>
+            <field>ContactId</field>
+            <type>contactLookup</type>
+        </recipients>
+        <senderAddress>ncpsalesforceadmin@us.nestle.com</senderAddress>
+        <senderType>OrgWideEmailAddress</senderType>
+        <template>unfiled$public/Marketing_Request_New_Case_Contact_Notification_1693316902316</template>
+    </alerts>
+    <alerts>
+        <fullName>Email_Notification_New_Case_Assignment_Queue</fullName>
+        <description>Email Notification New Case Assignment Queue</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>Marketing_Team_Group</recipient>
+            <type>group</type>
+        </recipients>
+        <senderAddress>ncpsalesforceadmin@us.nestle.com</senderAddress>
+        <senderType>OrgWideEmailAddress</senderType>
+        <template>unfiled$public/Marketing_Request_New_Case_Assignment_1693315899948</template>
+    </alerts>
+    <alerts>
+        <fullName>Email_Notification_New_Case_BA_Queue_Assignment</fullName>
+        <ccEmails>mb-starbucksorder@eqhcl1cwq6nje1c9wmtmkdtp0ujxrilo56it7tgzhkrdh8fj2.3i-ocxweai.na225.case.salesforce.com</ccEmails>
+        <description>Email Notification New Case - BA Queue Assignment</description>
+        <protected>false</protected>
+        <recipients>
+            <recipient>Business_Admin_Group</recipient>
+            <type>group</type>
+        </recipients>
+        <senderAddress>npssalesforceadmin@us.nestle.com</senderAddress>
+        <senderType>OrgWideEmailAddress</senderType>
+        <template>unfiled$public/ContactUs_Request_New_Case_CSA_Assignment_1713294783231</template>
+    </alerts>
+    <alerts>
+        <fullName>Email_Notification_New_Case_CSA_Queue_Assignment</fullName>
+        <ccEmails>MB-StarbucksOrder@us.nestle.com</ccEmails>
+        <ccEmails>mb-starbucksorder@eqhcl1cwq6nje1c9wmtmkdtp0ujxrilo56it7tgzhkrdh8fj2.3i-ocxweai.na225.case.salesforce.com</ccEmails>
+        <description>Email Notification New Case - CSA Queue Assignment</description>
+        <protected>false</protected>
+        <senderAddress>npssalesforceadmin@us.nestle.com</senderAddress>
+        <senderType>OrgWideEmailAddress</senderType>
+        <template>unfiled$public/ContactUs_Request_New_Case_CSA_Assignment_1713294783231</template>
+    </alerts>
+    <alerts>
+        <fullName>Email_Notification_New_Case_ISAR_Assignment</fullName>
+        <ccEmails>mb-starbucksorder@eqhcl1cwq6nje1c9wmtmkdtp0ujxrilo56it7tgzhkrdh8fj2.3i-ocxweai.na225.case.salesforce.com</ccEmails>
+        <description>Email Notification New Case - ISAR Assignment</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderAddress>npssalesforceadmin@us.nestle.com</senderAddress>
+        <senderType>OrgWideEmailAddress</senderType>
+        <template>unfiled$public/ContactUs_Request_New_Case_CSA_Assignment_1713294783231</template>
+    </alerts>
+</Workflow>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Fiscal_Year_Revenue__c</fullName>
+    <description>Updated as part of NCPSL-23681</description>
+    <externalId>false</externalId>
+    <formula>ROUND( Days_of_Revenue__c * Revenue_per_Day__c,2 )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Estimated Fiscal Year Revenue is a calculated value based on the sum of Product Amount and Opportunity Probability expected to be delivered by the end of the year. (Opportunity Amount * Probability / Days in Year) * Days until Year-End.</inlineHelpText>
+    <label>Estimated Fiscal Year Revenue</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

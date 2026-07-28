@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Transfer_To_Venue__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <externalId>false</externalId>
+    <inlineHelpText>Add the Venue where the Trade Asset will live</inlineHelpText>
+    <label>Venue</label>
+    <lookupFilter>
+        
+            <active>true</active>
+        
+            <filterItems>
+            
+                <field>$Source.Transfer_To_Account__c</field>
+            
+                <operation>equals</operation>
+            
+                <valueField>Venue__c.Account__r.Id</valueField>
+            
+            </filterItems>
+        
+            <isOptional>false</isOptional>
+        
+        </lookupFilter>
+    <referenceTo>Venue__c</referenceTo>
+    <relationshipLabel>Activities</relationshipLabel>
+    <relationshipName>Activities</relationshipName>
+    <required>false</required>
+    <type>Lookup</type>
+</CustomField>

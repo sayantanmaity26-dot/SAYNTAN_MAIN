@@ -1,0 +1,11 @@
+<design:component>
+	<design:attribute name="products" Label="Product ID"/>
+    <design:attribute name="productsWithQuantity" Label="Products With Quantity"/>
+    <design:attribute name="uploadProdWithQuantity" Label="Uploaded Products"/><!-- Added as ncpsl-16386-->
+    <!-- For Footer -->
+    <design:attribute name="nextLabel" label="Lable for Next Button"/>
+    <design:attribute name="pauseLabel" label="Lable for Pause Button"/>
+    <design:attribute name="backLabel" label="Lable for Previous(Back) Button"/>
+    <design:attribute name="finishLabel" label="Lable for Finish Button"/>
+    <!-- End of Footer -->
+</design:component>

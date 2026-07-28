@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Management_Group__c</fullName>
+    <externalId>false</externalId>
+    <label>Management Group</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <restricted>true</restricted>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>Aimbridge Hospitality</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Aimbridge Hospitality</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Atrium Hospitality</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Atrium Hospitality</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Benchmark</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Benchmark</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Blackstone Management</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Blackstone Management</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Concord Hospitality Enterprises Company</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Concord Hospitality Enterprises Company</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Cordish Companies</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Cordish Companies</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Crescent Hotels</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Crescent Hotels</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Crestline Hotels &amp; Resorts</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Crestline Hotels &amp; Resorts</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CSM Corporation</fullName>
+                
+                    <default>false</default>
+                
+                    <label>CSM Corporation</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Delaware North Companies</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Delaware North Companies</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Fresh and Natural</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Fresh and Natural</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Inn Ventures</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Inn Ventures</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>InterMountain Management, L.L.C.</fullName>
+                
+                    <default>false</default>
+                
+                    <label>InterMountain Management, L.L.C.</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Island Hospitality Management</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Island Hospitality Management</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>McKibbon Hotel Management, Inc.</fullName>
+                
+                    <default>false</default>
+                
+                    <label>McKibbon Hotel Management, Inc.</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Merritt Hospitality</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Merritt Hospitality</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Pacific Dining</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Pacific Dining</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Pillar Hotels and Resorts</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Pillar Hotels and Resorts</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Prism Hotels &amp; Resorts</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Prism Hotels &amp; Resorts</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Remington Hotels</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Remington Hotels</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Sage Hospitality</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Sage Hospitality</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Shaner Hotels</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Shaner Hotels</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Stonebridge Companies</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Stonebridge Companies</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>The Hotel Group</fullName>
+                
+                    <default>false</default>
+                
+                    <label>The Hotel Group</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>TMI Hospitality</fullName>
+                
+                    <default>false</default>
+                
+                    <label>TMI Hospitality</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Two Roads Hospitality</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Two Roads Hospitality</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>White Lodging</fullName>
+                
+                    <default>false</default>
+                
+                    <label>White Lodging</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>White Lodging Services</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>White Lodging Services</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>White Lodging Services Corp.</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>White Lodging Services Corp.</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+</CustomField>

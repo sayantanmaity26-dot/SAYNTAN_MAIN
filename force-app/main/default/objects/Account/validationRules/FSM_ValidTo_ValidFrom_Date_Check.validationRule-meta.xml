@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>FSM_ValidTo_ValidFrom_Date_Check</fullName>
+    <active>true</active>
+    <description>NCPSL-3402</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Account.RecordType_Name__c , RecordType.DeveloperName ) ,
+IF(OR(RecordType.DeveloperName = &apos;Prospect&apos; , RecordType.DeveloperName = &apos;Customer_SAP&apos;),
+if(AND(NOT(OR(ISPICKVAL( FSM__c, &apos;&apos; ),ISPICKVAL( FSM__c, &apos;FSM9999&apos; ) )) , (FSM_End_Date__c &lt; FSM_Start_Date__c)) ,true,false),false),false))</errorConditionFormula>
+    <errorMessage>Account&apos;s FSM Valid To date must be after the FSM Valid From date.</errorMessage>
+</ValidationRule>

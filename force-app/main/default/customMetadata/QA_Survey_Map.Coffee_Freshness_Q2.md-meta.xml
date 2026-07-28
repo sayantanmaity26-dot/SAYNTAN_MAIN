@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Coffee Freshness</label>
+    <protected>false</protected>
+    <values>
+        <field>Checkbox_Field_Name__c</field>
+        <value xsi:type="xsd:string">Photo_Attached_Improper_coffee_bag__c</value>
+    </values>
+    <values>
+        <field>Question_Field_Name__c</field>
+        <value xsi:type="xsd:string">Improper_coffee_bag_used_for_brew_volume__c</value>
+    </values>
+</CustomMetadata>

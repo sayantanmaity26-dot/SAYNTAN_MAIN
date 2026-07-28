@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Assign_ISAR_Onboarding_Queue</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(OR(CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c, $Profile.Name),$Profile.Name = &apos;Technical Support&apos;),
+false,
+AND(Bypass__c = false,Owner:Queue.DeveloperName = &apos;ISAR_Onboarding_Queue&apos;))</errorConditionFormula>
+    <errorDisplayField>OwnerId</errorDisplayField>
+    <errorMessage>You can not assign a task to the ISAR Onboarding Queue. Please assign the task to the ISAR on the Account Team.</errorMessage>
+</ValidationRule>

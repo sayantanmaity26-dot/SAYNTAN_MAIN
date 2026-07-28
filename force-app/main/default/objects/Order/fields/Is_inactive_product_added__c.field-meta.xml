@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Is_inactive_product_added__c</fullName>
+    <description>Field is used to identify any inactive products are added to order after snowflake price update action. If count is &gt;=
+ 1 then inactive products added to order.</description>
+    <label>Is inactive product added</label>
+    <summaryFilterItems>
+        <field>OrderItem.Active__c</field>
+        <operation>equals</operation>
+        <value>False</value>
+    </summaryFilterItems>
+    <summaryForeignKey>OrderItem.OrderId</summaryForeignKey>
+    <summaryOperation>count</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <type>Summary</type>
+</CustomField>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Title_Change_New_Site_Photos</fullName>
+    <active>true</active>
+    <description>Created as part of NCPSL_24511
+Restricting user to update title to ensure reporting accuracy.</description>
+    <errorConditionFormula>AND(
+   NOT(ISNEW()),
+   NOT(ISBLANK(Venue__c)),
+   ISCHANGED(Title),
+   BEGINS(PRIORVALUE(Title), &quot;SBUX Compliance&quot;)
+)</errorConditionFormula>
+    <errorMessage>The Title cannot be modified for &apos;New site photos&apos; attachments to ensure reporting accuracy.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>New_Deal_Revenue_Growth</fullName>
+    <active>true</active>
+    <label>New Deal Revenue Growth</label>
+    <picklistValues>
+        <picklist>Compound_Type__c</picklist>
+        <values>
+            <fullName>Coffee</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non Coffee</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

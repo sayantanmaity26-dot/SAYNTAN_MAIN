@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Tall_Caramel_Macchiato_prep_correct__c</fullName>
+    <description>Created this field as part of the story NCPSL-23993</description>
+    <inlineHelpText>Beverage build aligns with standard:  Vanilla syrup at bottom of cup (2-3-4 pumps), steamed milk filled ½&quot; from top of rim, shot poured over steamed milk, finish with cross-hatch - 2 circles, 7 vertical, 7 horizontal lines.</inlineHelpText>
+    <label>4B. Caramel Macchiato prep not correct?</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Yes</fullName>
+                <default>false</default>
+                <label>Yes</label>
+            </value>
+            <value>
+                <fullName>No</fullName>
+                <default>false</default>
+                <label>No</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

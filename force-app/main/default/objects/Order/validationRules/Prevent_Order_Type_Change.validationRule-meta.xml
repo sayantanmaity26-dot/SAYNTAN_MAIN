@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prevent_Order_Type_Change</fullName>
+    <active>true</active>
+    <description>After the user initially selects an order type and account on create, the order type cannot change.</description>
+    <errorConditionFormula>IF( 
+CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name),false,
+AND(
+$RecordType.DeveloperName = &quot;NCP_Order_Draft&quot;,
+NOT(ISNEW()),
+OR(
+ISCHANGED (Type),
+ISCHANGED ( AccountId ))))</errorConditionFormula>
+    <errorMessage>Order Type or Account cannot be updated once an Order is created. Create a new Order if needed.</errorMessage>
+</ValidationRule>

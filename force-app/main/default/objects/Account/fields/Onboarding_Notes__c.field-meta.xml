@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Onboarding_Notes__c</fullName>
+    <description>Ncpsl - 53 Prioritization Designation. Updated for NCPSL-18197</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Include any additional notes that will support the Onboarding process. Note from extension process is also stored in this field.</inlineHelpText>
+    <label>Onboarding Notes</label>
+    <length>1000</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

@@ -1,0 +1,748 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>TaskMeta_Sub_Type__c</fullName>
+    <externalId>false</externalId>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Task Sub-Type</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <restricted>true</restricted>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>Customer Owned Equipment</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Customer Owned Equipment</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Found</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Found</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>NONE</fullName>
+                
+                    <default>false</default>
+                
+                    <label>NONE</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Remove Relationship</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Remove Relationship</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Retire</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Lost</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Sell in Place</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Sell in Place</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Transfer</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Transfer</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Update Banner</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Update Banner</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Update GPO</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Update GPO</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Update Network</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Update Network</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Update Pricing</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Update Pricing</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Update Program and Authorization Info</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Update Program and Authorization Info</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Update Relationship</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Update Relationship</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Update Tier</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Update Tier</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>ASSET TRNSFR LTTR SENT TO CUST</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>ASSET TRNSFR LTTR SENT TO CUST</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Account Update</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Account Update</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Beverage Support</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Beverage Support (Beverage Man)</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Bill To Address</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Bill To Address</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Brand Change</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Brand Change</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CHANGE OU</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>CHANGE OU</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>COMMERCIAL EQUIP LEASE ACCT</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>COMMERCIAL EQUIP LEASE ACCT</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>CORP CONTRACT ENFORCED CHANGE</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>CORP CONTRACT ENFORCED CHANGE</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Change of Ownership</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Change of Ownership</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>DIDN&apos;T PAY BILL/STILL IN BUS</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>DIDN&apos;T PAY BILL/STILL IN BUS</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Display Mktg &amp; Merch</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Display Mktg &amp; Merch</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM CHANGE: KEPT BUSINESS</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>FSM CHANGE: KEPT BUSINESS</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>FSM CHANGE: LOST BUSINESS</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>FSM CHANGE: LOST BUSINESS</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Frappuccino Approval</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Frappuccino Approval</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>General</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>General</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>LOSS -&quot;THE WAY I SEE IT&quot; QUOTE</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>LOSS -&quot;THE WAY I SEE IT&quot; QUOTE</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Miscellaneous</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Miscellaneous</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>NO LONGER A UNIQUE OFFERING</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>NO LONGER A UNIQUE OFFERING</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>NULL/VOID ACCT/NEVER OPENED</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>NULL/VOID ACCT/NEVER OPENED</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>New Account Review</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>New Account Review</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>New Relationship</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>New Relationship</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Not needed</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Not needed</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>OPENED LICENSED LOCATION</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>OPENED LICENSED LOCATION</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>OWNERSHIP CHANGE KEPT BUSINESS</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>OWNERSHIP CHANGE KEPT BUSINESS</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Out of Business</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Out of Business</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>POOR CUST SERVICE FROM SBUX</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>POOR CUST SERVICE FROM SBUX</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>POOR DIST RELATIONS - NONSYSCO</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>POOR DIST RELATIONS - NONSYSCO</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>POOR EQUIPMENT SERVICE</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>POOR EQUIPMENT SERVICE</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>POOR/LACKING MRKTG MATERIAL</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>POOR/LACKING MRKTG MATERIAL</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Partner IntroductionPartner Introduction_ISAR</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Partner Introduction (ISAR)</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Partner Introduction</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Partner Introduction (PRS)</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Parts Order</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Parts Order</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>QA STDS OUTSIDE GUARDRAILS</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>QA STDS OUTSIDE GUARDRAILS</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Reactivation</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Reactivation</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Refurb QC Issue</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Refurb QC Issue</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>SALES BELOW CUST EXPECTATION</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>SALES BELOW CUST EXPECTATION</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>SEGMENT OUTSIDE GUARDRAILS</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>SEGMENT OUTSIDE GUARDRAILS</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>SHIP-TO ACCT # CONSOLIDATION</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>SHIP-TO ACCT # CONSOLIDATION</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>STARBUCKS PRICE TOO HIGH</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>STARBUCKS PRICE TOO HIGH</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Service Request</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Service Request</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Shipping Damage</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Shipping Damage</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Swap</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Swap</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Swap - Emergency</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Swap - Emergency</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Termination</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Termination</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>UNACCEPTABLE TASTE PROFILE</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>UNACCEPTABLE TASTE PROFILE</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Update</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Update</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>VOLUME OUTSIDE GUARDRAILS</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>VOLUME OUTSIDE GUARDRAILS</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>WENT OUT OF BUSINESS</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>WENT OUT OF BUSINESS</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Website Registration</fullName>
+                
+                    <default>false</default>
+                
+                    <isActive>false</isActive>
+                
+                    <label>Website Registration</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+</CustomField>

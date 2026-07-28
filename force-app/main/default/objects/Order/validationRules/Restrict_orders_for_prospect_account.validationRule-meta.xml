@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_orders_for_prospect_account</fullName>
+    <active>true</active>
+    <description>Orders cannot be created on Prospect Accounts</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+AND(
+NOT(ISPICKVAL(Account.Account_Type__c, &apos;SAP Account&apos;)),
+ISNEW()))</errorConditionFormula>
+    <errorMessage>Orders cannot be created on Prospect Accounts.</errorMessage>
+</ValidationRule>

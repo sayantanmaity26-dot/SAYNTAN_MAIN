@@ -1,0 +1,500 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Type__c</fullName>
+    <externalId>false</externalId>
+    <label>Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <restricted>false</restricted>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>Banquet IDs</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Banquet IDs</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Beverage Base</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Beverage Base</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Blender Parts</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Blender Parts</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Branded Decals</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Branded Decals</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Branded Display Marketing</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Branded Display Marketing</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Carafe Bands</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Carafe Bands</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Cleaner</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Cleaner</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Cleaning Tool</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Cleaning Tool</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Coffee</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Coffee</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Coffee|Via Instant Coffee</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Coffee|Via Instant Coffee</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Coffee Filters</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Coffee Filters</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Concentrate</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Concentrate</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Condiment Labels</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Condiment Labels</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Cups</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Cups</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Cups Lids &amp; Paper</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Cups Lids &amp; Paper</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Date Stickers</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Date Stickers</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>DID Labels</fullName>
+                
+                    <default>false</default>
+                
+                    <label>DID Labels</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Drinkware</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Drinkware</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Equipment Parts</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Equipment Parts</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Espresso|Coffee</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Espresso|Coffee</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Filterbag Tea</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Filterbag Tea</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Fixtures</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Fixtures</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>General Labels</fullName>
+                
+                    <default>false</default>
+                
+                    <label>General Labels</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Hot Cocoa</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Hot Cocoa</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Iced Tea</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Iced Tea</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Inclusion</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Inclusion</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Juice &amp; Puree</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Juice &amp; Puree</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Lids</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Lids</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Liquid Concentrate|Coffee</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Liquid Concentrate|Coffee</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Miscellaneous</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Miscellaneous</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Non-Dairy</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Non-Dairy</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Parts</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Parts</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Sachet</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Sachet</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Sauce</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Sauce</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Servers &amp; Pitchers</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Servers &amp; Pitchers</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Servers &amp; Pitchers|Parts</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Servers &amp; Pitchers|Parts</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Signage</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Signage</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Signage Holders</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Signage Holders</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Sleeves &amp; Napkins</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Sleeves &amp; Napkins</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Smallwares</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Smallwares</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Snacks</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Snacks</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Straws &amp; Sticks</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Straws &amp; Sticks</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Syrup</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Syrup</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Topping</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Topping</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Via Instant Refreshers</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Via Instant Refreshers</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Water Filter</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Water Filter</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Whipped Cream Parts</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Whipped Cream Parts</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Wrap</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Wrap</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+</CustomField>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>Problem</fullName>
+        <default>false</default>
+        <label>Problem</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Feature Request</fullName>
+        <default>false</default>
+        <label>Feature Request</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Question</fullName>
+        <default>false</default>
+        <label>Question</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Menu boards</fullName>
+        <default>false</default>
+        <label>Menu boards</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Misc. signage (posters, banners, counter cards, etc.)</fullName>
+        <default>false</default>
+        <label>Misc. signage (posters, banners, counter cards, etc.)</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Mobile ordering</fullName>
+        <default>false</default>
+        <label>Mobile ordering</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Social media</fullName>
+        <default>false</default>
+        <label>Social media</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Other</fullName>
+        <default>false</default>
+        <label>Other</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Install Escalation</fullName>
+        <default>false</default>
+        <label>Install Escalation</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Billing Escalation</fullName>
+        <default>false</default>
+        <label>Billing Escalation</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Service Escalation</fullName>
+        <default>false</default>
+        <label>Service Escalation</label>
+    </standardValue>
+    <standardValue>
+        <fullName>CSA</fullName>
+        <default>false</default>
+        <label>CSA</label>
+    </standardValue>
+    <standardValue>
+        <fullName>ISAR</fullName>
+        <default>false</default>
+        <label>ISAR</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Portal Contact Us</fullName>
+        <default>false</default>
+        <label>Portal Contact Us</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Equipment Service Request</fullName>
+        <default>false</default>
+        <label>Equipment Service Request</label>
+    </standardValue>
+</StandardValueSet>

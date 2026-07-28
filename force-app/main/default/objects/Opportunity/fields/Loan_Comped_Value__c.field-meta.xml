@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Loan_Comped_Value__c</fullName>
+    <description>Created as a part of NCPSL-22049</description>
+    <label>Loan/Comped Value</label>
+    <summarizedField>OpportunityLineItem.SAP_Line_Total_Price_Order__c</summarizedField>
+    <summaryFilterItems>
+        <field>OpportunityLineItem.Check_Loan_Comped_Value__c</field>
+        <operation>equals</operation>
+        <value>True</value>
+    </summaryFilterItems>
+    <summaryForeignKey>OpportunityLineItem.OpportunityId</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <type>Summary</type>
+</CustomField>

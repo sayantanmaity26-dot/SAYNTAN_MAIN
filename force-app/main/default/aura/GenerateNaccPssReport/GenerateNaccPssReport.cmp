@@ -1,0 +1,169 @@
+<aura:component implements="lightning:availableForFlowScreens,force:appHostable,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId,force:lightningQuickAction" access="global"
+                controller="GenerateNaccReportPSSOreder" >
+    <aura:attribute name="accDetailsPSS" type="List" />
+    <aura:attribute name="compedField" type="Boolean" default="true"/>
+    <!-- Input values From Flow-->
+    <aura:attribute name="compedFieldFrFlw" type="Boolean" access="global"/>    
+    <aura:attribute name="productRec" type="String" access="global"/>
+    <aura:attribute name="accountRec" type="String" access="global"/>
+    <aura:attribute name="year" type="String" access="global"/>
+    <aura:attribute name="poIdentifier" type="String" access="global"/>
+    <aura:attribute name="shipDate" type="String" access="global"/>
+    <aura:attribute name="shipCharge" type="String" access="global"/>
+    <!-- *********** NCPSL-18096 starts************ -->
+    <aura:attribute name="sapPoNumberMap" type="string" access="global" />
+    <aura:attribute name="orderDescription" type="string" access="global" />
+    
+     <!-- *********** NCPSL-18096 Ends************ -->
+      <!-- *********** NCPSL-18824 starts************ -->
+    <aura:attribute name="ponumberbysapid" type="List" access="global" />
+    <!-- *********** NCPSL-18824 Ends************ -->
+    <!-- End Of attribute declaration -->
+    
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}" /> 
+    <aura:handler event="aura:waiting" action="{!c.showSpinner}"/>
+    <aura:handler event="aura:doneWaiting" action="{!c.hideSpinner}"/>
+    <!--loading spinner start-->
+    <div class="exampleHolder">
+        <lightning:spinner aura:id="myLoadingSpinner" alternativeText="Processing..." title="Processing..." variant="brand" size="medium" class="slds-hide"/>
+    </div>
+    <!-- Loading spinner end-->     
+    <div class="slds-clearfix slds-p-top_medium">
+        <div class="slds-float_right slds-m-top_none">      
+            <lightning:button variant="brand-outline" iconName="utility:download" label="Export" onclick="{!c.downLoadReport}"/>
+            <lightning:button variant="brand" label="Create Order" onclick="{!c.handleCreateOrder}"/>
+        </div> 
+    </div>
+     <lightning:layout >
+        <lightning:layoutItem padding="around-small">
+            <div class="slds-m-around_medium">
+                <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered slds-table_striped">
+                    <thead>
+                        <tr class="slds-line-height_reset"> 
+                            <th scope="col" class="slds-form-element slds-size--1-of-12 td-fixed-width">
+                                <div class="slds-cell-wrap" title="TotAcc">Total Number of Customers</div></th>
+                            <aura:iteration items="{!v.accDetailsPSS}" var="itrOrder" end="1">
+                                <aura:iteration items="{!itrOrder.Product}" var="prodsku">
+                                    <th scope="col" class="slds-form-element slds-size--1-of-12 td-fixed-width">
+                                        <div class="slds-cell-wrap" title="Product">Total {!prodsku.SKU}</div></th>
+                                </aura:iteration>  
+                            </aura:iteration>  
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="slds-hint-parent">  
+                            <td><div class="slds-truncate" title="TotAcc">{!v.accDetailsPSS.length}</div></td>
+                            <aura:iteration items="{!v.accDetailsPSS}" var="itrOrder" end="1">
+                                <aura:iteration items="{!itrOrder.Product}" var="prodQty">
+                                    <td class="slds-form-element slds-size--1-of-12 td-fixed-width">
+                                        <div class="slds-cell-wrap" title="Product">{!v.accDetailsPSS.length * prodQty.Quantity}</div></td>
+                                </aura:iteration>  
+                            </aura:iteration>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </lightning:layoutItem>
+    </lightning:layout> 
+    
+    
+    
+    <div class="slds-m-around_medium">
+        <!-- Order details -->
+        <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered">
+            <thead>
+                <tr class="slds-line-height_reset"> 
+                    <th scope="col" class="slds-form-element slds-size--1-of-12 td-fixed-width">
+                        <div class="slds-cell-wrap" title="SAPId">Customer Number</div>
+                    </th>
+                    <th scope="col"><div class="slds-truncate" title="AccName">Customer Name</div></th>
+                    <!-- *********** NCPSL-18824 starts************ -->
+                <th scope="col"><div class="slds-truncate" title="sapPoNumberMap">PO Number</div></th>
+                <th scope="col"><div class="slds-truncate" title="orderDescription">Order Description</div></th>
+                    <!-- *********** NCPSL-18824 Ends************ -->  
+                    <th scope="col"><div class="slds-truncate" title="Year">Year</div></th> 
+                    <th scope="col"><div class="slds-truncate" title="ShipDate">Ship Date</div></th>  
+                    <th scope="col" class="slds-form-element slds-size--1-of-12 td-fixed-width"><div class="slds-cell-wrap" title="Charge">Shipping Charge</div></th> 
+                    <th scope="col"><div class="slds-truncate" title="Comped">Comped?</div></th>  
+                    <th scope="col"><div class="slds-truncate" title="ProductSKU">Product SKU</div></th>
+                    <th scope="col"><div class="slds-truncate" title="ProductName">Product Name</div></th>
+                    <th scope="col" class="slds-form-element slds-size--1-of-12 td-fixed-width"><div class="slds-cell-wrap" title="KitPerAccount">Quantity</div></th> 
+                </tr>
+            </thead>
+            <tbody>
+                <aura:iteration items="{!v.accDetailsPSS}" var="accItr">
+                    <tr class="slds-hint-parent">  
+                        <td><div class="slds-truncate" title="SAPId">{!accItr.SAPID}</div></td>
+                        <td class="slds-form-element slds-size--1-of-12 td-fixed-width">
+                            <div class="slds-cell-wrap" title="AccName">{!accItr.accName}</div></td>
+                            <!-- *********** NCPSL-18824 starts************ -->
+                         <!-- <td><div class="slds-truncate" title="SAPId">{!v.ponumberbysapid[1087592]}</div></td>-->
+                         <aura:iteration items="{!v.ponumberbysapid}" var="povalue"  indexVar="key" >
+                            <!-- {!povalue.key}{!povalue.value}-->
+                         <aura:if isTrue="{!(accItr.SAPID == povalue.key)}">
+                         <td><div class="slds-truncate" title="SAPId">{!povalue.value}</div></td>
+                         </aura:if>
+                         </aura:iteration>
+                         <td><div class="slds-truncate" title="Oderdesc">{!v.orderDescription}</div></td>
+                             <!-- *********** NCPSL-18824 Ends************ -->                            
+                        <td><div class="slds-truncate" title="Year">{!v.year}</div></td> 
+                        <td><div class="slds-truncate" title="ShipDate">{!v.shipDate}</div></td> 
+                        <td><div class="slds-truncate" title="Charge">{!v.shipCharge}</div></td> 
+                        
+                        <td> 
+                            <table class="noborders">
+                                <aura:iteration items="{!accItr.Product}" var="prodcompedVal" >
+                                    <tr>
+                                        <td>
+                                            <div class="slds-truncate" title="Comped">
+                                                <lightning:input type="checkbox"  id= "{!prodcompedVal.Id}"  
+                                                                 checked="{!v.compedField}" disabled="true" name="option"/>
+                                            </div>
+                                        </td>  
+                                    </tr>
+                                </aura:iteration>
+                            </table>
+                        </td>
+                        <td> 
+                            <table class="noborders">
+                                <aura:iteration items="{!accItr.Product}" var="prodSKU" >
+                                    <tr>
+                                        <td><div class="slds-truncate" title="ProductSKU">{!prodSKU.SKU}</div></td> 
+                                    </tr>
+                                </aura:iteration>
+                            </table> 
+                           
+                        </td>
+                        
+                        <td> 
+                            <table class="noborders">
+                                <aura:iteration items="{!accItr.Product}" var="prodVal" >
+                                    <tr>
+                                        <td class="slds-form-element slds-size--1-of-12 td-fixed-width"><div class="slds-cell-wrap" title="ProductName">{!prodVal.Name}</div></td> 
+                                        
+                                    </tr>
+                                </aura:iteration>
+                            </table>
+                        </td>
+                        <td>
+                            <table class="noborders">
+                                <aura:iteration items="{!accItr.Product}" var="prodqty" >
+                                    <tr>
+                                        <td><div class="slds-truncate" title="Kit">{!prodqty.Quantity}</div></td> 
+                                    </tr>
+                                </aura:iteration>
+                            </table>
+                        </td>
+                    </tr>
+                </aura:iteration>
+            </tbody> 
+        </table> 
+    </div>
+	<div class="slds-clearfix slds-p-top_medium">
+        <div class="slds-float_right slds-m-top_none">  
+            <lightning:button  variant="brand-outline" label="Cancel" onclick="{!c.handleCancel}" /> <!-- Added for NCPSL-15690 -->
+       <lightning:button  variant="brand" label="Create Order" onclick="{!c.handleCreateOrder}"/>
+       
+       </div>
+    </div>
+</aura:component>

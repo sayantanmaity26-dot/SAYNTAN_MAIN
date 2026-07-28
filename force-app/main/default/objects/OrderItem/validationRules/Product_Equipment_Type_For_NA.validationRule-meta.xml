@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Product_Equipment_Type_For_NA</fullName>
+    <active>true</active>
+    <description>As a part of NCPSL-16942</description>
+    <errorConditionFormula>IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+
+AND(  ISPICKVAL( Order.Type , &apos;TA_Placement&apos;),
+  INCLUDES( Product2.Equipment_Type__c , &apos;NA&apos;)  ) 
+)</errorConditionFormula>
+    <errorMessage>Products with Equipment Type NA can not be added to TAP Orders. Please contact your Equipment Operations Specialist if you have questions on the Equipment Type</errorMessage>
+</ValidationRule>

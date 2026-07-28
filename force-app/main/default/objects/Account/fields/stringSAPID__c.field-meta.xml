@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>stringSAPID__c</fullName>
+    <description>To expose the SAP ID for apex use, we needed to have a text string field instead of the external ID.</description>
+    <externalId>false</externalId>
+    <formula>SAP_Ext_ID__c</formula>
+    <label>SAP ID</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <sorted>false</sorted>
+    
+    <standardValue>
+        
+        <fullName>New</fullName>
+        
+        <default>true</default>
+        
+        <label>New</label>
+        
+        <converted>false</converted>
+        
+    </standardValue>
+    
+    <standardValue>
+        
+        <fullName>Working</fullName>
+        
+        <default>false</default>
+        
+        <label>Working</label>
+        
+        <converted>false</converted>
+        
+    </standardValue>
+    
+    <standardValue>
+        
+        <fullName>Lead Intake</fullName>
+        
+        <default>false</default>
+        
+        <label>Lead Intake</label>
+        
+        <converted>false</converted>
+        
+    </standardValue>
+    
+    <standardValue>
+        
+        <fullName>NCP_Disqualified</fullName>
+        
+        <default>false</default>
+        
+        <label>Disqualified</label>
+        
+        <converted>false</converted>
+        
+    </standardValue>
+    
+    <standardValue>
+        
+        <fullName>Closed</fullName>
+        
+        <default>false</default>
+        
+        <label>Closed</label>
+        
+        <converted>false</converted>
+        
+    </standardValue>
+    
+    <standardValue>
+        
+        <fullName>Requirements Met</fullName>
+        
+        <default>false</default>
+        
+        <label>Requirements Met</label>
+        
+        <converted>false</converted>
+        
+    </standardValue>
+    
+    <standardValue>
+        
+        <fullName>Qualified</fullName>
+        
+        <default>false</default>
+        
+        <label>Converted</label>
+        
+        <converted>true</converted>
+        
+    </standardValue>
+    
+</StandardValueSet>

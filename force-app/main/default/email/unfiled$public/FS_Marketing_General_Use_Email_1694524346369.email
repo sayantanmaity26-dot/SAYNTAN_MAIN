@@ -1,0 +1,13 @@
+<html>
+ <head>
+  <title></title>
+ </head>
+ <body style="height: auto; min-height: auto;">
+  <p><img alt="email header_NPS_1342x107" src="{[devName:email_header_NPS_1342x1073]}" title="email header_NPS_1342x107" /></p>
+  <p>Hi {{{Case.Contact_First_Name__c}}},&nbsp;&nbsp;</p>
+  <p><span style="color:#c0392b;">[Add general responses and inquiries]&nbsp;</span></p>
+  <p>For additional marketing resources, menu board templates, images and logo gallery, please visit the customer portal at <a aria-label="Link www.nestlecoffeepartnerssl.com" href="http://www.nestlecoffeepartnerssl.com/" rel="noreferrer noopener" target="_blank" title="http://www.nestlecoffeepartnerssl.com/">www.nestlecoffeepartnerssl.com</a>. To gain access, sign in or register with your account number then select subsection Marketing and navigate to Brand Assets and Menu Boards.&nbsp;</p>
+  <p>Thank you,&nbsp;&nbsp;</p>
+  <p><strong>FS Marketing | Nestlé Professional Solutions&nbsp;</strong>&nbsp;<br /> Nestlé Professional Solutions I 450 Alaskan Way S. Suite 400 I Seattle, WA 98104 &nbsp;<br /> Customer Portal <a aria-label="Link https://www.nestlecoffeepartnerssl.com/" href="https://www.nestlecoffeepartnerssl.com/" rel="noreferrer noopener" target="_blank" title="https://www.nestlecoffeepartnerssl.com/">https://www.nestlecoffeepartnerssl.com/</a></p>
+ </body>
+</html>

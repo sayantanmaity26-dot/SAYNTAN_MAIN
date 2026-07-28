@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Equipment_Provided_Edit_Check</fullName>
+    <active>true</active>
+    <description>For NCPSL-14360: Allows only NCP Pricing Team and Admins to edit the &quot;Equipment Provided?&quot; field in SAP Account Page Layout.</description>
+    <errorConditionFormula>IF(NOT(BypassValidationForFlow__c),IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(AND(
+ISCHANGED( Customer_Group_Fourteen__c ),
+$Permission.NCP_Update_Pricing_Fields = FALSE,
+RecordType.DeveloperName = &apos;Customer_SAP&apos;
+),True,false)),false)</errorConditionFormula>
+    <errorMessage>You are not allowed to edit Equipment Provided Field. Please contact System Administrator.</errorMessage>
+</ValidationRule>

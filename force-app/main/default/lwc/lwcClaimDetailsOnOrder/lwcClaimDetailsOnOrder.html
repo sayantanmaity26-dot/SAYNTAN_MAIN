@@ -1,0 +1,26 @@
+<template>
+    <lightning-card title="Claim Data">
+        <template if:true={isLoading}>
+            <div style="position: relative;">
+                <lightning-spinner alternative-text="Loading" size="medium"></lightning-spinner>
+            </div>
+        </template>
+        <template if:true={gridData}>
+            <lightning-tree-grid
+                columns={gridColumns}
+                data={gridData}
+                key-field="id"
+                hide-checkbox-column
+                expanded-rows={expandedRows}
+            >
+            </lightning-tree-grid>
+        </template>
+        <p slot="footer">
+                <lightning-button variant="brand-outline" label="Cancel" class="slds-m-left_x-small"
+                    onclick={handlecancelFlow}></lightning-button>
+        </p>    
+        <template if:true={error}>
+            <p class="slds-text-color_error">{     error}</p>
+        </template>
+    </lightning-card>
+</template>

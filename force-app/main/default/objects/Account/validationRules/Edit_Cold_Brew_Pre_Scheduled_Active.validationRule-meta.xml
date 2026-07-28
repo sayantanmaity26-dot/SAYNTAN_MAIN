@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Edit_Cold_Brew_Pre_Scheduled_Active</fullName>
+    <active>true</active>
+    <description>Created for NCPSL-16384.</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Account.RecordType_Name__c , RecordType.DeveloperName ) ,
+IF(OR(RecordType.DeveloperName = &apos;Prospect&apos; , RecordType.DeveloperName = &apos;Customer_SAP&apos;),
+AND(OR(ISCHANGED(  Cold_Brew_Pre_scheduled_Active__c ) ,Cold_Brew_Pre_scheduled_Active__c = TRUE),(Auto_SBUX_Espresso_Venues__c &lt; 1 )),false),false))</errorConditionFormula>
+    <errorMessage>Cold Brew Pre-scheduled Active? cannot be selected if SBUX Espresso Pre-scheduled Venues  is less than 1.</errorMessage>
+</ValidationRule>

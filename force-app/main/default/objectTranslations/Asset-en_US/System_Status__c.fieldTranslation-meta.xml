@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- System Status --></label>
+    <name>System_Status__c</name>
+    <picklistValues>
+        
+            <masterLabel>I0099</masterLabel>
+        
+            <translation><!-- I0099 --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>I0100</masterLabel>
+        
+            <translation><!-- I0100 --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,38 @@
+<aura:component implements="lightning:availableForFlowScreens,force:appHostable,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId,forceCommunity:availableForAllPageTypes,force:lightningQuickAction" access="global"
+                controller="PriceInfoAuraController">
+    <aura:attribute name="pricingMatrixList" type="List" />
+    <aura:attribute name="recordId" type="String" access="global"/>
+	<aura:handler name="init" value="{!this}" action="{!c.doInit}" />
+    <div class="slds-m-around_medium" style="overflow:auto !important;">
+        <h3 Style="background-color:black;text-align:center;color:white;font-size: 15px; font-weight:bold ">Price Information</h3>
+        <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered">
+            <thead>
+                <tr>
+                    <th colspan="1"></th>
+                    <th style="text-align:center;" colspan="2">Starbucks Pricing</th>
+                    <th style="text-align:center;" colspan="2">SBC Pricing</th>
+                </tr>
+                <tr class="slds-line-height_reset"> 
+                    <th rowspan="2" scope="col" class="slds-form-element slds-size--1-of-12 td-fixed-width">
+                        <div class="slds-cell-wrap" title=""></div>
+                    </th>
+                    <th style="text-align:center;" scope="col"><div class="slds-truncate" >List $/Lb</div></th>
+                    <th style="text-align:center;" scope="col"><div class="slds-truncate" >Discounted $/Lb</div></th>
+                    <th style="text-align:center;" scope="col"><div class="slds-truncate" >List $/Lb</div></th>
+                    <th style="text-align:center;" scope="col"><div class="slds-truncate" >Discounted $/Lb</div></th>  
+                </tr>
+            </thead>
+            <tbody>
+                <aura:iteration items="{!v.pricingMatrixList}" var="item" >
+                    <tr class="slds-hint-parent">
+                    <th style="text-align:right;" scope="col"><div class="slds-truncate" >{!item.parameterName}</div></th>                        
+                    <th style="text-align:center;" scope="col"><lightning:formattedNumber value="{!item.SbuxList}" style="currency" currencyCode="USD" minimumFractionDigits="2" maximumFractionDigits="2"/></th>                        
+                    <th style="text-align:center;" scope="col"><lightning:formattedNumber value="{!item.SbuxDiscountList}" style="currency" currencyCode="USD" minimumFractionDigits="2" maximumFractionDigits="2"/></th>                        
+                    <th style="text-align:center;" scope="col"><lightning:formattedNumber value="{!item.SbcList}" style="currency" currencyCode="USD" minimumFractionDigits="2" maximumFractionDigits="2"/></th>
+                    <th style="text-align:center;" scope="col"><lightning:formattedNumber value="{!item.SbcDiscountList}" style="currency" currencyCode="USD" minimumFractionDigits="2" maximumFractionDigits="2"/></th>
+                    </tr>
+                </aura:iteration>
+            </tbody> 
+        </table>
+    </div>
+</aura:component>

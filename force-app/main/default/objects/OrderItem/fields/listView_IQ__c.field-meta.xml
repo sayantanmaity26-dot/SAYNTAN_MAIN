@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>listView_IQ__c</fullName>
+    <description>A formula field for Invoiced Quantity to shorten label for list views.</description>
+    <externalId>false</externalId>
+    <formula>Quantity_Invoiced__c</formula>
+    <label>Inv</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

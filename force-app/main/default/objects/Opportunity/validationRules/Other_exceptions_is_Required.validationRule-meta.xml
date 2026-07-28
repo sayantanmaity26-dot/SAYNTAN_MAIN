@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Other_exceptions_is_Required</fullName>
+    <active>true</active>
+    <description>If Yes is selected on field,Customer exclusive with NCP SL?, user should provide the value in the field, Other exceptions?</description>
+    <errorConditionFormula>IF( CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c, $Profile.Name),
+false,
+AND(
+RecordType.DeveloperName = &apos;Contract_Opportunity&apos;,
+AND(ISPICKVAL(Customer_exclusive_with_NCP_SL__c, &apos;Yes&apos;),ISPICKVAL(Other_exceptions__c, &apos;&apos;))
+)
+)</errorConditionFormula>
+    <errorDisplayField>Other_exceptions__c</errorDisplayField>
+    <errorMessage>If Yes is selected as Customer exclusive with NCP SL?, you must select Other exceptions?</errorMessage>
+</ValidationRule>

@@ -1,0 +1,7 @@
+<html>
+ <head>
+  <title></title>
+ </head>
+ <body style="height: auto; min-height: auto;"><img alt="email header_NPS_1342x107" src="{[devName:email_header_NPS_1342x1072]}" title="email header_NPS_1342x107" /><br /> <br /> <span style="font-size:11.0pt"><span style="font-family:Calibri"><span style="color:black"><span style="language:en-US">{{{Sender.FirstName}}}&nbsp;{{{Sender.LastName}}}<br /> {{{Sender.Title}}}<br /> {{{Sender.Email}}}<br /> <br /> (Ref:&nbsp;{{{Account.Id}}})</span></span></span></span><br /> <br /> &nbsp;
+ </body>
+</html>

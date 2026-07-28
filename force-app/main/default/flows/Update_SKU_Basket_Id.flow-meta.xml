@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>54.0</apiVersion>
+    <description>Migrated from the: Update SKU Basket Id workflow rule
+Workflow rule description: This workflow will update an Unique field name &apos;SKU Basket Id&apos; in NCP Basket Product Record&quot;</description>
+    <formulas>
+        <name>Update_SKU_Basket_IdFormula</name>
+        <dataType>String</dataType>
+        <expression>$Record.Product_Name__r.SAP_Ext_Id__c + &quot;+&quot; + $Record.Basket_Name__r.SAP_Ext_Id__c</expression>
+    </formulas>
+    <label>Update SKU Basket Id</label>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>mainUpdate</name>
+        <label>mainUpdate</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>SKU_Basket_Id__c</field>
+            <value>
+                <elementReference>Update_SKU_Basket_IdFormula</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>mainUpdate</targetReference>
+        </connector>
+        <object>NCP_Basket_Product__c</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+</Flow>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Limit_Order_Status_Change</fullName>
+    <active>true</active>
+    <description>Prevents the user from changing the order status past Ready to Submit</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+AND(OR(($RecordType.DeveloperName = &quot;NCP_Order_Draft&quot;),($RecordType.DeveloperName = &quot;NCP_DRAFT_TAP_ORDER&quot;),($RecordType.DeveloperName = &quot;NCP_DRAFT_TAR_ORDER&quot;),($RecordType.DeveloperName = &quot;NCP_DRAFT_FG_SAMPLE&quot;),($RecordType.DeveloperName = &quot;NCP_DRAFT_TAP_EVENT&quot;),($RecordType.DeveloperName = &quot;NCP_DRAFT_TAR_EVENT&quot;)),
+ISCHANGED( Status ),
+NOT(ISPICKVAL(Status, &quot;Draft&quot;) ), 
+NOT(ISPICKVAL(Status, &quot;Ready to Submit&quot;)), 
+NOT(ISPICKVAL(Status, &quot;Submit_Order&quot;))))</errorConditionFormula>
+    <errorMessage>Order status cannot be selected beyond Ready to Submit. Status updates will come directly from SAP once it has been submitted.</errorMessage>
+</ValidationRule>

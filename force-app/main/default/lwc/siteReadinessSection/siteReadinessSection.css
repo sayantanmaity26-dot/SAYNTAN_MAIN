@@ -1,0 +1,33 @@
+.table-col {
+    background: #e5e5e5 !important;
+    border: 1px solid black;
+    text-align: center;
+
+}
+.table-row{
+    background: #fcfafa !important;
+    border: 1px solid black;
+    text-align: center;
+}
+.custom-class-name {
+    overflow: initial !important;
+    overflow-y: initial !important;
+   }
+.slds-box {
+    border: 1.5px solid midnightblue;
+}
+.bgcl {
+    background-color: midnightblue;
+}
+.main div {
+    float: left;
+    clear: none;
+}
+.icon-color-custom{
+    --slds-c-badge-icon-color-foreground: #fff
+}
+.slds-table thead th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}

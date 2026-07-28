@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Ownership_Status_for_Sample_ord</fullName>
+    <active>true</active>
+    <description>Created as part of NCPSL-3810</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ),
+false,
+AND(OR(ISPICKVAL( Order.Type , &quot;TA_Placement_Event&quot; ), ISPICKVAL( Order.Type , &quot;TA_Retrieval_Event&quot; )),  NOT(ISPICKVAL(Usage__c, &quot;000&quot;)), NOT(ISBLANK(Text(Usage__c)))  )
+)</errorConditionFormula>
+    <errorMessage>You must loan Trade Assets that are added to Sample Orders.</errorMessage>
+</ValidationRule>

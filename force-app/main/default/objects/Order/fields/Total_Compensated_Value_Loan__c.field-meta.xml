@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Compensated_Value_Loan__c</fullName>
+    <externalId>false</externalId>
+    <label>Loan Value</label>
+    <summarizedField>OrderItem.Custom_Sub_Total__c</summarizedField>
+    <summaryFilterItems>
+        
+            <field>OrderItem.Usage__c</field>
+        
+            <operation>equals</operation>
+        
+            <value>Loan</value>
+        
+        </summaryFilterItems>
+    <summaryFilterItems>
+        
+            <field>OrderItem.Comped__c</field>
+        
+            <operation>equals</operation>
+        
+            <value>False</value>
+        
+        </summaryFilterItems>
+    <summaryForeignKey>OrderItem.OrderId</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <type>Summary</type>
+</CustomField>

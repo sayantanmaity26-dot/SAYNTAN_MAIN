@@ -1,0 +1,42 @@
+node {
+    try {
+        stage('Test1') {
+            sh 'echo "pass1!"'
+            mail to: 'Sourav.Neogi@cognizant.com,sourav.neogi@nestle.com',              
+            subject: "Job $JOB_NAME Started" ,
+            body: """Job $JOB_NAME and build number $BUILD_NUMBER just got Started."""
+        }
+        stage('Test2') {
+            sh 'echo "pass2!"'
+            //sh 'mvn --version'
+            currentBuild.result = 'SUCCESS'
+        }
+    } catch (e) {
+        echo 'This will run only if failed'
+        currentBuild.result = 'FAILURE'
+        mail to: 'Sourav.Neogi@cognizant.com,sourav.neogi@nestle.com',              
+        subject: "Job $JOB_NAME Failed" ,
+        body: """Build $BUILD_NUMBER failed."""
+
+        // Since we're catching the exception in order to report on it,
+        // we need to re-throw it, to ensure that the build is marked as failed
+        throw e
+        
+    } finally {
+        def currentResult = currentBuild.result
+        if (currentResult == 'UNSTABLE') {
+            echo 'This will run only if the run was marked as unstable'
+
+        }      
+
+        if (currentResult  == 'SUCCESS') {
+            echo 'This will run only if the run was marked as success'
+            
+            mail to: 'Sourav.Neogi@cognizant.com,sourav.neogi@nestle.com',              
+            subject: "Job $JOB_NAME success" ,
+            body: """Build $BUILD_NUMBER success."""    
+
+        }       
+
+    }
+}

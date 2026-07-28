@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FieldSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Brewed_Coffee</fullName>
+    <description>QA Survey creation w/ image upload</description>
+    <displayedFields>
+        
+            <field>Brew_Section_Applicable__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Water_Filters_Installed_and_Within_Date__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Drip_Brewers_are_Brewing_Proper_Volume__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Brewers_Have_Spray_Heads_Parts_Clean__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Staff_Awareness_of_Equipment_Contacts__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Clean_Airpots_Shuttles_Servers__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Dedicated_Hot_Water_Airpot_Shuttle__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Clean_Labled_Servers_Airports_Shuttles__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Proper_Drip_Brewer_Cleaning_Supplies__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Tight_Lid_Closure_on_Shuttles_Airpots__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Filters_Covered_Protected_Proper_Size__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Portion_Packs_w_i_Date_Sealed_Unopened__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Cups_Lids_Stored_Inverted_Protected__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Coffee_Temp_w_i_Standards_Timers_Used__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Proper_ground_coffee_portion_pack_used__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Condiments_Accessible_Clean_Stocked__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Product_Dispensers_Clean_Functional__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Operator_has_Full_Roast_Spectrum__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Only_Brewing_Approved_Branded_Coffee__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Seasonal_Promo_Auto_shipments_in_Place__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Comments_Brew_Section__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>false</isRequired>
+        
+        </displayedFields>
+    <label>Brewed Coffee</label>
+</FieldSet>

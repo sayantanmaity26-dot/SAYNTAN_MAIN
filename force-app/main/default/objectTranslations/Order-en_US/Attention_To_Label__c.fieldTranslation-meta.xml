@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Contact Name to be printed on UPS label --></help>
+    <label><!-- Delivery Attention To --></label>
+    <name>Attention_To_Label__c</name>
+</CustomFieldTranslation>

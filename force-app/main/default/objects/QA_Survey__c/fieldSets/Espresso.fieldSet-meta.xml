@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FieldSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Espresso</fullName>
+    <description>QA Survey creation w/ image upload</description>
+    <displayedFields>
+        
+            <field>Espresso_Section_Applicable__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Water_Softeners_Installed_w_i_Date__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Espresso_Equipment_in_Good_Condition__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Espresso_Hoppers_Labeled_Clean__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Steaming_Wands_Clean_Calibrated__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Dedicated_Wand_Sanitizer_Cloth_Solution__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Steam_Thermometers_Available_Calibrated__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Steaming_Pitchers_Spoons_Clean__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Steam_Pitcher_Rinsed_After_Each_Use__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Espresso_Grinder_Calibrated_Correctly__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Ground_Espresso_Beans_Fresh_in_Hopper__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Beverage_Prep_Instructions_Followed__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Using_SBUX_Whipped_Cream_Dispenser__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Open_WB_Bags_Properly_Dated_Stored__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Espresso_Shots_Pull_w_i_Standards__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Latte_Cappuccino_Milk_Steamed_Correctly__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Using_SBUX_Dairy_Substitutes__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>true</isRequired>
+        
+        </displayedFields>
+    <displayedFields>
+        
+            <field>Comments_Espresso__c</field>
+        
+            <isFieldManaged>false</isFieldManaged>
+        
+            <isRequired>false</isRequired>
+        
+        </displayedFields>
+    <label>Espresso</label>
+</FieldSet>

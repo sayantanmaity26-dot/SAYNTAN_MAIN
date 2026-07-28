@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Change_NCP_Account_Status_From_Valid_To</fullName>
+    <active>true</active>
+    <description>Change_NCP_Account_Status_From_Valid_To - Workflow
+As part of NCPSL-16581</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Account.RecordType_Name__c , RecordType.DeveloperName ),
+IF(AND(  FSM_End_Date__c &lt;  TODAY(),  NOT(ISBLANK(FSM_End_Date__c)),  TEXT(NCP_Account_Status__c) &lt;&gt; &apos;Terminated&apos;), true, false)
+,false))</errorConditionFormula>
+    <errorMessage>Please update the NCP Account Status to Terminated as the Account is past the FSM Valid To date.</errorMessage>
+</ValidationRule>

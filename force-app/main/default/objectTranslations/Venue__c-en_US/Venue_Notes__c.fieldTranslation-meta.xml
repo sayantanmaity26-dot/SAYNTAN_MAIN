@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Enter additional information pertinent to the venue or competitor presences. --></help>
+    <label><!-- Notes --></label>
+    <name>Venue_Notes__c</name>
+</CustomFieldTranslation>

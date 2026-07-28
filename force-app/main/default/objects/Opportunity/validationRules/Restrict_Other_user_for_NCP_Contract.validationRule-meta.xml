@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Other_user_for_NCP_Contract</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(OR(CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c, $Profile.Name),$Profile.Name = &apos;Technical Support&apos;),
+false,
+AND(NOT($Permission.NCP_Contract_Opportunity),OR(RecordType.DeveloperName = &apos;Contract_Opportunity&apos;, RecordType.DeveloperName =&apos;Evergreen_Contract_Opportunity&apos;)))</errorConditionFormula>
+    <errorMessage>You are not authorized to update this Opportunity. Please contact your System Administrator for help.</errorMessage>
+</ValidationRule>

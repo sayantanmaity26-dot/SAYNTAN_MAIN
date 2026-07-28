@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Disqualified Reason --></label>
+    <name>Disqualification_Reason__c</name>
+    <picklistValues>
+        
+            <masterLabel>Brand Guardrails Not Met</masterLabel>
+        
+            <translation><!-- Brand Guardrails Not Met --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Contracted with Competitor</masterLabel>
+        
+            <translation><!-- Contracted with Competitor --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>No Budget</masterLabel>
+        
+            <translation><!-- No Budget --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>No Interest/Need</masterLabel>
+        
+            <translation><!-- No Interest/Need --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Other</masterLabel>
+        
+            <translation><!-- Other --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Segment Not Approved</masterLabel>
+        
+            <translation><!-- Segment Not Approved --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Unable to Reach</masterLabel>
+        
+            <translation><!-- Unable to Reach --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Grand Total accounts for cost of all items less comp and loan values, plus tax and shipping. --></help>
+    <label><!-- Grand Total --></label>
+    <name>Grand_Total__c</name>
+</CustomFieldTranslation>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Segment --></label>
+    <name>Segment__c</name>
+    <picklistValues>
+        
+            <masterLabel>Business/Industry</masterLabel>
+        
+            <translation><!-- Business/Industry --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Convenience</masterLabel>
+        
+            <translation><!-- Convenience --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Distribution Center</masterLabel>
+        
+            <translation><!-- Distribution Center --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Education</masterLabel>
+        
+            <translation><!-- Education --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Full Service Rest&apos;s</masterLabel>
+        
+            <translation><!-- Full Service Rest&apos;s --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Government</masterLabel>
+        
+            <translation><!-- Government --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Health/Wellbeing</masterLabel>
+        
+            <translation><!-- Health/Wellbeing --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Hotel/Accommodation</masterLabel>
+        
+            <translation><!-- Hotel/Accommodation --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Leisure/Sports/Enter</masterLabel>
+        
+            <translation><!-- Leisure/Sports/Enter --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Manufacturers</masterLabel>
+        
+            <translation><!-- Manufacturers --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Retail</masterLabel>
+        
+            <translation><!-- Retail --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Supermarket</masterLabel>
+        
+            <translation><!-- Supermarket --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Travel &amp; Transport</masterLabel>
+        
+            <translation><!-- Travel &amp; Transport --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

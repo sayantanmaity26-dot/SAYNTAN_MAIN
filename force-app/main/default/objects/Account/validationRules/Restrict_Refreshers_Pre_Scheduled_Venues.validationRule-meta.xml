@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Refreshers_Pre_Scheduled_Venues</fullName>
+    <active>true</active>
+    <description>Created as part of NCPSL-16384</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+    ,false,
+    IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Account.RecordType_Name__c , RecordType.DeveloperName ) ,
+    IF(OR(RecordType.DeveloperName = &apos;Prospect&apos; , RecordType.DeveloperName = &apos;Customer_SAP&apos;),
+    AND( Refreshers_Pre_scheduled_Active__c=False , Refreshers_Pre_scheduled_Venues__c&gt; 0),false),false))</errorConditionFormula>
+    <errorMessage>Refreshers Pre-scheduled Venues must be left blank or as 0 if Refreshers Pre-scheduled Active? is not selected.</errorMessage>
+</ValidationRule>

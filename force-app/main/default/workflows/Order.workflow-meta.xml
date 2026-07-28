@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <alerts>
+        <fullName>bulk_clone_flow_email</fullName>
+        <description>bulk clone flow email</description>
+        <protected>false</protected>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>DefaultWorkflowUser</senderType>
+        <template>unfiled$public/SUPPORTNewassignmentnotificationSAMPLE</template>
+    </alerts>
+    <fieldUpdates>
+        <fullName>Account_Delivery_Notes_Update</fullName>
+        <description>Fetch Value from Account &apos;s Delivery Notes Field as part of NCPSL-3440 MR1</description>
+        <field>Account_Delivery_Notes__c</field>
+        <formula>Account.Delivery_Notes__c</formula>
+        <name>Account Delivery Notes Update</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Change_Order_Status_to_Sending_to_SAP</fullName>
+        <field>Status</field>
+        <literalValue>Submit_Order</literalValue>
+        <name>Change Order Status to Sending to SAP</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Change_the_Approval_Status_to_Approved</fullName>
+        <field>NCP_Approval_Status__c</field>
+        <literalValue>Approved</literalValue>
+        <name>Change the Approval Status to Approved</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Change_the_Approval_Status_to_Rejected</fullName>
+        <field>NCP_Approval_Status__c</field>
+        <literalValue>Rejected</literalValue>
+        <name>Change the Approval Status to Rejected</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Change_the_Approval_Status_to_null</fullName>
+        <field>NCP_Approval_Status__c</field>
+        <name>Change the Approval Status to null</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Change_the_Order_Status_to_Draft</fullName>
+        <field>Status</field>
+        <literalValue>Draft</literalValue>
+        <name>Change the Order Status to Draft</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>NCP_Change_the_Order_Status_to_Draft</fullName>
+        <field>Status</field>
+        <literalValue>Draft</literalValue>
+        <name>Change the Order Status to Draft</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Order_date_time_once_submitted</fullName>
+        <field>Order_Date_Time__c</field>
+        <formula>Now()</formula>
+        <name>Order date time once submitted</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Approval_Status_field</fullName>
+        <field>NCP_Approval_Status__c</field>
+        <literalValue>Submitted for Approval</literalValue>
+        <name>Update Approval Status field</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Send_ASN_To_False</fullName>
+        <description>As per NCPSL-13425 Bug</description>
+        <field>Send_ASN__c</field>
+        <literalValue>0</literalValue>
+        <name>Update Send ASN To False</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Literal</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Submitter_Email_ID</fullName>
+        <field>Submitter_Email__c</field>
+        <formula>$User.Email</formula>
+        <name>Update Submitter Email ID</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>false</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>po_field_update</fullName>
+        <field>PoNumber</field>
+        <formula>Account.Blanket_PO_Num__c</formula>
+        <name>po field update</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <!-- <outboundMessages>
+        <fullName>Send_Order_To_CPI</fullName>
+        <apiVersion>47.0</apiVersion>
+        <endpointUrl>https://g.com</endpointUrl>
+        <fields>Id</fields>
+        <includeSessionId>true</includeSessionId>
+        <integrationUser>cpiintegration@nestle.com.ncp</integrationUser>
+        <name>Send Order To CPI</name>
+        <protected>false</protected>
+        <useDeadLetterQueue>false</useDeadLetterQueue>
+    </outboundMessages>-->
+    <rules>
+        <fullName>CPI Order Notification</fullName>
+        <!--<actions>
+            <name>Send_Order_To_CPI</name>
+            <type>OutboundMessage</type>
+        </actions>-->
+        <active>false</active>
+        <criteriaItems>
+            <field>Order.Status</field>
+            <operation>equals</operation>
+            <value>Submit_Order</value>
+        </criteriaItems>
+        <description>Sending order to CPI</description>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+    </rules>
+    <rules>
+        <fullName>Enable_ASN_For_Non_CPI_Records</fullName>
+        <actions>
+            <name>Update_Send_ASN_To_False</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>false</active>
+        <booleanFilter>1</booleanFilter>
+        <criteriaItems>
+            <field>User.ProfileId</field>
+            <operation>equals</operation>
+            <value>Integration</value>
+        </criteriaItems>
+        <description>As per NCPSL-13425, Bug Checks whether the Order is created from Non CPI User, if yes, then Send ASN checked to False</description>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+    <rules>
+        <fullName>Get Account Delivery Notes Value</fullName>
+        <actions>
+            <name>Account_Delivery_Notes_Update</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>Order.RecordTypeId</field>
+            <operation>contains</operation>
+            <value>Trade Assets Placement Order,Finished Goods Order</value>
+        </criteriaItems>
+        <description>As part of NCPSL-3440 MR1</description>
+        <triggerType>onCreateOnly</triggerType>
+    </rules>
+    <rules>
+        <fullName>Order date time once submitted</fullName>
+        <actions>
+            <name>Order_date_time_once_submitted</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>Order.Status</field>
+            <operation>equals</operation>
+            <value>Submit_Order</value>
+        </criteriaItems>
+        <description>Set Order Date/Time once Order send to sap</description>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>Store submitter Email ID</fullName>
+        <actions>
+            <name>Update_Submitter_Email_ID</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>Order.Send_ASN__c</field>
+            <operation>equals</operation>
+            <value>True</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Order.Status</field>
+            <operation>equals</operation>
+            <value>Submit_Order</value>
+        </criteriaItems>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+    </rules>
+    <rules>
+        <fullName>po number auto populate</fullName>
+        <actions>
+            <name>po_field_update</name>
+            <type>FieldUpdate</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>Account.Blanket_PO_Num__c</field>
+            <operation>notEqual</operation>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Order.Status</field>
+            <operation>equals</operation>
+            <value>Draft</value>
+        </criteriaItems>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+    </rules>
+</Workflow>

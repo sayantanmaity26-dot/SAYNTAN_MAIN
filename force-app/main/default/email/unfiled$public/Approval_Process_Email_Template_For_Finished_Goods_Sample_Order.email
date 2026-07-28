@@ -1,0 +1,15 @@
+Hi,
+
+Please review and approve the following new Finished Goods Sample Order,
+{!Order.Link}
+
+Order Requested by :{!Order.Requested_By__c}
+Order Submitted by :{!Order.OwnerFirstName} {!Order.OwnerLastName}
+Order Number :{!Order.OrderNumber}
+Order Description :{!Order.Order_Description__c}
+Account :{!Order.Account_Name__c}
+SAP ID :{!Account.stringSAPID__c}
+
+Thank you for your consideration,
+
+NPS Sales Team

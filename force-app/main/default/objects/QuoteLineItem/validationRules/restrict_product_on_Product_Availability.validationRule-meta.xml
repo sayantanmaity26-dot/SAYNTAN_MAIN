@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>restrict_product_on_Product_Availability</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+            ,false,
+            AND(OR(Quote.Quote_Type__c = &quot;Finished Goods Quote&quot;,Quote.Quote_Type__c = &quot;Trade Assets Quote&quot;), Product2.Product_Available__c = false))</errorConditionFormula>
+    <errorMessage>This Product is no longer available for NCP Use. Please remove it from the Quote.</errorMessage>
+</ValidationRule>

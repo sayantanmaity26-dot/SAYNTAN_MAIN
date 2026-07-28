@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Existing_Deal_Customer_Trade</fullName>
+    <active>true</active>
+    <label>Existing Deal Customer Trade</label>
+    <picklistValues>
+        <picklist>Rebate_Measure__c</picklist>
+        <values>
+            <fullName>%25 Total NPS</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Coffee LBS</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Rebate_Structure__c</picklist>
+        <values>
+            <fullName>Growth</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tired</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

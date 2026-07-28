@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_User_to_Edit_Status_Approved</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c, $Profile.Name),
+false,
+AND(
+RecordType.DeveloperName = &apos;Marketing_Request&apos;,
+AND(ISPICKVAL(PRIORVALUE(Status), &apos;Approved&apos;), ISCHANGED(Status)),
+ $Permission.NCP_FS_Marketing_Request_Case 
+)
+)</errorConditionFormula>
+    <errorMessage>Marketing Request has been approved. Please contact System Admin for updates to Case Status.</errorMessage>
+</ValidationRule>

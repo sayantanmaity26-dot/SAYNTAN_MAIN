@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>New_Orders_must_be_in_Draft</fullName>
+    <active>true</active>
+    <description>New orders have to start in Draft.</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.validation_rule_for_NCP_Order.RecordType_Name__c , RecordType.DeveloperName ),
+AND(
+NOT(ISPICKVAL(Status, &quot;Draft&quot;)),
+ISNEW()),False))</errorConditionFormula>
+    <errorMessage>New Orders must be created in Draft status.</errorMessage>
+</ValidationRule>

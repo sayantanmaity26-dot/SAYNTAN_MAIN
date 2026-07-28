@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Auto_Frappuccino_Venues__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>Frappuccino autoship venues should be a subset of SBUX Brew and Espresso autoship venues.</inlineHelpText>
+    <label>Frappuccino Pre-scheduled Venues</label>
+    <precision>8</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

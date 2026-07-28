@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Approved_Accounts__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>List name, address, and account number (if available) for each approved Account as of the Start Date of this Agreement. If the number of Approved Accounts is more than 5, please attach the list in the Opportunity files section.</inlineHelpText>
+    <label>Approved Accounts</label>
+    <length>131072</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

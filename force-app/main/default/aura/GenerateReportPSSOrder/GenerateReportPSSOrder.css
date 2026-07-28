@@ -1,0 +1,9 @@
+.THIS .noborders tr:first-child{
+      border:0;
+ 
+}
+
+.THIS .noborders tr:first-child td{
+      border: none;
+   /* border-top: none !important;*/
+}

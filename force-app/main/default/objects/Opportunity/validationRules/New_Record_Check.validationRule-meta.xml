@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>New_Record_Check</fullName>
+    <active>true</active>
+    <description>NCPSL:29-New Opportunity should be set to &apos;Target&apos; , prior to any other stage</description>
+    <errorConditionFormula>IF(CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+            ,false,
+            
+            IF(OR(RecordType.DeveloperName = &apos;NCP_Standard_Opportunity&apos;,
+            RecordType.DeveloperName = &apos;NCP_Corporate_Opportunity&apos;,
+            RecordType.DeveloperName = &apos;Contract_Opportunity&apos;,RecordType.DeveloperName = &apos;NP_Standard_Opportunity&apos;), (AND(ISNEW(),OR( TEXT( StageName )!= &quot;Target&quot;),TEXT( StageName )!= &quot;Qualify&quot;)), false))</errorConditionFormula>
+    <errorMessage>Opportunity status must be set to Target or Qualify at creation.</errorMessage>
+</ValidationRule>

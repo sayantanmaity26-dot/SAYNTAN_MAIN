@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <active>true</active>
+    
+    <entityName>Quote</entityName>
+    
+    <fieldName>Status</fieldName>
+    
+    <masterLabel>Quote - Trade Assets</masterLabel>
+    
+    <pathAssistantSteps>
+        
+        <fieldNames>Primary_Quote__c</fieldNames>
+        
+        <fieldNames>Refurbished_Notes__c</fieldNames>
+        
+        <info>&lt;p&gt;Ensure the Primary Quote checkbox field has been selected, and the Ownership Status field has been completed for all Quote Line Items. Note whether items may be refurbished.&lt;/p&gt;</info>
+        
+        <picklistValueName>Accepted</picklistValueName>
+        
+    </pathAssistantSteps>
+    
+    <pathAssistantSteps>
+        
+        <fieldNames>Denied_Reason__c</fieldNames>
+        
+        <fieldNames>Denied_Reason_Details__c</fieldNames>
+        
+        <picklistValueName>Denied</picklistValueName>
+        
+    </pathAssistantSteps>
+    
+    <pathAssistantSteps>
+        
+        <info>&lt;p&gt;Please note that the totals from all Quotes marked as the Primary Quote will roll up to the related Opportunity, and be reflected in the Equipment Pipeline &amp;amp; Forecasting report. Select the Primary Quote checkbox field (if applicable).&lt;/p&gt;</info>
+        
+        <picklistValueName>Draft</picklistValueName>
+        
+    </pathAssistantSteps>
+    
+    <pathAssistantSteps>
+        
+        <fieldNames>Primary_Quote__c</fieldNames>
+        
+        <fieldNames>Refurbished_Notes__c</fieldNames>
+        
+        <picklistValueName>Needs_Revision</picklistValueName>
+        
+    </pathAssistantSteps>
+    
+    <pathAssistantSteps>
+        
+        <fieldNames>Primary_Quote__c</fieldNames>
+        
+        <fieldNames>Refurbished_Notes__c</fieldNames>
+        
+        <info>&lt;p&gt;Please note that the totals from all Quotes marked as the Primary Quote will roll up to the related Opportunity, and be reflected in the Equipment Pipeline &amp;amp; Forecasting report. Select the Primary Quote checkbox field (if applicable).&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Be sure to complete the Ownership Status field within the Quote Line Items, and note whether items may be refurbished.&lt;/p&gt;</info>
+        
+        <picklistValueName>Presented</picklistValueName>
+        
+    </pathAssistantSteps>
+    
+    <recordTypeName>Quote_Trade_Asset</recordTypeName>
+    
+</PathAssistant>

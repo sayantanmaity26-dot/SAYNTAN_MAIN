@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>No_Creamer_Items__c</fullName>
+    <label>No. Creamer Items</label>
+    <summaryFilterItems>
+        <field>OpportunityLineItem.Description</field>
+        <operation>contains</operation>
+        <value>Creamer</value>
+    </summaryFilterItems>
+    <summaryForeignKey>OpportunityLineItem.OpportunityId</summaryForeignKey>
+    <summaryOperation>count</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <type>Summary</type>
+</CustomField>

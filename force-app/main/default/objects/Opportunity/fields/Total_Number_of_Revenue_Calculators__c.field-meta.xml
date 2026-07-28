@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Number_of_Revenue_Calculators__c</fullName>
+    <description>NCPSL- 3420,</description>
+    <externalId>false</externalId>
+    <label>Total Number of Revenue Calculators</label>
+    <summaryFilterItems>
+        <field>Revenue_Calculator__c.RecordTypeId</field>
+        <operation>notEqual</operation>
+        <value>Proforma Revenue Calculator</value>
+    </summaryFilterItems>
+    <summaryForeignKey>Revenue_Calculator__c.Opportunity_Name__c</summaryForeignKey>
+    <summaryOperation>count</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <type>Summary</type>
+</CustomField>

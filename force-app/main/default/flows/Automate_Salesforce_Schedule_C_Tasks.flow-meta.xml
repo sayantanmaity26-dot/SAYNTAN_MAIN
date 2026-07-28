@@ -1,0 +1,662 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>Send_Email</name>
+        <label>Send Email</label>
+        <locationX>902</locationX>
+        <locationY>1553</locationY>
+        <actionName>emailSimple</actionName>
+        <actionType>emailSimple</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>emailAddresses</name>
+            <value>
+                <elementReference>recId</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>senderType</name>
+            <value>
+                <stringValue>CurrentUser</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>senderAddress</name>
+            <value>
+                <stringValue></stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailSubject</name>
+            <value>
+                <elementReference>Account_Name_SAP_ID_for_Subject</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailBody</name>
+            <value>
+                <elementReference>SendEmailTemplate</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>sendRichBody</name>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>relatedRecordId</name>
+            <value>
+                <elementReference>SelectRowValues.Primary_Account__r.Id</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>logEmailOnSend</name>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </inputParameters>
+        <nameSegment>emailSimple</nameSegment>
+        <offset>0</offset>
+    </actionCalls>
+    <actionCalls>
+        <name>Send_Mass_Schedule_C_Emails</name>
+        <label>Send Mass Schedule C Emails</label>
+        <locationX>1177</locationX>
+        <locationY>1430</locationY>
+        <actionName>MassSendEmailController</actionName>
+        <actionType>apex</actionType>
+        <flowTransactionModel>Automatic</flowTransactionModel>
+        <inputParameters>
+            <name>selectedId</name>
+            <value>
+                <elementReference>RelatedAccountId</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>MassSendEmailController</nameSegment>
+        <offset>0</offset>
+    </actionCalls>
+    <apiVersion>59.0</apiVersion>
+    <assignments>
+        <name>Assign_Related_Account_to_selected_Account</name>
+        <label>Assign Related Account to selected Account</label>
+        <locationX>827</locationX>
+        <locationY>830</locationY>
+        <assignmentItems>
+            <assignToReference>SelectRowValues</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Related_Account_Loop</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Related_Account_Loop</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Count_related_Account</name>
+        <label>Count related Account</label>
+        <locationX>847</locationX>
+        <locationY>506</locationY>
+        <assignmentItems>
+            <assignToReference>Count</assignToReference>
+            <operator>AssignCount</operator>
+            <value>
+                <elementReference>Get_Related_Account_Record</elementReference>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>If_Count_is_One</targetReference>
+        </connector>
+    </assignments>
+    <decisions>
+        <name>Check_does_not_have_an_active_Distributor</name>
+        <label>Check does not have an active Distributor</label>
+        <locationX>616</locationX>
+        <locationY>398</locationY>
+        <defaultConnector>
+            <targetReference>Count_related_Account</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>does_not_have_an_active_Distributor</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_Related_Account_Record</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Error_Dispaly</targetReference>
+            </connector>
+            <label>does not have an active Distributor</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Checking_Null</name>
+        <label>Checking Null</label>
+        <locationX>1045</locationX>
+        <locationY>1322</locationY>
+        <defaultConnector>
+            <targetReference>Send_Mass_Schedule_C_Emails</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Yes_ANY_field_is_null</name>
+            <conditionLogic>1 OR 2 OR 3 OR 4 OR 5 OR 6 OR 7 OR 8 OR 9 OR (10 AND 11) OR 12</conditionLogic>
+            <conditions>
+                <leftValueReference>SelectRowValues.Broadliner_Customer_Number__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>SelectRowValues.Primary_Account__r.SAP_Ext_ID__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>SelectRowValues.Related_Account__r.Schedule_C_Contact__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>SelectRowValues.Related_Account__r.Name</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>SelectRowValues.Primary_Account__r.ShippingStreet</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>SelectRowValues.Primary_Account__r.Brands__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>SelectRowValues.Primary_Account__r.ShippingCity</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>SelectRowValues.Primary_Account__r.ShippingState</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>SelectRowValues.Primary_Account__r.ShippingPostalCode</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>SelectRowValues.Primary_Account__r.Pricing_Notes__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Other, Enter Pricing Notes Comments</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>SelectRowValues.Primary_Account__r.Pricing_Notes_Comments__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>SelectRowValues.Primary_Account__r.Pricing_Notes__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>NullScreen</targetReference>
+            </connector>
+            <label>Yes ANY field is null</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>If_Count_is_One</name>
+        <label>If Count is One</label>
+        <locationX>847</locationX>
+        <locationY>614</locationY>
+        <defaultConnector>
+            <targetReference>Related_Account_Screen</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>If_One_related_Account</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Count</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <numberValue>1.0</numberValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Related_Account_Loop</targetReference>
+            </connector>
+            <label>If One related Account</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>If_to_is_missing</name>
+        <label>If to is missing</label>
+        <locationX>847</locationX>
+        <locationY>1106</locationY>
+        <defaultConnector>
+            <targetReference>preview_email_Screen</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>To_missing</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>SelectRowValues.Related_Account__r.Schedule_C_Contact__c</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>If_missing_To_address_missing_screen</targetReference>
+            </connector>
+            <label>&apos;To&apos; missing</label>
+        </rules>
+    </decisions>
+    <environments>Default</environments>
+    <formulas>
+        <name>Account_Name_SAP_ID_for_Subject</name>
+        <dataType>String</dataType>
+        <expression>{!SelectRowValues.Primary_Account__r.Name} + &quot; - &quot; +{!SelectRowValues.Primary_Account__r.SAP_Ext_ID__c}</expression>
+    </formulas>
+    <formulas>
+        <name>BlankScreenMessage</name>
+        <dataType>String</dataType>
+        <expression>IF(ISBLANK({!SelectRowValues.Broadliner_Customer_Number__c}),&apos; Broadliner Customer Number&apos;+BR(),&apos;&apos;)
++IF(ISBLANK({!SelectRowValues.Primary_Account__r.SAP_Ext_ID__c}),&apos; SAP ID&apos;+BR(),&apos;&apos;)
++IF(ISBLANK({!SelectRowValues.Related_Account__r.Schedule_C_Contact__c}),&apos; Distributor Contact Email&apos;+BR(),&apos;&apos;)
++IF(ISBLANK({!$User.Email}),&apos; Schedule C Initiators Email Address&apos;+BR(),&apos;&apos;)
++IF(ISBLANK({!SelectRowValues.Related_Account__r.Name}),&apos; Related Account Name&apos;+BR(),&apos;&apos;)
++IF(ISBLANK({!SelectRowValues.Primary_Account__r.Name}),&apos; Primary Account Name&apos;+BR(),&apos;&apos;)
++IF(ISBLANK({!SelectRowValues.Primary_Account__r.ShippingStreet}),&apos; Shipping Street&apos;+BR(),&apos;&apos;)
++IF(ISBLANK({!SelectRowValues.Primary_Account__r.ShippingCity}),&apos;  Shipping City&apos;+BR(),&apos;&apos;)
++IF(ISBLANK({!SelectRowValues.Primary_Account__r.ShippingState}),&apos;  Shipping State&apos;+BR(),&apos;&apos;)
++IF(ISBLANK({!SelectRowValues.Primary_Account__r.ShippingPostalCode}),&apos;  Shipping Postal Code&apos;+BR(),&apos;&apos;)
++IF(ISBLANK({!PricingNoteValidation}),&apos; Pricing Note&apos;+BR(),&apos;&apos;)
++IF(ISBLANK({!SelectRowValues.Primary_Account__r.Brands__c}),&apos; Brand&apos;+BR(),&apos;&apos;)</expression>
+    </formulas>
+    <formulas>
+        <name>BrandValue</name>
+        <dataType>String</dataType>
+        <expression>LEFT({!Primary_Account_Brand},LEN({!Primary_Account_Brand})-1)</expression>
+    </formulas>
+    <formulas>
+        <name>PricingNoteValidation</name>
+        <dataType>String</dataType>
+        <expression>IF(ISPICKVAL({!SelectRowValues.Primary_Account__r.Pricing_Notes__c} , &quot;Other, Enter Pricing Notes Comments&quot;),{!SelectRowValues.Primary_Account__r.Pricing_Notes_Comments__c},TEXT({!SelectRowValues.Primary_Account__r.Pricing_Notes__c}))</expression>
+    </formulas>
+    <formulas>
+        <name>Primary_Account_Brand</name>
+        <dataType>String</dataType>
+        <expression>(IF(INCLUDES({!SelectRowValues.Primary_Account__r.Brands__c}, &quot;BR0004&quot;), &quot;SBUX;&quot;, &quot;&quot;)&amp; IF(INCLUDES({!SelectRowValues.Primary_Account__r.Brands__c}, &quot;BR0007&quot;), &quot;SBC;&quot;, &quot;&quot;) &amp; IF(INCLUDES({!SelectRowValues.Primary_Account__r.Brands__c}, &quot;BR0003&quot;), &quot;NESCAFÉ;&quot;, &quot;&quot;) &amp; IF(INCLUDES({!SelectRowValues.Primary_Account__r.Brands__c}, &quot;BR0001&quot;), &quot;Blue Bottle;&quot;, &quot;&quot;) &amp; IF(INCLUDES({!SelectRowValues.Primary_Account__r.Brands__c}, &quot;BR0005&quot;), &quot;Teavana;&quot;, &quot;&quot;))</expression>
+    </formulas>
+    <formulas>
+        <name>recId</name>
+        <dataType>String</dataType>
+        <expression>SUBSTITUTE({!SelectRowValues.Related_Account__r.Schedule_C_Contact__c},
+&quot;;&quot;, &quot;,&quot;) &amp; &apos;,&apos; &amp; {!$Label.US_NCP_Pricing_Solutions_Lab} &amp; &apos;,&apos; &amp; {!$User.Email}</expression>
+    </formulas>
+    <interviewLabel>Automate Salesforce Schedule C Tasks {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Automate Salesforce Schedule C Tasks</label>
+    <loops>
+        <name>Related_Account_Loop</name>
+        <label>Related Account Loop</label>
+        <locationX>739</locationX>
+        <locationY>722</locationY>
+        <collectionReference>Get_Related_Account_Record</collectionReference>
+        <iterationOrder>Asc</iterationOrder>
+        <nextValueConnector>
+            <targetReference>Assign_Related_Account_to_selected_Account</targetReference>
+        </nextValueConnector>
+        <noMoreValuesConnector>
+            <targetReference>If_to_is_missing</targetReference>
+        </noMoreValuesConnector>
+    </loops>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>FREE_FORM_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>Flow</processType>
+    <recordLookups>
+        <name>Get_Related_Account_Record</name>
+        <label>Get Related Account Record</label>
+        <locationX>616</locationX>
+        <locationY>290</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Check_does_not_have_an_active_Distributor</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Partner_Function__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Distributor</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Distributor_Active__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Yes</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Primary_Account__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>recordId.Id</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>false</getFirstRecordOnly>
+        <object>Related_Account__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordLookups>
+        <name>Organization_Wide_Address</name>
+        <label>Organization Wide Address</label>
+        <locationX>616</locationX>
+        <locationY>182</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Get_Related_Account_Record</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Address</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Label.US_NCP_Pricing_Solutions_Lab</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>OrgWideEmailAddress</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <runInMode>SystemModeWithoutSharing</runInMode>
+    <screens>
+        <name>Error_Dispaly</name>
+        <label>Error_Dispaly</label>
+        <locationX>385</locationX>
+        <locationY>506</locationY>
+        <allowBack>false</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>false</allowPause>
+        <fields>
+            <name>Display_error_message</name>
+            <fieldText>&lt;p&gt;&lt;strong style=&quot;background-color: rgb(255, 255, 255); font-size: 14px; font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; color: rgb(0, 0, 0);&quot;&gt;There is no active Distributor. Please set it up before sending Schedule C.&lt;/strong&gt;&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+        </fields>
+        <showFooter>true</showFooter>
+        <showHeader>false</showHeader>
+    </screens>
+    <screens>
+        <name>If_missing_To_address_missing_screen</name>
+        <label>If missing “To” address missing screen</label>
+        <locationX>649</locationX>
+        <locationY>1214</locationY>
+        <allowBack>false</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>false</allowPause>
+        <fields>
+            <name>Display_If_missing_To_address_error_massage</name>
+            <fieldText>&lt;p&gt;&lt;strong style=&quot;background-color: rgb(255, 255, 255); font-size: 14px; font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; color: rgb(0, 0, 0);&quot;&gt;Distributor contact email is missing. You are unable to proceed further. Please contact Pricing team or System Admin for assistance.&lt;/strong&gt;&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+        </fields>
+        <showFooter>true</showFooter>
+        <showHeader>false</showHeader>
+    </screens>
+    <screens>
+        <name>NullScreen</name>
+        <label>NullScreen</label>
+        <locationX>913</locationX>
+        <locationY>1430</locationY>
+        <allowBack>false</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>false</allowPause>
+        <fields>
+            <name>Head1</name>
+            <fieldText>&lt;p&gt;&lt;strong style=&quot;background-color: rgb(255, 255, 255); font-size: 14px; font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; color: rgb(0, 0, 0);&quot;&gt;Please provide a value for the following data to proceed further.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;font-size: 14px; color: rgb(0, 0, 0);&quot;&gt;{!BlankScreenMessage}&lt;/span&gt;&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+        </fields>
+        <showFooter>true</showFooter>
+        <showHeader>false</showHeader>
+    </screens>
+    <screens>
+        <name>preview_email_Screen</name>
+        <label>preview email Screen</label>
+        <locationX>1045</locationX>
+        <locationY>1214</locationY>
+        <allowBack>false</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>false</allowPause>
+        <connector>
+            <targetReference>Checking_Null</targetReference>
+        </connector>
+        <fields>
+            <name>Display_Email</name>
+            <fieldText>&lt;p style=&quot;text-align: center;&quot;&gt;&lt;strong style=&quot;font-size: 16px; color: rgb(0, 0, 0);&quot;&gt;Email Preview&lt;/strong&gt;&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+        </fields>
+        <fields>
+            <name>Display2</name>
+            <fieldText>&lt;p&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;{!testingemailtemplate}&lt;/span&gt;&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+        </fields>
+        <nextOrFinishButtonLabel>Send Email</nextOrFinishButtonLabel>
+        <showFooter>true</showFooter>
+        <showHeader>false</showHeader>
+    </screens>
+    <screens>
+        <name>Related_Account_Screen</name>
+        <label>Related_Account_Screen</label>
+        <locationX>955</locationX>
+        <locationY>722</locationY>
+        <allowBack>true</allowBack>
+        <allowFinish>true</allowFinish>
+        <allowPause>false</allowPause>
+        <connector>
+            <targetReference>If_to_is_missing</targetReference>
+        </connector>
+        <fields>
+            <name>HeaderText</name>
+            <fieldText>&lt;p style=&quot;text-align: center;&quot;&gt;&lt;strong style=&quot;font-size: 18px;&quot;&gt;Related Account&lt;/strong&gt;&lt;/p&gt;</fieldText>
+            <fieldType>DisplayText</fieldType>
+        </fields>
+        <fields>
+            <name>Related_Account</name>
+            <dataTypeMappings>
+                <typeName>T</typeName>
+                <typeValue>Related_Account__c</typeValue>
+            </dataTypeMappings>
+            <extensionName>flowruntime:datatable</extensionName>
+            <fieldType>ComponentInstance</fieldType>
+            <inputParameters>
+                <name>label</name>
+                <value>
+                    <stringValue>T</stringValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>selectionMode</name>
+                <value>
+                    <stringValue>SINGLE_SELECT</stringValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>minRowSelection</name>
+                <value>
+                    <numberValue>1.0</numberValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>tableData</name>
+                <value>
+                    <elementReference>Get_Related_Account_Record</elementReference>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>columns</name>
+                <value>
+                    <stringValue>[{&quot;apiName&quot;:&quot;Name&quot;,&quot;guid&quot;:&quot;column-6d45&quot;,&quot;editable&quot;:false,&quot;hasCustomHeaderLabel&quot;:true,&quot;customHeaderLabel&quot;:&quot;Related Account Name&quot;,&quot;wrapText&quot;:true,&quot;order&quot;:0,&quot;label&quot;:&quot;Related Account Name&quot;,&quot;type&quot;:&quot;text&quot;},{&quot;apiName&quot;:&quot;Related_Account_Name__c&quot;,&quot;guid&quot;:&quot;column-1eb3&quot;,&quot;editable&quot;:false,&quot;hasCustomHeaderLabel&quot;:true,&quot;customHeaderLabel&quot;:&quot;Related Account&quot;,&quot;wrapText&quot;:true,&quot;order&quot;:1,&quot;label&quot;:&quot;Related Account Name&quot;,&quot;type&quot;:&quot;text&quot;},{&quot;apiName&quot;:&quot;Related_Account_SAP_ID__c&quot;,&quot;guid&quot;:&quot;column-be1d&quot;,&quot;editable&quot;:false,&quot;hasCustomHeaderLabel&quot;:false,&quot;customHeaderLabel&quot;:&quot;&quot;,&quot;wrapText&quot;:true,&quot;order&quot;:2,&quot;label&quot;:&quot;Related Account SAP ID&quot;,&quot;type&quot;:&quot;customRichText&quot;},{&quot;apiName&quot;:&quot;Partner_Function__c&quot;,&quot;guid&quot;:&quot;column-8333&quot;,&quot;editable&quot;:false,&quot;hasCustomHeaderLabel&quot;:false,&quot;customHeaderLabel&quot;:&quot;&quot;,&quot;wrapText&quot;:true,&quot;order&quot;:3,&quot;label&quot;:&quot;Role&quot;,&quot;type&quot;:&quot;text&quot;},{&quot;apiName&quot;:&quot;Distributor_Active__c&quot;,&quot;guid&quot;:&quot;column-ae2c&quot;,&quot;editable&quot;:false,&quot;hasCustomHeaderLabel&quot;:false,&quot;customHeaderLabel&quot;:&quot;&quot;,&quot;wrapText&quot;:true,&quot;order&quot;:4,&quot;label&quot;:&quot;Distributor Active?&quot;,&quot;type&quot;:&quot;text&quot;},{&quot;apiName&quot;:&quot;Broadliner_Customer_Number__c&quot;,&quot;guid&quot;:&quot;column-5a18&quot;,&quot;editable&quot;:false,&quot;hasCustomHeaderLabel&quot;:false,&quot;customHeaderLabel&quot;:&quot;&quot;,&quot;wrapText&quot;:true,&quot;order&quot;:5,&quot;label&quot;:&quot;Broadliner Customer Number&quot;,&quot;type&quot;:&quot;text&quot;}]</stringValue>
+                </value>
+            </inputParameters>
+            <inputParameters>
+                <name>maxRowSelection</name>
+                <value>
+                    <numberValue>1.0</numberValue>
+                </value>
+            </inputParameters>
+            <inputsOnNextNavToAssocScrn>UseStoredValues</inputsOnNextNavToAssocScrn>
+            <isRequired>true</isRequired>
+            <outputParameters>
+                <assignToReference>SelectRowValues</assignToReference>
+                <name>firstSelectedRow</name>
+            </outputParameters>
+        </fields>
+        <showFooter>true</showFooter>
+        <showHeader>false</showHeader>
+    </screens>
+    <start>
+        <locationX>490</locationX>
+        <locationY>48</locationY>
+        <connector>
+            <targetReference>Organization_Wide_Address</targetReference>
+        </connector>
+    </start>
+    <status>Active</status>
+    <textTemplates>
+        <name>Flow_Email_Temp</name>
+        <isViewedAsPlainText>true</isViewedAsPlainText>
+        <text>&lt;p&gt;{!toLabel({!recordId.Brands__c})}&lt;strong style=&quot;color: rgb(23, 43, 77); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255);&quot;&gt;From:&lt;/strong&gt;&lt;span style=&quot;color: rgb(23, 43, 77); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255);&quot;&gt;&amp;nbsp;US: NCP Pricing - Solutions Lab &amp;lt;&lt;/span&gt;&lt;a href=&quot;mailto:ncppricing@us.nestle.com&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot; style=&quot;color: rgb(0, 102, 204); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255);&quot;&gt;ncppricing@us.nestle.com&lt;sup&gt;&lt;img src=&quot;https://dsu-jira.nestle.biz/images/icons/mail_small.gif&quot; alt=&quot;&quot;&gt;&lt;/sup&gt;&lt;/a&gt;&lt;span style=&quot;color: rgb(23, 43, 77); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255);&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;strong style=&quot;color: rgb(23, 43, 77); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255);&quot;&gt;To:&lt;/strong&gt;&lt;span style=&quot;color: rgb(23, 43, 77); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255);&quot;&gt;&amp;nbsp;{!SelectRowValues.Related_Account__r.Schedule_C_Contact__c}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;strong style=&quot;color: rgb(23, 43, 77); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255);&quot;&gt;Cc:&lt;/strong&gt;&lt;span style=&quot;color: rgb(23, 43, 77); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255);&quot;&gt;&amp;nbsp;US: NCP Pricing - Solutions Lab &amp;lt;&lt;/span&gt;&lt;a href=&quot;mailto:ncppricing@us.nestle.com&quot; rel=&quot;noopener noreferrer&quot; target=&quot;_blank&quot; style=&quot;color: rgb(0, 102, 204); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255);&quot;&gt;ncppricing@us.nestle.com&lt;sup&gt;&lt;img src=&quot;https://dsu-jira.nestle.biz/images/icons/mail_small.gif&quot; alt=&quot;&quot;&gt;&lt;/sup&gt;&lt;/a&gt;&lt;span style=&quot;color: rgb(23, 43, 77); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255);&quot;&gt;&amp;gt;;&amp;nbsp;{!$User.Email}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;color: rgb(23, 43, 77);&quot;&gt;Dear Valued Distributor,&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;color: rgb(23, 43, 77);&quot;&gt;Please ensure the customer is linked to the below price list.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;Distributor:&amp;nbsp;&lt;span style=&quot;background-color: rgb(255, 255, 255); color: rgb(23, 43, 77);&quot;&gt;{!SelectRowValues.Name}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;color: rgb(23, 43, 77);&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;color: rgb(23, 43, 77);&quot;&gt;|&lt;/span&gt;&lt;strong style=&quot;color: rgb(23, 43, 77);&quot;&gt;Account Name&lt;/strong&gt;|&lt;strong style=&quot;color: rgb(23, 43, 77);&quot;&gt;Account Owner&lt;/strong&gt;|&lt;strong style=&quot;color: rgb(23, 43, 77);&quot;&gt;Nestle ID&lt;/strong&gt;|&lt;strong style=&quot;color: rgb(23, 43, 77);&quot;&gt;Broadliner Number&lt;/strong&gt;|&lt;strong style=&quot;color: rgb(23, 43, 77);&quot;&gt;Distributor&lt;/strong&gt;|&lt;/p&gt;&lt;table class=&quot;ql-table-blob&quot; style=&quot;margin: 5px 0px 5px 2px;&quot;&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;span class=&quot;error&quot;&gt;{!SelectRowValues.Primary_Account__r.Name}&lt;/span&gt;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;span class=&quot;error&quot;&gt;{!SelectRowValues.Primary_Account__r.Owner.FirstName} {!SelectRowValues.Primary_Account__r.Owner.LastName}&lt;/span&gt;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;span class=&quot;error&quot;&gt;{!SelectRowValues.Primary_Account__r.SAP_Ext_ID__c}&lt;/span&gt;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;span class=&quot;error&quot;&gt;{!SelectRowValues.Broadliner_Customer_Number__c}&lt;/span&gt;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;span style=&quot;color: rgb(23, 43, 77);&quot;&gt;{!SelectRowValues.Related_Account__r.SAP_Ext_ID__c}&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;span style=&quot;color: rgb(23, 43, 77);&quot;&gt;&lt;b&gt;Address&lt;/b&gt;&lt;/span&gt;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;span style=&quot;color: rgb(23, 43, 77);&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;span style=&quot;color: rgb(23, 43, 77);&quot;&gt;&lt;b&gt;City&lt;/b&gt;&lt;/span&gt;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;span style=&quot;color: rgb(23, 43, 77);&quot;&gt;&lt;b&gt;State&lt;/b&gt;&lt;/span&gt;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;span style=&quot;color: rgb(23, 43, 77);&quot;&gt;&lt;b&gt;Zip&lt;/b&gt;&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;span class=&quot;error&quot;&gt;{!SelectRowValues.Primary_Account__r.ShippingStreet},{!SelectRowValues.Primary_Account__r.ShippingCity},{!SelectRowValues.Primary_Account__r.ShippingState},{!SelectRowValues.Primary_Account__r.ShippingPostalCode},{!SelectRowValues.Primary_Account__r.ShippingCountry}&lt;/span&gt;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&amp;nbsp;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;span class=&quot;error&quot;&gt;[Shipping City]&lt;/span&gt;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;span class=&quot;error&quot;&gt;[Shipping State]&lt;/span&gt;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;span class=&quot;error&quot;&gt;[Shipping Zip]&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;span style=&quot;color: rgb(23, 43, 77);&quot;&gt;&lt;b&gt;NCP Solutions Lab Price List&lt;/b&gt;&lt;/span&gt;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;span style=&quot;color: rgb(23, 43, 77);&quot;&gt;&lt;b&gt;Brands&lt;/b&gt;&lt;/span&gt;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&amp;nbsp;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&amp;nbsp;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&amp;nbsp;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;span class=&quot;error&quot;&gt;[Account Pricing Note]&lt;/span&gt;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;span class=&quot;error&quot;&gt;{!BrandValue}&lt;/span&gt;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&amp;nbsp;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&amp;nbsp;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&amp;nbsp;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;Thank you,&lt;/p&gt;&lt;p&gt;NCP Solutions Lab Pricing&lt;/p&gt;</text>
+    </textTemplates>
+    <textTemplates>
+        <name>SendEmailTemplate</name>
+        <isViewedAsPlainText>true</isViewedAsPlainText>
+        <text>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;style&gt;
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;p&gt;Dear Valued Distributor,&lt;/span&gt;&lt;/p&gt;&lt;p&gt;Please ensure the customer is linked to the below price list.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;Distributor:&amp;nbsp;{!SelectRowValues.Related_Account__r.Name}&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;table class=&quot;ql-table-blob&quot; style=&quot;margin: 5px 0px 5px 2px;font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255);&quot;&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;&lt;b&gt;Account Name&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;&lt;b&gt;Account Owner&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;&lt;b&gt;Nestle ID&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;&lt;b&gt;Broadliner Number&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;&lt;b&gt;Distributor&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;{!SelectRowValues.Primary_Account__r.Name}&lt;/td&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;{!SelectRowValues.Primary_Account__r.Owner.FirstName} {!SelectRowValues.Primary_Account__r.Owner.LastName}&lt;/td&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;{!SelectRowValues.Primary_Account__r.SAP_Ext_ID__c}&lt;/td&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;{!SelectRowValues.Broadliner_Customer_Number__c}&lt;/td&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;{!SelectRowValues.Related_Account__r.SAP_Ext_ID__c}&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;&lt;b&gt;Address&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;&amp;nbsp;&amp;nbsp;&lt;/td&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;&lt;b&gt;City&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;&lt;b&gt;State&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;&lt;b&gt;Zip&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;{!SelectRowValues.Primary_Account__r.ShippingStreet}&lt;/td&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;&amp;nbsp;&lt;/td&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;{!SelectRowValues.Primary_Account__r.ShippingCity}&lt;/td&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;{!SelectRowValues.Primary_Account__r.ShippingState}&lt;/td&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;{!SelectRowValues.Primary_Account__r.ShippingPostalCode}&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;&lt;b&gt;NCP Solutions Lab Price List&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;&lt;b&gt;Brands&lt;/b&gt;&lt;/td&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;&amp;nbsp;&lt;/td&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;&amp;nbsp;&lt;/td&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;&amp;nbsp;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;{!PricingNoteValidation}&lt;/td&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;{!BrandValue}&lt;/td&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;&amp;nbsp;&lt;/td&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;&amp;nbsp;&lt;/td&gt;&lt;td style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot; class=&quot;confluenceTd&quot;&gt;&amp;nbsp;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Thank you,&lt;/p&gt;&lt;p&gt;[SenderSignature]&lt;/p&gt;
+&lt;/html&gt;</text>
+    </textTemplates>
+    <textTemplates>
+        <name>Subject_AccountName_SapId</name>
+        <isViewedAsPlainText>false</isViewedAsPlainText>
+        <text>&lt;p&gt;{!SelectRowValues.Primary_Account__r.Name} - {!SelectRowValues.Primary_Account__r.SAP_Ext_ID__c}&lt;/p&gt;</text>
+    </textTemplates>
+    <textTemplates>
+        <name>testingemailtemplate</name>
+        <isViewedAsPlainText>false</isViewedAsPlainText>
+        <text>&lt;p&gt;&lt;strong style=&quot;background-color: rgb(255, 255, 255); font-size: 14px; font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; color: rgb(23, 43, 77);&quot;&gt;From:&lt;/strong&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255); font-size: 14px; font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; color: rgb(23, 43, 77);&quot;&gt;&amp;nbsp;{!$User.Email}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;strong style=&quot;background-color: rgb(255, 255, 255); font-size: 14px; font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; color: rgb(23, 43, 77);&quot;&gt;To:&lt;/strong&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255); font-size: 14px; font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; color: rgb(23, 43, 77);&quot;&gt;&amp;nbsp;{!SelectRowValues.Related_Account__r.Schedule_C_Contact__c}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;strong style=&quot;background-color: rgb(255, 255, 255); font-size: 14px; font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; color: rgb(23, 43, 77);&quot;&gt;Cc:&lt;/strong&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255); font-size: 14px; font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; color: rgb(23, 43, 77);&quot;&gt;&amp;nbsp;{!SelectRowValues.Primary_Account__r.Owner.Email};&amp;nbsp;{!$User.Email}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;strong style=&quot;color: rgb(23, 43, 77); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255);&quot;&gt;Subject:&lt;/strong&gt;&lt;span style=&quot;color: rgb(23, 43, 77); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255);&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;color: rgb(23, 43, 77);&quot;&gt;{!Account_Name_SAP_ID_for_Subject}&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;color: rgb(23, 43, 77);&quot;&gt;Dear Valued Distributor,&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;color: rgb(23, 43, 77);&quot;&gt;Please ensure the customer is linked to the below price list.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;Distributor:&amp;nbsp;{!SelectRowValues.Related_Account__r.Name}&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;table class=&quot;ql-table-blob&quot; style=&quot;margin: 5px 0px 5px 2px; color: rgb(23, 43, 77); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, &amp;quot;Fira Sans&amp;quot;, &amp;quot;Droid Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 14px; background-color: rgb(255, 255, 255);&quot;&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;b&gt;Account Name&lt;/b&gt;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;b&gt;Account Owner&lt;/b&gt;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;b&gt;Nestle ID&lt;/b&gt;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;b&gt;Broadliner Number&lt;/b&gt;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;b&gt;Distributor&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;{!SelectRowValues.Primary_Account__r.Name}&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;{!SelectRowValues.Primary_Account__r.Owner.FirstName} {!SelectRowValues.Primary_Account__r.Owner.LastName}&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;{!SelectRowValues.Primary_Account__r.SAP_Ext_ID__c}&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;{!SelectRowValues.Broadliner_Customer_Number__c}&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;{!SelectRowValues.Related_Account__r.SAP_Ext_ID__c}&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;b&gt;Address&lt;/b&gt;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&amp;nbsp;&amp;nbsp;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;b&gt;City&lt;/b&gt;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;b&gt;State&lt;/b&gt;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;b&gt;Zip&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;{!SelectRowValues.Primary_Account__r.ShippingStreet}&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&amp;nbsp;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;{!SelectRowValues.Primary_Account__r.ShippingCity}&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;{!SelectRowValues.Primary_Account__r.ShippingState}&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;{!SelectRowValues.Primary_Account__r.ShippingPostalCode}&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;b&gt;NPS Price List&lt;/b&gt;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&lt;b&gt;Brands&lt;/b&gt;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&amp;nbsp;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&amp;nbsp;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&amp;nbsp;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;{!PricingNoteValidation}&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;{!BrandValue}&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&amp;nbsp;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&amp;nbsp;&lt;/td&gt;&lt;td class=&quot;confluenceTd&quot; style=&quot;border: 1px solid rgb(193, 199, 208); padding: 3px 4px;&quot;&gt;&amp;nbsp;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Thank you,&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;{!$User.FirstName} {!$User.LastName}&lt;/span&gt;&lt;/p&gt;</text>
+    </textTemplates>
+    <variables>
+        <name>Count</name>
+        <dataType>Number</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>true</isOutput>
+        <scale>0</scale>
+    </variables>
+    <variables>
+        <name>RecipentID</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>true</isOutput>
+    </variables>
+    <variables>
+        <name>recordId</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+        <objectType>Account</objectType>
+    </variables>
+    <variables>
+        <name>Related_Account_data</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>Related_Account__c</objectType>
+    </variables>
+    <variables>
+        <name>RelatedAccountId</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <value>
+            <elementReference>SelectRowValues.Id</elementReference>
+        </value>
+    </variables>
+    <variables>
+        <name>SelectRowRecord</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>true</isOutput>
+    </variables>
+    <variables>
+        <name>SelectRowValues</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>true</isOutput>
+        <objectType>Related_Account__c</objectType>
+    </variables>
+</Flow>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>DisqualificationReasonRequiredStage</fullName>
+    <active>true</active>
+    <description>Requires that users enter a value in the Disqualification Reason field if changing the stage to Disqualified</description>
+    <errorConditionFormula>IF( AND(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ),CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Lead.RecordType_Name__c , RecordType.DeveloperName ) )
+,false,
+AND((ISPICKVAL( Status ,&quot;NCP_Disqualified&quot;)) , (ISBLANK( TEXT( Disqualification_Reason__c ) ))))</errorConditionFormula>
+    <errorMessage>To mark a Lead as Disqualified, Disqualification Reason must be completed.</errorMessage>
+</ValidationRule>

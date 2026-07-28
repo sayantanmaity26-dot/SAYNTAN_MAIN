@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Regional_Account_Note</fullName>
+    <active>true</active>
+    <label>Regional Account Note</label>
+    <picklistValues>
+        
+            <picklist>Note_Type__c</picklist>
+        
+            <values>
+            
+                <fullName>Regional Account Note</fullName>
+            
+                <default>true</default>
+            
+            </values>
+        
+        </picklistValues>
+</RecordType>

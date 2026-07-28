@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Operational_Days_Per_Week_Value</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,AND(Opportunity_Name__r.RecordType.DeveloperName = &apos;NCP_Standard_Opportunity&apos;
+,RecordType.DeveloperName = &apos;Standard_Revenue_Calculator&apos;,OR( Operational_Days_Per_Week__c &lt;=0,Operational_Days_Per_Week__c &gt;= 8 )))</errorConditionFormula>
+    <errorDisplayField>Operational_Days_Per_Week__c</errorDisplayField>
+    <errorMessage>Operational Days Per Week value must be between 1 and 7.</errorMessage>
+</ValidationRule>

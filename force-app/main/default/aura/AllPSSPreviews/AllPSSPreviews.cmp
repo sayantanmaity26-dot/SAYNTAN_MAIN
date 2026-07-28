@@ -1,0 +1,79 @@
+<aura:component implements="lightning:availableForFlowScreens,force:appHostable,flexipage:availableForAllPageTypes" access="global" 
+                controller = "PSSDataPreview"  >
+    <aura:handler name="init" value="{!this}" action="{!c.initData}"/>
+    <!-- Attributes declaration--> 
+    <aura:attribute name="wrapPSSDataList" type="List"/> 
+    <aura:attribute name="wrapPSSDataListJSON" type="string"/> 
+    <aura:attribute name="nextLabel" type="string"/> 
+    <aura:attribute name="canNext" type="Boolean" />
+    
+    <div class="slds-section slds-is-open fontSize">
+        
+            <span class="slds-truncate" title="Section Title"><b>Pre-Scheduled Shipment Input Preview</b></span>
+        
+    </div>
+    <p><div class="slds-float_right slds-m-top_none">      
+        
+        <lightning:button  aura:id="NEXT" variant="brand" label="{!v.nextLabel}" onclick="{!c.handleNext}"/> 
+        
+        </div></p>
+    <br/>
+    <div class="slds-text-heading_small fontColor" ><span class="slds-truncate"><p><b><u> Pre-Scheduled Shipment Details </u></b></p></span></div><br/>
+    
+    <aura:iteration items="{!v.wrapPSSDataList}" var="wrapData" end="1">
+        <ul class="slds-has-bottom-space">
+            <li class="slds-item"> <b> Pre-Scheduled Shipment Type :</b> {!wrapData.ShipmentType}</li><br/>
+            <li class="slds-item"> <b> Promo Season : </b> {!wrapData.PromoSeason}</li><br/>
+            <li class="slds-item"> <b> Year : </b> {!wrapData.Year}</li><br/>
+            <li class="slds-item"> <b> PO Number : </b> {!wrapData.PoIdentifier}</li><br/> <!--Changed the label name to PO Number for NCPSL-17850-->
+            <li class="slds-item"> <b> Order Description : </b> {!wrapData.OrderDescription}</li><br/> <!-- Added Order Description for NCPSL-18553-->
+            <li class="slds-item"> <b> Ship Date : </b> {!wrapData.shipDate}</li><br/>
+            <li class="slds-item"> <b> Shipping Charges : </b> {!wrapData.shippingCharge}</li><br/>          
+        </ul>
+    </aura:iteration>
+    <br/>
+    <div class="slds-text-heading_small fontColor" ><span class="slds-truncate"><b><u> Input Scenario Attributes:  </u></b></span></div><br/>
+    <aura:iteration items="{!v.wrapPSSDataList}" var="wrapData" indexVar="index">
+        <div class="slds-text-heading_small fontColor"><span><b><u> Scenario#: {!index+1}   </u></b></span></div><br/>  
+        <ul class="slds-has-bottom-space ">
+            <li class="slds-item"> <b> Program Type : </b> {!wrapData.ProgramType}</li><br/>
+            <li class="slds-item"> <b> Portion Pack Size : </b> {!wrapData.PackSize}</li><br/>
+            <li class="slds-item"> <b> Excluded Segment : </b><aura:if isTrue="{!wrapData.ExcludedSegmentsLabelName!=''}"> {!wrapData.ExcludedSegmentsLabelName}
+                <aura:set attribute="else">--None--</aura:set></aura:if></li><br/>
+            <li class="slds-item"> <b> Excluded Banner : </b><aura:if isTrue="{!wrapData.ExcludedBannerLabelName!=''}"> {!wrapData.ExcludedBannerLabelName}
+                <aura:set attribute="else">--None--</aura:set></aura:if></li><br/>
+            <li class="slds-item"> <b> Excluded FSM : </b><aura:if isTrue="{!wrapData.ExcludedFSMLabelName!=''}"> {!wrapData.ExcludedFSMLabelName}
+                <aura:set attribute="else">--None--</aura:set></aura:if></li><br/><br/></ul>
+        <div class="slds-text-heading_small fontColor"><span class="slds-truncate"><b><u> Kit Details: </u></b></span></div><br/>          
+        <ul>    
+            <aura:iteration items="{!wrapData.KitDetailswithQuantity}" var="indRecord" end="1">
+                <li class="slds-item"> <b> KIT NAME: </b> {!indRecord.Basket_Name__r.Name}</li><br/>
+            </aura:iteration>
+            
+            <li class="slds-item"> <b> KIT Products: </b> </li><br/>
+            <div style="slds-col slds-size_2-of-8">
+                
+                <table class="slds-table slds-table_cell-buffer slds-table_bordered slds-table_col-bordered" style="width:40%">
+                    <thead>
+                        <tr class="slds-line-height_reset" > 
+                            <th style="width:70%" scope="col"><div class="slds-form-element slds-size--1-of-12" title="ProductName">Product Name</div></th>
+                            <th scope="col" class="slds-form-element slds-size--1-of-12" title="KitPerAccount">Quantity</th> 
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <aura:iteration items="{!wrapData.KitDetailswithQuantity}" var="prodRec">
+                            <tr class="slds-hint-parent">
+                                <td><div class="slds-truncate" title="ProductName">{!prodRec.Product_Name__r.Name}</div></td> 
+                                <td><div class="slds-truncate" title="Quantity">{!prodRec.Quantity__c}</div></td> 
+                                
+                            </tr>
+                            
+                        </aura:iteration>
+                    </tbody>
+                </table>
+            </div>
+        </ul><br/><br/>
+    </aura:iteration>
+    
+    
+</aura:component>

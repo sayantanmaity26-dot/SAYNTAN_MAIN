@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Quick action to trigger platform event and get the pricing information from snowflake</description>
+    <flowDefinition>Trigger_Opportunity_Price_Update</flowDefinition>
+    <label>Update Price</label>
+    <optionsCreateFeedItem>false</optionsCreateFeedItem>
+    <type>Flow</type>
+</QuickAction>

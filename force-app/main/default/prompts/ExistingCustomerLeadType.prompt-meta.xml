@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Prompt xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <masterLabel>Existing Customer Lead Type</masterLabel>
+    
+    <promptVersions>
+        
+        <actionButtonLabel>Working Leads Job Aid</actionButtonLabel>
+        
+        <actionButtonLink>https://nestle.sharepoint.com/teams/SBUXUSFSHub/Hub%20Documents/Training%20Library/SF/Pipeline%20Management%20Course%20Materials/Pipeline%20Management%20Creating%20and%20Working%20Leads%20Job%20Aid.pdf</actionButtonLink>
+        
+        <body>&lt;p&gt;With Release 3.0, Salesforce and the Customer Portal have been integrated. Now, when an existing customer fills out a campaign or program survey on the Portal, a new Lead with the Lead Type, &lt;b&gt;Existing Customer Lead Intake&lt;/b&gt;, will be generated automatically and assigned to the respective Account owner.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;You can view these Leads...&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;ol&gt;&lt;li&gt;In the &lt;b&gt;My Existing Customer Leads Intake &lt;/b&gt;list view&lt;/li&gt;&lt;li&gt;In the &lt;b&gt;Salesforce Assistant&lt;/b&gt; on the &lt;b&gt;Homepage&lt;/b&gt;&lt;/li&gt;&lt;/ol&gt;&lt;p&gt;&lt;b&gt;﻿&lt;/b&gt;&lt;/p&gt;&lt;p&gt;For more details, check out the Job Aid below.&lt;b&gt;﻿&lt;/b&gt;&lt;/p&gt;</body>
+        
+        <customApplication>NCP_Sales</customApplication>
+        
+        <delayDays>3</delayDays>
+        
+        <displayType>DockedComposer</displayType>
+        
+        <endDate>2020-12-25</endDate>
+        
+        <header>New Lead Type for Existing Customers</header>
+        
+        <isPublished>true</isPublished>
+        
+        <masterLabel>Existing Customer Lead Type</masterLabel>
+        
+        <publishedDate>2020-11-17</publishedDate>
+        
+        <shouldDisplayActionButton>true</shouldDisplayActionButton>
+        
+        <shouldIgnoreGlobalDelay>true</shouldIgnoreGlobalDelay>
+        
+        <startDate>2020-12-07</startDate>
+        
+        <targetPageKey1>Lead</targetPageKey1>
+        
+        <targetPageKey2>list</targetPageKey2>
+        
+        <targetPageType>standard__objectPage</targetPageType>
+        
+        <timesToDisplay>3</timesToDisplay>
+        
+        <title>Leads from Customer Portal</title>
+        
+        <userAccess>Everyone</userAccess>
+        
+        <userProfileAccess>Everyone</userProfileAccess>
+        
+        <versionNumber>1</versionNumber>
+        
+    </promptVersions>
+    
+</Prompt>

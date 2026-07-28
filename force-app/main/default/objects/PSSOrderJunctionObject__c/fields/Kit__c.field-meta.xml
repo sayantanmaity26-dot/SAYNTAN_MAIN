@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Kit__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Hold the reference for Product record</description>
+    <externalId>false</externalId>
+    <label>Kit</label>
+    <referenceTo>Product2</referenceTo>
+    <relationshipLabel>PSSOrderJunctionObjects</relationshipLabel>
+    <relationshipName>PSSOrderJunctionObjects</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

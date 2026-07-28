@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Notes_Volume_Allowance_is_Required</fullName>
+    <active>true</active>
+    <description>If Yes is selected on field,Volume Allowance?, user should provide the value in the field, Notes: Volume Allowance?</description>
+    <errorConditionFormula>IF( CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c, $Profile.Name),
+false,
+AND(
+RecordType.DeveloperName = &apos;Contract_Opportunity&apos;,
+AND(ISPICKVAL( Volume_Allowance__c , &apos;Yes&apos;),ISBLANK( Notes_Volume_Allowance__c))
+)
+)</errorConditionFormula>
+    <errorDisplayField>Notes_Volume_Allowance__c</errorDisplayField>
+    <errorMessage>If Yes is selected as Volume Allowance?, please provide additional information.</errorMessage>
+</ValidationRule>

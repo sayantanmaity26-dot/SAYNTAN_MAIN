@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prevent_Adding_Spc_Char_Other_CSF_Fields</fullName>
+    <active>true</active>
+    <description>Created for NCPSL-18197</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF((RecordType.DeveloperName = &apos;Prospect&apos; ) ,
+NOT(REGEX(CSF_Fields__c, &quot;[a-zA-Z0-9 ]+&quot;)),false))</errorConditionFormula>
+    <errorMessage>Please do not enter any special characters in the following fields: Account Name, Blanket PO Number, Doing Business As, Reason Credit Application Not Required, Unit Number.</errorMessage>
+</ValidationRule>

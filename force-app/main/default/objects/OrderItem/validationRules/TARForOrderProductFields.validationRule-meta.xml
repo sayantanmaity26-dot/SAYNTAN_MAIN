@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>TARForOrderProductFields</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ),
+false,
+AND( OR(ISPICKVAL( Order.Type , &quot;TA_Retrieval&quot; ),
+ISPICKVAL( Order.Type , &quot;TA_Retrieval_Event&quot; )
+) ,
+OR(
+
+ISCHANGED(  Usage__c  ),
+ISCHANGED( Callibration_Brand__c ),
+ISCHANGED(  Service_Authorization__c  ),
+ISCHANGED(   Service_Invoicing__c   )
+
+)))</errorConditionFormula>
+    <errorMessage>Fields under the Trade Asset Placement Specific Information section should not be completed for Trade Asset Retrievals or Trade Assets Retrievals for Events.</errorMessage>
+</ValidationRule>

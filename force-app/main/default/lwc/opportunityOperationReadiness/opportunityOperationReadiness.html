@@ -1,0 +1,33 @@
+<template>
+    <lightning-card>
+        <lightning-layout multiple-rows>
+           <lightning-layout-item flexibility="auto" padding="around-small">
+                <!--Custom Lookup without Pre-Populate Value for account Object-->
+        <c-custom-look-up-value icon-name="standard:account"
+        s-object-api-name="account"
+        label="Account"
+        onlookupupdate={lookupRecord}
+        placeholder="Search Account here..."
+        acc-record-id={accId}
+        opp-record-id={oppId}></c-custom-look-up-value>
+            </lightning-layout-item>
+            <lightning-layout-item flexibility="auto" padding="around-small">
+                <!--Custom Lookup without Pre-Populate Value for account Object-->
+        <c-custom-look-up-value icon-name="standard:opportunity"
+        s-object-api-name="opportunity"
+        label="Opportunity"
+        onlookupupdate={lookupOpportunityRecord}
+        placeholder="Search Opportunity here..."
+        acc-record-id={accId}
+        ></c-custom-look-up-value>
+            </lightning-layout-item>
+    </lightning-layout>
+    <template if:true={notDisplay}>
+    <div class="slds-box">
+    <lightning-card>
+            <c-site-readiness-section record-id={oppId}></c-site-readiness-section>
+</lightning-card>
+</div>
+</template>
+      </lightning-card>                    
+</template>

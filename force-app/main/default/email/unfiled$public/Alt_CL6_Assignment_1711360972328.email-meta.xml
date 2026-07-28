@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>Alt CL6 Assignment</name>
+    <relatedEntityType>Account</relatedEntityType>
+    <style>none</style>
+    <subject>Alt CL6 Assignment Delay - {{{Account.SAP_Ext_ID__c}}}</subject>
+    <type>custom</type>
+    <uiType>SFX</uiType>
+</EmailTemplate>

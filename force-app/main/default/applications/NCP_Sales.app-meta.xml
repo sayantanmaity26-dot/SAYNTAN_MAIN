@@ -1,0 +1,2883 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <comment>Action override created by Lightning App Builder during activation.</comment>
+        
+        <content>QA_Survey_Record_Page1</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>QA_Survey__c</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>QA_Survey_Record_Page1</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>QA_Survey__c</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <comment>Action override created by Lightning App Builder during activation.</comment>
+        
+        <content>Contract_Record_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>Contract</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Contract_Record_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>Contract</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <comment>Action override created by Lightning App Builder during activation.</comment>
+        
+        <content>NCP_Contact_Record_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>Contact</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Contact_Record_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>Contact</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <comment>Action override updated by Lightning App Builder during activation.</comment>
+        
+        <content>NCP_Contract_Record_Page3</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>NCP_Contract__c</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Contract_Record_Page3</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>NCP_Contract__c</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <comment>Action override updated by Lightning App Builder during activation.</comment>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <comment>Action override created by Lightning App Builder during activation.</comment>
+        
+        <content>NCP_Prospect_Account_Record_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Prospect_Account_Record_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <actionOverrides>
+        
+        <actionName>Tab</actionName>
+        
+        <content>NCP_Sales_Home</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>standard-home</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <comment>Action override created by Lightning App Builder during activation.</comment>
+        
+        <content>Order_Record_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>Order</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Order_Record_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>Order</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <comment>Action override created by Lightning App Builder during activation.</comment>
+        
+        <content>Venue_Record_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>Venue__c</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Venue_Record_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>Venue__c</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <comment>Action override created by Lightning App Builder during activation.</comment>
+        
+        <content>Task_Record_Page1</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>Task</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+     <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Task_Record_Page1</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>Task</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <comment>Action override created by Lightning App Builder during activation.</comment>
+        
+        <content>Product_Record_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>Product2</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Product_Record_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>Product2</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <comment>Action override created by Lightning App Builder during activation.</comment>
+        
+        <content>Group_Purchasing_Organization_Record_Page1</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>Group_Purchasing_Organization__c</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Group_Purchasing_Organization_Record_Page1</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>Group_Purchasing_Organization__c</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <comment>Action override created by Lightning App Builder during activation.</comment>
+        
+        <content>Quote_Record_Page1</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>Quote</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Quote_Record_Page1</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>Quote</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <comment>Action override created by Lightning App Builder during activation.</comment>
+        
+        <content>Trade_Asset_Record_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>Asset</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <actionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Trade_Asset_Record_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        
+        <type>Flexipage</type>
+        
+        <pageOrSobjectType>Asset</pageOrSobjectType>
+        
+    </actionOverrides>
+    
+    <brand>
+        
+        <headerColor>#00653E</headerColor>
+        
+        <logo>NCP_SL_Logo</logo>
+        
+        <logoVersion>1</logoVersion>
+        
+        <shouldOverrideOrgTheme>true</shouldOverrideOrgTheme>
+        
+    </brand>
+    
+    <description>Pipeline and Account Management for Nestle Coffee Partners Solutions Lab.</description>
+    
+    <formFactors>Small</formFactors>
+    
+    <formFactors>Large</formFactors>
+    
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    
+    <label>NCP Sales</label>
+    
+    <navType>Standard</navType>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Regional_Account_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Regional_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Data Migration</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Regional_Account_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Regional_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Integration</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Regional_Account_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Regional_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP ISAR</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Regional_Account_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Regional_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Quality</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Regional_Account_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Regional_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Read-Only</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Regional_Account_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Regional_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Sales</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Regional_Account_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Regional_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Sales - No Order</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Regional_Account_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Regional_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Admin</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Regional_Account_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Regional_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Technical Support</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_customer_record_page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Customer_SAP</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP ISAR</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_customer_record_page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Customer_SAP</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Quality</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_customer_record_page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Customer_SAP</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Read-Only</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_customer_record_page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Customer_SAP</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Sales</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_customer_record_page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Customer_SAP</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Sales - No Order</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_customer_record_page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Customer_SAP</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Technical Support</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_customer_record_page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Customer_SAP</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Data Migration</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_customer_record_page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Customer_SAP</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Integration</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Corporate_Account_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Corporate_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Data Migration</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Corporate_Account_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Corporate_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Integration</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Corporate_Account_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Corporate_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP ISAR</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Corporate_Account_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Corporate_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Quality</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Corporate_Account_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Corporate_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Read-Only</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Corporate_Account_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Corporate_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Sales</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Corporate_Account_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Corporate_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Sales - No Order</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Corporate_Account_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Corporate_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Admin</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Corporate_Account_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Corporate_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Technical Support</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_customer_record_page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Customer_SAP</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Admin</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Prospect_Account_Record_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Admin</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Prospect_Account_Record_Page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Prospect</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Admin</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Task_Record_Page1</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Task</pageOrSobjectType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Chatter External User</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Task_Record_Page1</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Task</pageOrSobjectType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Chatter Free User</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Task_Record_Page1</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Task</pageOrSobjectType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Chatter Moderator User</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Task_Record_Page1</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Task</pageOrSobjectType>
+        
+        <type>Flexipage</type>
+        
+        <profile>MarketingProfile</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Task_Record_Page1</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Task</pageOrSobjectType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Guest License User</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Task_Record_Page1</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Task</pageOrSobjectType>
+        
+        <type>Flexipage</type>
+        
+        <profile>ContractManager</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Task_Record_Page1</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Task</pageOrSobjectType>
+        
+        <type>Flexipage</type>
+        
+        <profile>CPQ Integration User</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Task_Record_Page1</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Task</pageOrSobjectType>
+        
+        <type>Flexipage</type>
+        
+        <profile>ReadOnly</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Task_Record_Page1</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Task</pageOrSobjectType>
+        
+        <type>Flexipage</type>
+        
+        <profile>SolutionManager</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Task_Record_Page1</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Task</pageOrSobjectType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Standard</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Task_Record_Page1</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Task</pageOrSobjectType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Admin</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Regional_Account_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Regional_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Data Migration</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Regional_Account_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Regional_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Integration</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Regional_Account_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Regional_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP ISAR</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Regional_Account_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Regional_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Quality</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Regional_Account_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Regional_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Read-Only</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Regional_Account_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Regional_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Sales</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Regional_Account_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Regional_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Sales - No Order</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Regional_Account_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Regional_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Admin</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Regional_Account_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Regional_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Technical Support</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_customer_record_page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Customer_SAP</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP ISAR</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_customer_record_page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Customer_SAP</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Quality</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_customer_record_page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Customer_SAP</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Read-Only</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_customer_record_page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Customer_SAP</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Sales</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_customer_record_page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Customer_SAP</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Sales - No Order</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_customer_record_page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Customer_SAP</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Technical Support</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_customer_record_page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Customer_SAP</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Data Migration</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_customer_record_page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Customer_SAP</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Integration</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Corporate_Account_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Corporate_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Data Migration</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Corporate_Account_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Corporate_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Integration</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Corporate_Account_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Corporate_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP ISAR</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Corporate_Account_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Corporate_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Quality</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Corporate_Account_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Corporate_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Read-Only</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Corporate_Account_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Corporate_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Sales</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Corporate_Account_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Corporate_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Sales - No Order</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Corporate_Account_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Corporate_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Admin</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Corporate_Account_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Corporate_Account</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Technical Support</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_customer_record_page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Customer_SAP</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Admin</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Prospect_Account_Record_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Admin</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Prospect_Account_Record_Page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Account</pageOrSobjectType>
+        
+        <recordType>Account.Prospect</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Admin</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Task_Record_Page1</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Task</pageOrSobjectType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Chatter External User</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Task_Record_Page1</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Task</pageOrSobjectType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Chatter Free User</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Task_Record_Page1</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Task</pageOrSobjectType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Chatter Moderator User</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Task_Record_Page1</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Task</pageOrSobjectType>
+        
+        <type>Flexipage</type>
+        
+        <profile>MarketingProfile</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Task_Record_Page1</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Task</pageOrSobjectType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Guest License User</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Task_Record_Page1</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Task</pageOrSobjectType>
+        
+        <type>Flexipage</type>
+        
+        <profile>ContractManager</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Task_Record_Page1</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Task</pageOrSobjectType>
+        
+        <type>Flexipage</type>
+        
+        <profile>CPQ Integration User</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Task_Record_Page1</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Task</pageOrSobjectType>
+        
+        <type>Flexipage</type>
+        
+        <profile>ReadOnly</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Task_Record_Page1</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Task</pageOrSobjectType>
+        
+        <type>Flexipage</type>
+        
+        <profile>SolutionManager</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Task_Record_Page1</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Task</pageOrSobjectType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Standard</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>Task_Record_Page1</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Task</pageOrSobjectType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Admin</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_New_Lead_Intake_page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.New_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP ISAR</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_New_Lead_Intake_page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.New_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP ISAR</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_New_Lead_Intake_page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.New_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Read-Only</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_New_Lead_Intake_page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.New_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Read-Only</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_New_Lead_Intake_page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.New_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Sales</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_New_Lead_Intake_page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.New_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Sales</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_New_Lead_Intake_page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.New_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Sales - No Order</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_New_Lead_Intake_page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.New_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Sales - No Order</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_New_Lead_Intake_page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.New_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Admin</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_New_Lead_Intake_page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.New_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Admin</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_New_Lead_Intake_page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.New_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Technical Support</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_New_Lead_Intake_page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.New_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Technical Support</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_New_Lead_Intake_page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.New_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Data Migration</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_New_Lead_Intake_page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.New_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Data Migration</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_New_Lead_Intake_page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.New_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Integration</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_New_Lead_Intake_page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.New_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Integration</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.NCP_Lead</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Data Migration</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.NCP_Lead</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Data Migration</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.NCP_Lead</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Integration</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.NCP_Lead</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Integration</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.NCP_Lead</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP ISAR</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.NCP_Lead</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP ISAR</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.NCP_Lead</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Quality</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.NCP_Lead</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Quality</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.NCP_Lead</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Read-Only</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.NCP_Lead</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Read-Only</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.NCP_Lead</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Sales</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.NCP_Lead</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Sales</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.NCP_Lead</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Sales - No Order</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.NCP_Lead</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Sales - No Order</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.NCP_Lead</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Admin</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.NCP_Lead</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Admin</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.NCP_Lead</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Technical Support</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.NCP_Lead</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Technical Support</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.Existing_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Data Migration</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.Existing_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Data Migration</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.Existing_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Integration</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.Existing_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Integration</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.Existing_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP ISAR</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.Existing_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP ISAR</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.Existing_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Quality</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.Existing_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Quality</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.Existing_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Read-Only</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.Existing_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Read-Only</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.Existing_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Sales</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.Existing_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Sales</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.Existing_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Sales - No Order</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.Existing_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Sales - No Order</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.Existing_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Admin</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.Existing_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Admin</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.Existing_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Technical Support</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_Lead_Records</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.Existing_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>Technical Support</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_New_Lead_Intake_page</content>
+        
+        <formFactor>Small</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.New_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Quality</profile>
+        
+    </profileActionOverrides>
+    
+    <profileActionOverrides>
+        
+        <actionName>View</actionName>
+        
+        <content>NCP_New_Lead_Intake_page</content>
+        
+        <formFactor>Large</formFactor>
+        
+        <pageOrSobjectType>Lead</pageOrSobjectType>
+        
+        <recordType>Lead.New_Customer_Lead_Intake</recordType>
+        
+        <type>Flexipage</type>
+        
+        <profile>NCP Quality</profile>
+        
+    </profileActionOverrides>
+    
+    <tabs>standard-home</tabs>
+    
+    <tabs>standard-Today</tabs>
+    
+    <tabs>standard-Lead</tabs>
+    
+    <tabs>standard-Account</tabs>
+    
+    <tabs>standard-Opportunity</tabs>
+    
+    <tabs>standard-Order</tabs>
+    
+    <tabs>standard-Task</tabs>
+    
+    <tabs>standard-Event</tabs>
+    
+    <tabs>Maps</tabs>
+    
+    <tabs>standard-report</tabs>
+    
+    <tabs>standard-EnhancedLetterhead</tabs>
+    
+    <tabs>standard-EmailTemplate</tabs>
+    
+    <tabs>NCP_Basket_Product__c</tabs>
+    
+    <uiType>Lightning</uiType>
+    
+    <utilityBar>NCP_Sales_UtilityBar</utilityBar>
+    
+</CustomApplication>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NAE_Approved__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>If the Account is part of a National Account, mark that you have confirmed the GPO update with the NAE</inlineHelpText>
+    <label>NAE Approved?</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <restricted>true</restricted>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>Yes</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Yes</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>N/A</fullName>
+                
+                    <default>false</default>
+                
+                    <label>N/A</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+</CustomField>

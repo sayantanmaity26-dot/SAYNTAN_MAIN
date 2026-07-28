@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Prompt xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <masterLabel>Salesforce Emails on Accounts</masterLabel>
+    
+    <promptVersions>
+        
+        <actionButtonLabel>Email Management Job Aid</actionButtonLabel>
+        
+        <actionButtonLink>https://nestle.sharepoint.com/teams/SBUXUSFSHub/Hub%20Documents/Training%20Library/SF/Email%20Management/Email%20Management%20Job%20Aid.pdf</actionButtonLink>
+        
+        <body>&lt;p&gt;Remember, you are able to draft and send emails directly from the Activity tab on any Account record type (except for National Accounts)! This allows for...&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Streamlined communication &lt;/b&gt;&lt;/li&gt;&lt;li&gt;&lt;b&gt;Pre-configured and custom templates&lt;/b&gt;&lt;/li&gt;&lt;li&gt;&lt;b&gt;Ability to attach PDF QAs &amp;amp; Quotes easily &lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Additionally, you are able to forward emails from Outlook to Salesforce to better track customer communications.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;See the Email Management Job Aid for more information!&lt;/p&gt;</body>
+        
+        <customApplication>NCP_Sales</customApplication>
+        
+        <delayDays>3</delayDays>
+        
+        <displayType>DockedComposer</displayType>
+        
+        <endDate>2021-01-08</endDate>
+        
+        <header>Better Track Customer Interactions!</header>
+        
+        <isPublished>true</isPublished>
+        
+        <masterLabel>Salesforce Emails on Accounts</masterLabel>
+        
+        <publishedDate>2020-11-17</publishedDate>
+        
+        <shouldDisplayActionButton>true</shouldDisplayActionButton>
+        
+        <shouldIgnoreGlobalDelay>true</shouldIgnoreGlobalDelay>
+        
+        <startDate>2020-12-14</startDate>
+        
+        <targetPageKey1>Account</targetPageKey1>
+        
+        <targetPageKey2>view</targetPageKey2>
+        
+        <targetPageType>standard__recordPage</targetPageType>
+        
+        <timesToDisplay>3</timesToDisplay>
+        
+        <title>Send &amp; Track Emails in Salesforce</title>
+        
+        <userAccess>Everyone</userAccess>
+        
+        <userProfileAccess>Everyone</userProfileAccess>
+        
+        <versionNumber>1</versionNumber>
+        
+    </promptVersions>
+    
+</Prompt>

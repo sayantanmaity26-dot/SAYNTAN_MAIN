@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Portal_Contact_Us</fullName>
+    <fields>CaseNumber</fields>
+    <fields>AccountId</fields>
+    <fields>SAP_ID__c</fields>
+    <fields>Status</fields>
+    <fields>OwnerId</fields>
+    <label>Portal Contact Us</label>
+</CompactLayout>

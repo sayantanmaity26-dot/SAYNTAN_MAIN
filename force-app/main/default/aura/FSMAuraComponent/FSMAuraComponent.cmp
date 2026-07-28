@@ -1,0 +1,3 @@
+<aura:component controller="FSMAccountHandler" implements="force:lightningQuickAction,force:hasRecordId" access="global">
+	<c:fSMAccountCreateRecordLWC recordId="{!v.recordId}"/>
+</aura:component>

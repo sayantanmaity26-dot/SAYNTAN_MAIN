@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Espresso_Competitor_value_check</fullName>
+    <active>true</active>
+    <description>Created as part of NCPSL -3698</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false, 
+IF(AND( ISPICKVAL( Espresso_Program__c , &apos;Competitor&apos;), ISBLANK( Espresso_Competitor__c ) ),  TRUE , false))</errorConditionFormula>
+    <errorMessage>Espresso Competitor(s) must be selected if Competitor is selected for Espresso.</errorMessage>
+</ValidationRule>

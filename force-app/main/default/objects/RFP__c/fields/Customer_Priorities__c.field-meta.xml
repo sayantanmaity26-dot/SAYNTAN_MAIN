@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Customer_Priorities__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>Please indicate which of the following are critical customer priorities</inlineHelpText>
+    <label>Customer Priorities</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>SBUX Brand Strength</fullName>
+                <default>false</default>
+                <label>SBUX Brand Strength</label>
+            </value>
+            <value>
+                <fullName>SBC Brand Strength</fullName>
+                <default>false</default>
+                <label>SBC Brand Strength</label>
+            </value>
+            <value>
+                <fullName>NCP Coffee Authority</fullName>
+                <default>false</default>
+                <label>NCP Coffee Authority</label>
+            </value>
+            <value>
+                <fullName>NCP Scale and Reliability</fullName>
+                <default>false</default>
+                <label>NCP Scale and Reliability</label>
+            </value>
+            <value>
+                <fullName>Sustainability</fullName>
+                <default>false</default>
+                <label>Sustainability</label>
+            </value>
+            <value>
+                <fullName>Customer Portal</fullName>
+                <default>false</default>
+                <label>Customer Portal</label>
+            </value>
+            <value>
+                <fullName>Solution Flexibility and Customization</fullName>
+                <default>false</default>
+                <label>Solution Flexibility and Customization</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

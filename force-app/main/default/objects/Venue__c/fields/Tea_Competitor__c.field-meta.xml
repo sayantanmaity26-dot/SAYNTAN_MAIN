@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Tea_Competitor__c</fullName>
+    <externalId>false</externalId>
+    <label>Tea Competitor</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        
+            <controllingField>Tea_Program__c</controllingField>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>Aspretto-Sodexo</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Aspretto-Sodexo</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Bigelow</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Bigelow</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>China Mist</fullName>
+                
+                    <default>false</default>
+                
+                    <label>China Mist</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Harney and Sons</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Harney and Sons</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Lipton</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Lipton</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Mighty Leaf</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Mighty Leaf</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Numi</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Numi</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Stash Tea</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Stash Tea</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Tazo</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Tazo</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Tea Forte</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Tea Forte</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Tetley</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Tetley</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>The Republic of Tea</fullName>
+                
+                    <default>false</default>
+                
+                    <label>The Republic of Tea</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Twining’s</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Twining’s</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Other</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Other</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Aspretto-Sodexo</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Bigelow</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>China Mist</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Harney and Sons</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Lipton</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Mighty Leaf</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Numi</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Stash Tea</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Tazo</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Tea Forte</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Tetley</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>The Republic of Tea</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Twining’s</valueName>
+            
+            </valueSettings>
+        
+            <valueSettings>
+            
+                <controllingFieldValue>Competitor</controllingFieldValue>
+            
+                <valueName>Other</valueName>
+            
+            </valueSettings>
+        
+        </valueSet>
+    <visibleLines>5</visibleLines>
+</CustomField>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Refreshers_Pre_Scheduled_Venues_withEspr</fullName>
+    <active>true</active>
+    <description>Created for NCPSL-16384</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Account.RecordType_Name__c , RecordType.DeveloperName ) ,
+IF(OR(RecordType.DeveloperName = &apos;Prospect&apos; , RecordType.DeveloperName = &apos;Customer_SAP&apos;),
+AND(( ISCHANGED(Refreshers_Pre_scheduled_Venues__c) ), (Refreshers_Pre_scheduled_Venues__c &gt;  Auto_SBUX_Espresso_Venues__c) ),false),false))</errorConditionFormula>
+    <errorMessage>Refreshers Pre-scheduled Venues must be less than or equal to SBUX Espresso Pre-scheduled Venues.</errorMessage>
+</ValidationRule>

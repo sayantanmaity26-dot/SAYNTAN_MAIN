@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <description>As per NCPSL-13632</description>
+    
+    <hasActivationRequired>false</hasActivationRequired>
+    
+    <label>Enable edit on Converted Leads</label>
+    
+    <license>Salesforce</license>
+    
+    <userPermissions>
+        
+        <enabled>true</enabled>
+        
+        <name>AllowViewEditConvertedLeads</name>
+        
+    </userPermissions>
+    
+</PermissionSet>

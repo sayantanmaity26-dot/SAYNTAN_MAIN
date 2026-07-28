@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Quantity_Restriction_for_MT_TA_ZGNV</fullName>
+    <active>true</active>
+    <description>Allow only quantity of 1 for order products if material type is trade asset (ZGNV) and order type is Trade Asset Retrieval</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(   AND(ISPICKVAL( Product2.Material_Type__c ,&apos;ZGNV&apos;),  OR(Order.RecordType.DeveloperName  = &apos;NCP_DRAFT_TAR_ORDER&apos;,Order.RecordType.DeveloperName  = &apos;NCP_DRAFT_TAR_EVENT&apos;) ) , NOT(Quantity &lt;=  1) , False))</errorConditionFormula>
+    <errorMessage>Line items on Trade Asset Retrieval Orders should have a quantity of 1. Add additional line items if additional quantities need to be retrieved.</errorMessage>
+</ValidationRule>

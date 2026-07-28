@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>E0001</fullName>
+        <default>false</default>
+        <label>Nestle Owned</label>
+    </standardValue>
+    <standardValue>
+        <fullName>E0002</fullName>
+        <default>false</default>
+        <label>Customer Owned</label>
+    </standardValue>
+    <standardValue>
+        <fullName>E0003</fullName>
+        <default>false</default>
+        <label>Scrapped</label>
+    </standardValue>
+    <standardValue>
+        <fullName>E0004</fullName>
+        <default>false</default>
+        <label>In Refurbishment</label>
+    </standardValue>
+    <standardValue>
+        <fullName>E0005</fullName>
+        <default>false</default>
+        <label>Lost</label>
+    </standardValue>
+    <standardValue>
+        <fullName>E0006</fullName>
+        <default>false</default>
+        <label>In transit</label>
+    </standardValue>
+    <standardValue>
+        <fullName>E0007</fullName>
+        <default>false</default>
+        <label>To be destroyed</label>
+    </standardValue>
+    <standardValue>
+        <fullName>E0009</fullName>
+        <default>false</default>
+        <label>In Repair</label>
+    </standardValue>
+    <standardValue>
+        <fullName>E0011</fullName>
+        <default>false</default>
+        <label>Remanufactured</label>
+    </standardValue>
+    <standardValue>
+        <fullName>E0012</fullName>
+        <default>false</default>
+        <label>Refurbished</label>
+    </standardValue>
+    <!-- <standardValue>
+        <fullName>E0013</fullName>
+        <default>false</default>
+        <label>Installed</label>
+    </standardValue> -->
+    <standardValue>
+        <fullName>E0014</fullName>
+        <default>false</default>
+        <label>Managed by Distributor</label>
+    </standardValue>
+</StandardValueSet>

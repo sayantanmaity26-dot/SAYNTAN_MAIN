@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NCP_Order_Submitted_Compact_Layout</fullName>
+    <fields>Order_Number__c</fields>
+    <fields>SAP_Ext_Id__c</fields>
+    <fields>AccountId</fields>
+    <fields>Type</fields>
+    <fields>Status</fields>
+    <fields>Grand_Total__c</fields>
+    <fields>PO_Order_Type__c</fields>
+    <label>NCP Order FG Submitted Compact Layout</label>
+</CompactLayout>

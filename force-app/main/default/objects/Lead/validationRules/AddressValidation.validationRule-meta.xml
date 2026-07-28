@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AddressValidation</fullName>
+    <active>true</active>
+    <description>Validating address for working status</description>
+    <errorConditionFormula>IF( AND(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ),
+CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Lead.RecordType_Name__c , $RecordType.DeveloperName) )
+,FALSE,
+AND(  RecordType.DeveloperName =&apos;NCP_Lead&apos;,ISPICKVAL(Status, &quot;Working&quot; ) ,OR(ISPICKVAL(Segment__c  , &quot;&quot; ), ISPICKVAL(Sub_Segment__c  , &quot;&quot; ), ISBLANK(  City ),ISBLANK( State) )))</errorConditionFormula>
+    <errorMessage>To mark a Lead as Working, City, State, Segment and Sub-segment are required.</errorMessage>
+</ValidationRule>

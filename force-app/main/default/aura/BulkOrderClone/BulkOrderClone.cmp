@@ -1,0 +1,27 @@
+<aura:component implements="force:lightningQuickAction,force:hasRecordId">
+    <!-- NCPSL-23274 -->
+    <aura:html tag="style">
+    .cuf-content { padding: 0 0rem !important;
+    } 
+        
+    .slds-p-around--medium {
+    padding: 0rem !important; 
+    }
+        
+    .slds-modal__content {
+        height: unset !important;         
+        max-height: unset !important;
+        overflow-y: auto !important;     
+    }
+    .slds-modal__container {
+        height: 113% !important;         
+        max-height: 113% !important;
+        max-width: 80rem !important;
+        width: 100% !important;
+       
+    }
+ 
+        
+    </aura:html>
+    <c:bulkAccountSelect entityId="{!v.recordId}"/>
+</aura:component>

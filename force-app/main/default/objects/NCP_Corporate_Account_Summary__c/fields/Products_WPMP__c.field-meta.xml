@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Products_WPMP__c</fullName>
+    <externalId>false</externalId>
+    <label>Products</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>CARNATION DESSERTS EVAP MILK</fullName>
+                <default>false</default>
+                <label>CARNATION DESSERTS EVAP MILK</label>
+            </value>
+            <value>
+                <fullName>CHEFMATE CHEESE SAUCES</fullName>
+                <default>false</default>
+                <label>CHEFMATE CHEESE SAUCES</label>
+            </value>
+            <value>
+                <fullName>CHEFMATE ENTREES and CHILIS</fullName>
+                <default>false</default>
+                <label>CHEFMATE ENTREES and CHILIS</label>
+            </value>
+            <value>
+                <fullName>COFFEE MATE BOTTLES</fullName>
+                <default>false</default>
+                <label>COFFEE MATE BOTTLES</label>
+            </value>
+            <value>
+                <fullName>COFFEE MATE BULK</fullName>
+                <default>false</default>
+                <label>COFFEE MATE BULK</label>
+            </value>
+            <value>
+                <fullName>COFFEE MATE POWDER</fullName>
+                <default>false</default>
+                <label>COFFEE MATE POWDER</label>
+            </value>
+            <value>
+                <fullName>COFFEE MATE TUBS</fullName>
+                <default>false</default>
+                <label>COFFEE MATE TUBS</label>
+            </value>
+            <value>
+                <fullName>CUSTOM BASES</fullName>
+                <default>false</default>
+                <label>CUSTOM BASES</label>
+            </value>
+            <value>
+                <fullName>CUSTOM CANNED</fullName>
+                <default>false</default>
+                <label>CUSTOM CANNED</label>
+            </value>
+            <value>
+                <fullName>CUSTOM DESSERTS</fullName>
+                <default>false</default>
+                <label>CUSTOM DESSERTS</label>
+            </value>
+            <value>
+                <fullName>CUSTOM DIPS &amp; SPREADS</fullName>
+                <default>false</default>
+                <label>CUSTOM DIPS &amp; SPREADS</label>
+            </value>
+            <value>
+                <fullName>CUSTOM POUCH</fullName>
+                <default>false</default>
+                <label>CUSTOM POUCH</label>
+            </value>
+            <value>
+                <fullName>CUSTOM SANDWICHES</fullName>
+                <default>false</default>
+                <label>CUSTOM SANDWICHES</label>
+            </value>
+            <value>
+                <fullName>CUSTOM TRAY</fullName>
+                <default>false</default>
+                <label>CUSTOM TRAY</label>
+            </value>
+            <value>
+                <fullName>PLANT BASED CUSTOM</fullName>
+                <default>false</default>
+                <label>PLANT BASED CUSTOM</label>
+            </value>
+            <value>
+                <fullName>HOT POCKETS SANDWICHES</fullName>
+                <default>false</default>
+                <label>HOT POCKETS SANDWICHES</label>
+            </value>
+            <value>
+                <fullName>HOT POCKETS SANDWICHES-SMALL</fullName>
+                <default>false</default>
+                <label>HOT POCKETS SANDWICHES-SMALL</label>
+            </value>
+            <value>
+                <fullName>HOT POCKETS SNACKS</fullName>
+                <default>false</default>
+                <label>HOT POCKETS SNACKS</label>
+            </value>
+            <value>
+                <fullName>LIBBY&apos;S DESSERTS-PUMPKIN</fullName>
+                <default>false</default>
+                <label>LIBBY&apos;S DESSERTS-PUMPKIN</label>
+            </value>
+            <value>
+                <fullName>MAGGI SAUCES &amp; GRAVIES</fullName>
+                <default>false</default>
+                <label>MAGGI SAUCES &amp; GRAVIES</label>
+            </value>
+            <value>
+                <fullName>MINOR&apos;S BASES</fullName>
+                <default>false</default>
+                <label>MINOR&apos;S BASES</label>
+            </value>
+            <value>
+                <fullName>MINOR&apos;S CONCENTRATES</fullName>
+                <default>false</default>
+                <label>MINOR&apos;S CONCENTRATES</label>
+            </value>
+            <value>
+                <fullName>MINOR&apos;S SAUCES &amp; GRAVIES</fullName>
+                <default>false</default>
+                <label>MINOR&apos;S SAUCES &amp; GRAVIES</label>
+            </value>
+            <value>
+                <fullName>NESCAFÉ DISPENSED SOLUTIONS</fullName>
+                <default>false</default>
+                <label>NESCAFÉ DISPENSED SOLUTIONS</label>
+            </value>
+            <value>
+                <fullName>NESCAFÉ HOT SOL MILANO</fullName>
+                <default>false</default>
+                <label>NESCAFÉ HOT SOL MILANO</label>
+            </value>
+            <value>
+                <fullName>NESCAFÉ HOT SOL TEA</fullName>
+                <default>false</default>
+                <label>NESCAFÉ HOT SOL TEA</label>
+            </value>
+            <value>
+                <fullName>NESCAFÉ HOT SOL VCAFE</fullName>
+                <default>false</default>
+                <label>NESCAFÉ HOT SOL VCAFE</label>
+            </value>
+            <value>
+                <fullName>NESCAFÉ HOT STD NESCAF VNDNG</fullName>
+                <default>false</default>
+                <label>NESCAFÉ HOT STD NESCAF VNDNG</label>
+            </value>
+            <value>
+                <fullName>NESCAFÉ HOT STD R&amp;G COFFEE</fullName>
+                <default>false</default>
+                <label>NESCAFÉ HOT STD R&amp;G COFFEE</label>
+            </value>
+            <value>
+                <fullName>NESCAFÉ HOT STD TEA</fullName>
+                <default>false</default>
+                <label>NESCAFÉ HOT STD TEA</label>
+            </value>
+            <value>
+                <fullName>NESCAFÉ NON DISPENSED SOLUTIONS</fullName>
+                <default>false</default>
+                <label>NESCAFÉ NON DISPENSED SOLUTIONS</label>
+            </value>
+            <value>
+                <fullName>NESCAFÉ STD COCOA</fullName>
+                <default>false</default>
+                <label>NESCAFÉ STD COCOA</label>
+            </value>
+            <value>
+                <fullName>PRIVATE LABEL CONAGRA SAUCES &amp; GRAVIES</fullName>
+                <default>false</default>
+                <label>PRIVATE LABEL CONAGRA SAUCES &amp; GRAVIES</label>
+            </value>
+            <value>
+                <fullName>SBC EQUIPMENT</fullName>
+                <default>false</default>
+                <label>SBC EQUIPMENT</label>
+            </value>
+            <value>
+                <fullName>SBC PAPER</fullName>
+                <default>false</default>
+                <label>SBC PAPER</label>
+            </value>
+            <value>
+                <fullName>SBC RG</fullName>
+                <default>false</default>
+                <label>SBC RG</label>
+            </value>
+            <value>
+                <fullName>SBC SUPPLIES</fullName>
+                <default>false</default>
+                <label>SBC SUPPLIES</label>
+            </value>
+            <value>
+                <fullName>SBUX BEVERAGE</fullName>
+                <default>false</default>
+                <label>SBUX BEVERAGE</label>
+            </value>
+            <value>
+                <fullName>SBUX EQUIPMENT</fullName>
+                <default>false</default>
+                <label>SBUX EQUIPMENT</label>
+            </value>
+            <value>
+                <fullName>SBUX INSTANT</fullName>
+                <default>false</default>
+                <label>SBUX INSTANT</label>
+            </value>
+            <value>
+                <fullName>SBUX PAPER</fullName>
+                <default>false</default>
+                <label>SBUX PAPER</label>
+            </value>
+            <value>
+                <fullName>SBUX RG</fullName>
+                <default>false</default>
+                <label>SBUX RG</label>
+            </value>
+            <value>
+                <fullName>SBUX SUPPLIES</fullName>
+                <default>false</default>
+                <label>SBUX SUPPLIES</label>
+            </value>
+            <value>
+                <fullName>SL OTHER</fullName>
+                <default>false</default>
+                <label>SL OTHER</label>
+            </value>
+            <value>
+                <fullName>STOUFFER&apos;S CLUB/DELI EXCLUSIVE</fullName>
+                <default>false</default>
+                <label>STOUFFER&apos;S CLUB/DELI EXCLUSIVE</label>
+            </value>
+            <value>
+                <fullName>STOUFFER&apos;S ENTREES &amp; SIDES</fullName>
+                <default>false</default>
+                <label>STOUFFER&apos;S ENTREES &amp; SIDES</label>
+            </value>
+            <value>
+                <fullName>STOUFFER&apos;S SWEET EARTH ENTREES &amp; SIDES</fullName>
+                <default>false</default>
+                <label>STOUFFER&apos;S SWEET EARTH ENTREES &amp; SIDES</label>
+            </value>
+            <value>
+                <fullName>TEAVANA SUPPLIES</fullName>
+                <default>false</default>
+                <label>TEAVANA SUPPLIES</label>
+            </value>
+            <value>
+                <fullName>TEAVANA TEA</fullName>
+                <default>false</default>
+                <label>TEAVANA TEA</label>
+            </value>
+            <value>
+                <fullName>DESSERTS-TOLLHOUSE</fullName>
+                <default>false</default>
+                <label>DESSERTS-TOLLHOUSE</label>
+            </value>
+            <value>
+                <fullName>TRIO SAUCES &amp; GRAVIES</fullName>
+                <default>false</default>
+                <label>TRIO SAUCES &amp; GRAVIES</label>
+            </value>
+            <value>
+                <fullName>VITALITY COLD SOL BAG IN BOX</fullName>
+                <default>false</default>
+                <label>VITALITY COLD SOL BAG IN BOX</label>
+            </value>
+            <value>
+                <fullName>VITALITY COLD SOL BLENDER</fullName>
+                <default>false</default>
+                <label>VITALITY COLD SOL BLENDER</label>
+            </value>
+            <value>
+                <fullName>VITALITY COLD SOL EXPRESS</fullName>
+                <default>false</default>
+                <label>VITALITY COLD SOL EXPRESS</label>
+            </value>
+            <value>
+                <fullName>VITALITY COLD SOL POUR OVER</fullName>
+                <default>false</default>
+                <label>VITALITY COLD SOL POUR OVER</label>
+            </value>
+            <value>
+                <fullName>VITALITY COLD SOL URN</fullName>
+                <default>false</default>
+                <label>VITALITY COLD SOL URN</label>
+            </value>
+            <value>
+                <fullName>VITALITY COLD STD CUSTOM</fullName>
+                <default>false</default>
+                <label>VITALITY COLD STD CUSTOM</label>
+            </value>
+            <value>
+                <fullName>VITALITY COLD STD HAND MIX</fullName>
+                <default>false</default>
+                <label>VITALITY COLD STD HAND MIX</label>
+            </value>
+            <value>
+                <fullName>VITALITY COLD STD MALT</fullName>
+                <default>false</default>
+                <label>VITALITY COLD STD MALT</label>
+            </value>
+            <value>
+                <fullName>VITALITY COLD STD SNGL STRENG</fullName>
+                <default>false</default>
+                <label>VITALITY COLD STD SNGL STRENG</label>
+            </value>
+            <value>
+                <fullName>VITALITY SERVICES</fullName>
+                <default>false</default>
+                <label>VITALITY SERVICES</label>
+            </value>
+            <value>
+                <fullName>Chameleon Cold Brew</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Chameleon Cold Brew</label>
+            </value>
+            <value>
+                <fullName>Chameleon Nitro</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Chameleon Nitro</label>
+            </value>
+            <value>
+                <fullName>Fontana Syrups</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Fontana Syrups</label>
+            </value>
+            <value>
+                <fullName>Hot Cocoa</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Hot Cocoa</label>
+            </value>
+            <value>
+                <fullName>SBC Roast and Ground</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>SBC Roast and Ground</label>
+            </value>
+            <value>
+                <fullName>SBC Whole Bean</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>SBC Whole Bean</label>
+            </value>
+            <value>
+                <fullName>SBUX Cold Brew Pods</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>SBUX Cold Brew Pods</label>
+            </value>
+            <value>
+                <fullName>SBUX Espresso</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>SBUX Espresso</label>
+            </value>
+            <value>
+                <fullName>SBUX K-Cup</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>SBUX K-Cup</label>
+            </value>
+            <value>
+                <fullName>SBUX Roast and Ground</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>SBUX Roast and Ground</label>
+            </value>
+            <value>
+                <fullName>SBUX Whole Bean</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>SBUX Whole Bean</label>
+            </value>
+            <value>
+                <fullName>Select Brew</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Select Brew</label>
+            </value>
+            <value>
+                <fullName>TI Roast and Ground</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>TI Roast and Ground</label>
+            </value>
+            <value>
+                <fullName>Teavana Chai</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Teavana Chai</label>
+            </value>
+            <value>
+                <fullName>Teavana Hot Tea</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Teavana Hot Tea</label>
+            </value>
+            <value>
+                <fullName>Teavana Iced Tea</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Teavana Iced Tea</label>
+            </value>
+            <value>
+                <fullName>VIA</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>VIA</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

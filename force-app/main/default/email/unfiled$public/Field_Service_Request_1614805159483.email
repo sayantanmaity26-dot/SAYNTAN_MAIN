@@ -1,0 +1,19 @@
+<html>
+ <head>
+  <title></title>
+ </head>
+ <body style="height: auto; min-height: auto;">
+  <p><img alt="email header_NPS_1342x107" src="{[devName:email_header_NPS_1342x1071]}" title="email header_NPS_1342x107" /></p>
+  <p style="text-align: justify;"><span style="font-size:11pt"><span style="font-family:Calibri,sans-serif">Hello {{{Recipient.FirstName}}},</span></span><br /> <span style="font-size:11pt"><span style="font-family:Calibri,sans-serif">&nbsp;</span></span><br /> <span style="font-size:11pt"><span style="font-family:Calibri,sans-serif">I’m sorry to hear that you are having trouble with your equipment. If the equipment troubleshooting resources on our customer portal prove to be unsuccessful, you can call <b>1-844-263-5403</b> to request service. Please be prepared to provide the following before calling.</span></span><br /> &nbsp;</p>
+  <ul>
+   <li style="margin-left:8px"><span style="font-size:11pt"><span style="font-family:Calibri,sans-serif"><b>Nestle&nbsp;Professional Solutions account number</b></span></span></li>
+   <li style="margin-left:8px"><span style="font-size:11pt"><span style="font-family:Calibri,sans-serif"><b>Equipment type and serial number</b></span></span></li>
+   <li style="margin-left:8px"><span style="font-size:11pt"><span style="font-family:Calibri,sans-serif"><b>Specific location of the equipment</b></span></span></li>
+   <li style="margin-left:8px"><span style="font-size:11pt"><span style="font-family:Calibri,sans-serif"><b>Description of the issue</b></span></span></li>
+   <li style="margin-left:8px"><span style="font-size:11pt"><span style="font-family:Calibri,sans-serif"><b>Contact name and direct phone number </b></span></span></li>
+   <li style="margin-left:8px"><span style="font-size:11pt"><span style="font-family:Calibri,sans-serif"><b>Best time of day for service</b></span></span></li>
+  </ul>
+  <div style="margin-left:8px"><span style="font-size:11pt"><span style="font-family:Calibri,sans-serif">Please contact me if you require additional support.<br /> &nbsp;</span></span><br /> <span style="font-size:11pt"><span style="font-family:Calibri,sans-serif"><b>Account Number:&nbsp;</b><br /> {{{Account.SAP_Ext_ID__c}}}<br /> <br /> <b>Shipping Address:&nbsp;</b><br /> {{{Account.ShippingAddress}}}</span></span><br /> <br /> <br /> <span style="font-size:11pt"><span style="font-family:Calibri,sans-serif">Thank you for your partnership,</span></span><br /> <br /> <span style="font-size:11pt"><span style="font-family:Calibri,sans-serif"><span lang="EN-US" style="font-family:&quot;Arial&quot;,sans-serif"><span style="color:red">[INSERT SIGNATURE]</span></span></span></span><br /> &nbsp;
+  </div>
+ </body>
+</html>

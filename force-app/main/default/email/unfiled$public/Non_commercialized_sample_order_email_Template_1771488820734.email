@@ -1,0 +1,182 @@
+<html>
+<head>
+	<title>SRQ Sample Request</title>
+</head>
+<body style="font-family: Arial, Helvetica, sans-serif; height: auto; min-height: auto;">
+<p>Hi Solon Sample Fulfillment Team,</p>
+
+<p>Please process the following <strong>sample order request</strong>. All required customer, shipping, product, and internal details are provided below to complete the Sample Request Form.<br />
+<strong style="color:#e74c3c;">*INDICATES REQUIRED FIELD. <span style="color:#000000;">OMITTING REQUIRED INFORMATION MAY RESULT IN DELAY OF SHIPMENT.</span></strong></p>
+
+<h2>*Ship Date:<span style="font-size:18px;"> <span style="color:#000000;">[</span><span style="color:#e74c3c;">Provide your input</span><span style="color:#000000;">]</span></span></h2>
+<span style="font-size:24px;"><strong>*Customer Shipping Information</strong></span>
+
+<ul>
+	<li>Customer Name: {{Account.Name}}</li>
+	<li>Phone: {{Account.Phone}}</li>
+	<li><span style="color:#e74c3c;">*</span>Shipping Address: {{Account.ShippingAddress}}</li>
+</ul>
+
+<p><span style="font-size:18px;">If shipping outside the United States, be sure destination country is included in the Shipping Address.</span></p>
+
+<h2>Sample(s) Requested</h2>
+
+<table cellpadding="5" cellspacing="0" style="border-collapse:collapse; font-size:14px;" width="100%">
+	
+		<tr>
+			<td style="border:1px solid #000;"><strong>Brand</strong></td>
+			<td style="border:1px solid #000;"><span style="color:#000000;"><strong>*Product Name</strong></span></td>
+			<td style="border:1px solid #000;"><span style="color:#000000;"><strong>*PD Code / Trial #</strong></span></td>
+			<td style="border:1px solid #000;"><span style="color:#000000;"><strong>*Quantity</strong></span></td>
+			<td style="border:1px solid #000;"><span style="color:#000000;"><strong>*Origin</strong></span></td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;">&nbsp;</td>
+		</tr>
+	
+</table>
+
+<h2><span style="font-size:20px;">Origin Options:</span> <span style="font-size:16px;"> NPCIC Pilot Plant, NPCIC Test Kitchen, Factory Pilot Plant/Mini Run, NDC, Co-manufacturer, Consumer - NDC, Consumer – NPCIC Pilot Plant, Consumer – NPCIC Test Kitchen, Culinary Kitchen, Customer Reference</span><span style="font-size:14px;"> </span><br />
+<br />
+<span style="font-size:20px;">Internal Contacts</span></h2>
+
+<table cellpadding="5" cellspacing="0" style="border-collapse:collapse; font-size:14px;" width="100%">
+	
+		<tr>
+			<td style="border:1px solid #000;">&nbsp;</td>
+			<td style="border:1px solid #000;"><strong>Name</strong></td>
+			<td style="border:1px solid #000;"><strong>Phone</strong></td>
+			<td style="border:1px solid #000;"><strong>Email</strong></td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #000;">Prepared By</td>
+			<td style="border:1px solid #000;">{{Sender.Name}}</td>
+			<td style="border:1px solid #000;">[Provide your input]</td>
+			<td style="border:1px solid #000;">{{Sender.Email}}</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #000;">Account Manager</td>
+			<td style="border:1px solid #000;">[Provide your input]</td>
+			<td style="border:1px solid #000;">[Provide your input]</td>
+			<td style="border:1px solid #000;">[Provide your input]</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #000;">Account Chef</td>
+			<td style="border:1px solid #000;">[Provide your input]</td>
+			<td style="border:1px solid #000;">[Provide your input]</td>
+			<td style="border:1px solid #000;">[Provide your input]</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #000;"><span style="color:#000000;">*</span>Technologist</td>
+			<td style="border:1px solid #000;">[Provide your input]</td>
+			<td style="border:1px solid #000;">[Provide your input]</td>
+			<td style="border:1px solid #000;">[Provide your input]</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #000;">Tracking Recipient</td>
+			<td style="border:1px solid #000;">[Provide your input]</td>
+			<td style="border:1px solid #000;">[Provide your input]</td>
+			<td style="border:1px solid #000;">[Provide your input]</td>
+		</tr>
+	
+</table>
+
+<h2><span style="font-size:20px;"><span style="color:#e74c3c;">*Reminder:</span></span> <span style="font-size:16px;">Also add the Technologist as a recipient of this email.</span><br />
+<br />
+<span style="font-size:20px;">Package Requirements </span><span style="font-size:18px;"><span style="color:#e74c3c;">Make your selection</span> bold.</span></h2>
+
+<ul>
+	<li>Ambient</li>
+	<li>Gel Pack</li>
+	<li>Dry Ice</li>
+	<li>Combined Shipment</li>
+</ul>
+
+<h2>Shipping Speed: <span style="font-size:18px;">All samples ship Next-Day Air (Overnight) unless you indicate otherwise below. <span style="color:#e74c3c;">Indicate any changes or additions by making a selection</span> bold.</span><span style="font-size:16px;"> </span></h2>
+&nbsp;*If you select Early AM Delivery or Saturday Delivery, the recipient’s phone number MUST be provided in the Customer Shipping Information section. *<br />
+<br />
+• Early AM Delivery<br />
+• Saturday Delivery<br />
+• Ground<br />
+• 2-Day Ground<br />
+• No Signature Required
+<h2><span style="font-size:20px;">Tracking &amp; Notifications</span></h2>
+Preparer, Account Manager, and Account Chef will receive an automated tracking email via UPS if email addresses are provided in Internal Contacts. You may include email addresses for up to two additional UPS tracking recipients below.
+
+<p><span style="color:#000000;"><em>[Provide your input- Optional]</em></span></p>
+
+<h2><span style="font-size:20px;">Additional Notes&nbsp;</span></h2>
+
+<p><span style="color:#000000;"><em>[Provide your input- Optional]</em></span></p>
+
+<p style="margin-top:18px;">Regards,<br />
+{{Sender.Name}}</p>
+</body>
+</html>

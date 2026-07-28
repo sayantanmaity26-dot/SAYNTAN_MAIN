@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PO_SubType__c</fullName>
+    <description>Created as part of NCPSL-2331</description>
+    <externalId>false</externalId>
+    <formula>IF( 
+            OR(ISPICKVAL(Type,&apos;TA_Retrieval&apos;),ISPICKVAL(Type,&apos;TA_Retrieval_Event&apos;)),&apos;TAR&apos;, 
+            IF( 
+            OR(ISPICKVAL(Type,&apos;TA_Placement&apos;),ISPICKVAL(Type,&apos;TA_Placement_Event&apos;)), &apos;TAP&apos;,
+            IF(ISPICKVAL(Type,&apos;Pre-Scheduled_Shipment_Order&apos;),&apos;PSS&apos;,
+            &apos;&apos;
+            )
+            )
+            )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>PO SubType</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

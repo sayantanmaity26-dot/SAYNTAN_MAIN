@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_create_based_on_role</fullName>
+    <active>true</active>
+    <description>Modified the VR as part of NCPSL-9031</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(AND( OR((AND(NOT(ISPICKVAL( Partner_Function__c , &apos;Distributor&apos;)) , ISPICKVAL(Partner_Function__c, &apos;RE&apos;))),
+(AND(ISPICKVAL( Partner_Function__c , &apos;Distributor&apos;),OR(ISPICKVAL(PRIORVALUE(Partner_Function__c),&apos;RE&apos;),
+ISPICKVAL(PRIORVALUE(Partner_Function__c),&apos;WE&apos;),ISPICKVAL(PRIORVALUE(Partner_Function__c),&apos;RG&apos;),ISPICKVAL(PRIORVALUE(Partner_Function__c),&apos;AG&apos;),
+ISPICKVAL(PRIORVALUE(Partner_Function__c),&apos;Related National Account&apos;))))), 
+Primary_Account__r.RecordType.DeveloperName!=&apos;Prospect&apos;, $Profile.Name &lt;&gt; &apos;System Administrator&apos;, $Profile.Name &lt;&gt; &apos;Integration&apos;),true,false))</errorConditionFormula>
+    <errorMessage>Only Distributor Related Accounts may be created or edited for Accounts that have been onboarded or sent for onboarding.</errorMessage>
+</ValidationRule>

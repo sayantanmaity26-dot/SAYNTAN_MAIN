@@ -1,0 +1,50 @@
+<template>
+    <lightning-card icon-name="standard:link">
+        <b slot="title">Key Links</b>
+        <p style="text-indent :1em;"><lightning-formatted-url value="http://thenest-ams-us.nestle.com/Pages/default.aspx" label="The Nest"></lightning-formatted-url></p>
+        </br>
+        <p style="text-indent :1em;"><lightning-formatted-url value="https://nestle.sharepoint.com/teams/SBUXUSFSHub/SitePages/Home.aspx"  label="The Hub" ></lightning-formatted-url></p>
+        </br>
+        <!-- <p style="text-indent :1em;"><lightning-formatted-url value="https://nestle.sharepoint.com/teams/SBUXUSFSHub/Lists/TYNTK?viewpath=%2Fteams%2FSBUXUSFSHub%2FLists%2FTYNTK" label="The Hub - Things You Need to Know"></lightning-formatted-url></p>
+        </br>
+        <p style="text-indent :1em;"><lightning-formatted-url value="https://nestle.sharepoint.com/teams/SBUXUSFSHub/SitePages/Partner/Key%20Links%20%26%20Tools.aspx" label="The Hub - Key Links & Tools" ></lightning-formatted-url></p>
+        </br> 
+        <p style="text-indent :1em;"><lightning-formatted-url value="https://nestle.sharepoint.com/teams/SBUXUSFSHub/SitePages/Selling/Sales.aspx" label="The Hub - Selling Tools"></lightning-formatted-url></p>
+        <p style="margin-left:1em">Includes Sell Sheets, Research, Proforma Template, Customer Profit Calculators</p>
+        </br> 
+        <p style="text-indent :1em;"><lightning-formatted-url value="https://nestle.sharepoint.com/teams/SBUXUSFSHub/SitePages/Partner/PartnerTrain.aspx" label="The Hub - Internal Partner Tools" ></lightning-formatted-url></p>
+        <p style="margin-left:1em">Includes Salesforce Training Materials, Tips and Tricks Videos, and System Release Notes</p>
+        </br> -->
+        <p style="text-indent :1em;"><lightning-formatted-url value="http://www.nestlecoffeepartnerssl.com/" label="Customer Portal" ></lightning-formatted-url></p>
+        </br>
+        <p style="text-indent :1em;"><lightning-formatted-url value="https://apps.powerapps.com/play/8be1b284-7e7d-4261-aa55-9bc14e7b1743?tenantId=12a3af23-a769-4654-847f-958f3d479f4a" label="ISAR - Ehub Customer Master Requests"></lightning-formatted-url></p>
+        </br>
+        <!-- <p style="text-indent :1em;"><lightning-formatted-url value="https://nestle.sharepoint.com/teams/SBUXUSFSHub/SitePages/Partner/Tradeshow.aspx" label="The Hub - Tradeshows & Events"></lightning-formatted-url></p>
+        </br>
+        <p style="text-indent :1em;"><lightning-formatted-url value="https://nestle.sharepoint.com/teams/SBUXUSFSHub/SitePages/Promo/Promo.aspx" label="The Hub - Promotions" ></lightning-formatted-url></p>
+        </br> 
+        <p style="text-indent :1em;"><lightning-formatted-url value="https://nestle.sharepoint.com/teams/SBUXUSFSHub/SitePages/Operator/WelcomeBinder.aspx" label="The Hub - Account Training & Support" ></lightning-formatted-url></p>
+        <p style="margin-left:1em">Includes Welcome Binder, Beverage Training, Logos & Guidelines</p>
+        </br> 
+        <p style="text-indent :1em;"><lightning-formatted-url value="https://nestle.sharepoint.com/teams/SBUXUSFSHub/SitePages/Equipment/DripEq.aspx" label="The Hub - Equipment, Kiosks, and Carts" ></lightning-formatted-url></p>
+        <p style="margin-left:1em">Includes Sales Decks, Sell Sheets, Pre-Install Checklists</p>  
+        </br>
+        <p style="text-indent :1em;"><lightning-formatted-url value="https://nestle.sharepoint.com/teams/StarbucksContractsDatabase/NCPSLAgreementRepository/SitePages/Home.aspx" label="Contracts SharePoint Site" ></lightning-formatted-url></p>
+        </br> 
+        <p style="text-indent :1em;"><lightning-formatted-url value="https://nestle.sharepoint.com/teams/SBUXUSFSHub/_layouts/15/Doc.aspx?sourcedoc=%7BF5CBE3E5-3B8F-4E79-B5CE-DBA711FCF2A3%7D&file=Solutions%20Lab%20Out%20of%20Stock%20Report.xlsx&action=default&mobileredirect=true" label="Out of Stock" ></lightning-formatted-url></p>
+        </br> -->
+        <p style="text-indent :1em;"><lightning-formatted-url value="https://sbuxfoodservice.archwayconnect.com/FS/catalog" label="Design Gallery" ></lightning-formatted-url></p>
+        </br>
+        <p style="text-indent :1em;"><lightning-formatted-url value="https://app.powerbi.com/Redirect?action=OpenApp&appId=e93d6eff-4aca-4d7e-aa4f-d5e846e9fc96&ctid=12a3af23-a769-4654-847f-958f3d479f4a" label="Power BI" ></lightning-formatted-url></p>
+        </br>
+        <!--Added as a part of NCPSL-24601 2nd march 2026-->
+        <template if:true={showLink}>
+        <p style="text-indent :1em;"><lightning-formatted-url value="https://www.dotfoods.com/" label="Dot Foods Sample Portal" ></lightning-formatted-url></p>
+        
+        </br>
+    </template>
+    <p style="text-indent :1em;"> <lightning-formatted-email value={label.NPS_Salesforce_Admin_Email} label="Salesforce Admin Support" ></lightning-formatted-email></p>
+        </br>
+       <p style="text-indent :1em;"> <lightning-formatted-email value="SLDigital@us.nestle.com" label="Customer Portal Support" ></lightning-formatted-email></p>
+    </lightning-card>
+</template>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>New_GPO_Name__c</fullName>
+    <externalId>false</externalId>
+    <label>New GPO Name</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>Avendra</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Avendra</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Entegra</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Entegra</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Foodbuy</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Foodbuy</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Hilton Supply Mgt</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Hilton Supply Mgt</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>HPSI Purchasing Services</fullName>
+                
+                    <default>false</default>
+                
+                    <label>HPSI Purchasing Services</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+</CustomField>

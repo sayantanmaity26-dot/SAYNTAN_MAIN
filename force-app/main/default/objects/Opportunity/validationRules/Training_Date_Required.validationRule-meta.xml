@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Training_Date_Required</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(  NOT( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ) ),NOT( ISCHANGED( Total_Checklists__c) ),NOT( ISCHANGED( Total_Images__c) ),NOT( ISCHANGED( Total_Quotes__c) ),NOT( ISCHANGED( Site_Readiness_Status__c) ),NOT( ISCHANGED( ByPass_Validation_Rule__c ) ) ,ISPICKVAL( In_Person_Training__c ,&apos;Yes&apos;) , ISBLANK( Pending_Training_Date__c ) )</errorConditionFormula>
+    <errorMessage>If In person Training is Yes, Please fill the required field Training Date in Operational Readiness Tab</errorMessage>
+</ValidationRule>

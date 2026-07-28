@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Subtotal_draft__c</fullName>
+    <description>Created as part of NCPSL - 62.Updated as part of E2E to configure the fields to better align with SAP pricing coming after order created.</description>
+    <externalId>false</externalId>
+    <formula>Total__c  -  (Total_Compensated_Value_Comp__c + Total_Compensated_Value_Loan__c )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Subtotal accounts for cost of all items less comp and loan values.</inlineHelpText>
+    <label>Subtotal</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <type>Currency</type>
+</CustomField>

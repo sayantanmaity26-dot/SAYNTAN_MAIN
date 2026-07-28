@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Type__c</fullName>
+    <externalId>false</externalId>
+    <label>Type</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Total Coffee Pounds</fullName>
+                <default>false</default>
+                <label>1. Total Coffee Pounds (lbs)</label>
+            </value>
+            <value>
+                <fullName>Net Proceeds of Sales</fullName>
+                <default>false</default>
+                <label>2. Net Proceeds of Sales ($)</label>
+            </value>
+            <value>
+                <fullName>NPS Excl Equipment</fullName>
+                <default>false</default>
+                <label>3. NPS Excl Equipment ($)</label>
+            </value>
+            <value>
+                <fullName>Non-Coffee NPS</fullName>
+                <default>false</default>
+                <label>4. Non-Coffee NPS ($)</label>
+            </value>
+            <value>
+                <fullName>Customer Discount</fullName>
+                <default>false</default>
+                <label>5. Customer Discount ($)</label>
+            </value>
+            <value>
+                <fullName>Customer Discount % of NPS</fullName>
+                <default>false</default>
+                <label>6. Customer Discount % of NPS</label>
+            </value>
+            <value>
+                <fullName>Total Allowances (Trade, Dist Fees, Cash Disc)</fullName>
+                <default>false</default>
+                <label>7. Total Allowances (Trade, Dist Fees, Cash Disc) ($)</label>
+            </value>
+            <value>
+                <fullName>Total Allowances % of NPS</fullName>
+                <default>false</default>
+                <label>8. Total Allowances % of NPS</label>
+            </value>
+            <value>
+                <fullName>Net Net Sales Total</fullName>
+                <default>false</default>
+                <label>9. Net Net Sales Total ($)</label>
+            </value>
+            <value>
+                <fullName>NNS not applicable to Royalty calculation</fullName>
+                <default>false</default>
+                <label>10. NNS not applicable to Royalty calculation ($)</label>
+            </value>
+            <value>
+                <fullName>Total Product COGS</fullName>
+                <default>false</default>
+                <label>11. Total Product COGS ($)</label>
+            </value>
+            <value>
+                <fullName>Variable Distribution Expense</fullName>
+                <default>false</default>
+                <label>12. Variable Distribution Expense ($)</label>
+            </value>
+            <value>
+                <fullName>Third Party Royalty (SBUX Royalty)</fullName>
+                <default>false</default>
+                <label>13. Third Party Royalty (SBUX Royalty) ($)</label>
+            </value>
+            <value>
+                <fullName>Marginal Contribution</fullName>
+                <default>false</default>
+                <label>14. Marginal Contribution ($)</label>
+            </value>
+            <value>
+                <fullName>Marginal Contribution % NNS (40% Target)</fullName>
+                <default>false</default>
+                <label>15. Marginal Contribution % NNS (40% Target)</label>
+            </value>
+            <value>
+                <fullName>PFME (Marketing A&amp;P)</fullName>
+                <default>false</default>
+                <label>16. PFME (Marketing A&amp;P) ($)</label>
+            </value>
+            <value>
+                <fullName>Trade Asset Expense (Freight)</fullName>
+                <default>false</default>
+                <label>17. Trade Asset Expense (Freight) ($)</label>
+            </value>
+            <value>
+                <fullName>Trade Asset Expense (Depreciation) SBUX/SBC</fullName>
+                <default>false</default>
+                <label>18. Trade Asset Expense (Depreciation) SBUX/SBC ($)</label>
+            </value>
+            <value>
+                <fullName>Trade Asset Expense (R&amp;M)</fullName>
+                <default>false</default>
+                <label>19. Trade Asset Expense (R&amp;M) ($)</label>
+            </value>
+            <value>
+                <fullName>Trade Asset Expense Total</fullName>
+                <default>false</default>
+                <label>20. Trade Asset Expense Total ($)</label>
+            </value>
+            <value>
+                <fullName>OPFE/BG</fullName>
+                <default>false</default>
+                <label>21. OPFE/BG ($)</label>
+            </value>
+            <value>
+                <fullName>Customer Contribution</fullName>
+                <default>false</default>
+                <label>22. Customer Contribution ($)</label>
+            </value>
+            <value>
+                <fullName>Customer Contribution % NNS (38% Target)</fullName>
+                <default>false</default>
+                <label>23. Customer Contribution % NNS (38% Target)</label>
+            </value>
+            <value>
+                <fullName>Fixed Distribution Expense</fullName>
+                <default>false</default>
+                <label>24. Fixed Distribution Expense ($)</label>
+            </value>
+            <value>
+                <fullName>MOGE/GLOBE</fullName>
+                <default>false</default>
+                <label>25. MOGE/GLOBE ($)</label>
+            </value>
+            <value>
+                <fullName>Other Fixed Costs</fullName>
+                <default>false</default>
+                <label>26. Other Fixed Costs ($)</label>
+            </value>
+            <value>
+                <fullName>OP1</fullName>
+                <default>false</default>
+                <label>27. OP1 ($)</label>
+            </value>
+            <value>
+                <fullName>OP1 % NNS</fullName>
+                <default>false</default>
+                <label>28. OP1 % NNS</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

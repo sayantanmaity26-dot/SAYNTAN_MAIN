@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Warehouse --></label>
+    <name>Warehouse__c</name>
+    <picklistValues>
+        
+            <masterLabel>5582</masterLabel>
+        
+            <translation><!-- 5582 --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>5583</masterLabel>
+        
+            <translation><!-- 5583 --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>5609</masterLabel>
+        
+            <translation><!-- 5609 --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>5610</masterLabel>
+        
+            <translation><!-- 5610 --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

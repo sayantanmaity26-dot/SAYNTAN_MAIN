@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Order Source --></label>
+    <name>PO_Order_Type__c</name>
+    <picklistValues>
+        
+            <masterLabel>Magento</masterLabel>
+        
+            <translation><!-- Magento --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP - BCP Orders</masterLabel>
+        
+            <translation><!-- SAP - BCP Orders --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP - By Internet B2B Lite</masterLabel>
+        
+            <translation><!-- SAP - By Internet B2B Lite --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP - By Telecommunication</masterLabel>
+        
+            <translation><!-- SAP - By Telecommunication --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP - Co-Managed Inv Local</masterLabel>
+        
+            <translation><!-- SAP - Co-Managed Inv Local --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP - Co-Managed Inventory</masterLabel>
+        
+            <translation><!-- SAP - Co-Managed Inventory --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP - Delivery Differences</masterLabel>
+        
+            <translation><!-- SAP - Delivery Differences --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP - Dist Data Exchange</masterLabel>
+        
+            <translation><!-- SAP - Dist Data Exchange --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP - EDI</masterLabel>
+        
+            <translation><!-- SAP - EDI --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP - Email Order</masterLabel>
+        
+            <translation><!-- SAP - Email Order --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP - Email2Order</masterLabel>
+        
+            <translation><!-- SAP - Email2Order --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP - Excel Order</masterLabel>
+        
+            <translation><!-- SAP - Excel Order --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP - Faxed Orders</masterLabel>
+        
+            <translation><!-- SAP - Faxed Orders --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP - Hand Held</masterLabel>
+        
+            <translation><!-- SAP - Hand Held --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP - OCR Emailed Orders</masterLabel>
+        
+            <translation><!-- SAP - OCR Emailed Orders --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP - ORF Interface</masterLabel>
+        
+            <translation><!-- SAP - ORF Interface --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP - Orally</masterLabel>
+        
+            <translation><!-- SAP - Orally --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP - Order Status App</masterLabel>
+        
+            <translation><!-- SAP - Order Status App --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP - RCA</masterLabel>
+        
+            <translation><!-- SAP - RCA --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP - Sub-contracted Manuf</masterLabel>
+        
+            <translation><!-- SAP - Sub-contracted Manuf --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP - Telephone</masterLabel>
+        
+            <translation><!-- SAP - Telephone --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP - Telesales</masterLabel>
+        
+            <translation><!-- SAP - Telesales --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP - Telesales Orders</masterLabel>
+        
+            <translation><!-- SAP - Telesales Orders --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP - Vendor Managed Inv Local</masterLabel>
+        
+            <translation><!-- SAP - Vendor Managed Inv Local --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP - Vendor Managed Inventory</masterLabel>
+        
+            <translation><!-- SAP - Vendor Managed Inventory --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>SAP - Written</masterLabel>
+        
+            <translation><!-- SAP - Written --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Salesforce</masterLabel>
+        
+            <translation><!-- Salesforce --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

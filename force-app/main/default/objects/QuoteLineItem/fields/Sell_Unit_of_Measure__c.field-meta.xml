@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sell_Unit_of_Measure__c</fullName>
+    <description>NCPSL- 61 : This field is to refer when updating product quantities on the Quote or Order. The values are derived from &quot;Sell of Unit measure&quot; field from Products.</description>
+    <externalId>false</externalId>
+    <formula>Product2.Sales_UoM__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Sell Unit of Measure</label>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

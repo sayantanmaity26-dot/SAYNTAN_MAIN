@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Numerator_General_Section__c</fullName>
+    <description>Created to resolve defect NCPSL-6056</description>
+    <externalId>false</externalId>
+    <formula>CASE( Plexi_Cube_Risers_Cup_Holder_Clean__c,  &quot;Yes&quot;, 1, 0) +
+CASE( Branded_Hot_Cup_Sleeve_White_Lid_Used__c,  &quot;Yes&quot;, 1, 0 ) +
+CASE( Branded_Plastic_Cup_Flat_Dome_Lid_Used__c, &quot;Yes&quot;, 1, 0 ) +
+CASE( Brand_Marketing_Current_Approved__c,  &quot;Yes&quot;, 1, 0 ) +
+CASE( Menu_Board_is_Properly_Branded__c,  &quot;Yes&quot;, 1, 0 ) +
+CASE( Aware_of_Operator_Website_Resources__c, &quot;Yes&quot;, 1, 0 ) +
+CASE( POS_Order_Area_Accessible_Clean__c,  &quot;Yes&quot;, 1, 0) +
+CASE( Only_SBUX_Beverages_in_Branded_Cups__c,  &quot;Yes&quot;, 1, 0 ) +
+CASE( Presenting_Premium_Customer_Experience__c,  &quot;Yes&quot;, 1, 0 )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Numerator General Section</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

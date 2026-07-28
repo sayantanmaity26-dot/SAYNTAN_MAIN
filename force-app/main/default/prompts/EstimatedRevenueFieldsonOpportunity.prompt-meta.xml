@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Prompt xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <masterLabel>Estimated Revenue Fields on Opportunity</masterLabel>
+    
+    <promptVersions>
+        
+        <actionButtonLabel>Opportunities Job Aid</actionButtonLabel>
+        
+        <actionButtonLink>https://nestle.sharepoint.com/teams/SBUXUSFSHub/Hub%20Documents/Training%20Library/SF/Pipeline%20Management%20Course%20Materials/Pipeline%20Management%20Creating%20and%20Working%20Opportunities%20Job%20Aid.pdf</actionButtonLink>
+        
+        <body>&lt;p&gt;The ways you capture estimated revenues on Standard Opportunities have changed.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;&lt;u&gt;Integrated Revenue Calculator&lt;/u&gt;&lt;/b&gt;&lt;/p&gt;&lt;p&gt;The Revenue Calculator has now been integrated into Salesforce, allowing you to update product revenue estimates directly on the Opportunity.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Navigate to the &lt;b&gt;Revenue Calculator &lt;/b&gt;in the &lt;b&gt;Related List Quick List &lt;/b&gt;on Standard Opportunities to start using it now!&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;&lt;u&gt;Equipment Specific Opportunity Fields&lt;/u&gt;&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Users must now create a &lt;b&gt;Trade Asset Quote&lt;/b&gt; and mark it as &lt;b&gt;&quot;Primary&quot; &lt;/b&gt;to&lt;b&gt; &lt;/b&gt;complete the &lt;b&gt;estimated specific revenue equipment fields:&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Est. Equipment Sale Value&lt;/b&gt; field&lt;/li&gt;&lt;li&gt;&lt;b&gt;Est. Equipment Loan Value&lt;/b&gt; field&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;This allows for more visibility &amp;amp; tracking into the equipment pipeline.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;For more information on both of these updates, check out the Creating &amp;amp; Working Opportunities Job Aid below.&lt;/p&gt;</body>
+        
+        <customApplication>NCP_Sales</customApplication>
+        
+        <delayDays>3</delayDays>
+        
+        <displayType>DockedComposer</displayType>
+        
+        <endDate>2020-12-25</endDate>
+        
+        <header>Standard Opportunity Enhancements</header>
+        
+        <isPublished>true</isPublished>
+        
+        <masterLabel>Estimated Revenue Fields on Opportunity</masterLabel>
+        
+        <publishedDate>2020-11-17</publishedDate>
+        
+        <shouldDisplayActionButton>true</shouldDisplayActionButton>
+        
+        <shouldIgnoreGlobalDelay>true</shouldIgnoreGlobalDelay>
+        
+        <startDate>2020-12-07</startDate>
+        
+        <targetPageKey1>Opportunity</targetPageKey1>
+        
+        <targetPageKey2>view</targetPageKey2>
+        
+        <targetPageType>standard__recordPage</targetPageType>
+        
+        <timesToDisplay>3</timesToDisplay>
+        
+        <title>Updates to Estimated Revenue Fields</title>
+        
+        <userAccess>Everyone</userAccess>
+        
+        <userProfileAccess>Everyone</userProfileAccess>
+        
+        <versionNumber>1</versionNumber>
+        
+    </promptVersions>
+    
+</Prompt>

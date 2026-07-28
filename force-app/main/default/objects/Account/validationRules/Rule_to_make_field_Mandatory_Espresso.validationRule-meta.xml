@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Rule_to_make_field_Mandatory_Espresso</fullName>
+    <active>true</active>
+    <description>Rule to make SBUX Espresso Portion Pack Size mandatory if SBUX Espresso Pre-scheduled Venues is non-zero.</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+            ,false,
+            IF( AND( NOT( Auto_SBUX_Espresso_Venues__c &lt;= 0),ISPICKVAL(  SBUX_Espresso_Portion_Pack_Size__c , &quot;&quot;)) , true, false))</errorConditionFormula>
+    <errorDisplayField>SBUX_Espresso_Portion_Pack_Size__c</errorDisplayField>
+    <errorMessage>If the SBUX Espresso Pre-scheduled Venues field has a value then the SBUX Espresso Portion Pack Size field is required.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Contact_and_Account_Restriction</fullName>
+    <active>true</active>
+    <description>As part of NCPSL - 13341, this Validation Rule was created.</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c ,  $Profile.Name ) ,
+   false,
+   OR(
+       AND(
+           CASE(Account.Account_Type__c ,
+                &quot;Corporate Account&quot; , 1,
+                0) = 1,
+           CASE(Contact.RecordType.DeveloperName ,
+                &quot;NCP_Contact&quot; , 1,
+                0) = 1
+       ),
+       AND(
+           CASE(Account.Account_Type__c ,
+                &quot;Corporate Account&quot; , 0,
+                1) = 1,
+           CASE(Contact.RecordType.DeveloperName ,
+                &quot;Corporate_Contact&quot; , 1,
+                0) = 1
+       )
+   )
+  )</errorConditionFormula>
+    <errorMessage>The selected Account Type and Contact record type are not compatible.</errorMessage>
+</ValidationRule>

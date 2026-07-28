@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>restrict_Cold_Foam_on_Approved_for_Frapp</fullName>
+    <active>true</active>
+    <description>Updated as part of NCPSL-23670</description>
+    <errorConditionFormula>IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+AND( Approved_For_Frapp__c = false, Cold_Foam__c = true, NOT(INCLUDES(Equipment__c, &quot;EQ0014&quot;))))</errorConditionFormula>
+    <errorMessage>In Order to select Cold Foam, please ensure that Approved for Frappuccino? is selected OR Portable Cold Foamer is selected as Equipment.</errorMessage>
+</ValidationRule>

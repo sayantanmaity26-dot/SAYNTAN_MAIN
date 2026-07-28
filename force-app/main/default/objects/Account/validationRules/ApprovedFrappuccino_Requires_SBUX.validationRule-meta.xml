@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ApprovedFrappuccino_Requires_SBUX</fullName>
+    <active>true</active>
+    <description>NCPSL-22933: Add additional validation require users to add SBUX for the Espresso Program when Approved for Frappuccino = TRUE.</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Account.RecordType_Name__c , RecordType.DeveloperName ) ,
+IF(
+        OR(
+            RecordType.DeveloperName = &apos;Prospect&apos;,
+            RecordType.DeveloperName = &apos;Customer_SAP&apos;
+        ),
+        AND(
+            Approved_For_Frapp__c,
+            NOT(INCLUDES(SBUX_Espresso_Program__c, &apos;EP0004&apos;))
+        ),false),false))</errorConditionFormula>
+    <errorMessage>Approved for Frappuccino cannot be selected if SBUX is not selected within Espresso Program.</errorMessage>
+</ValidationRule>

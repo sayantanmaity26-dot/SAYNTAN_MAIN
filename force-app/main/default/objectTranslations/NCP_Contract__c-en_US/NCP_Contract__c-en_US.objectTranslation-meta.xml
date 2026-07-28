@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        
+        <plural>false</plural>
+        
+        <value>NCP Contract</value>
+        
+    </caseValues>
+    <caseValues>
+        
+        <plural>true</plural>
+        
+        <value>NCP Contracts</value>
+        
+    </caseValues>
+    <layouts>
+        
+        <layout>NCP Contract Layout</layout>
+        
+        <sections>
+            
+            <label><!-- Custom Links --></label>
+            
+            <section>Custom Links</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Review Dates --></label>
+            
+            <section>Review Dates</section>
+            
+        </sections>
+        
+    </layouts>
+    <startsWith>Consonant</startsWith>
+    <workflowTasks>
+        
+        <name>ContractAboutToExpire</name>
+        
+        <subject><!-- Contract About To Expire --></subject>
+        
+    </workflowTasks>
+    <workflowTasks>
+        
+        <name>ContractNeedsToBeReviewed</name>
+        
+        <subject><!-- ContractNeedsToBeReviewed --></subject>
+        
+    </workflowTasks>
+    <workflowTasks>
+        
+        <name>ContractReviewDate1AboutToExpire</name>
+        
+        <subject><!-- Contract Review Date1 About To Expire --></subject>
+        
+    </workflowTasks>
+    <workflowTasks>
+        
+        <name>ContractReviewDate2AboutToExpire</name>
+        
+        <subject><!-- Contract Review Date2 About To Expire --></subject>
+        
+    </workflowTasks>
+    <workflowTasks>
+        
+        <name>ContractReviewDate3AboutToExpire</name>
+        
+        <subject><!-- Contract Review Date3 About To Expire --></subject>
+        
+    </workflowTasks>
+    <workflowTasks>
+        
+        <name>Contract_Review_Date4_About_To_Expire</name>
+        
+        <subject><!-- Contract Review Date4 About To Expire --></subject>
+        
+    </workflowTasks>
+    <workflowTasks>
+        
+        <name>Contract_Review_Date5_About_To_Expire</name>
+        
+        <subject><!-- Contract Review Date5 About To Expire --></subject>
+        
+    </workflowTasks>
+    <workflowTasks>
+        
+        <name>Contract_Review_Date6_About_To_Expire</name>
+        
+        <subject><!-- Contract Review Date6 About To Expire --></subject>
+        
+    </workflowTasks>
+    <workflowTasks>
+        
+        <name>Contract_Review_Date7_About_To_Expire</name>
+        
+        <subject><!-- Contract Review Date7 About To Expire --></subject>
+        
+    </workflowTasks>
+    <workflowTasks>
+        
+        <name>Contract_Review_Date8_About_To_Expire</name>
+        
+        <subject><!-- Contract Review Date8 About To Expire --></subject>
+        
+    </workflowTasks>
+    <workflowTasks>
+        
+        <name>Contract_Review_Date9_About_To_Expire</name>
+        
+        <subject><!-- Contract Review Date9 About To Expire --></subject>
+        
+    </workflowTasks>
+</CustomObjectTranslation>

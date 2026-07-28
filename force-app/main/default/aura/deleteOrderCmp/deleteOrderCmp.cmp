@@ -1,0 +1,5 @@
+<aura:component implements="force:lightningQuickActionWithoutHeader,force:hasRecordId" >
+    <aura:attribute name="showConfirmDialog" type="boolean" default="false"/>
+    
+    <c:deleteOrderLWC recordId="{!v.recordId}" onclose="{!c.closeQA}" onrefresh="{!c.refreshord}"/>
+</aura:component>

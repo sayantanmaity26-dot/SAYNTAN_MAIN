@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_scheduled_dates</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+AND(Scheduled_Installation_Date__c &lt;= EffectiveDate ))</errorConditionFormula>
+    <errorMessage>Please update the Scheduled Installation/Retrieval Date as it must be after the Order Date.</errorMessage>
+</ValidationRule>

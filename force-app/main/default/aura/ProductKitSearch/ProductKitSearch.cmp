@@ -1,0 +1,79 @@
+<aura:component implements="lightning:availableForFlowScreens,lightning:availableForFlowActions,force:appHostable,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId,force:lightningQuickAction" access="global"
+                controller="KitController" >
+    <aura:attribute name="kits" type="List" />
+    <aura:attribute name="kitsDetails" type="List" />
+    <aura:attribute name="issearching" type="Boolean" default="false"/>
+    <aura:attribute name="condition" type="Boolean"/>
+    <aura:attribute name="header" type="String" /> 
+    <aura:attribute name="KitId" type="String" access="global"/>    
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}" />  
+
+    <div class="slds-m-around_medium">
+        <lightning:layout >
+            <lightning:layoutItem size="3" padding="around-small">
+                <lightning:input type="search" name="searchKey"
+                                 aura:id="searchKey" onchange="{!c.searchKeyChange}" 
+                                 placeholder="Search Kit" 
+                                 isLoading="{!v.issearching }" />
+            </lightning:layoutItem>
+            
+        </lightning:layout>
+        
+        
+        <!-- Product details -->
+        <table class="slds-table slds-table_bordered slds-table_striped slds-table_cell-buffer "> <!--Changed this as a part of NCPSL-16211-->
+            <thead>
+                <tr class="slds-text-heading_label"> 
+                    <th scope="col"><div class="slds-truncate" title="Radio"></div></th>
+                    <th scope="col"><div class="slds-truncate" title="Name">Product Name</div></th>
+                    <th scope="col"><div class="slds-truncate" title="Type">Product SKU</div></th>         
+                    <!--<th scope="col"><div class="slds-truncate" title="Phone">Product Brand</div></th>// Include this as a part of NCPSL-16211
+                    <th scope="col"><div class="slds-truncate" title="Phone">Type</div></th>  
+                    <th scope="col"><div class="slds-truncate" title="UnitMeasure">Sell Unit of Measure</div></th>-->  
+                </tr>
+            </thead>
+            <tbody>
+                <aura:iteration items="{!v.kits}" var="kit" indexVar="index">
+                    <tr>  
+                        <td>
+                            <input type="radio"  value = "{!kit.Id}"  
+                                   name="option" onclick="{!c.handleRadioClick}" checked="{!if(index == 0, true, false)}"/> 
+        				</td>
+                        <td><div class="slds-truncate" title="{!kit.Name}">{!kit.Name}</div></td>
+                        <td><div class="slds-truncate" title="{!kit.Type}">{!kit.StockKeepingUnit}</div></td>                   
+                         <!--<td><div class="slds-truncate" title="{!kit.Phone}">{!kit.Product_Brand__c}</div></td>// Include this as a part of NCPSL-16211  
+                        <td><div class="slds-truncate" title="{!kit.Phone}">{!kit.Type__c}</div></td> 
+                        <td><div class="slds-truncate" title="{!kit.Phone}">{!kit.Sales_UoM__c}</div></td>--> 
+                    </tr>
+                </aura:iteration>
+                
+            </tbody>
+        </table>
+        <div class="slds-p-top_xx-large"></div>
+        <h2 class="slds-section-title--divider">{!v.header}</h2>
+        <div class="slds-form--stacked slds-p-around--medium slds-m-bottom--x-small">
+            <div class="slds-form-element">
+                <!-- Kit details -->
+                <aura:if isTrue="{!v.condition}">
+                    <table class="slds-table slds-table_bordered slds-table_striped slds-table_cell-buffer slds-table_fixed-layout">
+                        <thead>
+                            
+                            <tr class="slds-text-heading_label"> 
+                                <th scope="col"><div class="slds-truncate" title="Name">Product Name</div></th>
+                                <th scope="col"><div class="slds-truncate" title="Quantity">Quantity</div></th>  
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <aura:iteration items="{!v.kitsDetails}" var="detailItem">
+                                <tr>  
+                                    <td><div class="slds-truncate" title="{!detailItem.Name}">{!detailItem.Product_Name__r.Name}</div></td>
+                                    <td><div class="slds-truncate" title="{!detailItem.Type}">{!detailItem.Quantity__c}</div></td>   
+                                </tr>
+                            </aura:iteration>
+                        </tbody>
+                    </table>
+                </aura:if>
+            </div>
+        </div>
+    </div>
+</aura:component>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Contract_Revenue_per_Day__c</fullName>
+    <description>Created for NCPSL-18025</description>
+    <externalId>false</externalId>
+    <formula>IF( ($RecordType.DeveloperName = &quot;Contract_Opportunity&quot;) &amp;&amp; ((DATE(YEAR(TODAY()),12,31) - CloseDate) &gt;0) &amp;&amp; ( ISPICKVAL(StageName, &quot;Target&quot;) || ISPICKVAL(StageName, &quot;Working&quot;) || ISPICKVAL(StageName, &quot;Proposed&quot;) || ISPICKVAL(StageName, &quot;Negotiating&quot;) || ISPICKVAL(StageName, &quot;Signed&quot;) ), (  First_Year_Revenue__c  /  ( IF( (OR(MOD( YEAR(  TODAY()  ), 400 ) = 0,AND(MOD( YEAR( TODAY() ),4 ) = 0,MOD( YEAR( TODAY() ),100 )!=0)) ) , 366 , 365) )  ), 0)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Contract Revenue per Day</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <type>Currency</type>
+</CustomField>

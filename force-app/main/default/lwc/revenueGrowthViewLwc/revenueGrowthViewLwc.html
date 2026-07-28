@@ -1,0 +1,33 @@
+<template>
+    <h1 class="slds-text-title_bold" style="font-size: 14px;">{title}</h1>
+    <lightning-card >
+        <div class="slds-p-bottom_medium">
+            <template lwc:if={wirelist.data}>
+                <lightning-datatable key-field="Id" data={wirelist.data} columns={getcolumns}
+                    hide-checkbox-column="true" onsave={handleSaveGrowthEntries} draft-values={draftValues}
+                    error={errorMessage}>
+                </lightning-datatable>
+                <template lwc:if={saveError}>
+                    <span class="slds-p-around_medium" style="color:red;font-size:medium;">
+                        {errorMessage}
+                    </span>
+                </template>
+            </template>
+            <template lwc:if={wirelist.error}>
+                <!-- handle Apex error -->
+                "Error": {wirelist.error}
+            </template>
+            <!--template lwc:if={saveError}>
+            <p class="slds-text-color_error">'Please save before moving to other screen';</p>
+        </template-->
+            <div class="slds-p-top_medium slds-p-bottom_medium" slot="footer">
+                <span class="slds-float_right">
+                    <lightning-button name="Previous" class="slds-p-right_small" label="Previous" variant="neutral"
+                        onclick={handlePrevious} disabled={disabled}></lightning-button>
+                    <lightning-button name="Next" label="Next" class="slds-p-right_small" variant="brand"
+                        onclick={handleNext} disabled={disabled}></lightning-button>
+                </span>
+            </div>
+        </div>
+    </lightning-card>
+</template>

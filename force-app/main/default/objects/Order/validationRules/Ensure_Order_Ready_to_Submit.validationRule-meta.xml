@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Ensure_Order_Ready_to_Submit</fullName>
+    <active>true</active>
+    <description>Before submitting the Order, the user should have the Order in the Ready to Submit status to validate certain fields have been completed.</description>
+    <errorConditionFormula>IF(NOT(ISPICKVAL(Type,&apos;Pre-Scheduled_Shipment_Order&apos;)),
+            IF(CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.validation_rule_for_NCP_Order.RecordType_Name__c , RecordType.DeveloperName ),
+AND (
+ISCHANGED (Status),
+ISPICKVAL (Status, &apos;Submit_Order&apos;),
+NOT(ISPICKVAL(PRIORVALUE(Status), 
+&apos;Ready to Submit&apos;))
+)
+,False))
+,False)</errorConditionFormula>
+    <errorMessage>Before submitting the Order, ensure the Order is in the Ready to Submit status.</errorMessage>
+</ValidationRule>

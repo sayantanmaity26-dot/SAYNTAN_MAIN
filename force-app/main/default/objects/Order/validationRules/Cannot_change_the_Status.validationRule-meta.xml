@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cannot_change_the_Status</fullName>
+    <active>true</active>
+    <description>Created as a part of NCPSL-18319</description>
+    <errorConditionFormula>IF(   ISPICKVAL(Type, &apos;Finished_Goods_Sample&apos;)  &amp;&amp;   ISPICKVAL(NCP_Approval_Status__c, &apos;Submitted for Approval&apos;)  &amp;&amp;  ISCHANGED( Status ) , true, false)</errorConditionFormula>
+    <errorMessage>An approval request has been sent to the &quot;Requested by&quot; user&apos;s manager for this order. The Order will be Submitted automatically when the Manager approves the Order. Please refer to Approval Status field to track the approval.</errorMessage>
+</ValidationRule>

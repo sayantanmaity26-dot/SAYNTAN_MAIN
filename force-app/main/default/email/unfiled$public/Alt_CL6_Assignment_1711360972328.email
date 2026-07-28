@@ -1,0 +1,12 @@
+<html>
+<head>
+	<title></title>
+</head>
+<body style="height: auto; min-height: auto;"><br />
+Hi Pricing Team,<br />
+<br />
+Alt CL6 assignment has not been completed for Account <a href="{{{Account.Base_URL__c}}}/lightning/r/Account/{{{Account.Id}}}/view">{{{Account.Name}}}</a> , SAP ID<a href="{{{Account.Base_URL__c}}}/lightning/r/Account/{{{Account.Id}}}/view"> {{{Account.SAP_Ext_ID__c}}} </a> . Please review and take action as needed.&nbsp;<br />
+<br />
+Thanks,<br />
+NPS Salesforce Support</body>
+</html>

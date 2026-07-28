@@ -1,0 +1,24 @@
+<aura:component implements="force:lightningQuickActionWithoutHeader,force:appHostable,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId" controller="QaSurveyExportCC">
+    <aura:attribute name="recordId" type="String" />
+    <aura:attribute name="url" type="String"  />
+    <lightning:spinner alternativeText="Loading" class="slds-spinner_container" variant="brand" size="large"/>
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}"/>
+    <aura:html tag="style">
+      
+        .cuf-content {
+        padding: 0 0rem !important;
+        }
+        .slds-p-around--medium {
+        padding: 0rem !important;
+        }
+        .slds-modal__content{
+        overflow-y:hidden !important;
+        height:unset !important;
+        max-height:unset !important;
+        }
+         .slds-spinner_container{
+        background-color: transparent;
+        background: transparent;
+      }  
+    </aura:html>
+</aura:component>

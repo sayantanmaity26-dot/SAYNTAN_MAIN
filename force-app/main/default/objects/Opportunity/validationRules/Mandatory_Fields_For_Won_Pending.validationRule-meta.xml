@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Mandatory_Fields_For_Won_Pending</fullName>
+    <active>false</active>
+    <description>Proforma Required cannot be blank if the Opportunity stage is to be marked as Won-Pending!
+Created as part of  NCPSL-42.</description>
+    <errorConditionFormula>AND(
+    NOT( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ) ),
+    CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Opportunity.RecordType_Name__c , RecordType.DeveloperName ),
+    OR(
+        RecordType.DeveloperName = &apos;NCP_Standard_Opportunity&apos;
+    ),
+    ISPICKVAL( StageName, &apos;Won-Pending&apos; ),
+   AND( ISPICKVAL(Account.Price_Group__c , &apos;UJ&apos;), ISBLANK(Venue__c))
+    )</errorConditionFormula>
+    <errorMessage>To mark an Opportunity as Won-Pending, The Venue must be completed for Opportunities on Ship To Foodservice Accounts.</errorMessage>
+</ValidationRule>

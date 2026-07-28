@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Task Sub-Type --></label>
+    <name>TaskMeta_Sub_Type__c</name>
+    <picklistValues>
+        
+            <masterLabel>Customer Owned Equipment</masterLabel>
+        
+            <translation><!-- Customer Owned Equipment --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Found</masterLabel>
+        
+            <translation><!-- Found --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>NONE</masterLabel>
+        
+            <translation><!-- NONE --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Remove Relationship</masterLabel>
+        
+            <translation><!-- Remove Relationship --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Retire</masterLabel>
+        
+            <translation><!-- Retire --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Sell in Place</masterLabel>
+        
+            <translation><!-- Sell in Place --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Transfer</masterLabel>
+        
+            <translation><!-- Transfer --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Update Banner</masterLabel>
+        
+            <translation><!-- Update Banner --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Update GPO</masterLabel>
+        
+            <translation><!-- Update GPO --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Update Network</masterLabel>
+        
+            <translation><!-- Update Network --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Update Pricing</masterLabel>
+        
+            <translation><!-- Update Pricing --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Update Program and Authorization Info</masterLabel>
+        
+            <translation><!-- Update Program and Authorization Info --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Update Relationship</masterLabel>
+        
+            <translation><!-- Update Relationship --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Update Tier</masterLabel>
+        
+            <translation><!-- Update Tier --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

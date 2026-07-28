@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Unit_Number_Edit_Check</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Account.RecordType_Name__c , RecordType.DeveloperName )
+ ,IF(RecordType.DeveloperName=&apos;Customer_SAP&apos;,IF(ISCHANGED( Unit_Number__c), NOT(OR( $Profile.Name=&apos;NCP ISAR&apos;,$Profile.Name = &apos;System Administrator&apos;)),false),false),false))</errorConditionFormula>
+    <errorMessage>Unit Number cannot be edited once the Account is onboarded. Reach out to an ISAR or Admin if an update is needed.</errorMessage>
+</ValidationRule>

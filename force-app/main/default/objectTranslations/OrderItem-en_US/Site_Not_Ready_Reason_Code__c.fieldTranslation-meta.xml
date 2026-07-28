@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Site Not Ready Reason Code --></label>
+    <name>Site_Not_Ready_Reason_Code__c</name>
+    <picklistValues>
+        
+            <masterLabel>NCP: Brewer damaged</masterLabel>
+        
+            <translation><!-- NCP: Brewer damaged --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>NCP: Brewer not onsite</masterLabel>
+        
+            <translation><!-- NCP: Brewer not onsite --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>NCP: Incorrect brewer shipped</masterLabel>
+        
+            <translation><!-- NCP: Incorrect brewer shipped --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>NCP: New unit failed out of box</masterLabel>
+        
+            <translation><!-- NCP: New unit failed out of box --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>NCP: Product not onsite</masterLabel>
+        
+            <translation><!-- NCP: Product not onsite --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>NCP: Refurb brewer QA issue</masterLabel>
+        
+            <translation><!-- NCP: Refurb brewer QA issue --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Site: Could not find brewer/product onsite</masterLabel>
+        
+            <translation><!-- Site: Could not find brewer/product onsite --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Site: Counters/other feature not ready</masterLabel>
+        
+            <translation><!-- Site: Counters/other feature not ready --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Site: Electrical not ready</masterLabel>
+        
+            <translation><!-- Site: Electrical not ready --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Site: Plumbing not ready</masterLabel>
+        
+            <translation><!-- Site: Plumbing not ready --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Site: Under construction unable to safely complete</masterLabel>
+        
+            <translation><!-- Site: Under construction unable to safely complete --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Tech: Arrived early/late and was turned away</masterLabel>
+        
+            <translation><!-- Tech: Arrived early/late and was turned away --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Tech: Did not connect w/proper Site contact</masterLabel>
+        
+            <translation><!-- Tech: Did not connect w/proper Site contact --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Tech: Incorrectly identified as NR</masterLabel>
+        
+            <translation><!-- Tech: Incorrectly identified as NR --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Tech: Refused safety training/or improper documentation</masterLabel>
+        
+            <translation><!-- Tech: Refused safety training/or improper documentation --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

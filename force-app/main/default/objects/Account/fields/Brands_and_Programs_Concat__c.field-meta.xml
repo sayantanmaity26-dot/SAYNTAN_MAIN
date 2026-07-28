@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Brands_and_Programs_Concat__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(INCLUDES(  Brands__c , &quot;BR0004&quot;), &quot;SBUX&quot; + &quot; &quot;, NULL)   + 
+IF(INCLUDES( Brands__c, &quot;BR0007&quot;), &quot;SBC&quot; + &quot; &quot; , NULL)  + 
+IF(INCLUDES( Brands__c, &quot;BR0006&quot;), &quot;TI&quot; + &quot; &quot; , NULL) +
+IF(INCLUDES( Brands__c, &quot;BR0002&quot;), &quot;Chameleon&quot; + &quot; &quot; , NULL)+
+IF(INCLUDES( Brands__c, &quot;BR0001&quot;), &quot;Blue Bottle&quot; + &quot; &quot; , NULL)+
+IF(INCLUDES( Brands__c, &quot;BR0003&quot;), &quot;NESCAFÉ&quot; + &quot; &quot; , NULL)+
+IF(INCLUDES( SBUX_Espresso_Program__c , &quot;EP0004&quot;), &quot;SBUX&quot; + &quot; &quot; , NULL)+
+IF(INCLUDES( SBUX_Espresso_Program__c , &quot;EP0003&quot;), &quot;SBC&quot; + &quot; &quot; , NULL)+
+IF(INCLUDES( SBUX_Espresso_Program__c , &quot;EP0005&quot;), &quot;TI&quot; + &quot; &quot; , NULL)+
+IF(INCLUDES( SBUX_Espresso_Program__c , &quot;EP0001&quot;),&quot;Blue Bottle&quot; + &quot; &quot; , NULL)+
+IF(Approved_For_Frapp__c =TRUE,&quot;TRUE&quot; ,&quot;FALSE&quot;)+ &quot; &quot; +
+IF(INCLUDES( Liquid_Program__c  , &quot;SBC&quot;), &quot;SBC&quot; + &quot; &quot;, NULL)+
+IF(INCLUDES(  SBUX_Brew_Program__c   , &quot;BP0005&quot;), &quot;SBUX&quot; + &quot; &quot;, NULL)+
+IF(INCLUDES(  SBUX_Brew_Program__c   , &quot;BP0004&quot;), &quot;SBC&quot; + &quot; &quot;, NULL)+
+IF(INCLUDES(  SBUX_Brew_Program__c   , &quot;BP0006&quot;), &quot;TI&quot; + &quot; &quot;, NULL)+
+IF(INCLUDES(  SBUX_Brew_Program__c   , &quot;BP0001&quot;), &quot;Blue Bottle&quot; + &quot; &quot;, NULL)+
+IF(INCLUDES(  SBUX_Brew_Program__c   , &quot;BP0003&quot;), &quot;NESCAFÉ&quot; + &quot; &quot;, NULL)</formula>
+    <label>Customer Group Three Assist</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

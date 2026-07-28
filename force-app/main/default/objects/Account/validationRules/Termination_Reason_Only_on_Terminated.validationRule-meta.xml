@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Termination_Reason_Only_on_Terminated</fullName>
+    <active>false</active>
+    <description>Created as part of NCPSL-12913 Support Release</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Account.RecordType_Name__c , RecordType.DeveloperName ) ,
+IF(OR(RecordType.DeveloperName = &apos;Prospect&apos; , RecordType.DeveloperName = &apos;Customer_SAP&apos;),
+AND(NOT(ISPICKVAL( NCP_Account_Status__c  ,&quot;Terminated&quot;) ),  Not(ISBLANK(TEXT(Termination_Reason__c)))) ,
+
+false),false))</errorConditionFormula>
+    <errorMessage>Termination Reason should not be completed if the NCP Account Status is not Terminated.</errorMessage>
+</ValidationRule>

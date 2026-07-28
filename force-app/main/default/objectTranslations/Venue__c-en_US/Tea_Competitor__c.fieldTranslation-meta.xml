@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Tea Competitor --></label>
+    <name>Tea_Competitor__c</name>
+    <picklistValues>
+        
+            <masterLabel>Aspretto-Sodexo</masterLabel>
+        
+            <translation><!-- Aspretto-Sodexo --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Bigelow</masterLabel>
+        
+            <translation><!-- Bigelow --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>China Mist</masterLabel>
+        
+            <translation><!-- China Mist --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Harney and Sons</masterLabel>
+        
+            <translation><!-- Harney and Sons --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Lipton</masterLabel>
+        
+            <translation><!-- Lipton --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Mighty Leaf</masterLabel>
+        
+            <translation><!-- Mighty Leaf --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Numi</masterLabel>
+        
+            <translation><!-- Numi --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Other</masterLabel>
+        
+            <translation><!-- Other --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Stash Tea</masterLabel>
+        
+            <translation><!-- Stash Tea --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Tazo</masterLabel>
+        
+            <translation><!-- Tazo --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Tea Forte</masterLabel>
+        
+            <translation><!-- Tea Forte --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Tetley</masterLabel>
+        
+            <translation><!-- Tetley --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>The Republic of Tea</masterLabel>
+        
+            <translation><!-- The Republic of Tea --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Twining’s</masterLabel>
+        
+            <translation><!-- Twining’s --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

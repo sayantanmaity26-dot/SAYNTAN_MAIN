@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>Standard Task</fullName>
+        <default>false</default>
+        <label>Standard Task</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Update Attribute</fullName>
+        <default>false</default>
+        <label>Update Attribute</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Update Pricing or Authorizations</fullName>
+        <default>false</default>
+        <label>Update Pricing or Authorizations</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Update GPO</fullName>
+        <default>false</default>
+        <label>Update GPO</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Update/Remove Broadliner Relationships</fullName>
+        <default>false</default>
+        <label>Broadliner Update Request</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Equipment - Retire, Sell in Place, or Transfer</fullName>
+        <default>false</default>
+        <label>Equipment - Lost, Sell in Place, or Transfer</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Equipment - Customer Owned or Found</fullName>
+        <default>false</default>
+        <label>Equipment - Customer Owned or Found</label>
+    </standardValue>
+</StandardValueSet>

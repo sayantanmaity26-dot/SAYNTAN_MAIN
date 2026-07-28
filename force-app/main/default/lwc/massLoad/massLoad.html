@@ -1,0 +1,127 @@
+<!--
+ *  @name           massLoad
+ *  @author         Vinod Puvvada
+ *  @created Date   05/19/2020
+ *  @description    MR1 Sprint 1, NCPSL-6894 Used for to Adding Trade Assets Under Order Object based on the Ownership Status to 'Loan'
+-->
+<template>
+    <!-- Lightning spinner-->
+    <div class="slds-spinner">
+        <template if:true={isLoading}>
+             <lightning-spinner alternative-text="Loading" variant="brand" size="medium">
+             </lightning-spinner>
+        </template>
+    </div>
+    <template if:true={showTable}>
+            <!-- modal start -->        
+        <template if:true={fetchedData}>
+            <section role="dialog" tabindex="-1" aria-labelledby="modal-heading-01" aria-modal="true" aria-describedby="modal-content-id-1" class="slds-modal slds-fade-in-open slds-modal_medium">
+            <div class="slds-modal__container">
+                <!-- modal header start -->
+                <header class="slds-modal__header">
+                    <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-inverse" title="Close" onclick={closeModal}>
+                        <lightning-icon icon-name="utility:close"
+                        alternative-text="close"
+                        variant="inverse"
+                        size="small" ></lightning-icon>
+                        <span class="slds-assistive-text">Close</span>
+                    </button>
+                    <h2 id="modal-heading-01" class="slds-text-heading_medium slds-hyphenate">{modalHeader}</h2>
+                </header>
+                <!-- modal body start -->
+                <div class="slds-modal__content slds-p-around_medium" id="modal-content-id-1">
+                    <div class="slds-m-around_small">                    
+                        <template if:true={berror}>
+                            <div class="slds-p-bottom_x-small">
+                                <div class="slds-notify slds-notify_alert slds-theme_error"
+                                    role="alert">
+                                    <span class="slds-assistive-text">Error</span>
+                                    <span class="slds-icon_container slds-icon-utility-error slds-m-right_x-small ">
+                                        <lightning-icon icon-name="utility:warning"
+                                                        size="small"
+                                                        variant="inverse">
+                                        </lightning-icon>
+                                    </span>
+                                    <h2 style="color:floralwhite;font-weight: bold;">{berrorMsg}</h2>
+                                </div>
+                            </div>
+                        </template>
+                        <template if:true={toggleWindow.data}>
+                                <span class="slds-p-around_small slds-m-horizontal_small notice_info">
+                                    <lightning-icon icon-name="utility:info" alternative-text="Information" size="small"></lightning-icon>&nbsp;&nbsp;
+                                    There are no {childObjectLabel.data} records available to add.
+                                </span>
+                        </template>
+                        
+                    </div>
+                    <template if:false={toggleWindow.data}>
+                    <div class="slds-clearfix">
+                        
+                            <div class="slds-float_left">
+                                <p class="slds-m-around_small">{selectedRowsCount} records selected</p>
+                            </div>
+                        
+                        <div class="slds-float_left">
+                            <button class="slds-button slds-button_icon slds-button_icon-border" title="Refresh" onclick={refreshTable}>
+                            <svg class="slds-button__icon" aria-hidden="true">
+                            <use xlink:href="/_slds/icons/utility-sprite/svg/symbols.svg?cache=9.28.0#refresh"></use>
+                            </svg>
+                            </button>
+                        </div>    
+                    </div>
+                    <div class="slds-m-around_small dataGrid">
+                        <lightning-datatable data={fetchedData} 
+                            columns={columns.data} 
+                            key-field="Id" 
+                            enable-infinite-loading={bEnableInfiniteLoading} 
+                            onloadmore={loadMoreData} 
+                            show-row-number-column 
+                            load-more-offset={loadMoreOffset} 
+                            onrowselection={setSelectedRows}
+                            is-loading={bShowLoadingSpinner}
+                            selected-rows={previousSelctedRows}></lightning-datatable>
+                    </div>
+                    <div class="slds-m-horizontal_small slds-modal__menu">{loadMoreStatus}</div> 
+                    </template>
+                </div>
+                <!-- modal footer start-->
+                <footer class="slds-modal__footer">
+                    <lightning-button label="Cancel" onclick={closeModal} class="slds-m-left_x-small"></lightning-button> 
+                    <lightning-button variant="Brand" label="Save" class="slds-m-left_x-small" onclick={addRecords} hidden={toggleWindow.data} disabled={noRowsSelected}></lightning-button>
+                               
+                </footer>
+            </div>
+            </section>
+            <div class="slds-backdrop slds-backdrop_open"></div>
+        </template>
+        <!-- modal end -->
+    </template>
+    <!--Show Mobile App Error Message instead of showing Table-->
+    <template if:true={showMobileAppError}>
+        <article class="slds-card">
+            <div class="slds-card__body slds-card__body_inner">
+                <div class="slds-m-around_small">                    
+                    <template if:true={berror}>
+                        <div class="slds-p-bottom_x-small ">
+                            <div class="slds-notify slds-notify_alert slds-theme_error"
+                                role="alert">
+                                <span class="slds-assistive-text">Error</span>
+                                <span class="slds-icon_container slds-icon-utility-error slds-m-right_x-small ">
+                                    <h1 class="slds-section__title slds-clearfix">
+                                        <span class="slds-float_left slds-truncate slds-p-horizontal_small" title="Section Title">Review the errors on this page.</span>
+                                    </h1>
+                                </span>
+                            </div>
+                        </div>
+                        <h3 style="color:darkred;">{berrorMsg}</h3>
+                    </template>
+                </div>
+            </div>
+            <footer class="slds-card__footer">
+              <a class="slds-card__footer-action" href="javascript:void(0);" onclick={closeModal}>Close
+                <span class="slds-assistive-text">Go Back To Account Record Page</span>
+              </a>
+            </footer>
+          </article>
+    </template>
+</template>

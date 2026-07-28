@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NCP_Product</fullName>
+    <fields>Name</fields>
+    <fields>StockKeepingUnit</fields>
+    <fields>Material_Type__c</fields>
+    <fields>Family</fields>
+    <fields>IsActive</fields>
+    <label>NCP Product</label>
+</CompactLayout>

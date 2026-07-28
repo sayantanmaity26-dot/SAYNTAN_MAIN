@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Mandatory_Fields_For_Closed_Reason</fullName>
+    <active>true</active>
+    <description>If the Lead status want to be in  &apos;Closed&apos; and if no Closed Reason is selected then an error Message is to be thrown saying its mandatory.
+User Story : NCPSL-37</description>
+    <errorConditionFormula>IF( AND(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ),CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Lead.RecordType_Name__c , $RecordType.DeveloperName) )
+,FALSE,
+AND(OR(RecordType.DeveloperName=&apos;Existing_Customer_Lead_Intake&apos;,RecordType.DeveloperName=&apos;NCP_Lead&apos;),ISPICKVAL( Status ,&quot;Closed&quot;), ISBLANK( TEXT( Closed_Reason__c))
+))</errorConditionFormula>
+    <errorMessage>To mark a Lead as Closed, Closed Reason must be completed.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>62.0</apiVersion>
+    <isExposed>true</isExposed>
+    <targets>
+        <target>lightning__FlowScreen</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__FlowScreen">
+            <property name="message" type="String" label="Toast Message"/>
+            <property name="mode" type="String" label="Toast Mode" default="dismissible"/>
+            <property name="title" type="String" label="Toast Title"/>
+            <property name="variant" type="String" label="Toast Variant"/>
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

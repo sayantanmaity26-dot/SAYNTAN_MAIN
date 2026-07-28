@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Denied_Details_Mandatory_in_DR_for_other</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS($CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Quote.RecordType_Name__c ,RecordType.DeveloperName ) ,
+(IF( ISPICKVAL( Denied_Reason__c , &apos;Other&apos;) ,  Denied_Reason_Details__c = &apos;&apos;, false))
+,
+false))</errorConditionFormula>
+    <errorMessage>Denied Reason Details must be completed if Denied Reason is selected as Other.</errorMessage>
+</ValidationRule>

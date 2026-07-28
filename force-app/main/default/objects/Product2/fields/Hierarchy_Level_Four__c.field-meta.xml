@@ -1,0 +1,598 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Hierarchy_Level_Four__c</fullName>
+    <externalId>false</externalId>
+    <label>Hierarchy Level Four</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>6403</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6403</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6405</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6405</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6406</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6406</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6501</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6501</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6502</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6502</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6701</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6701</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6801</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6801</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6803</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6803</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6805</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6805</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6906</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6906</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6907</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6907</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6A16</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6A16</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6B26</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6B26</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6C30</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6C30</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6D20</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6D20</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6E30</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6E30</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6F30</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6F30</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6G27</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6G27</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6H27</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6H27</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6I27</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6I27</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6J04</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6J04</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6J14</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6J14</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6J24</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6J24</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6J34</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6J34</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6J44</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6J44</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6J54</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6J54</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6J64</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6J64</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6K04</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6K04</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6K14</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6K14</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6K24</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6K24</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6K34</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6K34</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6K44</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6K44</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6L04</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6L04</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6M04</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6M04</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6M14</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6M14</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6M24</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6M24</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6M34</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6M34</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6M44</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6M44</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6M54</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6M54</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6M64</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6M64</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6M74</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6M74</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6M84</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6M84</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6M94</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6M94</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6MA4</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6MA4</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6MB4</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6MB4</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6MC4</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6MC4</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6MD4</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6MD4</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6N04</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6N04</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6Q14</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6Q14</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6Q24</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6Q24</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6Q34</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6Q34</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6R14</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6R14</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6R24</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6R24</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6R34</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6R34</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6R44</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6R44</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6S37</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6S37</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6T37</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6T37</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>6U37</fullName>
+                
+                    <default>false</default>
+                
+                    <label>6U37</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+</CustomField>

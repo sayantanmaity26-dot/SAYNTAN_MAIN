@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>true</sorted>
+    <standardValue>
+        <fullName>Call</fullName>
+        <default>false</default>
+        <label>Call</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Installation</fullName>
+        <default>false</default>
+        <label>Installation</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Meeting</fullName>
+        <default>false</default>
+        <label>Meeting</label>
+    </standardValue>
+    <standardValue>
+        <fullName>QA Survey</fullName>
+        <default>false</default>
+        <label>QA Survey</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Tier 3 Brand Stewardship</fullName>
+        <default>false</default>
+        <label>Tier 3 Brand Stewardship</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Training</fullName>
+        <default>false</default>
+        <label>Training</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Top to Top</fullName>
+        <default>false</default>
+        <label>Top to Top</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Joint Business Plan</fullName>
+        <default>false</default>
+        <label>Joint Business Plan</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Quarterly Business Review</fullName>
+        <default>false</default>
+        <label>Quarterly Business Review</label>
+    </standardValue>
+</StandardValueSet>

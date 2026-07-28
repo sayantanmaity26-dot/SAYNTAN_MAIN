@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Service_Invoicing__c</fullName>
+    <externalId>false</externalId>
+    <label>Service Invoicing</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <restricted>true</restricted>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>Nestlé Pays for All</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Nestlé Pays for All</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Customer Pays for All</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Customer Pays for All</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Nestlé Pays Install/Calibration</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Nestlé Pays Install/Calibration</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+</CustomField>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restricting_Quote_Item_with_Trade_Assets</fullName>
+    <active>true</active>
+    <description>Newly added , the  check for Baskets as per  NCPSL-8384 MAT Design Clarification,Updated the rule as per NCPSL-23230 bug fix</description>
+    <errorConditionFormula>IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+AND(Quote.RecordType.DeveloperName = &apos;Quote_Trade_Asset&apos; ,Comped__c))</errorConditionFormula>
+    <errorMessage>&apos;Comped&apos; cannot be selected for Trade Asset Quotes</errorMessage>
+</ValidationRule>

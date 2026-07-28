@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>QA_Survey_Compact_Layout</fullName>
+    <fields>Account_Name__c</fields>
+    <fields>Total_Quality_Assurance_Score__c</fields>
+    <fields>Date_of_Visit__c</fields>
+    <fields>Venue__c</fields>
+    <fields>Survey_Performer__c</fields>
+    <label>QA Survey Compact Layout</label>
+</CompactLayout>

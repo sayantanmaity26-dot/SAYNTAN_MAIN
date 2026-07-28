@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Team Assigned To --></label>
+    <name>Team_Assigned_To__c</name>
+    <picklistValues>
+        
+            <masterLabel>Broadliner Management Queue</masterLabel>
+        
+            <translation><!-- Broadliner Management Queue --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Business Admin Queue</masterLabel>
+        
+            <translation><!-- Business Admin Queue --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Equipment Team Queue</masterLabel>
+        
+            <translation><!-- Equipment Team Queue --></translation>
+        
+        </picklistValues>
+    <picklistValues>
+        
+            <masterLabel>Pricing Team Queue</masterLabel>
+        
+            <translation><!-- Pricing Team Queue --></translation>
+        
+        </picklistValues>
+</CustomFieldTranslation>

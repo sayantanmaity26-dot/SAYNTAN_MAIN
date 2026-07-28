@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Time_hrs_Since_Order_was_Submitted__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(
+ISBLANK( SAP_Ext_Id__c ) ,
+TEXT( FLOOR( MOD( (NOW() - Order_Date_Time__c  ) * 24, 24 ) ) ) &amp; &quot; HRS &quot;
+&amp; TEXT( ROUND( MOD( (NOW() - Order_Date_Time__c) * 24 * 60, 60 ), 0 ) ) &amp; &quot; MINS&quot;,
+&quot;0&quot;
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Time (hrs) Since Order was Submitted</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

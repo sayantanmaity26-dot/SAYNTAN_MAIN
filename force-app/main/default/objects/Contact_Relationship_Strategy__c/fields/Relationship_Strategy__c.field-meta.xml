@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Relationship_Strategy__c</fullName>
+    <externalId>false</externalId>
+    <label>Relationship Strategy</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Leverage</fullName>
+                <default>false</default>
+                <label>Leverage</label>
+            </value>
+            <value>
+                <fullName>Cultivate</fullName>
+                <default>false</default>
+                <label>Cultivate</label>
+            </value>
+            <value>
+                <fullName>Motivate</fullName>
+                <default>false</default>
+                <label>Motivate</label>
+            </value>
+            <value>
+                <fullName>Educate</fullName>
+                <default>false</default>
+                <label>Educate</label>
+            </value>
+            <value>
+                <fullName>Neutralize</fullName>
+                <default>false</default>
+                <label>Neutralize</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

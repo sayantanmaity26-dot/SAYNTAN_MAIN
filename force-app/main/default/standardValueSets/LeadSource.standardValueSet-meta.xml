@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    <sorted>false</sorted>
+    
+    <standardValue>
+        
+        <fullName>Field Partner Generated</fullName>
+        
+        <default>false</default>
+        
+        <label>Field Partner Generated</label>
+        
+    </standardValue>
+    
+    <standardValue>
+        
+        <fullName>Customer Inquiry</fullName>
+        
+        <default>false</default>
+        
+        <label>Customer Inquiry</label>
+        
+    </standardValue>
+    
+    <standardValue>
+        
+        <fullName>IBI - Digital Advertising</fullName>
+        
+        <default>false</default>
+        
+        <label>IBI - Digital Advertising</label>
+        
+    </standardValue>
+    
+    <standardValue>
+        
+        <fullName>IBI- General</fullName>
+        
+        <default>false</default>
+        
+        <label>IBI- General</label>
+        
+    </standardValue>
+    
+    <standardValue>
+        
+        <fullName>IBI - PPC (Paid Search)</fullName>
+        
+        <default>false</default>
+        
+        <label>IBI - PPC (Paid Search)</label>
+        
+    </standardValue>
+    
+    <standardValue>
+        
+        <fullName>IBI - Social</fullName>
+        
+        <default>false</default>
+        
+        <label>IBI - Social</label>
+        
+    </standardValue>
+    
+    <standardValue>
+        
+        <fullName>IBI - Trade Show</fullName>
+        
+        <default>false</default>
+        
+        <label>IBI - Trade Show</label>
+        
+    </standardValue>
+    
+    <standardValue>
+        
+        <fullName>IBI - Webinars</fullName>
+        
+        <default>false</default>
+        
+        <label>IBI - Webinars</label>
+        
+    </standardValue>
+    
+    <standardValue>
+        
+        <fullName>Magento</fullName>
+        
+        <default>false</default>
+        
+        <label>Magento</label>
+        
+    </standardValue>
+    
+    <standardValue>
+        
+        <fullName>NAE</fullName>
+        
+        <default>false</default>
+        
+        <label>NAE</label>
+        
+    </standardValue>
+    
+    <standardValue>
+        
+        <fullName>Referral</fullName>
+        
+        <default>false</default>
+        
+        <label>Referral</label>
+        
+    </standardValue>
+    
+    <standardValue>
+        
+        <fullName>SBUX Corporate</fullName>
+        
+        <default>false</default>
+        
+        <label>SBUX Corporate</label>
+        
+    </standardValue>
+    
+    <standardValue>
+        
+        <fullName>Strategic Initiative</fullName>
+        
+        <default>false</default>
+        
+        <label>Strategic Initiative</label>
+        
+    </standardValue>
+    
+    <standardValue>
+        
+        <fullName>Other</fullName>
+        
+        <default>false</default>
+        
+        <label>Other</label>
+        
+    </standardValue>
+    
+</StandardValueSet>

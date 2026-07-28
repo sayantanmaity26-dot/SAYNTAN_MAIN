@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Prevent_Spc_Char_Authorization_Notes</fullName>
+    <active>true</active>
+    <description>Created for NCPSL-18197</description>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF((RecordType.DeveloperName = &apos;Prospect&apos;) ,
+NOT(REGEX( Authorization_Notes__c , &quot;^$|[a-zA-Z0-9 ,.]+&quot;)),false))</errorConditionFormula>
+    <errorDisplayField>Authorization_Notes__c</errorDisplayField>
+    <errorMessage>Please only use characters, A-Z (upper and lower case), 0-9, spaces, commas, and periods within the Authorization Notes field. Do not include any other special characters.</errorMessage>
+</ValidationRule>

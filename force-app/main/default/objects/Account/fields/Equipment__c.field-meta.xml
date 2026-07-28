@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Equipment__c</fullName>
+    <externalId>false</externalId>
+    <label>Equipment</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        
+            <restricted>true</restricted>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>EQ0011</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Serenade</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>EQ0001</fullName>
+                
+                    <default>false</default>
+                
+                    <label>B&amp;W</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>EQ0013</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Verismo Pro</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>EQ0009</fullName>
+                
+                    <default>false</default>
+                
+                    <label>On the go</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>EQ0002</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Coffee Art</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>EQ0008</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Manual Espresso</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>EQ0010</fullName>
+                
+                    <default>false</default>
+                
+                    <label>SBC Specialty</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>EQ0012</fullName>
+                
+                    <default>false</default>
+                
+                    <label>V701</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>EQ0004</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Drip SBUX</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>EQ0003</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Drip SBC</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>EQ0005</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Iced Tea Brewer</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>EQ0006</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Iced Tea Dispenser</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>EQ0007</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Kegerator</label>
+                
+                </value>
+                <value>
+                    <fullName>EQ0014</fullName>
+                    <default>false</default>
+                    <label>Portable Cold Foamer</label>
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+    <visibleLines>5</visibleLines>
+</CustomField>

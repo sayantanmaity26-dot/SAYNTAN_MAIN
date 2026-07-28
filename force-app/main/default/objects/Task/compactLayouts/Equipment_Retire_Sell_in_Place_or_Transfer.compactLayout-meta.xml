@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Equipment_Retire_Sell_in_Place_or_Transfer</fullName>
+    <fields>Subject</fields>
+    <fields>WhatId</fields>
+    <fields>Trade_Asset__c</fields>
+    <fields>Status</fields>
+    <fields>Type__c</fields>
+    <fields>OwnerId</fields>
+    <label>Equipment - Retire, Sell in Place, or Transfer</label>
+</CompactLayout>

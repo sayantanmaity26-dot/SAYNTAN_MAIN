@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Non_Regional_Note_Creation</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Corporate_Notes.RecordType_Name__c , RecordType.DeveloperName ),
+IF( AND( Account__r.RecordType.DeveloperName =&apos;Regional_Account&apos;, RecordType.DeveloperName &lt;&gt; &apos;Regional_Account_Note&apos;),TRUE ,FALSE ),FALSE))</errorConditionFormula>
+    <errorMessage>You may only create Regional Account Notes on Regional Accounts.</errorMessage>
+</ValidationRule>

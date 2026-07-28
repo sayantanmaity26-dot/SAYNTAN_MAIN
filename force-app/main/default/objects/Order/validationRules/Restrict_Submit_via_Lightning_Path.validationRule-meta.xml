@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Restrict_Submit_via_Lightning_Path</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( 
+	OR(
+		CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ), $Permission.NCP_Order_Resubmission_Custom_Permission = TRUE,
+ISPICKVAL(Type,&apos;Pre-Scheduled_Shipment_Order&apos;))
+,false,
+	IF(AND(
+ISCHANGED (Status),
+ISPICKVAL (Status, &apos;Submit_Order&apos;),ISPICKVAL(PRIORVALUE(Status), &apos;Ready to Submit&apos;),
+Is_Bypass_Submit_Order_Check__c  = false),TRUE,FALSE))</errorConditionFormula>
+    <errorMessage>You can only Submit the Order using the Submit button.</errorMessage>
+</ValidationRule>

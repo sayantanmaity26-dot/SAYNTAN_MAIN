@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Customer_Group_Six__c</fullName>
+    <externalId>false</externalId>
+    <label>Customer Group Six</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>US3</fullName>
+                
+                    <default>false</default>
+                
+                    <label>NPS/NCP Shared Distributor</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>US4</fullName>
+                
+                    <default>false</default>
+                
+                    <label>NPS/NCP Shared Operator</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>US1</fullName>
+                
+                    <default>false</default>
+                
+                    <label>NCP Only Distributor</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>US2</fullName>
+                
+                    <default>false</default>
+                
+                    <label>NCP Only Operator</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+</CustomField>

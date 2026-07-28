@@ -1,0 +1,16 @@
+<template>
+    <lightning-card title="NPS Machines:" icon-name="standard:report">
+        <div class="boldText">
+            <lightning-formatted-url
+                value={fullUrl}
+                label="Power BI"
+                title="Click here to Open in New Tab">
+            </lightning-formatted-url>
+        </div>
+
+        <div class="slds-m-around_medium">
+            <p hidden>{accExtId}</p>
+            <iframe id="theFrame" src={fullUrl} allowfullscreen="true" title="Power BI"></iframe>
+        </div>
+    </lightning-card>
+</template>

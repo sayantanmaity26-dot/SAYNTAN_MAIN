@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Site_Readiness_End_Date__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(AND(ISNULL(Pending_Installation_Date__c),ISNULL(Pending_Training_Date__c)),NULL,IF(ISNULL(Pending_Training_Date__c),Pending_Installation_Date__c,
+IF(ISNULL(Pending_Installation_Date__c),Pending_Training_Date__c,IF(Pending_Installation_Date__c &gt; Pending_Training_Date__c ,Pending_Installation_Date__c,Pending_Training_Date__c))))</formula>
+    <label>Site Readiness Completed</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Date</type>
+</CustomField>

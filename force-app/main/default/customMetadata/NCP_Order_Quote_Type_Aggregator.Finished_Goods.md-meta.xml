@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    
+    <label>Finished Goods</label>
+    
+    <protected>false</protected>
+    
+    <values>
+        
+        <field>FG_Record_Type__c</field>
+        
+        <value xsi:type="xsd:string">NCP_Order_Draft,NCP_DRAFT_FG_SAMPLE,NCP_Order_Submitted,NCP_SUBMIT_FG_SAMPLE</value>
+        
+    </values>
+    
+    <values>
+        
+        <field>FG_Type__c</field>
+        
+        <value xsi:type="xsd:string">Finished_Goods,Finished_Goods_Sample</value>
+        
+    </values>
+    
+    <values>
+        
+        <field>TA_Record_Type__c</field>
+        
+        <value xsi:nil="true"/>
+        
+    </values>
+    
+    <values>
+        
+        <field>TA_Type__c</field>
+        
+        <value xsi:nil="true"/>
+        
+    </values>
+    
+</CustomMetadata>

@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Contract_Type__c</fullName>
+    <externalId>false</externalId>
+    <label>Contract Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        
+            <valueSetDefinition>
+            
+                <sorted>false</sorted>
+            
+                <value>
+                
+                    <fullName>Customer Agreement</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Customer Agreement</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Hospitality Agreement</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Hospitality Agreement</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Frappuccino Addendum</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Frappuccino Addendum</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Loaned Equipment Addendum</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Loaned Equipment Addendum</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Marketing License Agreement</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Marketing License Agreement</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Premier Provider Equipment Agreement</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Premier Provider Equipment Agreement</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Equipment Order Confirmation Form</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Equipment Order Confirmation Form</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Letter Agreement</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Letter Agreement</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Marketing Accrual Fund Agreement</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Marketing Accrual Fund Agreement</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Supply Agreement</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Supply Agreement</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Credit Documents</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Credit Documents</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Tax Documents</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Tax Documents</label>
+                
+                </value>
+            
+                <value>
+                
+                    <fullName>Other</fullName>
+                
+                    <default>false</default>
+                
+                    <label>Other</label>
+                
+                </value>
+            
+            </valueSetDefinition>
+        
+        </valueSet>
+</CustomField>

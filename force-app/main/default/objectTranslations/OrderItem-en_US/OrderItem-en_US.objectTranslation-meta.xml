@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <layouts>
+        
+        <layout>NCP Order Product</layout>
+        
+        <sections>
+            
+            <label><!-- Installation Information --></label>
+            
+            <section>Installation Information</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Status Information --></label>
+            
+            <section>Status Information</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Submission Readiness --></label>
+            
+            <section>Submission Readiness</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Trade Asset Placement Specific Information --></label>
+            
+            <section>Trade Asset Placement Specific Information</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Trade Asset Retrieval Specific Information --></label>
+            
+            <section>Trade Asset Retrieval Specific Information</section>
+            
+        </sections>
+        
+        <sections>
+            
+            <label><!-- Trade Asset Specific Information --></label>
+            
+            <section>Trade Asset Specific Information</section>
+            
+        </sections>
+        
+    </layouts>
+    <validationRules>
+        
+        <errorMessage><!-- &apos;Calibration Brand&apos; is Mandatory field, Please fill this with a valid value. --></errorMessage>
+        
+        <name>Calibration_Brand_is_Mandatory</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- &quot;Site Not Ready Reason Code&quot; and &quot;Site Not Ready Charge Applicable?&quot; fields must be populated if &quot;Site Not Ready?&quot; is selected --></errorMessage>
+        
+        <name>Check_for_Site_Not_Ready</name>
+        
+    </validationRules>
+    <validationRules>
+        
+            <errorMessage><!-- You cannot edit the fields once order is submitted --></errorMessage>
+        
+            <name>Fields_will_be_read_only_postordersubmit</name>
+        
+        </validationRules>
+    <validationRules>
+            
+        <errorMessage><!-- This field cannot be filled if &quot;Order Type&quot; = &quot;Finished Goods&quot; --></errorMessage>
+        
+        <name>FinishedGoodsForOrderProductFields</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- &apos;Site Not Ready?&apos;, &apos;Site Not Ready Reason Code&apos;, &apos;Site Not Ready Charge Applicable?&apos; fields will be locked, if the parent Order status is in &apos;Draft&apos; or &apos;Ready To Submit&apos; --></errorMessage>
+        
+        <name>Installation_Information_should_be_Blank</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- Please Fill the Nestle Serial Number to save the Record. --></errorMessage>
+        
+        <name>Nestle_Serial_Number_is_Mandatory</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- &apos;Ownership Status&apos; is Mandatory field, Please fill this with a valid value. --></errorMessage>
+        
+        <name>Ownership_Status_is_Mandatory</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- Trade assets added to retrieval orders must have a quantity of 1. Please add additional line items if retrieving multiple of the same trade asset model --></errorMessage>
+        
+        <name>Quantity_Restriction_for_MT_TA_ZGNV</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- Please Fill the Reason For Return to save the Record. --></errorMessage>
+        
+        <name>Reason_For_Return_is_Mandatory</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- &apos;Service Authorization&apos; is Mandatory field, Please fill this with a valid value. --></errorMessage>
+        
+        <name>Service_Authorization_is_Mandatory</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- &apos;Service Invoicing&apos; is Mandatory field, Please fill this with a valid value. --></errorMessage>
+        
+        <name>Service_Invoicing_is_Mandatory</name>
+        
+    </validationRules>
+    <validationRules>
+        
+        <errorMessage><!-- Venue is a Mandatory Field, Please fill the Venue/Brew Site field with a valid value --></errorMessage>
+        
+        <name>Venue_is_Mandatory</name>
+        
+    </validationRules>
+</CustomObjectTranslation>

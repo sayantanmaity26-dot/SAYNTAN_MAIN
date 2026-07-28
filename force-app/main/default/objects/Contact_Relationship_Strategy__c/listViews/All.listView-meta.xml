@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All</fullName>
+    <columns>NAME</columns>
+    <columns>Contact_Name__c</columns>
+    <columns>Department__c</columns>
+    <columns>Buying_Role__c</columns>
+    <columns>Relationship_Support__c</columns>
+    <columns>Relationship_Strategy__c</columns>
+    <columns>CREATEDBY_USER</columns>
+    <columns>CREATED_DATE</columns>
+    <columns>UPDATEDBY_USER</columns>
+    <columns>LAST_UPDATE</columns>
+    <filterScope>Everything</filterScope>
+    <label>All Contact Relationship Strategy</label>
+</ListView>

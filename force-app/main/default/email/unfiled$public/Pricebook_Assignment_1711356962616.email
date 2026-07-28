@@ -1,0 +1,14 @@
+<html>
+<head>
+	<title></title>
+</head>
+<body style="height: auto; min-height: auto;">Hi Pricing Team,<br />
+<br />
+Pricebook assignment has not been completed for Account <a href="{{{Account.Base_URL__c}}}/lightning/r/Account/{{{Account.Id}}}/view">{{{Account.Name}}}</a> , SAP ID <a href="{{{Account.Base_URL__c}}}/lightning/r/Account/{{{Account.Id}}}/view">{{{Account.SAP_Ext_ID__c}}}</a> . Please review and take action as needed.&nbsp;
+<ul>
+	<li>Brand: {{{Account.Brands__c}}}</li>
+	<li>Approved For Frappuccino?:&nbsp;{{{Account.Approved_for_fapp_formula__c}}}</li>
+</ul>
+Thanks,<br />
+NPS Salesforce Support</body>
+</html>

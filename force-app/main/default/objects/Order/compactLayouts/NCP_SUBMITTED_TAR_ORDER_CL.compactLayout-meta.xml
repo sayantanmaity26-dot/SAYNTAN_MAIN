@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NCP_SUBMITTED_TAR_ORDER_CL</fullName>
+    <fields>Order_Number__c</fields>
+    <fields>SAP_Ext_Id__c</fields>
+    <fields>AccountId</fields>
+    <fields>Type</fields>
+    <fields>Status</fields>
+    <fields>Grand_Total__c</fields>
+    <fields>PO_Order_Type__c</fields>
+    <label>NCP SUBMITTED TAR ORDER CL</label>
+</CompactLayout>

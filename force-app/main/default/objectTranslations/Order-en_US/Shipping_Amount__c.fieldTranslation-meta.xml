@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- This value will not calculate until SAP sends back confirmation of the order. --></help>
+    <label><!-- Shipping --></label>
+    <name>Shipping_Amount__c</name>
+</CustomFieldTranslation>

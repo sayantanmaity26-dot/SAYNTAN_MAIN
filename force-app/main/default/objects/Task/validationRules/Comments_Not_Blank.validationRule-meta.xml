@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Comments_Not_Blank</fullName>
+    <active>true</active>
+    <description>Created for NCPSL-16577</description>
+    <errorConditionFormula>IF( CONTAINS( 
+$CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name )
+,false,
+IF( RecordType.DeveloperName = &apos;Equipment_Retire_Sell_in_Place_or_Transfer&apos;,
+AND(
+ISPICKVAL(Task_Subtype__c ,&quot;Transfer&quot;),
+ISBLANK(  Description )) ,false)
+)</errorConditionFormula>
+    <errorMessage>Please provide additional information in the comments section regarding this TA transfer in order to submit this task.</errorMessage>
+</ValidationRule>

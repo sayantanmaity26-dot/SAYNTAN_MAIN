@@ -1,0 +1,15 @@
+<design:component>
+	<design:attribute name="poIdentifier" Label="PO Identifier"/>
+    <design:attribute name="ListOfAcc" Label="Account Details"/>
+     <!-- NCPSL-18096 starts -->
+     <design:attribute name="listSapIdvsPo" Label="SAPId vs PONumber"/>
+     <design:attribute name="orderDescription" Label="Order Description" />
+          <!-- NCPSL-18096 ends -->
+    <!-- For Footer -->
+    <design:attribute name="nextLabel" label="Lable for Next Button"/>
+    <design:attribute name="pauseLabel" label="Lable for Pause Button"/>
+    <design:attribute name="backLabel" label="Lable for Previous(Back) Button"/>
+    <design:attribute name="finishLabel" label="Lable for Finish Button"/>
+    <!-- End of Footer -->
+    
+</design:component>

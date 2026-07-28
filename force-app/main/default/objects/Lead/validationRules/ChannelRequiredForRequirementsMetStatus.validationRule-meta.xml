@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ChannelRequiredForRequirementsMetStatus</fullName>
+    <active>true</active>
+    <errorConditionFormula>IF( AND(CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Profile.ProfileName__c , $Profile.Name ),
+CONTAINS( $CustomMetadata.Bypass_Validation_Rules__mdt.Validation_Bypass_for_Lead.RecordType_Name__c , $RecordType.DeveloperName) )
+,FALSE,
+AND( RecordType.DeveloperName =&apos;New_Customer_Lead_Intake&apos;,ISPICKVAL(Status, &quot;Requirements Met&quot;) ,ISPICKVAL(Channel__c ,&quot;&quot;)))</errorConditionFormula>
+    <errorMessage>To mark a Lead as Requirements Met, Channel must be completed.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Solution_Evaluation_Strategy__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>What products, solutions, or services are required to win? What evaluation plans are in place (tech demo, POV, etc.)?  What steps have you or do you plan to take internally to confirm the best approach?</inlineHelpText>
+    <label>Solution &amp; Evaluation Strategy</label>
+    <length>32768</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

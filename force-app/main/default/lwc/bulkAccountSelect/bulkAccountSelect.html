@@ -1,0 +1,36 @@
+<template>
+        <template if:true={showCard}>
+        <lightning-card title="Search Results" icon-name="custom:custom30" style="margin-left: 5px;">
+                <lightning-layout class="slds-m-around_medium" horizontal-align="spread">
+                        <div class="slds-m-around_medium" style="margin-left: -5px; margin-top: -5px; margin-bottom: -5px;">
+                                <lightning-input type="search" onchange={handleKeyChange} class="slds-m-bottom_small"
+                                        label="Search" value={searchKey}></lightning-input>
+                        </div>
+                </lightning-layout>
+                <lightning-layout class="slds-m-around_medium" horizontal-align="spread">
+                        <lightning-layout-item>
+                                <div style="height: 350px; width: 100%; overflow-x: auto;">
+                                        <lightning-datatable key-field="Id" data={data} columns={columns}
+                                                onrowselection={getSelectedName} enable-infinite-loading
+                                                onloadmore={loadMoreData} onrowaction={handleRowAction}
+                                                is-loading={tableLoadingState} onsave={handleSave}
+                                                draft-values={draftValues} onsort={updateColumnSorting}>
+                                        </lightning-datatable>
+                                        {loadMoreStatus}
+                                </div>
+                        </lightning-layout-item>
+                </lightning-layout>
+                <!-- Brand variant: Identifies the primary action in a group of buttons -->
+                <lightning-button variant="brand" label="Clone" title="Clone" onclick={cloneList}
+                        class="slds-m-left_x-small" style="margin-left: 10px; margin-top: 20px;"></lightning-button>
+
+        </lightning-card>
+        </template>
+        <template if:false={showCard}>
+                <lightning-card>
+                <p style="color:red;"> <b>Clone Order is not allowed on a Pre-Scheduled Shipment Order. Please contact your ISAR if you need a Pre-Scheduled Shipment Order to be placed for this Customer.
+                </b></p>
+                </lightning-card>
+        </template>
+
+</template>

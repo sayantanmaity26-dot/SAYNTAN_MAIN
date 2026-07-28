@@ -1,0 +1,13 @@
+<design:component>
+    <design:attribute name="accountRec" Label="Account Details"/>
+    <design:attribute name="productRec" Label="Product Details"/>    
+    <design:attribute name="compedFieldFrFlw" Label="Comped?"/>
+    <design:attribute name="year" Label="Year"/>
+    <design:attribute name="poIdentifier" Label="Unique PO Identifier"/>
+    <design:attribute name="shipDate" Label="Ship Date"/>
+    <design:attribute name="shipCharge" Label="Shipping Charge"/>	
+    <!-- *********** NCPSL-18096 starts************ -->
+    <design:attribute name="sapPoNumberMap" Label="SapId Vs Po NUmber"/>
+    <design:attribute name="orderDescription" Label="Order Description" />
+    <!-- *********** NCPSL-18096 Ends************ -->
+</design:component>
